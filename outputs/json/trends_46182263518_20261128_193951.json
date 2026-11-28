@@ -1,0 +1,996 @@
+{
+  "generated_at": "2026-11-28T19:39:51.111963",
+  "run_id": "46182263518",
+  "summary": {
+    "total_br": 30,
+    "total_us": 25,
+    "br_us_connections": 10,
+    "cross_platform_topics": 15,
+    "niche_ideas": 9
+  },
+  "sections_br": [
+    {
+      "platform": "youtube",
+      "region": "BR",
+      "label": "YouTube (BR)",
+      "trends": [
+        {
+          "title": "Avengers: Doomsday | TV SPOT “REDEMPTION” CONCEPT | Marvel Studios",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=FYHvlRJXG2A",
+          "score": 12.99,
+          "region": "BR",
+          "views": 2932054
+        },
+        {
+          "title": "Hungria - Rompendo na Fé (Videoclipe Oficial) #Constelação",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=x9A-mCnFJUE",
+          "score": 6.15,
+          "region": "BR",
+          "views": 1406935
+        },
+        {
+          "title": "PEDRO SAMPAIO, MC Marsha, MC Iguinho CT, Gordinho Bolado - BATE COXA ",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=JwY-gRQ57ys",
+          "score": 4.13,
+          "region": "BR",
+          "views": 1229879
+        },
+        {
+          "title": "SET DO BUZEIRA 3 - Lipi, Paulin, Lele, Boladin, Ryan, CB, Gabb, Lemos, Kadu, Joãozinho (GM, Oldilla)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=M5xpYPeaxI8",
+          "score": 3.27,
+          "region": "BR",
+          "views": 1009920
+        },
+        {
+          "title": "Felipe Araújo - Marrom de Sol",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=bOtBWzHBPIw",
+          "score": 2.46,
+          "region": "BR",
+          "views": 562645
+        },
+        {
+          "title": "STEVE E THOR vs DOUTOR DESTINO NO CASTELO DO DOOM - NOVO TEASER INSANO DE VINGADORES: DOOMSDAY!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=B74jXzlCsD0",
+          "score": 2.34,
+          "region": "BR",
+          "views": 742229
+        },
+        {
+          "title": "Kysha e Mine - Shabuia 2.0 (clipe oficial)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=I27l26bMhmk",
+          "score": 1.66,
+          "region": "BR",
+          "views": 73815
+        },
+        {
+          "title": "Festinha Na Ilha - Ryan SP, Meno K, J Vila, Marks, Aron Modesto, Bruno MS, J9 (Japa NK e Dael)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=KzdKLPZOQwo",
+          "score": 1.39,
+          "region": "BR",
+          "views": 246967
+        },
+        {
+          "title": "7 Minutoz - I'M NO HERO | Chihiro Rokuhira (Kagurabachi)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=MTVqcLu5qyk",
+          "score": 1.32,
+          "region": "BR",
+          "views": 234442
+        },
+        {
+          "title": "[COMPILADO] Cenas Pós Créditos, Trailer e Teasers de Vingadores Doomsday",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=_1E0dimN1uk",
+          "score": 1.03,
+          "region": "BR",
+          "views": 293655
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "BR",
+      "label": "Notícias (BR)",
+      "trends": [
+        {
+          "title": "Javier Milei diz não ter interesse em ser convidado para a cerimônia de posse de Lula",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/28/javier-milei-diz-nao-ter-interesse-em-ser-convidado-para-a-cerimonia-de-posse-de-lula.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Leopardo obeso popular na China é liberado da dieta por causa de sua idade",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/28/leopardo-obeso-popular-na-china-e-liberado-da-dieta-por-causa-de-sua-idade.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Mulheres perdem direito a ter nomes registrados em região do Afeganistão, diz jornal",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/mulheres-perdem-direito-a-ter-nomes-registrados-em-regiao-do-afeganistao-diz-jornal/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Médicos Sem Fronteiras condena ataque com drone israelense que matou 2 em Gaza",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/medicos-sem-fronteiras-condena-ataque-com-drone-israelense-que-matou-2-em-gaza/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Milei convoca sessões do Congresso para tratar do orçamento e da reforma eleitoral",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/milei-convoca-sessoes-do-congresso-para-tratar-do-orcamento-e-da-reforma-eleitoral/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Sindicatos de aeroportos de Paris convocam greve antes do Natal por melhores salários",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/sindicatos-de-aeroportos-de-paris-convocam-greve-antes-do-natal-por-melhores-salarios/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Terremoto de magnitude 5 atinge região de Los Angeles",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/terremoto-de-magnitude-5-atinge-regiao-de-los-angeles/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Sanções e bloqueio dos EUA fazem moeda iraniana cair para 3 milhões por dólar e atingir mínima histórica",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/28/sancoes-e-bloqueio-dos-eua-fazem-moeda-iraniana-cair-para-3-milhoes-por-dolar-e-atingir-minima-historica.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "'Preciso trazer um top', diz Lula sobre escolha de Trabuco para Fazenda",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/politica/noticia/2026/11/28/preciso-trazer-um-top-diz-lula-sobre-escolha-de-trabuco-para-fazenda.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Depois da Black Friday, 48% dos produtos seguem com desconto; 43% ficaram mais caros",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/guia/guia-de-compras/depois-da-black-friday-48percent-dos-produtos-seguem-com-desconto-43percent-ficaram-mais-caros.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "BR",
+      "label": "Google Trends (BR)",
+      "trends": [
+        {
+          "title": "dólar hoje",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=dólar hoje&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "visto americano",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visto americano&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imigração EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imigração EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "brasileiro nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=brasileiro nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "green card",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=green card&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "abrir empresa nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=abrir empresa nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "quanto custa viajar para os EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=quanto custa viajar para os EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "inteligência artificial 2025",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=inteligência artificial 2025&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imposto nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imposto nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "saúde nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=saúde nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "sections_us": [
+    {
+      "platform": "youtube",
+      "region": "US",
+      "label": "YouTube (US)",
+      "trends": [
+        {
+          "title": "Rockstar never stood a chance..",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=krMCDmf-OtE",
+          "score": 15.08,
+          "region": "US",
+          "views": 2080727
+        },
+        {
+          "title": "AVENGERS: DOOMSDAY \"Magneto Removes Doctor Doom's Mask\" TV Spot Trailer (2026)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=dnGJmIrdbls",
+          "score": 4.9,
+          "region": "US",
+          "views": 1783829
+        },
+        {
+          "title": "I Finally Figured Out the Doctor Doom Tony Stark Connection + X-Men Clue!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=JB1emuC56bk",
+          "score": 4.48,
+          "region": "US",
+          "views": 860458
+        },
+        {
+          "title": "I Watched Avengers: Doomsday FINAL TRAILER in 0.25x Speed and Here's What I Found",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=X-vvVENSuhk",
+          "score": 3.52,
+          "region": "US",
+          "views": 790349
+        },
+        {
+          "title": "Avengers: Doomsday Is Marvel's Last Resort",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=7HEmkFEFf28",
+          "score": 0.66,
+          "region": "US",
+          "views": 109735
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "US",
+      "label": "Notícias (US)",
+      "trends": [
+        {
+          "title": "Musk says Google has 'expressed interest' in renting more AI computing power from SpaceX",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/business/6246205-musk-google-spacex-ai-compute/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Trump administration's calls for $50 billion for air traffic control won't fix the system",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/opinion/technology/6245399-us-air-traffic-reform/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Canada new border entry laws, modeled after CBP, to go into effect in December",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/policy/international/6246114-new-canadian-border-rules-cbp/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "France is facing a fiscal reckoning. The US should pay attention.",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/opinion/finance/6242022-france-riots-us-fiscal-crisis/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Bipartisan lawmakers mourn 'trailblazer' New York state Sen. Stewart-Cousins",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/state-watch/6246105-new-york-senate-leader-death-tributes/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Live updates: Postponed Macy's parade ends; Democrats prepare for Congress takeover",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/state-watch/6245941-live-updates-macys-parade-democrats-congress/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Libraries are the last bastion of affordability",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/opinion/congress-blog/economy-budget/6245553-public-library-funding-threatened/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "5 people who could run for president as independents",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/campaign/6244015-2028-presidential-race-possible-independents/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "US",
+      "label": "Google Trends (US)",
+      "trends": [
+        {
+          "title": "minimum wage",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=minimum wage&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "cost of living",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=cost of living&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "visa application",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visa application&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "AI automation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=AI automation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "viral trends",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=viral trends&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "moving to USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=moving to USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "start a business USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=start a business USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "passive income ideas",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=passive income ideas&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "immigration USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=immigration USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "deportation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=deportation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "br_us_connections": [
+    {
+      "topic": "trump",
+      "count": 13,
+      "score": 36.67,
+      "sample_titles": [
+        "Justiça dos EUA derruba limite de permanência de estudantes imposto por Trump",
+        "Brasileiros nos EUA rechaçam Trump e votam nos democratas, aponta AtlasIntel",
+        "Token de criptomoeda World Liberty, apoiado por Trump, cai cerca de 50%",
+        "Spain’s election could pull Madrid closer to Trump’s Washington",
+        "U.S. Judge rules FCC violated ABC's free speech rights to please Trump"
+      ]
+    },
+    {
+      "topic": "black",
+      "count": 10,
+      "score": 46.68,
+      "sample_titles": [
+        "Forró pisada Black - MULHER QUE REBOLA (DVD Jeitão Que o Povo Gosta)",
+        "Depois da Black Friday, 48% dos produtos seguem com desconto; 43% ficaram mais caros",
+        "Black Friday 2026: pedidos disparam 34% nos marketplaces, mas consumidor gasta menos por compra",
+        "Familiar Black Friday rituals observed in Arkansas despite weeks of online deals",
+        "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels"
+      ]
+    },
+    {
+      "topic": "black friday",
+      "count": 9,
+      "score": 51.67,
+      "sample_titles": [
+        "Depois da Black Friday, 48% dos produtos seguem com desconto; 43% ficaram mais caros",
+        "Black Friday 2026: pedidos disparam 34% nos marketplaces, mas consumidor gasta menos por compra",
+        "Black Friday movimenta R$ 5,4 bi em compras online, alta de 3% em relação a 2025",
+        "Familiar Black Friday rituals observed in Arkansas despite weeks of online deals",
+        "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels"
+      ]
+    },
+    {
+      "topic": "friday",
+      "count": 9,
+      "score": 51.67,
+      "sample_titles": [
+        "Depois da Black Friday, 48% dos produtos seguem com desconto; 43% ficaram mais caros",
+        "Black Friday 2026: pedidos disparam 34% nos marketplaces, mas consumidor gasta menos por compra",
+        "Black Friday movimenta R$ 5,4 bi em compras online, alta de 3% em relação a 2025",
+        "Familiar Black Friday rituals observed in Arkansas despite weeks of online deals",
+        "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels"
+      ]
+    },
+    {
+      "topic": "doomsday",
+      "count": 8,
+      "score": 2.17,
+      "sample_titles": [
+        "[COMPILADO] Cenas Pós Créditos, Trailer e Teasers de Vingadores Doomsday",
+        "DOOMSDAY: NOVO COMERCIAL ABSURDO!!!",
+        "STEVE E THOR vs DOUTOR DESTINO NO CASTELO DO DOOM - NOVO TEASER INSANO DE VINGADORES: DOOMSDAY!",
+        "AVENGERS: DOOMSDAY \"Magneto Removes Doctor Doom's Mask\" TV Spot Trailer (2026)",
+        "I Watched Avengers: Doomsday FINAL TRAILER in 0.25x Speed and Here's What I Found"
+      ]
+    },
+    {
+      "topic": "trailer",
+      "count": 6,
+      "score": 2.03,
+      "sample_titles": [
+        "[COMPILADO] Cenas Pós Créditos, Trailer e Teasers de Vingadores Doomsday",
+        "ANÁLISE DO TRAILER FINAL DE VINGADORES DOOMSDAY! - react",
+        "Vingadores: Doutor Destino Trailer Final (Finalmente empolgando?)",
+        "AVENGERS: DOOMSDAY \"Magneto Removes Doctor Doom's Mask\" TV Spot Trailer (2026)",
+        "I Watched Avengers: Doomsday FINAL TRAILER in 0.25x Speed and Here's What I Found"
+      ]
+    },
+    {
+      "topic": "costa",
+      "count": 4,
+      "score": 37.56,
+      "sample_titles": [
+        "Eduardo Costa – Só as Antigas ❤️ As Melhores Músicas | Sertanejo Raiz & Modão",
+        "Relatora da ONU que denunciou genocídio em Gaza é proibida de entrar na Costa Rica",
+        "Terremoto de magnitude 5 atinge a costa de Los Angeles",
+        "UN rapporteur Albanese in limbo at airport after being denied entry to Costa Rica"
+      ]
+    },
+    {
+      "topic": "online",
+      "count": 4,
+      "score": 22.5,
+      "sample_titles": [
+        "Black Friday movimenta R$ 5,4 bi em compras online, alta de 3% em relação a 2025",
+        "como ganhar dinheiro online",
+        "Familiar Black Friday rituals observed in Arkansas despite weeks of online deals",
+        "how to learn online"
+      ]
+    },
+    {
+      "topic": "avengers doomsday",
+      "count": 4,
+      "score": 5.52,
+      "sample_titles": [
+        "Avengers: Doomsday | TV SPOT “REDEMPTION” CONCEPT | Marvel Studios",
+        "AVENGERS: DOOMSDAY \"Magneto Removes Doctor Doom's Mask\" TV Spot Trailer (2026)",
+        "I Watched Avengers: Doomsday FINAL TRAILER in 0.25x Speed and Here's What I Found",
+        "Avengers: Doomsday Is Marvel's Last Resort"
+      ]
+    },
+    {
+      "topic": "avengers",
+      "count": 4,
+      "score": 5.52,
+      "sample_titles": [
+        "Avengers: Doomsday | TV SPOT “REDEMPTION” CONCEPT | Marvel Studios",
+        "AVENGERS: DOOMSDAY \"Magneto Removes Doctor Doom's Mask\" TV Spot Trailer (2026)",
+        "I Watched Avengers: Doomsday FINAL TRAILER in 0.25x Speed and Here's What I Found",
+        "Avengers: Doomsday Is Marvel's Last Resort"
+      ]
+    }
+  ],
+  "cross_platform": [
+    {
+      "topic": "dólar",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Sanções e bloqueio dos EUA fazem moeda iraniana cair para 3 milhões por dólar e atingir mínima histórica",
+        "dólar hoje"
+      ]
+    },
+    {
+      "topic": "estados",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Terremoto de magnitude 5 atinge Los Angeles, nos Estados Unidos",
+        "vida nos Estados Unidos"
+      ]
+    },
+    {
+      "topic": "unidos",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Terremoto de magnitude 5 atinge Los Angeles, nos Estados Unidos",
+        "vida nos Estados Unidos"
+      ]
+    },
+    {
+      "topic": "estados unidos",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Terremoto de magnitude 5 atinge Los Angeles, nos Estados Unidos",
+        "vida nos Estados Unidos"
+      ]
+    },
+    {
+      "topic": "quanto",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Quanto vale o Palmeiras? Veja o valor do clube, do elenco e quanto ele fatura",
+        "quanto custa viajar para os EUA"
+      ]
+    },
+    {
+      "topic": "black",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 41.01,
+      "sample_titles": [
+        "Forró pisada Black - MULHER QUE REBOLA (DVD Jeitão Que o Povo Gosta)",
+        "Familiar Black Friday rituals observed in Arkansas despite weeks of online deals",
+        "Depois da Black Friday, 48% dos produtos seguem com desconto; 43% ficaram mais caros",
+        "Black Friday 2026: pedidos disparam 34% nos marketplaces, mas consumidor gasta menos por compra",
+        "Black Friday movimenta R$ 5,4 bi em compras online, alta de 3% em relação a 2025"
+      ]
+    },
+    {
+      "topic": "palmeiras",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.02,
+      "sample_titles": [
+        "Para Ganhar a Taça Libertadores (Palmeiras)",
+        "Quanto vale o Palmeiras? Veja o valor do clube, do elenco e quanto ele fatura"
+      ]
+    },
+    {
+      "topic": "costa",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 37.56,
+      "sample_titles": [
+        "Eduardo Costa – Só as Antigas ❤️ As Melhores Músicas | Sertanejo Raiz & Modão",
+        "UN rapporteur Albanese in limbo at airport after being denied entry to Costa Rica",
+        "Relatora da ONU que denunciou genocídio em Gaza é proibida de entrar na Costa Rica",
+        "Terremoto de magnitude 5 atinge a costa de Los Angeles"
+      ]
+    },
+    {
+      "topic": "brasileiro",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 35.0,
+      "sample_titles": [
+        "'Carne dopada': por que Macron implica tanto com o agro brasileiro?",
+        "brasileiro nos EUA"
+      ]
+    },
+    {
+      "topic": "bairros",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 30.07,
+      "sample_titles": [
+        "Heitor Santos e Wesley Safadão - Solteiro Não Trai (HS nos Bairros em Juazeiro)",
+        "Data centers gigantes invadem bairros residenciais no Japão e provocam revolta de moradores"
+      ]
+    },
+    {
+      "topic": "immigration",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 30.0,
+      "sample_titles": [
+        "WATCH: Oversight Chairman James Comer Predicts Grand Jury Will Indict Ilhan Omar on Immigration Fraud",
+        "Republican Rep. Maria Salazar Fires Back At Immigration Hardliners, Calls ‘Amnesty’ A ‘Cheap Word Trick’",
+        "immigration USA"
+      ]
+    },
+    {
+      "topic": "melhores",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 25.21,
+      "sample_titles": [
+        "💿RAÇA NEGRA SÓ RECORDAÇÕES ANTIGAS AS MELHORES🎶",
+        "Eduardo Costa – Só as Antigas ❤️ As Melhores Músicas | Sertanejo Raiz & Modão",
+        "💿RAÇA NEGRA SÓ RECORDAÇÕES ANTIGAS AS MELHORES💥",
+        "Sindicatos de aeroportos de Paris convocam greve antes do Natal por melhores salários"
+      ]
+    },
+    {
+      "topic": "learn",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Vance and Rubio learn the price of loyalty to Trump",
+        "how to learn online"
+      ]
+    },
+    {
+      "topic": "online",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 22.5,
+      "sample_titles": [
+        "Familiar Black Friday rituals observed in Arkansas despite weeks of online deals",
+        "Black Friday movimenta R$ 5,4 bi em compras online, alta de 3% em relação a 2025",
+        "como ganhar dinheiro online",
+        "how to learn online"
+      ]
+    },
+    {
+      "topic": "artificial",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 20.0,
+      "sample_titles": [
+        "A escritora que desafia o pessimismo sobre o futuro da inteligência artificial",
+        "inteligência artificial 2025",
+        "como usar inteligência artificial"
+      ]
+    }
+  ],
+  "niche_ideas": [
+    {
+      "main_topic": "dólar",
+      "subtopic": "Impacto do dólar na vida dos brasileiros nos EUA",
+      "why_trending": "O dólar está em alta e afeta diretamente a economia global, com sanções e bloqueios impactando moedas como a iraniana.",
+      "niche_angle": "Explorar como a valorização do dólar e a inflação nos EUA impactam o custo de vida e as finanças dos brasileiros imigrantes.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 7,
+      "source": "news:G1 Economia",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/mundo/noticia/2026/11/28/sancoes-e-bloqueio-dos-eua-fazem-moeda-iraniana-cair-para-3-milhoes-por-dolar-e-atingir-minima-historica.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-11-28T19:39:51.106587"
+    },
+    {
+      "main_topic": "imigração",
+      "subtopic": "Mudanças nas leis de imigração nos EUA",
+      "why_trending": "Recentes discussões políticas sobre imigração estão em alta, com propostas de reforma e críticas a políticas existentes.",
+      "niche_angle": "Analisar como as mudanças nas leis de imigração e as políticas atuais impactam os brasileiros que vivem nos EUA, especialmente os que estão em processo de legalização.",
+      "video_format": "both",
+      "urgency": "high",
+      "ease": 6,
+      "source": "news:G1 Mundo",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/mundo/noticia/2026/11/28/immigration-usa.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-11-28T19:39:51.106597"
+    },
+    {
+      "main_topic": "terremoto",
+      "subtopic": "Preparação para desastres naturais nos EUA",
+      "why_trending": "Um terremoto de magnitude 5 atingiu Los Angeles, gerando preocupações sobre a segurança e preparação para desastres.",
+      "niche_angle": "Discutir como brasileiros podem se preparar para desastres naturais nos EUA, incluindo seguros e kits de emergência.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news:G1 Mundo",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/mundo/noticia/2026/11/28/terremoto-de-magnitude-5-atinge-regiao-de-los-angeles.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-11-28T19:39:51.106602"
+    },
+    {
+      "main_topic": "black friday",
+      "subtopic": "O que esperar da Black Friday e suas consequências",
+      "why_trending": "Após a Black Friday, 48% dos produtos ainda estão em desconto, mas 43% ficaram mais caros em relação ao ano anterior.",
+      "niche_angle": "Analisar como os brasileiros podem tirar proveito das promoções e quais cuidados devem ter ao comprar nos EUA.",
+      "video_format": "short",
+      "urgency": "medium",
+      "ease": 4,
+      "source": "news:G1 Economia",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/guia/guia-de-compras/depois-da-black-friday-48percent-dos-produtos-seguem-com-desconto-43percent-ficaram-mais-caros.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-11-28T19:39:51.106607"
+    },
+    {
+      "main_topic": "economia",
+      "subtopic": "Custo de vida nos EUA em comparação com o Brasil",
+      "why_trending": "Discussões sobre o custo de vida nos EUA estão se intensificando, especialmente em relação à inflação e salários.",
+      "niche_angle": "Comparar custos de vida entre os EUA e Brasil, focando em como os brasileiros podem se planejar financeiramente ao imigrar.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news:G1 Economia",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/mundo/noticia/2026/11/28/custo-de-vida-g1.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-11-28T19:39:51.106612"
+    },
+    {
+      "main_topic": "tecnologia",
+      "subtopic": "O papel da IA no mercado de trabalho",
+      "why_trending": "A crescente adoção de IA está mudando o cenário do emprego nos EUA, afetando diversas profissões.",
+      "niche_angle": "Explorar como brasileiros que vivem nos EUA podem se adaptar e se preparar para as mudanças no mercado de trabalho devido à IA.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news:The Hill",
+      "region": "US",
+      "links": [
+        "https://thehill.com/business/6246205-musk-google-spacex-ai-compute/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-11-28T19:39:51.106620"
+    },
+    {
+      "main_topic": "estados unidos",
+      "subtopic": "A vida real nos EUA: desafios e oportunidades",
+      "why_trending": "O tema 'vida nos EUA' está se tornando cada vez mais relevante, com muitos brasileiros buscando informações práticas.",
+      "niche_angle": "Criar um vídeo que mostre a realidade da vida nos EUA, incluindo desafios enfrentados por imigrantes e dicas práticas para superá-los.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 7,
+      "source": "news:G1 Mundo",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/mundo/noticia/2026/11/28/vida-nos-estados-unidos.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-11-28T19:39:51.106627"
+    },
+    {
+      "main_topic": "brasileiro",
+      "subtopic": "A presença brasileira nos EUA: cultura e identidade",
+      "why_trending": "O número de brasileiros vivendo nos EUA cresce, aumentando o interesse por temas culturais e identitários.",
+      "niche_angle": "Explorar como a cultura brasileira é mantida e adaptada nos EUA, incluindo histórias de brasileiros que se destacam.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news:G1 Mundo",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/mundo/noticia/2026/11/28/brasileiro-nos-eua.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-11-28T19:39:51.106635"
+    },
+    {
+      "main_topic": "comunicação",
+      "subtopic": "Aprendizado de idiomas nos EUA",
+      "why_trending": "Com a crescente imigração, aprender inglês se tornou uma prioridade para muitos brasileiros.",
+      "niche_angle": "Discutir as melhores estratégias e recursos para brasileiros aprenderem inglês enquanto vivem nos EUA.",
+      "video_format": "both",
+      "urgency": "low",
+      "ease": 5,
+      "source": "news:G1 Mundo",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/mundo/noticia/2026/11/28/aprendizado-ingles-nos-eua.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-11-28T19:39:51.106641"
+    }
+  ]
+}
