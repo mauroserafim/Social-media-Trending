@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 28/11/2026 19:39 UTC
+# 📊 Tendências em Alta — 29/11/2026 20:02 UTC
 
-**Run:** `46182263518` | **BR:** 30 trends | **US:** 25 trends | **Nicho:** 9 ideias
+**Run:** `46304138716` | **BR:** 30 trends | **US:** 24 trends | **Nicho:** 10 ideias
 
 
 ---
@@ -11,29 +11,29 @@
 
 #### 📺 YouTube (BR) — Top 10
 
- 1. Avengers: Doomsday | TV SPOT “REDEMPTION” CONCEPT | Marvel Studios · [https://youtube.com/watch?v=FYHvlRJXG2A](https://youtube.com/watch?v=FYHvlRJXG2A)
- 2. Hungria - Rompendo na Fé (Videoclipe Oficial) #Constelação · [https://youtube.com/watch?v=x9A-mCnFJUE](https://youtube.com/watch?v=x9A-mCnFJUE)
- 3. PEDRO SAMPAIO, MC Marsha, MC Iguinho CT, Gordinho Bolado - BATE COXA  · [https://youtube.com/watch?v=JwY-gRQ57ys](https://youtube.com/watch?v=JwY-gRQ57ys)
- 4. SET DO BUZEIRA 3 - Lipi, Paulin, Lele, Boladin, Ryan, CB, Gabb, Lemos, Kadu, Joãozinho (GM, Oldilla) · [https://youtube.com/watch?v=M5xpYPeaxI8](https://youtube.com/watch?v=M5xpYPeaxI8)
- 5. Felipe Araújo - Marrom de Sol · [https://youtube.com/watch?v=bOtBWzHBPIw](https://youtube.com/watch?v=bOtBWzHBPIw)
- 6. STEVE E THOR vs DOUTOR DESTINO NO CASTELO DO DOOM - NOVO TEASER INSANO DE VINGADORES: DOOMSDAY! · [https://youtube.com/watch?v=B74jXzlCsD0](https://youtube.com/watch?v=B74jXzlCsD0)
- 7. Kysha e Mine - Shabuia 2.0 (clipe oficial) · [https://youtube.com/watch?v=I27l26bMhmk](https://youtube.com/watch?v=I27l26bMhmk)
- 8. Festinha Na Ilha - Ryan SP, Meno K, J Vila, Marks, Aron Modesto, Bruno MS, J9 (Japa NK e Dael) · [https://youtube.com/watch?v=KzdKLPZOQwo](https://youtube.com/watch?v=KzdKLPZOQwo)
- 9. 7 Minutoz - I'M NO HERO | Chihiro Rokuhira (Kagurabachi) · [https://youtube.com/watch?v=MTVqcLu5qyk](https://youtube.com/watch?v=MTVqcLu5qyk)
-10. [COMPILADO] Cenas Pós Créditos, Trailer e Teasers de Vingadores Doomsday · [https://youtube.com/watch?v=_1E0dimN1uk](https://youtube.com/watch?v=_1E0dimN1uk)
+ 1. SINDAROV Vs GUKESH - TEREMOS UM LÍDER HOJE???  MUNDIAL DE XADREZ AO VIVO!!! · [https://youtube.com/watch?v=DvMIY_RTzNc](https://youtube.com/watch?v=DvMIY_RTzNc)
+ 2. Mumuzinho - Ela Gosta De Pagodeiro (Ao Vivo) · [https://youtube.com/watch?v=x4bv4K75Gek](https://youtube.com/watch?v=x4bv4K75Gek)
+ 3. STEVE ROGERS FOI PRESO NO RITUAL DO DOOM - NOVO TEASER REVELOU O PLOT DE DOOMSDAY · [https://youtube.com/watch?v=ftB2WZzdKzI](https://youtube.com/watch?v=ftB2WZzdKzI)
+ 4. Felipe Araújo - Marrom de Sol · [https://youtube.com/watch?v=bOtBWzHBPIw](https://youtube.com/watch?v=bOtBWzHBPIw)
+ 5. Gilla Vr é BRUTAL · [https://youtube.com/watch?v=lqyaqPCS4Zg](https://youtube.com/watch?v=lqyaqPCS4Zg)
+ 6. [COMPILADO] Cenas Pós Créditos, Trailer e Teasers de Vingadores Doomsday · [https://youtube.com/watch?v=_1E0dimN1uk](https://youtube.com/watch?v=_1E0dimN1uk)
+ 7. Serestão do Zé - Fala / Café e Amor  (Part. Gusttavo Lima,Edson) · [https://youtube.com/watch?v=A9d1KR7S8VA](https://youtube.com/watch?v=A9d1KR7S8VA)
+ 8. Kysha e Mine - Shabuia 2.0 (clipe oficial) · [https://youtube.com/watch?v=I27l26bMhmk](https://youtube.com/watch?v=I27l26bMhmk)
+ 9. Diovane Severo- Vai Matar Papai (Clipe Oficial) · [https://youtube.com/watch?v=4XfdFK1ZxG8](https://youtube.com/watch?v=4XfdFK1ZxG8)
+10. Eduardo Costa – Só as Antigas ❤️ As Melhores Músicas | Sertanejo Raiz & Modão · [https://youtube.com/watch?v=hCQ4Brer-lI](https://youtube.com/watch?v=hCQ4Brer-lI)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. Javier Milei diz não ter interesse em ser convidado para a cerimônia de posse de Lula · [https://g1.globo.com/mundo/noticia/2026/11/28/javier-milei-diz-nao-ter-interesse-em-ser-convidado-para-a-cerimonia-de-posse-de-lula.ghtml](https://g1.globo.com/mundo/noticia/2026/11/28/javier-milei-diz-nao-ter-interesse-em-ser-convidado-para-a-cerimonia-de-posse-de-lula.ghtml)
- 2. Leopardo obeso popular na China é liberado da dieta por causa de sua idade · [https://g1.globo.com/mundo/noticia/2026/11/28/leopardo-obeso-popular-na-china-e-liberado-da-dieta-por-causa-de-sua-idade.ghtml](https://g1.globo.com/mundo/noticia/2026/11/28/leopardo-obeso-popular-na-china-e-liberado-da-dieta-por-causa-de-sua-idade.ghtml)
- 3. Mulheres perdem direito a ter nomes registrados em região do Afeganistão, diz jornal · [https://www.infomoney.com.br/mundo/mulheres-perdem-direito-a-ter-nomes-registrados-em-regiao-do-afeganistao-diz-jornal/](https://www.infomoney.com.br/mundo/mulheres-perdem-direito-a-ter-nomes-registrados-em-regiao-do-afeganistao-diz-jornal/)
- 4. Médicos Sem Fronteiras condena ataque com drone israelense que matou 2 em Gaza · [https://www.infomoney.com.br/mundo/medicos-sem-fronteiras-condena-ataque-com-drone-israelense-que-matou-2-em-gaza/](https://www.infomoney.com.br/mundo/medicos-sem-fronteiras-condena-ataque-com-drone-israelense-que-matou-2-em-gaza/)
- 5. Milei convoca sessões do Congresso para tratar do orçamento e da reforma eleitoral · [https://www.infomoney.com.br/mundo/milei-convoca-sessoes-do-congresso-para-tratar-do-orcamento-e-da-reforma-eleitoral/](https://www.infomoney.com.br/mundo/milei-convoca-sessoes-do-congresso-para-tratar-do-orcamento-e-da-reforma-eleitoral/)
- 6. Sindicatos de aeroportos de Paris convocam greve antes do Natal por melhores salários · [https://www.infomoney.com.br/mundo/sindicatos-de-aeroportos-de-paris-convocam-greve-antes-do-natal-por-melhores-salarios/](https://www.infomoney.com.br/mundo/sindicatos-de-aeroportos-de-paris-convocam-greve-antes-do-natal-por-melhores-salarios/)
- 7. Terremoto de magnitude 5 atinge região de Los Angeles · [https://www.infomoney.com.br/mundo/terremoto-de-magnitude-5-atinge-regiao-de-los-angeles/](https://www.infomoney.com.br/mundo/terremoto-de-magnitude-5-atinge-regiao-de-los-angeles/)
- 8. Sanções e bloqueio dos EUA fazem moeda iraniana cair para 3 milhões por dólar e atingir mínima histórica · [https://g1.globo.com/mundo/noticia/2026/11/28/sancoes-e-bloqueio-dos-eua-fazem-moeda-iraniana-cair-para-3-milhoes-por-dolar-e-atingir-minima-historica.ghtml](https://g1.globo.com/mundo/noticia/2026/11/28/sancoes-e-bloqueio-dos-eua-fazem-moeda-iraniana-cair-para-3-milhoes-por-dolar-e-atingir-minima-historica.ghtml)
- 9. 'Preciso trazer um top', diz Lula sobre escolha de Trabuco para Fazenda · [https://g1.globo.com/politica/noticia/2026/11/28/preciso-trazer-um-top-diz-lula-sobre-escolha-de-trabuco-para-fazenda.ghtml](https://g1.globo.com/politica/noticia/2026/11/28/preciso-trazer-um-top-diz-lula-sobre-escolha-de-trabuco-para-fazenda.ghtml)
-10. Depois da Black Friday, 48% dos produtos seguem com desconto; 43% ficaram mais caros · [https://g1.globo.com/guia/guia-de-compras/depois-da-black-friday-48percent-dos-produtos-seguem-com-desconto-43percent-ficaram-mais-caros.ghtml](https://g1.globo.com/guia/guia-de-compras/depois-da-black-friday-48percent-dos-produtos-seguem-com-desconto-43percent-ficaram-mais-caros.ghtml)
+ 1. Como a imprensa sensacionalista do século 19 transformou em mito Jack, o Estripador · [https://g1.globo.com/mundo/noticia/2026/11/29/como-a-imprensa-sensacionalista-do-seculo-19-transformou-em-mito-jack-o-estripador.ghtml](https://g1.globo.com/mundo/noticia/2026/11/29/como-a-imprensa-sensacionalista-do-seculo-19-transformou-em-mito-jack-o-estripador.ghtml)
+ 2. Eleições na Espanha: votação chega ao fim no continente, e apuração deve começar em breve · [https://g1.globo.com/mundo/noticia/2026/11/29/eleicoes-espanha.ghtml](https://g1.globo.com/mundo/noticia/2026/11/29/eleicoes-espanha.ghtml)
+ 3. Onde assistir Atlético-MG x Vasco? · [https://www.infomoney.com.br/esportes/onde-assistir-atletico-mg-vasco/](https://www.infomoney.com.br/esportes/onde-assistir-atletico-mg-vasco/)
+ 4. Calendário econômico da semana: PIB no Brasil e emprego nos EUA são destaques · [https://www.infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques/](https://www.infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques/)
+ 5. Direita deve conquistar maioria na Espanha e encerrar era Sánchez, aponta sondagem · [https://www.infomoney.com.br/mundo/direita-deve-conquistar-maioria-na-espanha-e-encerrar-era-sanchez-aponta-sondagem/](https://www.infomoney.com.br/mundo/direita-deve-conquistar-maioria-na-espanha-e-encerrar-era-sanchez-aponta-sondagem/)
+ 6. SpaceX nega uso da Starlink pelo Irã para atacar alvos americanos · [https://www.infomoney.com.br/mundo/spacex-nega-uso-da-starlink-pelo-ira-para-atacar-alvos-americanos/](https://www.infomoney.com.br/mundo/spacex-nega-uso-da-starlink-pelo-ira-para-atacar-alvos-americanos/)
+ 7. Da bolha de IA à China: os 10 maiores riscos para seus investimentos em 2027 · [https://www.infomoney.com.br/onde-investir/os-10-maiores-riscos-para-seus-investimentos-em-2027/](https://www.infomoney.com.br/onde-investir/os-10-maiores-riscos-para-seus-investimentos-em-2027/)
+ 8. Fachin chama de 'inadequada' possibilidade de indicar a Lula nomes para compor o STF · [https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml](https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml)
+ 9. Mega-Sena 3092 acumula e prêmio vai a R$ 88 milhões; confira os números sorteados · [https://g1.globo.com/loterias/mega-sena/noticia/2026/11/29/mega-sena-concurso-3092-confira-os-numeros-sorteados.ghtml](https://g1.globo.com/loterias/mega-sena/noticia/2026/11/29/mega-sena-concurso-3092-confira-os-numeros-sorteados.ghtml)
+10. Eleição na Espanha tem comparecimento recorde: quem se beneficia? · [https://g1.globo.com/mundo/noticia/2026/11/29/eleicao-na-espanha-tem-comparecimento-recorde-quem-se-beneficia.ghtml](https://g1.globo.com/mundo/noticia/2026/11/29/eleicao-na-espanha-tem-comparecimento-recorde-quem-se-beneficia.ghtml)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -54,26 +54,25 @@
 ### 🇺🇸 EUA — Tendências Gerais
 
 
-#### 📺 YouTube (US) — Top 5
+#### 📺 YouTube (US) — Top 4
 
- 1. Rockstar never stood a chance.. · [https://youtube.com/watch?v=krMCDmf-OtE](https://youtube.com/watch?v=krMCDmf-OtE)
- 2. AVENGERS: DOOMSDAY "Magneto Removes Doctor Doom's Mask" TV Spot Trailer (2026) · [https://youtube.com/watch?v=dnGJmIrdbls](https://youtube.com/watch?v=dnGJmIrdbls)
- 3. I Finally Figured Out the Doctor Doom Tony Stark Connection + X-Men Clue! · [https://youtube.com/watch?v=JB1emuC56bk](https://youtube.com/watch?v=JB1emuC56bk)
- 4. I Watched Avengers: Doomsday FINAL TRAILER in 0.25x Speed and Here's What I Found · [https://youtube.com/watch?v=X-vvVENSuhk](https://youtube.com/watch?v=X-vvVENSuhk)
- 5. Avengers: Doomsday Is Marvel's Last Resort · [https://youtube.com/watch?v=7HEmkFEFf28](https://youtube.com/watch?v=7HEmkFEFf28)
+ 1. Avengers: Doomsday | TV SPOT “REDEMPTION” CONCEPT | Marvel Studios · [https://youtube.com/watch?v=FYHvlRJXG2A](https://youtube.com/watch?v=FYHvlRJXG2A)
+ 2. SINK MONSTER Flooded Our World.. · [https://youtube.com/watch?v=mEnG04vtZAU](https://youtube.com/watch?v=mEnG04vtZAU)
+ 3. AVENGERS DOOMSDAY NEW FOOTAGE | Magneto vs Doom | Malachi Von Doom Explained · [https://youtube.com/watch?v=j85FL_H889s](https://youtube.com/watch?v=j85FL_H889s)
+ 4. 9 CT LAUMA (Tasik Yard) 2026 PNG Music · [https://youtube.com/watch?v=_Dg2tLlPqW0](https://youtube.com/watch?v=_Dg2tLlPqW0)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. Musk says Google has 'expressed interest' in renting more AI computing power from SpaceX · [https://thehill.com/business/6246205-musk-google-spacex-ai-compute/](https://thehill.com/business/6246205-musk-google-spacex-ai-compute/)
- 2. Trump administration's calls for $50 billion for air traffic control won't fix the system · [https://thehill.com/opinion/technology/6245399-us-air-traffic-reform/](https://thehill.com/opinion/technology/6245399-us-air-traffic-reform/)
- 3. EPA says initial tests show no toxic lead contamination in Iowa following detonation · [https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing](https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing)
- 4. COP31 climate talks fail to reach an agreement on fossil fuel language · [https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart](https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart)
- 5. Canada new border entry laws, modeled after CBP, to go into effect in December · [https://thehill.com/policy/international/6246114-new-canadian-border-rules-cbp/](https://thehill.com/policy/international/6246114-new-canadian-border-rules-cbp/)
- 6. France is facing a fiscal reckoning. The US should pay attention. · [https://thehill.com/opinion/finance/6242022-france-riots-us-fiscal-crisis/](https://thehill.com/opinion/finance/6242022-france-riots-us-fiscal-crisis/)
- 7. Bipartisan lawmakers mourn 'trailblazer' New York state Sen. Stewart-Cousins · [https://thehill.com/homenews/state-watch/6246105-new-york-senate-leader-death-tributes/](https://thehill.com/homenews/state-watch/6246105-new-york-senate-leader-death-tributes/)
- 8. Live updates: Postponed Macy's parade ends; Democrats prepare for Congress takeover · [https://thehill.com/homenews/state-watch/6245941-live-updates-macys-parade-democrats-congress/](https://thehill.com/homenews/state-watch/6245941-live-updates-macys-parade-democrats-congress/)
- 9. Libraries are the last bastion of affordability · [https://thehill.com/opinion/congress-blog/economy-budget/6245553-public-library-funding-threatened/](https://thehill.com/opinion/congress-blog/economy-budget/6245553-public-library-funding-threatened/)
-10. 5 people who could run for president as independents · [https://thehill.com/homenews/campaign/6244015-2028-presidential-race-possible-independents/](https://thehill.com/homenews/campaign/6244015-2028-presidential-race-possible-independents/)
+ 1. Nikki Haley says GOP does not 'want to go back to the days before Trump' · [https://thehill.com/homenews/campaign/6246595-haley-magas-future-after-midterms/](https://thehill.com/homenews/campaign/6246595-haley-magas-future-after-midterms/)
+ 2. Storms expected to affect travel for some as millions head home after Thanksgiving · [https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather](https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather)
+ 3. College Board says hackers likely used AI to access student accounts · [https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts](https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts)
+ 4. Live updates: Trump returns to DC amid lame-duck legislative push; Israeli coalition talks heat up · [https://thehill.com/homenews/administration/6246380-live-updates-trump-returns-to-dc-amid-lame-duck-legislative-push-israeli-coalition-talks-heat-up/](https://thehill.com/homenews/administration/6246380-live-updates-trump-returns-to-dc-amid-lame-duck-legislative-push-israeli-coalition-talks-heat-up/)
+ 5. Khanna says Democrats should 'try everything' to work with Trump on healthcare · [https://thehill.com/policy/healthcare/6246575-khanna-urges-trump-healthcare-cooperation/](https://thehill.com/policy/healthcare/6246575-khanna-urges-trump-healthcare-cooperation/)
+ 6. Auchincloss argues AI should lower medical costs, help fund trade schools · [https://thehill.com/homenews/house/6246773-ai-lowers-healthcare-costs/](https://thehill.com/homenews/house/6246773-ai-lowers-healthcare-costs/)
+ 7. Khanna denies knowing Huang allegations before selling Nvidia stock · [https://thehill.com/homenews/house/6246573-khanna-denies-nvidia-stock-knowledge/](https://thehill.com/homenews/house/6246573-khanna-denies-nvidia-stock-knowledge/)
+ 8. Hassett says US can still 'win the race' despite chips getting into 'bad hands' · [https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/](https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/)
+ 9. Bream doubles down on saying 'AI' over 'SI' after Trump callout · [https://thehill.com/homenews/media/6246646-shannon-bream-ai-vs-si/](https://thehill.com/homenews/media/6246646-shannon-bream-ai-vs-si/)
+10. Supreme Court gears up for massive fight over assault weapons bans · [https://thehill.com/regulation/court-battles/6244011-supreme-court-ar-15-bans-second-amendment/](https://thehill.com/regulation/court-battles/6244011-supreme-court-ar-15-bans-second-amendment/)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -95,12 +94,13 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🟠 🎬 | **dólar** | Impacto do dólar na vida dos brasileiros nos EUA | O dólar está em alta e afeta diretamente a economia global, com sanções e bloqueios impactando moedas como a iraniana. |
-| 2 🟠 🎯 | **imigração** | Mudanças nas leis de imigração nos EUA | Recentes discussões políticas sobre imigração estão em alta, com propostas de reforma e críticas a políticas existentes. |
-| 3 🟡 🎬 | **terremoto** | Preparação para desastres naturais nos EUA | Um terremoto de magnitude 5 atingiu Los Angeles, gerando preocupações sobre a segurança e preparação para desastres. |
-| 4 🟡 ⚡ | **black friday** | O que esperar da Black Friday e suas consequências | Após a Black Friday, 48% dos produtos ainda estão em desconto, mas 43% ficaram mais caros em relação ao ano anterior. |
-| 5 🟡 🎬 | **economia** | Custo de vida nos EUA em comparação com o Brasil | Discussões sobre o custo de vida nos EUA estão se intensificando, especialmente em relação à inflação e salários. |
-| 6 🟡 🎬 | **tecnologia** | O papel da IA no mercado de trabalho | A crescente adoção de IA está mudando o cenário do emprego nos EUA, afetando diversas profissões. |
-| 7 🟡 🎬 | **estados unidos** | A vida real nos EUA: desafios e oportunidades | O tema 'vida nos EUA' está se tornando cada vez mais relevante, com muitos brasileiros buscando informações práticas. |
-| 8 🟡 🎬 | **brasileiro** | A presença brasileira nos EUA: cultura e identidade | O número de brasileiros vivendo nos EUA cresce, aumentando o interesse por temas culturais e identitários. |
-| 9 🟢 🎯 | **comunicação** | Aprendizado de idiomas nos EUA | Com a crescente imigração, aprender inglês se tornou uma prioridade para muitos brasileiros. |
+| 1 🟠 🎬 | **trabalho** | home office e suas implicações | O home office continua a ser uma tendência crescente, especialmente após a pandemia, com muitas empresas mantendo essa m |
+| 2 🟠 🎬 | **saúde** | saúde mental no trabalho | A saúde mental dos trabalhadores está se tornando um foco crescente, com 41% dos trabalhadores relatando estresse no tra |
+| 3 🟡 🎬 | **quanto** | custos de viajar para os EUA | Com a alta do dólar e as mudanças nas tarifas aéreas, muitos brasileiros estão questionando os custos de viajar para os  |
+| 4 🟡 🎬 | **imigração** | desafios e oportunidades | A imigração está novamente no centro das discussões políticas nos EUA, com novas políticas sendo propostas e debates aci |
+| 5 🟡 🎬 | **dólar** | influência do câmbio | As flutuações do dólar estão impactando diretamente o poder de compra dos brasileiros, com a moeda americana tendo um pa |
+| 6 🟡 🎬 | **empresa** | abrir um negócio nos EUA | Com o aumento do empreendedorismo, muitos brasileiros estão buscando abrir negócios nos EUA, especialmente em setores em |
+| 7 🟡 🎬 | **economia** | impacto da inflação no dia a dia | A inflação continua a ser uma preocupação crescente, com preços subindo em várias áreas, impactando o custo de vida. |
+| 8 🟡 🎬 | **healthcare** | custos de saúde nos EUA | Os custos de saúde nos EUA são frequentemente debatidos, especialmente em relação ao acesso e à qualidade do atendimento |
+| 9 🟢 🎬 | **tecnologia** | IA no dia a dia | A inteligência artificial está se tornando cada vez mais integrada ao cotidiano, impactando diversas indústrias. |
+| 10 🟢 🎬 | **lifestyle** | rotina de imigrantes | Muitos brasileiros que vivem nos EUA estão compartilhando suas rotinas e desafios diários, criando uma comunidade forte  |

@@ -1,0 +1,965 @@
+{
+  "generated_at": "2026-11-29T20:02:40.488075",
+  "run_id": "46304138716",
+  "summary": {
+    "total_br": 30,
+    "total_us": 24,
+    "br_us_connections": 9,
+    "cross_platform_topics": 15,
+    "niche_ideas": 10
+  },
+  "sections_br": [
+    {
+      "platform": "youtube",
+      "region": "BR",
+      "label": "YouTube (BR)",
+      "trends": [
+        {
+          "title": "SINDAROV Vs GUKESH - TEREMOS UM LÍDER HOJE???  MUNDIAL DE XADREZ AO VIVO!!!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=DvMIY_RTzNc",
+          "score": 10.21,
+          "region": "BR",
+          "views": 152568
+        },
+        {
+          "title": "Mumuzinho - Ela Gosta De Pagodeiro (Ao Vivo)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=x4bv4K75Gek",
+          "score": 5.62,
+          "region": "BR",
+          "views": 2258904
+        },
+        {
+          "title": "STEVE ROGERS FOI PRESO NO RITUAL DO DOOM - NOVO TEASER REVELOU O PLOT DE DOOMSDAY",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=ftB2WZzdKzI",
+          "score": 3.26,
+          "region": "BR",
+          "views": 538690
+        },
+        {
+          "title": "Felipe Araújo - Marrom de Sol",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=bOtBWzHBPIw",
+          "score": 3.07,
+          "region": "BR",
+          "views": 1076390
+        },
+        {
+          "title": "Gilla Vr é BRUTAL",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=lqyaqPCS4Zg",
+          "score": 1.84,
+          "region": "BR",
+          "views": 333094
+        },
+        {
+          "title": "[COMPILADO] Cenas Pós Créditos, Trailer e Teasers de Vingadores Doomsday",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=_1E0dimN1uk",
+          "score": 1.39,
+          "region": "BR",
+          "views": 543315
+        },
+        {
+          "title": "Serestão do Zé - Fala / Café e Amor  (Part. Gusttavo Lima,Edson)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=A9d1KR7S8VA",
+          "score": 1.14,
+          "region": "BR",
+          "views": 392971
+        },
+        {
+          "title": "Kysha e Mine - Shabuia 2.0 (clipe oficial)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=I27l26bMhmk",
+          "score": 1.07,
+          "region": "BR",
+          "views": 240702
+        },
+        {
+          "title": "Diovane Severo- Vai Matar Papai (Clipe Oficial)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=4XfdFK1ZxG8",
+          "score": 0.85,
+          "region": "BR",
+          "views": 136873
+        },
+        {
+          "title": "Eduardo Costa – Só as Antigas ❤️ As Melhores Músicas | Sertanejo Raiz & Modão",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=hCQ4Brer-lI",
+          "score": 0.58,
+          "region": "BR",
+          "views": 55624
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "BR",
+      "label": "Notícias (BR)",
+      "trends": [
+        {
+          "title": "Como a imprensa sensacionalista do século 19 transformou em mito Jack, o Estripador",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/29/como-a-imprensa-sensacionalista-do-seculo-19-transformou-em-mito-jack-o-estripador.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Eleições na Espanha: votação chega ao fim no continente, e apuração deve começar em breve",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/29/eleicoes-espanha.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Onde assistir Atlético-MG x Vasco?",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/esportes/onde-assistir-atletico-mg-vasco/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Calendário econômico da semana: PIB no Brasil e emprego nos EUA são destaques",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Direita deve conquistar maioria na Espanha e encerrar era Sánchez, aponta sondagem",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/direita-deve-conquistar-maioria-na-espanha-e-encerrar-era-sanchez-aponta-sondagem/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "SpaceX nega uso da Starlink pelo Irã para atacar alvos americanos",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/spacex-nega-uso-da-starlink-pelo-ira-para-atacar-alvos-americanos/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Da bolha de IA à China: os 10 maiores riscos para seus investimentos em 2027",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/onde-investir/os-10-maiores-riscos-para-seus-investimentos-em-2027/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Fachin chama de 'inadequada' possibilidade de indicar a Lula nomes para compor o STF",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Mega-Sena 3092 acumula e prêmio vai a R$ 88 milhões; confira os números sorteados",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/11/29/mega-sena-concurso-3092-confira-os-numeros-sorteados.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Eleição na Espanha tem comparecimento recorde: quem se beneficia?",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/29/eleicao-na-espanha-tem-comparecimento-recorde-quem-se-beneficia.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "BR",
+      "label": "Google Trends (BR)",
+      "trends": [
+        {
+          "title": "dólar hoje",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=dólar hoje&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "visto americano",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visto americano&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imigração EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imigração EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "brasileiro nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=brasileiro nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "green card",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=green card&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "abrir empresa nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=abrir empresa nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "quanto custa viajar para os EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=quanto custa viajar para os EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "inteligência artificial 2025",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=inteligência artificial 2025&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imposto nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imposto nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "saúde nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=saúde nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "sections_us": [
+    {
+      "platform": "youtube",
+      "region": "US",
+      "label": "YouTube (US)",
+      "trends": [
+        {
+          "title": "Avengers: Doomsday | TV SPOT “REDEMPTION” CONCEPT | Marvel Studios",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=FYHvlRJXG2A",
+          "score": 10.19,
+          "region": "US",
+          "views": 3553591
+        },
+        {
+          "title": "SINK MONSTER Flooded Our World..",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=mEnG04vtZAU",
+          "score": 5.18,
+          "region": "US",
+          "views": 247993
+        },
+        {
+          "title": "AVENGERS DOOMSDAY NEW FOOTAGE | Magneto vs Doom | Malachi Von Doom Explained",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=j85FL_H889s",
+          "score": 3.9,
+          "region": "US",
+          "views": 746147
+        },
+        {
+          "title": "9 CT LAUMA (Tasik Yard) 2026 PNG Music",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=_Dg2tLlPqW0",
+          "score": 0.04,
+          "region": "US",
+          "views": 10844
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "US",
+      "label": "Notícias (US)",
+      "trends": [
+        {
+          "title": "Nikki Haley says GOP does not 'want to go back to the days before Trump'",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/campaign/6246595-haley-magas-future-after-midterms/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "College Board says hackers likely used AI to access student accounts",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Live updates: Trump returns to DC amid lame-duck legislative push; Israeli coalition talks heat up",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/administration/6246380-live-updates-trump-returns-to-dc-amid-lame-duck-legislative-push-israeli-coalition-talks-heat-up/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Khanna says Democrats should 'try everything' to work with Trump on healthcare",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/policy/healthcare/6246575-khanna-urges-trump-healthcare-cooperation/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Auchincloss argues AI should lower medical costs, help fund trade schools",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/house/6246773-ai-lowers-healthcare-costs/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Khanna denies knowing Huang allegations before selling Nvidia stock",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/house/6246573-khanna-denies-nvidia-stock-knowledge/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Hassett says US can still 'win the race' despite chips getting into 'bad hands'",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Bream doubles down on saying 'AI' over 'SI' after Trump callout",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/media/6246646-shannon-bream-ai-vs-si/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Supreme Court gears up for massive fight over assault weapons bans",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/regulation/court-battles/6244011-supreme-court-ar-15-bans-second-amendment/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "US",
+      "label": "Google Trends (US)",
+      "trends": [
+        {
+          "title": "minimum wage",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=minimum wage&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "cost of living",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=cost of living&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "visa application",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visa application&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "AI automation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=AI automation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "viral trends",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=viral trends&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "moving to USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=moving to USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "start a business USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=start a business USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "passive income ideas",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=passive income ideas&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "immigration USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=immigration USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "deportation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=deportation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "br_us_connections": [
+    {
+      "topic": "trump",
+      "count": 18,
+      "score": 33.33,
+      "sample_titles": [
+        "Justiça dos EUA derruba limite de permanência de estudantes imposto por Trump",
+        "Brasileiros nos EUA rechaçam Trump e votam nos democratas, aponta AtlasIntel",
+        "Trump mantém sua agenda apesar da rejeição dos eleitores nas urnas",
+        "Report: Half a Dozen Trump Officials Moved into Military Housing amid Iranian Death Threats",
+        "ACLU Sues Trump Admin to Protect Anonymous Leftist Social Media Users Who Called to ‘Burn ICE to the Ground’ as Agents Face Serious Threats"
+      ]
+    },
+    {
+      "topic": "black",
+      "count": 4,
+      "score": 25.03,
+      "sample_titles": [
+        "Forró pisada Black - MULHER QUE REBOLA (DVD Jeitão Que o Povo Gosta)",
+        "The strategy behind those Black Friday deals",
+        "What to know before using AI agents for Black Friday shopping",
+        "Black Friday's frenzy gives way to \"Black November\""
+      ]
+    },
+    {
+      "topic": "doomsday",
+      "count": 4,
+      "score": 4.68,
+      "sample_titles": [
+        "STEVE ROGERS FOI PRESO NO RITUAL DO DOOM - NOVO TEASER REVELOU O PLOT DE DOOMSDAY",
+        "[COMPILADO] Cenas Pós Créditos, Trailer e Teasers de Vingadores Doomsday",
+        "AVENGERS DOOMSDAY NEW FOOTAGE | Magneto vs Doom | Malachi Von Doom Explained",
+        "Avengers: Doomsday | TV SPOT “REDEMPTION” CONCEPT | Marvel Studios"
+      ]
+    },
+    {
+      "topic": "central",
+      "count": 3,
+      "score": 33.33,
+      "sample_titles": [
+        "Batalha de Rap Macapá terá duelos de rima e venda de comidas típicas no Mercado Central",
+        "Argentina Bans Central Bank From Printing Money To Pay Its Bills",
+        "Fuel price retreat brings relief to drivers and central banks"
+      ]
+    },
+    {
+      "topic": "china",
+      "count": 2,
+      "score": 60.0,
+      "sample_titles": [
+        "Da bolha de IA à China: os 10 maiores riscos para seus investimentos em 2027",
+        "How Jensen Huang's return as NVIDIA's CEO is going over in China"
+      ]
+    },
+    {
+      "topic": "spacex",
+      "count": 2,
+      "score": 60.0,
+      "sample_titles": [
+        "SpaceX nega uso da Starlink pelo Irã para atacar alvos americanos",
+        "Musk makes $18 billion SpaceX stock pledge for every kid in America"
+      ]
+    },
+    {
+      "topic": "video",
+      "count": 2,
+      "score": 40.0,
+      "sample_titles": [
+        "Faroeste moderno com Michael Peña e Ed Harris está no Prime Video",
+        "JD Vance: ‘Becoming an American Means You Have to Assimilate, it’s the Bare Minimum’ (VIDEO)"
+      ]
+    },
+    {
+      "topic": "campus",
+      "count": 2,
+      "score": 30.0,
+      "sample_titles": [
+        "Jacaré de 2 metros é resgatado dentro do campus do Ifap em Macapá; é o 2º animal em 17 dias",
+        "From Jensen Huang to H-1B curbs, campus interviews get tougher as hiring narrows"
+      ]
+    },
+    {
+      "topic": "online",
+      "count": 2,
+      "score": 10.0,
+      "sample_titles": [
+        "como ganhar dinheiro online",
+        "how to learn online"
+      ]
+    }
+  ],
+  "cross_platform": [
+    {
+      "topic": "trabalho",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Como a TIM acabou com a escala de trabalho 6x1 no Brasil sem prejuízo",
+        "trabalho home office"
+      ]
+    },
+    {
+      "topic": "saúde",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Saúde mental em alto-mar: empresa oferece academias, terapia e internet a funcionários embarcados",
+        "saúde nos EUA"
+      ]
+    },
+    {
+      "topic": "quanto",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "13º salário: começa a ser pago nesta segunda; veja quanto você pode receber",
+        "quanto custa viajar para os EUA"
+      ]
+    },
+    {
+      "topic": "healthcare",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Khanna says Democrats should 'try everything' to work with Trump on healthcare",
+        "healthcare cost"
+      ]
+    },
+    {
+      "topic": "entre",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.03,
+      "sample_titles": [
+        "PAGODE DO SEGREDO - BLOCO PAGOD'ART ft. Pagod'Art | SEGREDO ENTRE AMIGOS",
+        "Espanha: direita ganha força entre jovens nas eleições legislativas antecipadas",
+        "Espanha entre a direita e a esquerda: imigração e crise da moradia acirram disputa eleitoral"
+      ]
+    },
+    {
+      "topic": "empresa",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 36.67,
+      "sample_titles": [
+        "Fernanda Cortes: 5 passos para empresários que querem abrir um negócio nos EUA",
+        "Saúde mental em alto-mar: empresa oferece academias, terapia e internet a funcionários embarcados",
+        "abrir empresa nos EUA"
+      ]
+    },
+    {
+      "topic": "custa",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 35.0,
+      "sample_titles": [
+        "Mel de aroeira, que pode custa até 60% mais, vira shampoo e é estudado contra bactéria do estômago",
+        "quanto custa viajar para os EUA"
+      ]
+    },
+    {
+      "topic": "imigração",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 30.0,
+      "sample_titles": [
+        "Metrópoles estreia podcast sobre imigração brasileira para os EUA",
+        "Espanha entre a direita e a esquerda: imigração e crise da moradia acirram disputa eleitoral",
+        "imigração EUA"
+      ]
+    },
+    {
+      "topic": "dólar",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 30.0,
+      "sample_titles": [
+        "Incerteza sobre juros americano faz dólar subir no mundo todo",
+        "Dólar despenca 4% e fecha cotado a R$ 5,51 com efeito Trabuco; Bolsa sobe",
+        "dólar hoje"
+      ]
+    },
+    {
+      "topic": "black",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 25.03,
+      "sample_titles": [
+        "Forró pisada Black - MULHER QUE REBOLA (DVD Jeitão Que o Povo Gosta)",
+        "The strategy behind those Black Friday deals",
+        "What to know before using AI agents for Black Friday shopping",
+        "Black Friday's frenzy gives way to \"Black November\""
+      ]
+    },
+    {
+      "topic": "americano",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Incerteza sobre juros americano faz dólar subir no mundo todo",
+        "visto americano"
+      ]
+    },
+    {
+      "topic": "minimum",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "JD Vance: ‘Becoming an American Means You Have to Assimilate, it’s the Bare Minimum’ (VIDEO)",
+        "minimum wage"
+      ]
+    },
+    {
+      "topic": "learn",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Vance and Rubio learn the price of loyalty to Trump",
+        "how to learn online"
+      ]
+    },
+    {
+      "topic": "mundial",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 20.11,
+      "sample_titles": [
+        "SINDAROV Vs GUKESH - TEREMOS UM LÍDER HOJE???  MUNDIAL DE XADREZ AO VIVO!!!",
+        "Três vezes vice-campeã mundial, surfista brasileira Chloé Calmon volta a Portugal para ensinar longboard"
+      ]
+    },
+    {
+      "topic": "palmeiras",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 20.1,
+      "sample_titles": [
+        "Para Ganhar a Taça Libertadores (Palmeiras)",
+        "Como Palmeiras se reergueu após fracasso em 2025 para voltar à final da Libertadores"
+      ]
+    }
+  ],
+  "niche_ideas": [
+    {
+      "main_topic": "trabalho",
+      "subtopic": "home office e suas implicações",
+      "why_trending": "O home office continua a ser uma tendência crescente, especialmente após a pandemia, com muitas empresas mantendo essa modalidade. Pesquisas mostram que 70% dos trabalhadores preferem um modelo híbrido.",
+      "niche_angle": "Como o modelo de trabalho remoto nos EUA impacta brasileiros que buscam equilibrar a vida profissional e familiar? Vamos explorar dicas práticas para se adaptar ao home office na América.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 7,
+      "source": "news",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-11-29T20:02:40.483418"
+    },
+    {
+      "main_topic": "saúde",
+      "subtopic": "saúde mental no trabalho",
+      "why_trending": "A saúde mental dos trabalhadores está se tornando um foco crescente, com 41% dos trabalhadores relatando estresse no trabalho. Empresas estão adotando programas para apoiar seus funcionários.",
+      "niche_angle": "Quais são os recursos disponíveis nos EUA para brasileiros que enfrentam desafios de saúde mental no ambiente de trabalho? Vamos discutir opções e estratégias.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 6,
+      "source": "news",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-11-29T20:02:40.483426"
+    },
+    {
+      "main_topic": "quanto",
+      "subtopic": "custos de viajar para os EUA",
+      "why_trending": "Com a alta do dólar e as mudanças nas tarifas aéreas, muitos brasileiros estão questionando os custos de viajar para os EUA, especialmente em épocas de alta demanda.",
+      "niche_angle": "Vamos quebrar os custos de uma viagem típica para os EUA e dar dicas sobre como economizar, especialmente para imigrantes que desejam visitar o Brasil.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 8,
+      "source": "news",
+      "region": "BR",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-11-29T20:02:40.483430"
+    },
+    {
+      "main_topic": "imigração",
+      "subtopic": "desafios e oportunidades",
+      "why_trending": "A imigração está novamente no centro das discussões políticas nos EUA, com novas políticas sendo propostas e debates acirrados sobre os direitos dos imigrantes.",
+      "niche_angle": "Como as mudanças nas políticas de imigração nos EUA afetam brasileiros que já vivem aqui? Vamos discutir o que vem por aí e o que os imigrantes podem fazer para se adaptar.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 7,
+      "source": "news",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-11-29T20:02:40.483434"
+    },
+    {
+      "main_topic": "dólar",
+      "subtopic": "influência do câmbio",
+      "why_trending": "As flutuações do dólar estão impactando diretamente o poder de compra dos brasileiros, com a moeda americana tendo um papel central em viagens e remessas.",
+      "niche_angle": "Como a alta do dólar está afetando a vida financeira dos brasileiros nos EUA, principalmente em remessas para o Brasil? Vamos discutir estratégias para lidar com isso.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 8,
+      "source": "news",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-11-29T20:02:40.483437"
+    },
+    {
+      "main_topic": "empresa",
+      "subtopic": "abrir um negócio nos EUA",
+      "why_trending": "Com o aumento do empreendedorismo, muitos brasileiros estão buscando abrir negócios nos EUA, especialmente em setores emergentes.",
+      "niche_angle": "Quais são os passos práticos que brasileiros devem seguir para abrir um negócio nos EUA? Vamos compartilhar dicas e insights de especialistas.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-11-29T20:02:40.483445"
+    },
+    {
+      "main_topic": "economia",
+      "subtopic": "impacto da inflação no dia a dia",
+      "why_trending": "A inflação continua a ser uma preocupação crescente, com preços subindo em várias áreas, impactando o custo de vida.",
+      "niche_angle": "Como a inflação nos EUA afeta a vida dos brasileiros, tanto em termos de custo de vida quanto na remessa de dinheiro para o Brasil? Vamos analisar isso.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-11-29T20:02:40.483449"
+    },
+    {
+      "main_topic": "healthcare",
+      "subtopic": "custos de saúde nos EUA",
+      "why_trending": "Os custos de saúde nos EUA são frequentemente debatidos, especialmente em relação ao acesso e à qualidade do atendimento.",
+      "niche_angle": "Quais são as opções de saúde disponíveis para brasileiros que moram nos EUA? Vamos discutir planos de saúde e dicas de como escolher o melhor.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-11-29T20:02:40.483456"
+    },
+    {
+      "main_topic": "tecnologia",
+      "subtopic": "IA no dia a dia",
+      "why_trending": "A inteligência artificial está se tornando cada vez mais integrada ao cotidiano, impactando diversas indústrias.",
+      "niche_angle": "Como a IA pode ser utilizada para facilitar a vida dos brasileiros nos EUA, desde aprendizado de idiomas até otimização de tarefas diárias?",
+      "video_format": "long",
+      "urgency": "low",
+      "ease": 7,
+      "source": "news",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-11-29T20:02:40.483460"
+    },
+    {
+      "main_topic": "lifestyle",
+      "subtopic": "rotina de imigrantes",
+      "why_trending": "Muitos brasileiros que vivem nos EUA estão compartilhando suas rotinas e desafios diários, criando uma comunidade forte online.",
+      "niche_angle": "Como é a rotina de um brasileiro que vive nos EUA? Vamos compartilhar histórias e dicas sobre como equilibrar a vida pessoal e profissional.",
+      "video_format": "long",
+      "urgency": "low",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-11-29T20:02:40.483464"
+    }
+  ]
+}
