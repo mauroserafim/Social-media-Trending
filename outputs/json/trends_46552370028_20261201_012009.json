@@ -1,0 +1,1017 @@
+{
+  "generated_at": "2026-12-01T01:20:09.886676",
+  "run_id": "46552370028",
+  "summary": {
+    "total_br": 30,
+    "total_us": 27,
+    "br_us_connections": 10,
+    "cross_platform_topics": 15,
+    "niche_ideas": 9
+  },
+  "sections_br": [
+    {
+      "platform": "youtube",
+      "region": "BR",
+      "label": "YouTube (BR)",
+      "trends": [
+        {
+          "title": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=-2--8j4JRcI",
+          "score": 59.03,
+          "region": "BR",
+          "views": 9033751
+        },
+        {
+          "title": "Avengers: Doomsday | New TV Spot | X-Men",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=lfgVGMsokn8",
+          "score": 12.58,
+          "region": "BR",
+          "views": 2809196
+        },
+        {
+          "title": "BIACHININ + MUNDO TORAJO = ..............🤣🤣🤣🤣",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=yQaTxY3X5Dk",
+          "score": 6.28,
+          "region": "BR",
+          "views": 259682
+        },
+        {
+          "title": "Guilherme & Benuto, Kaique e Felipe, 019 Sertanejo - Aproveita Que Eu Tô Brigado",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=tHemM5L0-oU",
+          "score": 2.93,
+          "region": "BR",
+          "views": 1447409
+        },
+        {
+          "title": "STEVE ROGERS FOI PRESO NO RITUAL DO DOOM - NOVO TEASER REVELOU O PLOT DE DOOMSDAY",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=ftB2WZzdKzI",
+          "score": 2.46,
+          "region": "BR",
+          "views": 808237
+        },
+        {
+          "title": "CHEGOU O TRAILER DE STAR WARS STARFIGHTER | ESQUADRÃO NERDOLA #239",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=k8Jm0RPadio",
+          "score": 1.78,
+          "region": "BR",
+          "views": 28412
+        },
+        {
+          "title": "Avengers: Doomsday TV Spot Doom Battle (2026) 4k Robert downey jr ",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=NXVBP24rS1E",
+          "score": 1.4,
+          "region": "BR",
+          "views": 116964
+        },
+        {
+          "title": "Diovane Severo- Vai Matar Papai (Clipe Oficial)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=4XfdFK1ZxG8",
+          "score": 1.38,
+          "region": "BR",
+          "views": 450488
+        },
+        {
+          "title": "100 Louvores Para Encher Sua Alma Com Deus | Top Gospel 2026 🙏 Músicas Para Orar e Encontrar Paz",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=GlXjBcyd_3I",
+          "score": 0.9,
+          "region": "BR",
+          "views": 41833
+        },
+        {
+          "title": "HOMEM ARANHA APARECE EM NOVO TEASER DE VINGADORES DOOMSDAY!! A MARVEL ESQUECEU DE APAGAR?",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=w1oLCNAElcA",
+          "score": 0.58,
+          "region": "BR",
+          "views": 20279
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "BR",
+      "label": "Notícias (BR)",
+      "trends": [
+        {
+          "title": "Nvidia coloca direção de conformidade sob Huang em meio a pressão com supostos envios de chips à China",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/tecnologia/noticia/2026/11/30/nvidia-diretor-conformidade-jensen-huang.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "FII HGLG11 divulga novos dividendos para dezembro; confira valor e yield",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/onde-investir/fii-hglg11-divulga-novos-dividendos-para-dezembro-confira-valor-e-yield/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Dia de Sorte: confira o resultado do concurso 1360 sorteado nesta segunda (30)",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1360-sorteado-nesta-segunda-30/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Lotomania: confira o resultado do concurso 3005 sorteado nesta segunda-feira (30)",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3005-sorteado-nesta-segunda-feira-30/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Juiz dos EUA suspende execução por fuzilamento de militar condenado por massacre",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/30/juiz-dos-eua-suspende-execucao-por-fuzilamento-de-militar-condenado-por-massacre.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Kim Jong-un embarca para China com trem blindado em rara viagem internacional; veja como é",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/30/kim-jong-un-embarca-para-china-em-rara-viagem-internacional-veja-como-e-o-trem-usado.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Moradores de Los Angeles se preparam para evacuação antes de tempestade intensa",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/30/moradores-de-los-angeles-se-preparam-para-evacuacao-antes-de-tempestade-intensa.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "VÍDEO: Agente do ICE arrasta homem para fora de mercado nos EUA e usa spray de pimenta",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/30/video-agente-do-ice-arrasta-homem-para-fora-de-mercado-nos-eua-e-usa-spray-de-pimenta.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Árvore de Natal holográfica de Melania Trump falha durante inauguração na Casa Branca; veja VÍDEO",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/30/arvore-de-natal-holografica-de-melania-trump-falha-durante-inauguracao-na-casa-branca.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Abel Ferreira compra carro personalizado para acelerar nas férias em Portugal; veja",
+          "source": "news:Exame",
+          "url": "https://exame.com/esporte/abel-ferreira-compra-carro-personalizado-para-acelerar-nas-ferias-em-portugal-veja/",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "BR",
+      "label": "Google Trends (BR)",
+      "trends": [
+        {
+          "title": "dólar hoje",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=dólar hoje&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "visto americano",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visto americano&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imigração EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imigração EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "brasileiro nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=brasileiro nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "green card",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=green card&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "abrir empresa nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=abrir empresa nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "quanto custa viajar para os EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=quanto custa viajar para os EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "inteligência artificial 2025",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=inteligência artificial 2025&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imposto nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imposto nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "saúde nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=saúde nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "sections_us": [
+    {
+      "platform": "youtube",
+      "region": "US",
+      "label": "YouTube (US)",
+      "trends": [
+        {
+          "title": "STAR WARS STARFIGHTER TRAILER 2027 Ryan Gosling & New Jedi Order Breakdown",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=ZaQcYVmgdbo",
+          "score": 2.09,
+          "region": "US",
+          "views": 96951
+        },
+        {
+          "title": "Man Of Tomorrow New Look, Starfighter Trailer, R Rated Kong Movie & MORE!!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=EjUAz5t4K9s",
+          "score": 1.88,
+          "region": "US",
+          "views": 73065
+        },
+        {
+          "title": "2011 jupiter incident (cinematic trailer)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=GKod6nk9S24",
+          "score": 1.74,
+          "region": "US",
+          "views": 766218
+        },
+        {
+          "title": "Avengers Doomsday Final Trailers: Too Much or GIVE US MORE? | NR Podcast",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=NwNSEqO-A_I",
+          "score": 1.4,
+          "region": "US",
+          "views": 341767
+        },
+        {
+          "title": "Star Wars: Starfighter Trailer, Doomsday Crosses $200 Million Pre-Sales - The John Campea Show",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=BSoclxdisvg",
+          "score": 1.36,
+          "region": "US",
+          "views": 45871
+        },
+        {
+          "title": "HEME AQUÍ (ISAÍAS 6) ¡SANTO, SANTO, SANTO! | Libres en Dios (Video Oficial)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=JxWztftVSXk",
+          "score": 0.51,
+          "region": "US",
+          "views": 412145
+        },
+        {
+          "title": "9 CT LAUMA (Tasik Yard) 2026 PNG Music",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=_Dg2tLlPqW0",
+          "score": 0.04,
+          "region": "US",
+          "views": 17000
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "US",
+      "label": "Notícias (US)",
+      "trends": [
+        {
+          "title": "Jim Jordan faces a revolt from his own Freedom Caucus",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/01/jim-jordan-house-freedom-caucus-rules-vote",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "These identical twins are making history, with one replacing the other in Congress",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Anthropic has found a theoretical way to crack advanced encryption",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "The future of abortion policy in Texas",
+          "source": "news:NPR Politics",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6039271/the-future-of-abortion-policy-in-texas",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Exclusive: New FBI program targets AI cyberattacks",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "What's at stake in the Supreme Court's review of AR-15 bans",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/11/30/supreme-court-ar-15-assault-weapons-bans",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Anthropic CEO delays model training, urges AI guardrails",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "El-Sayed meets Vance in Senate for ‘lovely, polite conversation’ about kids, healthcare",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/the-120/6250021-vance-el-sayed-senate-meeting/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "US",
+      "label": "Google Trends (US)",
+      "trends": [
+        {
+          "title": "minimum wage",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=minimum wage&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "cost of living",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=cost of living&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "visa application",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visa application&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "AI automation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=AI automation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "viral trends",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=viral trends&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "moving to USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=moving to USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "start a business USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=start a business USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "passive income ideas",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=passive income ideas&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "immigration USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=immigration USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "deportation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=deportation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "br_us_connections": [
+    {
+      "topic": "trailer",
+      "count": 12,
+      "score": 11.08,
+      "sample_titles": [
+        "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
+        "CHEGOU O TRAILER DE STAR WARS STARFIGHTER | ESQUADRÃO NERDOLA #239",
+        "É STAR WARS DE VOLTA? Star Wars: Starfighter | Teaser Trailer | REAÇÃO E ANÁLISE DO TRAILER!",
+        "STAR WARS STARFIGHTER TRAILER 2027 Ryan Gosling & New Jedi Order Breakdown",
+        "Man Of Tomorrow New Look, Starfighter Trailer, R Rated Kong Movie & MORE!!"
+      ]
+    },
+    {
+      "topic": "star wars",
+      "count": 9,
+      "score": 12.92,
+      "sample_titles": [
+        "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
+        "CHEGOU O TRAILER DE STAR WARS STARFIGHTER | ESQUADRÃO NERDOLA #239",
+        "É STAR WARS DE VOLTA? Star Wars: Starfighter | Teaser Trailer | REAÇÃO E ANÁLISE DO TRAILER!",
+        "STAR WARS STARFIGHTER TRAILER 2027 Ryan Gosling & New Jedi Order Breakdown",
+        "Star Wars: Starfighter Trailer, Doomsday Crosses $200 Million Pre-Sales - The John Campea Show"
+      ]
+    },
+    {
+      "topic": "starfighter",
+      "count": 9,
+      "score": 11.08,
+      "sample_titles": [
+        "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
+        "CHEGOU O TRAILER DE STAR WARS STARFIGHTER | ESQUADRÃO NERDOLA #239",
+        "É STAR WARS DE VOLTA? Star Wars: Starfighter | Teaser Trailer | REAÇÃO E ANÁLISE DO TRAILER!",
+        "STAR WARS STARFIGHTER TRAILER 2027 Ryan Gosling & New Jedi Order Breakdown",
+        "Man Of Tomorrow New Look, Starfighter Trailer, R Rated Kong Movie & MORE!!"
+      ]
+    },
+    {
+      "topic": "wars starfighter",
+      "count": 8,
+      "score": 12.92,
+      "sample_titles": [
+        "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
+        "CHEGOU O TRAILER DE STAR WARS STARFIGHTER | ESQUADRÃO NERDOLA #239",
+        "É STAR WARS DE VOLTA? Star Wars: Starfighter | Teaser Trailer | REAÇÃO E ANÁLISE DO TRAILER!",
+        "STAR WARS STARFIGHTER TRAILER 2027 Ryan Gosling & New Jedi Order Breakdown",
+        "Star Wars: Starfighter Trailer, Doomsday Crosses $200 Million Pre-Sales - The John Campea Show"
+      ]
+    },
+    {
+      "topic": "trump",
+      "count": 7,
+      "score": 46.67,
+      "sample_titles": [
+        "Justiça dos EUA derruba limite de permanência de estudantes imposto por Trump",
+        "Brasileiros nos EUA rechaçam Trump e votam nos democratas, aponta AtlasIntel",
+        "Árvore de Natal holográfica de Melania Trump falha durante inauguração na Casa Branca; veja VÍDEO",
+        "U.S. Judge rules FCC violated ABC's free speech rights to please Trump",
+        "Trump to Axios: Israel shouldn't attack Iran before new government is formed"
+      ]
+    },
+    {
+      "topic": "doomsday",
+      "count": 7,
+      "score": 3.68,
+      "sample_titles": [
+        "HOMEM ARANHA APARECE EM NOVO TEASER DE VINGADORES DOOMSDAY!! A MARVEL ESQUECEU DE APAGAR?",
+        "STEVE ROGERS FOI PRESO NO RITUAL DO DOOM - NOVO TEASER REVELOU O PLOT DE DOOMSDAY",
+        "Avengers: Doomsday | New TV Spot | X-Men",
+        "Avengers Doomsday Final Trailers: Too Much or GIVE US MORE? | NR Podcast",
+        "Star Wars: Starfighter Trailer, Doomsday Crosses $200 Million Pre-Sales - The John Campea Show"
+      ]
+    },
+    {
+      "topic": "china",
+      "count": 5,
+      "score": 68.0,
+      "sample_titles": [
+        "Nvidia coloca direção de conformidade sob Huang em meio a pressão com supostos envios de chips à China",
+        "China vai controlar exportação de robôs com pernas e articulações",
+        "Kim Jong-un embarca para China com trem blindado em rara viagem internacional; veja como é",
+        "How Jensen Huang's return as NVIDIA's CEO is going over in China",
+        "Trump administration warns of new 'significant' risks to US businesses in China"
+      ]
+    },
+    {
+      "topic": "huang",
+      "count": 5,
+      "score": 65.0,
+      "sample_titles": [
+        "Nvidia coloca direção de conformidade sob Huang em meio a pressão com supostos envios de chips à China",
+        "How Jensen Huang's return as NVIDIA's CEO is going over in China",
+        "House Democrats fume as GOP cuts Intelligence Committee out of Jensen Huang briefing",
+        "Huang's big week in Washington"
+      ]
+    },
+    {
+      "topic": "starfighter trailer",
+      "count": 5,
+      "score": 1.16,
+      "sample_titles": [
+        "STAR WARS Starfighter: TRAILER OFICIAL (Lucasfilm, 2027)",
+        "STAR WARS - STARFIGHTER: TRAILER COMPLETO DO FILME QUE VAI RESSUSCITAR ESSA FRANQUIA FANTÁSTICA!",
+        "STAR WARS STARFIGHTER TRAILER 2027 Ryan Gosling & New Jedi Order Breakdown",
+        "Man Of Tomorrow New Look, Starfighter Trailer, R Rated Kong Movie & MORE!!",
+        "Star Wars: Starfighter Trailer, Doomsday Crosses $200 Million Pre-Sales - The John Campea Show"
+      ]
+    },
+    {
+      "topic": "oficial",
+      "count": 5,
+      "score": 0.65,
+      "sample_titles": [
+        "Marília Mendonça - A Voz do Coração (Manuscritos - Clipe Oficial)",
+        "Diovane Severo- Vai Matar Papai (Clipe Oficial)",
+        "STAR WARS Starfighter: TRAILER OFICIAL (Lucasfilm, 2027)",
+        "HEME AQUÍ (ISAÍAS 6) ¡SANTO, SANTO, SANTO! | Libres en Dios (Video Oficial)"
+      ]
+    }
+  ],
+  "cross_platform": [
+    {
+      "topic": "segunda",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 72.03,
+      "sample_titles": [
+        "Segunda feira 30 de Novembro - Izael Lopes | Bom dia Deus 🙏🏻",
+        "Dia de Sorte: confira o resultado do concurso 1360 sorteado nesta segunda (30)",
+        "Lotomania: confira o resultado do concurso 3005 sorteado nesta segunda-feira (30)",
+        "Lotofácil hoje, concurso 3842: confira o resultado sorteado nesta segunda (30)",
+        "Quina, concurso 7174: confira o resultado sorteado nesta segunda (30)"
+      ]
+    },
+    {
+      "topic": "feira",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 50.08,
+      "sample_titles": [
+        "Segunda feira 30 de Novembro - Izael Lopes | Bom dia Deus 🙏🏻",
+        "Lotomania: confira o resultado do concurso 3005 sorteado nesta segunda-feira (30)"
+      ]
+    },
+    {
+      "topic": "segunda feira",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 50.08,
+      "sample_titles": [
+        "Segunda feira 30 de Novembro - Izael Lopes | Bom dia Deus 🙏🏻",
+        "Lotomania: confira o resultado do concurso 3005 sorteado nesta segunda-feira (30)"
+      ]
+    },
+    {
+      "topic": "healthcare",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "El-Sayed meets Vance in Senate for ‘lovely, polite conversation’ about kids, healthcare",
+        "healthcare cost"
+      ]
+    },
+    {
+      "topic": "gosling",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 41.05,
+      "sample_titles": [
+        "STAR WARS STARFIGHTER TRAILER 2027 Ryan Gosling & New Jedi Order Breakdown",
+        "Star Wars: novo filme com Ryan Gosling ganha primeiro trailer; veja"
+      ]
+    },
+    {
+      "topic": "ryan gosling",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 41.05,
+      "sample_titles": [
+        "STAR WARS STARFIGHTER TRAILER 2027 Ryan Gosling & New Jedi Order Breakdown",
+        "Star Wars: novo filme com Ryan Gosling ganha primeiro trailer; veja"
+      ]
+    },
+    {
+      "topic": "filme",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.09,
+      "sample_titles": [
+        "STAR WARS - STARFIGHTER: TRAILER COMPLETO DO FILME QUE VAI RESSUSCITAR ESSA FRANQUIA FANTÁSTICA!",
+        "Star Wars: novo filme com Ryan Gosling ganha primeiro trailer; veja"
+      ]
+    },
+    {
+      "topic": "imigração",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 30.0,
+      "sample_titles": [
+        "Metrópoles estreia podcast sobre imigração brasileira para os EUA",
+        "Quem é Santiago Abascal, que levou direita radical ao centro da política espanhola com discurso contra imigração",
+        "imigração EUA"
+      ]
+    },
+    {
+      "topic": "homem",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 28.18,
+      "sample_titles": [
+        "HOMEM ARANHA APARECE EM NOVO TEASER DE VINGADORES DOOMSDAY!! A MARVEL ESQUECEU DE APAGAR?",
+        "TRAILER TÁ CHEGANDO! HOMEM do AMANHÃ NOVIDADES + VAZAMENTO TRAJE LANTERNA VERDE",
+        "VÍDEO: Agente do ICE arrasta homem para fora de mercado nos EUA e usa spray de pimenta",
+        "Homem é indiciado por xenofobia contra juiz que não conhecia prato típico do RS em restaurante",
+        "Homem é indiciado por xenofobia contra juiz sergipano em restaurante no RS"
+      ]
+    },
+    {
+      "topic": "matar",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 27.25,
+      "sample_titles": [
+        "Diovane Severo- Vai Matar Papai (Clipe Oficial)",
+        "Matar Papai",
+        "A solidão pode matar, mas tratá-la como uma doença pode ser um erro"
+      ]
+    },
+    {
+      "topic": "americano",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Incerteza sobre juros americano faz dólar subir no mundo todo",
+        "visto americano"
+      ]
+    },
+    {
+      "topic": "living",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Even as Elon Musk calls philanthropy ‘very hard,’ everyday Americans gave a record $617 billion—despite feeling the squeeze over the cost of living",
+        "cost of living"
+      ]
+    },
+    {
+      "topic": "cost living",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Even as Elon Musk calls philanthropy ‘very hard,’ everyday Americans gave a record $617 billion—despite feeling the squeeze over the cost of living",
+        "cost of living"
+      ]
+    },
+    {
+      "topic": "dólar",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 23.33,
+      "sample_titles": [
+        "Incerteza sobre juros americano faz dólar subir no mundo todo",
+        "Dólar despenca 4% e fecha cotado a R$ 5,51 com efeito Trabuco; Bolsa sobe",
+        "dólar hoje"
+      ]
+    },
+    {
+      "topic": "mundo",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 23.14,
+      "sample_titles": [
+        "BIACHININ + MUNDO TORAJO = ..............🤣🤣🤣🤣",
+        "Incerteza sobre juros americano faz dólar subir no mundo todo"
+      ]
+    }
+  ],
+  "niche_ideas": [
+    {
+      "main_topic": "Healthcare",
+      "subtopic": "Custos de saúde nos EUA",
+      "why_trending": "Os custos de saúde estão aumentando constantemente, com muitos americanos se sentindo pressionados financeiramente por essas despesas. Recentemente, houve discussões no Senado sobre a reforma dos serviços de saúde.",
+      "niche_angle": "Explorar como brasileiros imigrantes podem se preparar para os custos de saúde nos EUA e quais opções de seguro saúde são mais vantajosas.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 6,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://thehill.com/the-120/6250021-vance-el-sayed-senate-meeting/"
+      ],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-01T01:20:09.881299"
+    },
+    {
+      "main_topic": "Imigração",
+      "subtopic": "Impacto das políticas de imigração",
+      "why_trending": "A imigração é um tema quente nos EUA, com novas políticas sendo discutidas que podem afetar diretamente imigrantes, como os brasileiros.",
+      "niche_angle": "Discutir como as mudanças nas políticas de imigração podem afetar a vida dos brasileiros nos EUA, com dicas sobre como se adaptar às novas regras.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 7,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+      ],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-01T01:20:09.881309"
+    },
+    {
+      "main_topic": "Economia & Mercado",
+      "subtopic": "Custo de vida nos EUA",
+      "why_trending": "Com a inflação em alta, muitos americanos estão sentindo o impacto no custo de vida, e isso inclui os imigrantes brasileiros.",
+      "niche_angle": "Analisar como a inflação e o aumento do custo de vida afetam a comunidade brasileira e quais estratégias podem ser usadas para economizar.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan"
+      ],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-01T01:20:09.881314"
+    },
+    {
+      "main_topic": "Negócios & Dinheiro",
+      "subtopic": "Investimentos em FIIs",
+      "why_trending": "Os Fundos de Investimento Imobiliário (FIIs) estão ganhando atenção com o aumento da demanda por renda passiva no Brasil.",
+      "niche_angle": "Explorar como brasileiros nos EUA podem investir em FIIs do Brasil e quais as melhores opções para maximizar os retornos.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 4,
+      "source": "news",
+      "region": "BR",
+      "links": [
+        "https://www.infomoney.com.br/onde-investir/fii-hglg11-divulga-novos-dividendos-para-dezembro-confira-valor-e-yield/"
+      ],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-01T01:20:09.881319"
+    },
+    {
+      "main_topic": "Tecnologia",
+      "subtopic": "AI e segurança cibernética",
+      "why_trending": "Com o aumento das ameaças cibernéticas, a segurança em tecnologia está se tornando um tema vital, especialmente com a nova iniciativa do FBI.",
+      "niche_angle": "Discutir como brasileiros no setor de tecnologia podem se proteger contra ataques cibernéticos e quais ferramentas são essenciais.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks"
+      ],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-01T01:20:09.881323"
+    },
+    {
+      "main_topic": "Lifestyle",
+      "subtopic": "Rotina de evacuação em desastres",
+      "why_trending": "Moradores de Los Angeles estão se preparando para evacuação devido a tempestades intensas, destacando a importância da preparação para desastres.",
+      "niche_angle": "Criar um guia prático sobre como brasileiros nos EUA devem se preparar para desastres naturais e quais medidas de segurança são essenciais.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/mundo/noticia/2026/11/30/moradores-de-los-angeles-se-preparam-para-evacuacao-antes-de-tempestade-intensa.ghtml"
+      ],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-01T01:20:09.881334"
+    },
+    {
+      "main_topic": "Comunidade & Opinião",
+      "subtopic": "Debate sobre direitos dos imigrantes",
+      "why_trending": "Com as recentes discussões sobre imigração, o debate sobre os direitos dos imigrantes está em alta.",
+      "niche_angle": "Fomentar um debate sobre os direitos dos imigrantes brasileiros nos EUA e como eles podem se defender e buscar apoio.",
+      "video_format": "both",
+      "urgency": "medium",
+      "ease": 7,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://www.axios.com/2026/11/30/supreme-court-ar-15-assault-weapons-bans"
+      ],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-01T01:20:09.881339"
+    },
+    {
+      "main_topic": "Entretenimento",
+      "subtopic": "Memes sobre vida de imigrante",
+      "why_trending": "Os memes estão sempre em alta, especialmente os que abordam a vida cotidiana e os desafios dos imigrantes.",
+      "niche_angle": "Criar uma série de memes e vídeos engraçados que refletem a vida dos brasileiros nos EUA, destacando situações comuns e engraçadas.",
+      "video_format": "short",
+      "urgency": "low",
+      "ease": 3,
+      "source": "reddit",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "reddit",
+        "tiktok"
+      ],
+      "collected_at": "2026-12-01T01:20:09.881348"
+    },
+    {
+      "main_topic": "Viagem",
+      "subtopic": "Turismo em tempos de inflação",
+      "why_trending": "Com a inflação afetando o custo de vida, muitos estão reconsiderando seus planos de viagem.",
+      "niche_angle": "Dar dicas práticas para brasileiros que querem viajar para o Brasil ou dentro dos EUA, com foco em como economizar.",
+      "video_format": "long",
+      "urgency": "low",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-01T01:20:09.881353"
+    }
+  ]
+}

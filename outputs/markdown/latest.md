@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 29/11/2026 20:02 UTC
+# 📊 Tendências em Alta — 01/12/2026 01:20 UTC
 
-**Run:** `46304138716` | **BR:** 30 trends | **US:** 24 trends | **Nicho:** 10 ideias
+**Run:** `46552370028` | **BR:** 30 trends | **US:** 27 trends | **Nicho:** 9 ideias
 
 
 ---
@@ -11,29 +11,29 @@
 
 #### 📺 YouTube (BR) — Top 10
 
- 1. SINDAROV Vs GUKESH - TEREMOS UM LÍDER HOJE???  MUNDIAL DE XADREZ AO VIVO!!! · [https://youtube.com/watch?v=DvMIY_RTzNc](https://youtube.com/watch?v=DvMIY_RTzNc)
- 2. Mumuzinho - Ela Gosta De Pagodeiro (Ao Vivo) · [https://youtube.com/watch?v=x4bv4K75Gek](https://youtube.com/watch?v=x4bv4K75Gek)
- 3. STEVE ROGERS FOI PRESO NO RITUAL DO DOOM - NOVO TEASER REVELOU O PLOT DE DOOMSDAY · [https://youtube.com/watch?v=ftB2WZzdKzI](https://youtube.com/watch?v=ftB2WZzdKzI)
- 4. Felipe Araújo - Marrom de Sol · [https://youtube.com/watch?v=bOtBWzHBPIw](https://youtube.com/watch?v=bOtBWzHBPIw)
- 5. Gilla Vr é BRUTAL · [https://youtube.com/watch?v=lqyaqPCS4Zg](https://youtube.com/watch?v=lqyaqPCS4Zg)
- 6. [COMPILADO] Cenas Pós Créditos, Trailer e Teasers de Vingadores Doomsday · [https://youtube.com/watch?v=_1E0dimN1uk](https://youtube.com/watch?v=_1E0dimN1uk)
- 7. Serestão do Zé - Fala / Café e Amor  (Part. Gusttavo Lima,Edson) · [https://youtube.com/watch?v=A9d1KR7S8VA](https://youtube.com/watch?v=A9d1KR7S8VA)
- 8. Kysha e Mine - Shabuia 2.0 (clipe oficial) · [https://youtube.com/watch?v=I27l26bMhmk](https://youtube.com/watch?v=I27l26bMhmk)
- 9. Diovane Severo- Vai Matar Papai (Clipe Oficial) · [https://youtube.com/watch?v=4XfdFK1ZxG8](https://youtube.com/watch?v=4XfdFK1ZxG8)
-10. Eduardo Costa – Só as Antigas ❤️ As Melhores Músicas | Sertanejo Raiz & Modão · [https://youtube.com/watch?v=hCQ4Brer-lI](https://youtube.com/watch?v=hCQ4Brer-lI)
+ 1. Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027 · [https://youtube.com/watch?v=-2--8j4JRcI](https://youtube.com/watch?v=-2--8j4JRcI)
+ 2. Avengers: Doomsday | New TV Spot | X-Men · [https://youtube.com/watch?v=lfgVGMsokn8](https://youtube.com/watch?v=lfgVGMsokn8)
+ 3. BIACHININ + MUNDO TORAJO = ..............🤣🤣🤣🤣 · [https://youtube.com/watch?v=yQaTxY3X5Dk](https://youtube.com/watch?v=yQaTxY3X5Dk)
+ 4. Guilherme & Benuto, Kaique e Felipe, 019 Sertanejo - Aproveita Que Eu Tô Brigado · [https://youtube.com/watch?v=tHemM5L0-oU](https://youtube.com/watch?v=tHemM5L0-oU)
+ 5. STEVE ROGERS FOI PRESO NO RITUAL DO DOOM - NOVO TEASER REVELOU O PLOT DE DOOMSDAY · [https://youtube.com/watch?v=ftB2WZzdKzI](https://youtube.com/watch?v=ftB2WZzdKzI)
+ 6. CHEGOU O TRAILER DE STAR WARS STARFIGHTER | ESQUADRÃO NERDOLA #239 · [https://youtube.com/watch?v=k8Jm0RPadio](https://youtube.com/watch?v=k8Jm0RPadio)
+ 7. Avengers: Doomsday TV Spot Doom Battle (2026) 4k Robert downey jr  · [https://youtube.com/watch?v=NXVBP24rS1E](https://youtube.com/watch?v=NXVBP24rS1E)
+ 8. Diovane Severo- Vai Matar Papai (Clipe Oficial) · [https://youtube.com/watch?v=4XfdFK1ZxG8](https://youtube.com/watch?v=4XfdFK1ZxG8)
+ 9. 100 Louvores Para Encher Sua Alma Com Deus | Top Gospel 2026 🙏 Músicas Para Orar e Encontrar Paz · [https://youtube.com/watch?v=GlXjBcyd_3I](https://youtube.com/watch?v=GlXjBcyd_3I)
+10. HOMEM ARANHA APARECE EM NOVO TEASER DE VINGADORES DOOMSDAY!! A MARVEL ESQUECEU DE APAGAR? · [https://youtube.com/watch?v=w1oLCNAElcA](https://youtube.com/watch?v=w1oLCNAElcA)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. Como a imprensa sensacionalista do século 19 transformou em mito Jack, o Estripador · [https://g1.globo.com/mundo/noticia/2026/11/29/como-a-imprensa-sensacionalista-do-seculo-19-transformou-em-mito-jack-o-estripador.ghtml](https://g1.globo.com/mundo/noticia/2026/11/29/como-a-imprensa-sensacionalista-do-seculo-19-transformou-em-mito-jack-o-estripador.ghtml)
- 2. Eleições na Espanha: votação chega ao fim no continente, e apuração deve começar em breve · [https://g1.globo.com/mundo/noticia/2026/11/29/eleicoes-espanha.ghtml](https://g1.globo.com/mundo/noticia/2026/11/29/eleicoes-espanha.ghtml)
- 3. Onde assistir Atlético-MG x Vasco? · [https://www.infomoney.com.br/esportes/onde-assistir-atletico-mg-vasco/](https://www.infomoney.com.br/esportes/onde-assistir-atletico-mg-vasco/)
- 4. Calendário econômico da semana: PIB no Brasil e emprego nos EUA são destaques · [https://www.infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques/](https://www.infomoney.com.br/mercados/calendario-economico-da-semana-pib-no-brasil-e-emprego-nos-eua-sao-destaques/)
- 5. Direita deve conquistar maioria na Espanha e encerrar era Sánchez, aponta sondagem · [https://www.infomoney.com.br/mundo/direita-deve-conquistar-maioria-na-espanha-e-encerrar-era-sanchez-aponta-sondagem/](https://www.infomoney.com.br/mundo/direita-deve-conquistar-maioria-na-espanha-e-encerrar-era-sanchez-aponta-sondagem/)
- 6. SpaceX nega uso da Starlink pelo Irã para atacar alvos americanos · [https://www.infomoney.com.br/mundo/spacex-nega-uso-da-starlink-pelo-ira-para-atacar-alvos-americanos/](https://www.infomoney.com.br/mundo/spacex-nega-uso-da-starlink-pelo-ira-para-atacar-alvos-americanos/)
- 7. Da bolha de IA à China: os 10 maiores riscos para seus investimentos em 2027 · [https://www.infomoney.com.br/onde-investir/os-10-maiores-riscos-para-seus-investimentos-em-2027/](https://www.infomoney.com.br/onde-investir/os-10-maiores-riscos-para-seus-investimentos-em-2027/)
- 8. Fachin chama de 'inadequada' possibilidade de indicar a Lula nomes para compor o STF · [https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml](https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml)
- 9. Mega-Sena 3092 acumula e prêmio vai a R$ 88 milhões; confira os números sorteados · [https://g1.globo.com/loterias/mega-sena/noticia/2026/11/29/mega-sena-concurso-3092-confira-os-numeros-sorteados.ghtml](https://g1.globo.com/loterias/mega-sena/noticia/2026/11/29/mega-sena-concurso-3092-confira-os-numeros-sorteados.ghtml)
-10. Eleição na Espanha tem comparecimento recorde: quem se beneficia? · [https://g1.globo.com/mundo/noticia/2026/11/29/eleicao-na-espanha-tem-comparecimento-recorde-quem-se-beneficia.ghtml](https://g1.globo.com/mundo/noticia/2026/11/29/eleicao-na-espanha-tem-comparecimento-recorde-quem-se-beneficia.ghtml)
+ 1. Nvidia coloca direção de conformidade sob Huang em meio a pressão com supostos envios de chips à China · [https://g1.globo.com/tecnologia/noticia/2026/11/30/nvidia-diretor-conformidade-jensen-huang.ghtml](https://g1.globo.com/tecnologia/noticia/2026/11/30/nvidia-diretor-conformidade-jensen-huang.ghtml)
+ 2. FII HGLG11 divulga novos dividendos para dezembro; confira valor e yield · [https://www.infomoney.com.br/onde-investir/fii-hglg11-divulga-novos-dividendos-para-dezembro-confira-valor-e-yield/](https://www.infomoney.com.br/onde-investir/fii-hglg11-divulga-novos-dividendos-para-dezembro-confira-valor-e-yield/)
+ 3. Dia de Sorte: confira o resultado do concurso 1360 sorteado nesta segunda (30) · [https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1360-sorteado-nesta-segunda-30/](https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1360-sorteado-nesta-segunda-30/)
+ 4. Lotomania: confira o resultado do concurso 3005 sorteado nesta segunda-feira (30) · [https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3005-sorteado-nesta-segunda-feira-30/](https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3005-sorteado-nesta-segunda-feira-30/)
+ 5. Juiz dos EUA suspende execução por fuzilamento de militar condenado por massacre · [https://g1.globo.com/mundo/noticia/2026/11/30/juiz-dos-eua-suspende-execucao-por-fuzilamento-de-militar-condenado-por-massacre.ghtml](https://g1.globo.com/mundo/noticia/2026/11/30/juiz-dos-eua-suspende-execucao-por-fuzilamento-de-militar-condenado-por-massacre.ghtml)
+ 6. Kim Jong-un embarca para China com trem blindado em rara viagem internacional; veja como é · [https://g1.globo.com/mundo/noticia/2026/11/30/kim-jong-un-embarca-para-china-em-rara-viagem-internacional-veja-como-e-o-trem-usado.ghtml](https://g1.globo.com/mundo/noticia/2026/11/30/kim-jong-un-embarca-para-china-em-rara-viagem-internacional-veja-como-e-o-trem-usado.ghtml)
+ 7. Moradores de Los Angeles se preparam para evacuação antes de tempestade intensa · [https://g1.globo.com/mundo/noticia/2026/11/30/moradores-de-los-angeles-se-preparam-para-evacuacao-antes-de-tempestade-intensa.ghtml](https://g1.globo.com/mundo/noticia/2026/11/30/moradores-de-los-angeles-se-preparam-para-evacuacao-antes-de-tempestade-intensa.ghtml)
+ 8. VÍDEO: Agente do ICE arrasta homem para fora de mercado nos EUA e usa spray de pimenta · [https://g1.globo.com/mundo/noticia/2026/11/30/video-agente-do-ice-arrasta-homem-para-fora-de-mercado-nos-eua-e-usa-spray-de-pimenta.ghtml](https://g1.globo.com/mundo/noticia/2026/11/30/video-agente-do-ice-arrasta-homem-para-fora-de-mercado-nos-eua-e-usa-spray-de-pimenta.ghtml)
+ 9. Árvore de Natal holográfica de Melania Trump falha durante inauguração na Casa Branca; veja VÍDEO · [https://g1.globo.com/mundo/noticia/2026/11/30/arvore-de-natal-holografica-de-melania-trump-falha-durante-inauguracao-na-casa-branca.ghtml](https://g1.globo.com/mundo/noticia/2026/11/30/arvore-de-natal-holografica-de-melania-trump-falha-durante-inauguracao-na-casa-branca.ghtml)
+10. Abel Ferreira compra carro personalizado para acelerar nas férias em Portugal; veja · [https://exame.com/esporte/abel-ferreira-compra-carro-personalizado-para-acelerar-nas-ferias-em-portugal-veja/](https://exame.com/esporte/abel-ferreira-compra-carro-personalizado-para-acelerar-nas-ferias-em-portugal-veja/)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -54,25 +54,28 @@
 ### 🇺🇸 EUA — Tendências Gerais
 
 
-#### 📺 YouTube (US) — Top 4
+#### 📺 YouTube (US) — Top 7
 
- 1. Avengers: Doomsday | TV SPOT “REDEMPTION” CONCEPT | Marvel Studios · [https://youtube.com/watch?v=FYHvlRJXG2A](https://youtube.com/watch?v=FYHvlRJXG2A)
- 2. SINK MONSTER Flooded Our World.. · [https://youtube.com/watch?v=mEnG04vtZAU](https://youtube.com/watch?v=mEnG04vtZAU)
- 3. AVENGERS DOOMSDAY NEW FOOTAGE | Magneto vs Doom | Malachi Von Doom Explained · [https://youtube.com/watch?v=j85FL_H889s](https://youtube.com/watch?v=j85FL_H889s)
- 4. 9 CT LAUMA (Tasik Yard) 2026 PNG Music · [https://youtube.com/watch?v=_Dg2tLlPqW0](https://youtube.com/watch?v=_Dg2tLlPqW0)
+ 1. STAR WARS STARFIGHTER TRAILER 2027 Ryan Gosling & New Jedi Order Breakdown · [https://youtube.com/watch?v=ZaQcYVmgdbo](https://youtube.com/watch?v=ZaQcYVmgdbo)
+ 2. Man Of Tomorrow New Look, Starfighter Trailer, R Rated Kong Movie & MORE!! · [https://youtube.com/watch?v=EjUAz5t4K9s](https://youtube.com/watch?v=EjUAz5t4K9s)
+ 3. 2011 jupiter incident (cinematic trailer) · [https://youtube.com/watch?v=GKod6nk9S24](https://youtube.com/watch?v=GKod6nk9S24)
+ 4. Avengers Doomsday Final Trailers: Too Much or GIVE US MORE? | NR Podcast · [https://youtube.com/watch?v=NwNSEqO-A_I](https://youtube.com/watch?v=NwNSEqO-A_I)
+ 5. Star Wars: Starfighter Trailer, Doomsday Crosses $200 Million Pre-Sales - The John Campea Show · [https://youtube.com/watch?v=BSoclxdisvg](https://youtube.com/watch?v=BSoclxdisvg)
+ 6. HEME AQUÍ (ISAÍAS 6) ¡SANTO, SANTO, SANTO! | Libres en Dios (Video Oficial) · [https://youtube.com/watch?v=JxWztftVSXk](https://youtube.com/watch?v=JxWztftVSXk)
+ 7. 9 CT LAUMA (Tasik Yard) 2026 PNG Music · [https://youtube.com/watch?v=_Dg2tLlPqW0](https://youtube.com/watch?v=_Dg2tLlPqW0)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. Nikki Haley says GOP does not 'want to go back to the days before Trump' · [https://thehill.com/homenews/campaign/6246595-haley-magas-future-after-midterms/](https://thehill.com/homenews/campaign/6246595-haley-magas-future-after-midterms/)
- 2. Storms expected to affect travel for some as millions head home after Thanksgiving · [https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather](https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather)
- 3. College Board says hackers likely used AI to access student accounts · [https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts](https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts)
- 4. Live updates: Trump returns to DC amid lame-duck legislative push; Israeli coalition talks heat up · [https://thehill.com/homenews/administration/6246380-live-updates-trump-returns-to-dc-amid-lame-duck-legislative-push-israeli-coalition-talks-heat-up/](https://thehill.com/homenews/administration/6246380-live-updates-trump-returns-to-dc-amid-lame-duck-legislative-push-israeli-coalition-talks-heat-up/)
- 5. Khanna says Democrats should 'try everything' to work with Trump on healthcare · [https://thehill.com/policy/healthcare/6246575-khanna-urges-trump-healthcare-cooperation/](https://thehill.com/policy/healthcare/6246575-khanna-urges-trump-healthcare-cooperation/)
- 6. Auchincloss argues AI should lower medical costs, help fund trade schools · [https://thehill.com/homenews/house/6246773-ai-lowers-healthcare-costs/](https://thehill.com/homenews/house/6246773-ai-lowers-healthcare-costs/)
- 7. Khanna denies knowing Huang allegations before selling Nvidia stock · [https://thehill.com/homenews/house/6246573-khanna-denies-nvidia-stock-knowledge/](https://thehill.com/homenews/house/6246573-khanna-denies-nvidia-stock-knowledge/)
- 8. Hassett says US can still 'win the race' despite chips getting into 'bad hands' · [https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/](https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/)
- 9. Bream doubles down on saying 'AI' over 'SI' after Trump callout · [https://thehill.com/homenews/media/6246646-shannon-bream-ai-vs-si/](https://thehill.com/homenews/media/6246646-shannon-bream-ai-vs-si/)
-10. Supreme Court gears up for massive fight over assault weapons bans · [https://thehill.com/regulation/court-battles/6244011-supreme-court-ar-15-bans-second-amendment/](https://thehill.com/regulation/court-battles/6244011-supreme-court-ar-15-bans-second-amendment/)
+ 1. Jim Jordan faces a revolt from his own Freedom Caucus · [https://www.axios.com/2026/12/01/jim-jordan-house-freedom-caucus-rules-vote](https://www.axios.com/2026/12/01/jim-jordan-house-freedom-caucus-rules-vote)
+ 2. School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan · [https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan](https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan)
+ 3. Former Syrian general wanted for crimes against humanity arrested in Lebanon · [https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice](https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice)
+ 4. These identical twins are making history, with one replacing the other in Congress · [https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins](https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins)
+ 5. Anthropic has found a theoretical way to crack advanced encryption · [https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption](https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption)
+ 6. The future of abortion policy in Texas · [https://www.npr.org/2026/11/30/nx-s1-6039271/the-future-of-abortion-policy-in-texas](https://www.npr.org/2026/11/30/nx-s1-6039271/the-future-of-abortion-policy-in-texas)
+ 7. Exclusive: New FBI program targets AI cyberattacks · [https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks](https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks)
+ 8. What's at stake in the Supreme Court's review of AR-15 bans · [https://www.axios.com/2026/11/30/supreme-court-ar-15-assault-weapons-bans](https://www.axios.com/2026/11/30/supreme-court-ar-15-assault-weapons-bans)
+ 9. Anthropic CEO delays model training, urges AI guardrails · [https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay](https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay)
+10. El-Sayed meets Vance in Senate for ‘lovely, polite conversation’ about kids, healthcare · [https://thehill.com/the-120/6250021-vance-el-sayed-senate-meeting/](https://thehill.com/the-120/6250021-vance-el-sayed-senate-meeting/)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -94,13 +97,12 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🟠 🎬 | **trabalho** | home office e suas implicações | O home office continua a ser uma tendência crescente, especialmente após a pandemia, com muitas empresas mantendo essa m |
-| 2 🟠 🎬 | **saúde** | saúde mental no trabalho | A saúde mental dos trabalhadores está se tornando um foco crescente, com 41% dos trabalhadores relatando estresse no tra |
-| 3 🟡 🎬 | **quanto** | custos de viajar para os EUA | Com a alta do dólar e as mudanças nas tarifas aéreas, muitos brasileiros estão questionando os custos de viajar para os  |
-| 4 🟡 🎬 | **imigração** | desafios e oportunidades | A imigração está novamente no centro das discussões políticas nos EUA, com novas políticas sendo propostas e debates aci |
-| 5 🟡 🎬 | **dólar** | influência do câmbio | As flutuações do dólar estão impactando diretamente o poder de compra dos brasileiros, com a moeda americana tendo um pa |
-| 6 🟡 🎬 | **empresa** | abrir um negócio nos EUA | Com o aumento do empreendedorismo, muitos brasileiros estão buscando abrir negócios nos EUA, especialmente em setores em |
-| 7 🟡 🎬 | **economia** | impacto da inflação no dia a dia | A inflação continua a ser uma preocupação crescente, com preços subindo em várias áreas, impactando o custo de vida. |
-| 8 🟡 🎬 | **healthcare** | custos de saúde nos EUA | Os custos de saúde nos EUA são frequentemente debatidos, especialmente em relação ao acesso e à qualidade do atendimento |
-| 9 🟢 🎬 | **tecnologia** | IA no dia a dia | A inteligência artificial está se tornando cada vez mais integrada ao cotidiano, impactando diversas indústrias. |
-| 10 🟢 🎬 | **lifestyle** | rotina de imigrantes | Muitos brasileiros que vivem nos EUA estão compartilhando suas rotinas e desafios diários, criando uma comunidade forte  |
+| 1 🟠 🎬 | **Healthcare** | Custos de saúde nos EUA | Os custos de saúde estão aumentando constantemente, com muitos americanos se sentindo pressionados financeiramente por e |
+| 2 🟠 🎬 | **Imigração** | Impacto das políticas de imigração | A imigração é um tema quente nos EUA, com novas políticas sendo discutidas que podem afetar diretamente imigrantes, como |
+| 3 🟡 🎬 | **Economia & Mercado** | Custo de vida nos EUA | Com a inflação em alta, muitos americanos estão sentindo o impacto no custo de vida, e isso inclui os imigrantes brasile |
+| 4 🟡 🎬 | **Negócios & Dinheiro** | Investimentos em FIIs | Os Fundos de Investimento Imobiliário (FIIs) estão ganhando atenção com o aumento da demanda por renda passiva no Brasil |
+| 5 🟡 🎬 | **Tecnologia** | AI e segurança cibernética | Com o aumento das ameaças cibernéticas, a segurança em tecnologia está se tornando um tema vital, especialmente com a no |
+| 6 🟡 🎬 | **Lifestyle** | Rotina de evacuação em desastres | Moradores de Los Angeles estão se preparando para evacuação devido a tempestades intensas, destacando a importância da p |
+| 7 🟡 🎯 | **Comunidade & Opinião** | Debate sobre direitos dos imigrantes | Com as recentes discussões sobre imigração, o debate sobre os direitos dos imigrantes está em alta. |
+| 8 🟢 ⚡ | **Entretenimento** | Memes sobre vida de imigrante | Os memes estão sempre em alta, especialmente os que abordam a vida cotidiana e os desafios dos imigrantes. |
+| 9 🟢 🎬 | **Viagem** | Turismo em tempos de inflação | Com a inflação afetando o custo de vida, muitos estão reconsiderando seus planos de viagem. |
