@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T10:19:25.181863",
-  "run_id": "46859790748",
+  "generated_at": "2026-12-03T14:40:05.273458",
+  "run_id": "47129099644",
   "summary": {
     "total_br": 30,
-    "total_us": 26,
+    "total_us": 29,
     "br_us_connections": 10,
     "cross_platform_topics": 15,
-    "niche_ideas": 10
+    "niche_ideas": 9
   },
   "sections_br": [
     {
@@ -15,84 +15,84 @@
       "label": "YouTube (BR)",
       "trends": [
         {
-          "title": "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
-          "source": "youtube",
-          "url": "https://youtube.com/watch?v=-2--8j4JRcI",
-          "score": 64.07,
-          "region": "BR",
-          "views": 18730295
-        },
-        {
           "title": "Avengers: Doomsday | “Consequences” Trailer | Marvel Studios",
           "source": "youtube",
           "url": "https://youtube.com/watch?v=HDNkz2OC8l8",
-          "score": 7.6,
+          "score": 8.13,
           "region": "BR",
-          "views": 1333973
+          "views": 2698025
+        },
+        {
+          "title": "AVENGERS: DOOMSDAY \"Doctor Strange\" Trailer (NEW 2026)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=u_G0rZLElpw",
+          "score": 7.79,
+          "region": "BR",
+          "views": 1025608
+        },
+        {
+          "title": "Love is Blind (Feat. Jung Kook of BTS)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=12s3TIigzeI",
+          "score": 7.41,
+          "region": "BR",
+          "views": 394136
         },
         {
           "title": "ENCONTRE A JUJUBA NO MEIO DE 1.000.000 DE BOLINHAS *Nivel hard",
           "source": "youtube",
           "url": "https://youtube.com/watch?v=G5sz0e3_W2I",
-          "score": 5.55,
+          "score": 4.78,
           "region": "BR",
-          "views": 607720
+          "views": 1380468
         },
         {
-          "title": "Seungmin \"FOR.EVER\" | [Stray Kids : SKZ-PLAYER]",
+          "title": "Ferrugem - Legado: Ferrugem Canta Alcione (Ao Vivo)",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=iaFyJacajwY",
-          "score": 4.91,
+          "url": "https://youtube.com/watch?v=htN9B6Gi1d8",
+          "score": 2.53,
           "region": "BR",
-          "views": 991235
+          "views": 483318
         },
         {
           "title": "TODOS OS PERSONAGENS ESCONDIDOS NO TRAILER FINAL DE DOOMSDAY!",
           "source": "youtube",
           "url": "https://youtube.com/watch?v=jGS7JSQfIXY",
-          "score": 3.06,
+          "score": 2.46,
           "region": "BR",
-          "views": 271285
+          "views": 677544
         },
         {
           "title": "Avengers Doomsday e o Photoshop DISASTER desse trailer | Gaveta",
           "source": "youtube",
           "url": "https://youtube.com/watch?v=FO9Jc84e98U",
-          "score": 2.17,
+          "score": 1.73,
           "region": "BR",
-          "views": 201398
+          "views": 482260
         },
         {
-          "title": "NUEVO TRÁILER TEMPORADA 7 EPISODIO 7! 🐞 CAMILO ~ PRODIGIOSA: LAS AVENTURAS DE LADYBUG 🐾",
+          "title": "Voltron | Teaser Oficial | Prime Video",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=usKVG5iqqRE",
-          "score": 2.04,
+          "url": "https://youtube.com/watch?v=eyc044Tyma4",
+          "score": 1.49,
           "region": "BR",
-          "views": 321278
+          "views": 480767
         },
         {
-          "title": "Se a Rockstar NÃO FIZER, a galera vai fazer!",
+          "title": "THE ONE PIECE | Trailer oficial | Netflix",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=ktups57mTWA",
-          "score": 1.82,
+          "url": "https://youtube.com/watch?v=EvwqBJKzcOY",
+          "score": 1.47,
           "region": "BR",
-          "views": 184977
+          "views": 281106
         },
         {
-          "title": "the eternal sunshine tour: A Two-Part Event | Official Trailer | Peacock Original",
+          "title": "INVADI O EXERCITO E ROUBEI UM CAÇA E ELIMINEI TODO MUNDO !",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=IUJJ1FEQFE8",
-          "score": 1.54,
+          "url": "https://youtube.com/watch?v=NvLRXk6htws",
+          "score": 1.16,
           "region": "BR",
-          "views": 238589
-        },
-        {
-          "title": "O Assalto | Teaser oficial | Netflix",
-          "source": "youtube",
-          "url": "https://youtube.com/watch?v=DpDuIk5tseI",
-          "score": 1.52,
-          "region": "BR",
-          "views": 256691
+          "views": 161343
         }
       ]
     },
@@ -102,81 +102,81 @@
       "label": "Notícias (BR)",
       "trends": [
         {
-          "title": "As imagens do julgamento em massa de mais de 560 acusados de participar de gangue em El Salvador",
+          "title": "Senado aprova Estatuto do Aprendiz, que estabelece regras para contratos e cotas de jovens nas empresas",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/03/estatudo-aprendiz-senado.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Ataque russo atinge shopping na capital da Ucrânia e deixa 4 mortos; VÍDEO",
           "source": "news:G1 Mundo",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/02/as-imagens-do-julgamento-em-massa-de-mais-de-560-acusados-de-participar-de-gangue-em-el-salvador.ghtml",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/03/ataque-russo-a-shopping-em-kiev-mata-4-pessoas-video.ghtml",
           "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Vaticano condena ataques de colonos israelenses a igrejas na Cisjordânia",
+          "title": "VÍDEO mostra momento que projétil russo atinge centro de Kiev e causa explosão",
           "source": "news:G1 Mundo",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/02/vaticano-condena-ataques-de-colonos-israelenses-a-igrejas-na-cisjordania.ghtml",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/03/video-mostra-momento-projetil-russo-atinge-centro-kiev.ghtml",
           "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "China diz se opor à corrida armamentista e à militarização do espaço sideral",
+          "title": "Comissão do Vaticano critica Igreja Católica por 'manipular' vítimas de abuso",
           "source": "news:G1 Mundo",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/02/china-diz-se-opor-a-corrida-armamentista-militarizacao-espaco-sideral.ghtml",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/03/comissao-do-vaticano-critica-igreja-catolica-por-manipular-vitimas-de-abuso.ghtml",
           "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Há risco de guerra da Ucrânia se espalhar para outros países, dizem EUA: 'Muito preocupados'",
-          "source": "news:G1 Mundo",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/02/ha-risco-guerra-ucrania-se-espalhar-para-outros-paises-dizem-eua.ghtml",
-          "score": 100.0,
-          "region": "BR",
-          "views": null
-        },
-        {
-          "title": "Minidólar (WDOF27): superação de resistência pode abrir espaço para novas altas",
+          "title": "Foz do Iguaçu e Orlando são os destinos que mais cresceram nas buscas em 2026",
           "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-02122026/",
+          "url": "https://www.infomoney.com.br/consumo/destinos-favoritos-brasileiros-2026/",
           "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Mini-índice (WINZ26): perda de suporte pode acelerar queda após recuo de 2,63%",
+          "title": "Dólar hoje avança acima de R$ 5,60 com exterior e transição na Fazenda no radar",
           "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/mini-indice-hoje-futuro-ibovespa-winz26-02122026/",
+          "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/",
           "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Day Trade hoje (2): Ibovespa recua 2% enquanto dólar defende suporte importante",
+          "title": "PMI de serviços do Brasil sobe a 46,8 pontos em novembro, de 44,5 em outubro",
           "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-02122026/",
+          "url": "https://www.infomoney.com.br/mercados/pmi-de-servicos-do-brasil-sobe-a-468-pontos-em-novembro-de-445-em-outubro/",
           "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "BofA elege iene como a sua principal aposta no câmbio para 2027; entenda por quê",
+          "title": "Embraer entregou 19 aeronaves em novembro, segundo relatório do Citi",
           "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/bofa-elege-iene-como-a-sua-principal-aposta-no-cambio-para-2027-entenda-por-que/",
+          "url": "https://www.infomoney.com.br/mercados/embraer-entregou-19-aeronaves-em-novembro-segundo-relatorio-do-citi/",
           "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Boulos, Trabuco e ministérios expõem divisões na esquerda antes do Lula 4",
+          "title": "Raízen passará a concentrar produção de E2G na unidade Univalem, em São Paulo",
           "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/boulos-trabuco-e-ministerios-expoem-divisoes-na-esquerda-antes-do-lula-4/",
+          "url": "https://www.infomoney.com.br/mercados/raizen-passara-a-concentrar-producao-de-e2g-na-unidade-univalem-em-sao-paulo/",
           "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Após recuperação do Ibovespa, Citi e XP discutem onde estão as oportunidades em 2027",
+          "title": "Pedidos semanais de auxílio-desemprego nos EUA diminuem ainda mais",
           "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/onde-investir/xp-citi-oportunidades-bolsa-2027/",
+          "url": "https://www.infomoney.com.br/economia/pedidos-semanais-de-auxilio-desemprego-nos-eua-diminuem-ainda-mais/",
           "score": 100.0,
           "region": "BR",
           "views": null
@@ -278,52 +278,76 @@
       "label": "YouTube (US)",
       "trends": [
         {
-          "title": "ABSOLUTELY UNBELIEVABLE Guess The Elo",
+          "title": "bella is in love with me..",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=pXSVNgRAodU",
-          "score": 5.35,
+          "url": "https://youtube.com/watch?v=-RGXQ06r-ZQ",
+          "score": 8.41,
           "region": "US",
-          "views": 659775
+          "views": 1088219
         },
         {
-          "title": "Honest Trailers | You Can See Everything",
+          "title": "It's Finally Over...",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=VCrZUc-K9oU",
-          "score": 3.79,
+          "url": "https://youtube.com/watch?v=kxVG4-kF5lk",
+          "score": 7.9,
           "region": "US",
-          "views": 531393
+          "views": 1185770
         },
         {
-          "title": "VOLTRON TRAILER 2027 Henry Cavill Breakdown & Easter Eggs!",
+          "title": "WOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOW",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=OlrM0WBl7Uw",
-          "score": 2.3,
+          "url": "https://youtube.com/watch?v=mcxsRSLTVB0",
+          "score": 7.09,
           "region": "US",
-          "views": 235560
+          "views": 1175817
         },
         {
-          "title": "How Star Wars Accidentally Exposed The Biggest Threat To Conservatives",
+          "title": "AVENGERS: DOOMSDAY \"Deadpool & Wolverine\" Trailer (NEW 2026)",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=FwtYvw6sh7E",
-          "score": 1.91,
+          "url": "https://youtube.com/watch?v=BHutV8ZDgkU",
+          "score": 4.22,
           "region": "US",
-          "views": 238489
+          "views": 816656
         },
         {
-          "title": "Ryan Gosling's Star Wars Trailer Is Here. Let's Talk About It.",
+          "title": "AVENGERS DOOMSDAY Plot Leak Breakdown",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=pech0TW8Tw4",
-          "score": 1.18,
+          "url": "https://youtube.com/watch?v=e-4mC75fGFw",
+          "score": 1.07,
           "region": "US",
-          "views": 129589
+          "views": 188095
+        },
+        {
+          "title": "New Doomsday Post Credit, Spider-Verse Trailer Date, King Kong Movie Disaster & MORE!!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=JN83vT9ThfI",
+          "score": 1.04,
+          "region": "US",
+          "views": 114631
+        },
+        {
+          "title": "Power: Origins | Official Teaser 3 | STARZ",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=i6E5zlnnwgM",
+          "score": 0.92,
+          "region": "US",
+          "views": 157414
+        },
+        {
+          "title": "ImDontai Reacts To NEW Trailers + More",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=Qf3qIkO9B8w",
+          "score": 0.5,
+          "region": "US",
+          "views": 61715
         },
         {
           "title": "9 CT LAUMA (Tasik Yard) 2026 PNG Music",
           "source": "youtube",
           "url": "https://youtube.com/watch?v=_Dg2tLlPqW0",
-          "score": 0.05,
+          "score": 0.06,
           "region": "US",
-          "views": 24822
+          "views": 32163
         }
       ]
     },
@@ -333,82 +357,82 @@
       "label": "Notícias (US)",
       "trends": [
         {
-          "title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
+          "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
           "source": "news:NPR News",
-          "url": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+          "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
           "score": 100.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate",
+          "title": "JD Vance learned the real lesson of the midterms. Will his party?",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/opinion/campaign/6255036-healthcare-midterm-loss-analysis/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Fort Hood gunman asks Supreme Court to delay scheduled Saturday execution",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/regulation/court-battles/6256148-nidal-hasan-fort-hood-execution-supreme-court/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Trump denies report he is asking allies about Hegseth replacement",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/administration/6256143-donald-trump-blasts-washington-post-reporting-pete-hegseth-replacements/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
           "source": "news:NPR News",
-          "url": "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility",
-          "score": 100.0,
+          "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
+          "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "U.S. faces likely population loss for first time in nation's history",
+          "title": "Ready to find a new life purpose? Here's a tool to map your next chapter",
           "source": "news:NPR News",
-          "url": "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population",
-          "score": 100.0,
+          "url": "https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife",
+          "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Supreme Court  tackles its latest gun controversy in test of AR-15-style weapon bans",
+          "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
           "source": "news:NPR News",
-          "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
-          "score": 100.0,
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+          "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Morning news brief",
+          "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
           "source": "news:NPR News",
-          "url": "https://www.npr.org/2026/12/02/nx-s1-6047122/morning-news-brief",
-          "score": 100.0,
+          "url": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+          "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Congress forces a reckoning over environmentalism",
+          "title": "NFL sets new Thanksgiving Day viewership record",
           "source": "news:Axios",
-          "url": "https://www.axios.com/2026/12/02/congress-forces-reckoning-environmentalism",
-          "score": 100.0,
+          "url": "https://www.axios.com/2026/12/03/nfl-thanksgiving-day-viewership-record",
+          "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Warren Buffett, the last value investor",
+          "title": "Tom Cotton turns on Trump",
           "source": "news:Axios",
-          "url": "https://www.axios.com/2026/12/02/buffett-value-investor-stocks",
-          "score": 100.0,
-          "region": "US",
-          "views": null
-        },
-        {
-          "title": "Schumer's theory of power",
-          "source": "news:Axios",
-          "url": "https://www.axios.com/2026/12/02/chuck-schumer-senate-democrats-van-hollen",
-          "score": 100.0,
-          "region": "US",
-          "views": null
-        },
-        {
-          "title": "\"The Axios Show\": Microsoft's AI boss on the thin line between AI wealth and ruin",
-          "source": "news:Axios",
-          "url": "https://www.axios.com/2026/12/02/mustafa-suleyman-microsoft-ai-axios-wealth-risks",
-          "score": 100.0,
-          "region": "US",
-          "views": null
-        },
-        {
-          "title": "Scoop: Sen. Bernie Sanders will declare AI a national emergency on the Senate floor Wednesday.",
-          "source": "news:Axios",
-          "url": "https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency",
-          "score": 100.0,
+          "url": "https://www.axios.com/2026/12/03/tom-cotton-trump-white-house",
+          "score": 80.0,
           "region": "US",
           "views": null
         }
@@ -505,121 +529,154 @@
   "br_us_connections": [
     {
       "topic": "trailer",
-      "count": 11,
-      "score": 1.94,
+      "count": 12,
+      "score": 2.0,
       "sample_titles": [
+        "THE ONE PIECE | Trailer oficial | Netflix",
         "TODOS OS PERSONAGENS ESCONDIDOS NO TRAILER FINAL DE DOOMSDAY!",
-        "Avengers Doomsday e o Photoshop DISASTER desse trailer | Gaveta",
-        "VOLTRON Trailer Dublado Oficial (2027) Henry Cavill",
-        "VOLTRON TRAILER 2027 Henry Cavill Breakdown & Easter Eggs!",
-        "Ryan Gosling's Star Wars Trailer Is Here. Let's Talk About It."
-      ]
-    },
-    {
-      "topic": "buffett",
-      "count": 10,
-      "score": 70.0,
-      "sample_titles": [
-        "De quanto era a fortuna de Warren Buffett? Investidor estava entre as 10 pessoas mais ricas do mundo",
-        "Testamento de Warren Buffett deixa 0,5% da fortuna para herdeiros, que ainda dividirão quantia bilionária",
-        "'Um homem que nunca deixou de aprender e de ensinar': sucessor de Warren Buffett divulga carta de despedida",
-        "Legendary investor Warren Buffett dies",
-        "Warren Buffett, the last value investor"
+        "The Chosen Crucificação | Trailer Oficial Dublado",
+        "AVENGERS: DOOMSDAY \"Deadpool & Wolverine\" Trailer (NEW 2026)",
+        "New Doomsday Post Credit, Spider-Verse Trailer Date, King Kong Movie Disaster & MORE!!"
       ]
     },
     {
       "topic": "trump",
-      "count": 10,
-      "score": 44.0,
-      "sample_titles": [
-        "Justiça dos EUA derruba limite de permanência de estudantes imposto por Trump",
-        "'Obra-prima magnífica': Donald Trump ganha tapete persa com o próprio rosto de presidente do Azerbaijão",
-        "How the Trump administration is using a post-9/11 counterterrorism tool at home",
-        "An Open Letter to Donald Trump From a Democrat",
-        "Trump’s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutiny, but returning IT sector workers and AI adoption could limit the boost to local hiring"
-      ]
-    },
-    {
-      "topic": "warren",
       "count": 9,
-      "score": 70.0,
+      "score": 47.5,
       "sample_titles": [
-        "De quanto era a fortuna de Warren Buffett? Investidor estava entre as 10 pessoas mais ricas do mundo",
-        "Testamento de Warren Buffett deixa 0,5% da fortuna para herdeiros, que ainda dividirão quantia bilionária",
-        "'Um homem que nunca deixou de aprender e de ensinar': sucessor de Warren Buffett divulga carta de despedida",
-        "Legendary investor Warren Buffett dies",
-        "Warren Buffett, the last value investor"
+        "Trump chama Comitê Nobel de \"profundamente político\" após não renovação do mandato do presidente",
+        "Obama-Appointed Federal Judge Tosses Gov. JB Pritzker and Brandon Johnson’s Bogus Lawsuit Against Trump Administration Over ‘Operation Midway Blitz’ — Rules They Have NO Standing",
+        "Trump Pledges To ‘Clean Up’ Virginia County Overrun By Illegals And Crime",
+        "Immigration advocates are turning to an obscure law to try to sue the Trump administration"
       ]
     },
     {
-      "topic": "warren buffett",
-      "count": 9,
-      "score": 70.0,
+      "topic": "doomsday",
+      "count": 8,
+      "score": 3.05,
       "sample_titles": [
-        "De quanto era a fortuna de Warren Buffett? Investidor estava entre as 10 pessoas mais ricas do mundo",
-        "Testamento de Warren Buffett deixa 0,5% da fortuna para herdeiros, que ainda dividirão quantia bilionária",
-        "'Um homem que nunca deixou de aprender e de ensinar': sucessor de Warren Buffett divulga carta de despedida",
-        "Legendary investor Warren Buffett dies",
-        "Warren Buffett, the last value investor"
+        "TODOS OS PERSONAGENS ESCONDIDOS NO TRAILER FINAL DE DOOMSDAY!",
+        "Avengers Doomsday e o Photoshop DISASTER desse trailer | Gaveta",
+        "AVENGERS: DOOMSDAY \"Doctor Strange\" Trailer (NEW 2026)",
+        "AVENGERS: DOOMSDAY \"Deadpool & Wolverine\" Trailer (NEW 2026)",
+        "New Doomsday Post Credit, Spider-Verse Trailer Date, King Kong Movie Disaster & MORE!!"
       ]
     },
     {
-      "topic": "huang",
-      "count": 7,
-      "score": 72.0,
-      "sample_titles": [
-        "Huang, da Nvidia, é acusado de “cegueira deliberada” sobre riscos à segurança dos EUA",
-        "Huang afirma que chips da Nvidia foram desviados para a China",
-        "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
-        "\"Willful blindness\": GOP chair rips Nvidia CEO Jensen Huang after 12-hour House grilling",
-        "Huang told lawmakers Vance urged Nvidia board to reinstate him: Khanna"
-      ]
-    },
-    {
-      "topic": "nvidia",
+      "topic": "avengers doomsday",
       "count": 5,
-      "score": 72.0,
+      "score": 4.59,
       "sample_titles": [
-        "Huang, da Nvidia, é acusado de “cegueira deliberada” sobre riscos à segurança dos EUA",
-        "Huang afirma que chips da Nvidia foram desviados para a China",
-        "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
-        "\"Willful blindness\": GOP chair rips Nvidia CEO Jensen Huang after 12-hour House grilling",
-        "Huang told lawmakers Vance urged Nvidia board to reinstate him: Khanna"
+        "Avengers Doomsday e o Photoshop DISASTER desse trailer | Gaveta",
+        "AVENGERS: DOOMSDAY \"Doctor Strange\" Trailer (NEW 2026)",
+        "Avengers: Doomsday | “Consequences” Trailer | Marvel Studios",
+        "AVENGERS: DOOMSDAY \"Deadpool & Wolverine\" Trailer (NEW 2026)",
+        "AVENGERS DOOMSDAY Plot Leak Breakdown"
       ]
     },
     {
-      "topic": "star wars",
+      "topic": "avengers",
       "count": 5,
-      "score": 13.52,
+      "score": 4.59,
       "sample_titles": [
-        "O RENASCIMENTO DE STAR WARS! STAR FIGHTER TRAILER É CLASSE A!",
-        "Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027",
-        "TEM CRIANÇA NESSA MERDA? 🤬REACTION  TRAILER DE STAR WARS: STARFIGHTER (CADÊ UM ROGUE ONE?) #STARWARS",
-        "How Star Wars Accidentally Exposed The Biggest Threat To Conservatives",
-        "Ryan Gosling's Star Wars Trailer Is Here. Let's Talk About It."
+        "Avengers Doomsday e o Photoshop DISASTER desse trailer | Gaveta",
+        "AVENGERS: DOOMSDAY \"Doctor Strange\" Trailer (NEW 2026)",
+        "Avengers: Doomsday | “Consequences” Trailer | Marvel Studios",
+        "AVENGERS: DOOMSDAY \"Deadpool & Wolverine\" Trailer (NEW 2026)",
+        "AVENGERS DOOMSDAY Plot Leak Breakdown"
       ]
     },
     {
-      "topic": "voltron",
+      "topic": "buffett",
+      "count": 4,
+      "score": 50.0,
+      "sample_titles": [
+        "De agricultor a presidente da Berkshire: o caminho improvável de Howard Buffett",
+        "Como as ações da Berkshire reagiram à morte de Buffett e ficaram abaixo de sua previsão",
+        "Legendary investor Warren Buffett dies",
+        "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett"
+      ]
+    },
+    {
+      "topic": "federal",
       "count": 3,
-      "score": 1.53,
+      "score": 33.33,
       "sample_titles": [
-        "Voltron | Teaser Oficial | Prime Video",
-        "VOLTRON Trailer Dublado Oficial (2027) Henry Cavill",
-        "VOLTRON TRAILER 2027 Henry Cavill Breakdown & Easter Eggs!"
+        "Dino dá 5 dias para governo federal detalhar regras sobre fim da escala 6x1",
+        "Obama-Appointed Federal Judge Tosses Gov. JB Pritzker and Brandon Johnson’s Bogus Lawsuit Against Trump Administration Over ‘Operation Midway Blitz’ — Rules They Have NO Standing",
+        "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024"
       ]
     },
     {
-      "topic": "donald",
-      "count": 2,
-      "score": 60.0,
+      "topic": "teaser",
+      "count": 3,
+      "score": 0.92,
       "sample_titles": [
-        "'Obra-prima magnífica': Donald Trump ganha tapete persa com o próprio rosto de presidente do Azerbaijão",
-        "An Open Letter to Donald Trump From a Democrat"
+        "STAR WARS - STARFIGHTER (filme 2027) |  TEASER Trailer EXPLICADO",
+        "Voltron | Teaser Oficial | Prime Video",
+        "Power: Origins | Official Teaser 3 | STARZ"
+      ]
+    },
+    {
+      "topic": "digital",
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "'Não ignorem isso': gigantes da tecnologia fazem alerta conjunto sobre os impactos da IA na segurança digital",
+        "digital marketing tips"
+      ]
+    },
+    {
+      "topic": "animal",
+      "count": 2,
+      "score": 30.0,
+      "sample_titles": [
+        "Jacaré de 2 metros é resgatado dentro do campus do Ifap em Macapá; é o 2º animal em 17 dias",
+        "Animal Spirits: The Economy is Booming"
       ]
     }
   ],
   "cross_platform": [
+    {
+      "topic": "ainda",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 60.02,
+      "sample_titles": [
+        "DEUS NÃO ME ESQUECEU 🙏 Ele Ainda Cuida de Você | 3 Minutos Pra Brilhar | Show de Talentos 2026",
+        "Aliados de Lula em apuros na Europa complicam ainda mais xadrez global para o Brasil em 2027",
+        "Pedidos semanais de auxílio-desemprego nos EUA diminuem ainda mais"
+      ]
+    },
+    {
+      "topic": "dólar hoje",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 55.0,
+      "sample_titles": [
+        "Dólar hoje avança acima de R$ 5,60 com exterior e transição na Fazenda no radar",
+        "dólar hoje"
+      ]
+    },
+    {
+      "topic": "ganhar",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 55.0,
+      "sample_titles": [
+        "Quer ganhar mais com FIIs? Analista sugere parar de mexer na carteira",
+        "como ganhar dinheiro online"
+      ]
+    },
     {
       "topic": "dólar",
       "platforms": [
@@ -627,139 +684,139 @@
         "google_trends"
       ],
       "count": 2,
+      "score": 54.0,
+      "sample_titles": [
+        "No Japão, iene atinge mínima em 4 meses ante dólar e eleva alerta para intervenção",
+        "Economia dos EUA e fatores internos indicam que dólar deve seguir em alta",
+        "Dólar supera R$ 5,60 com produção industrial e pacote fiscal no radar; Ibovespa cai",
+        "Dólar hoje avança acima de R$ 5,60 com exterior e transição na Fazenda no radar",
+        "dólar hoje"
+      ]
+    },
+    {
+      "topic": "quinta",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 53.35,
+      "sample_titles": [
+        "Quinta feira 3 de Dezembro - Izael Lopes | Bom dia Deus 🙏🏻",
+        "Governo prepara medidas para beneficiar companhias aéreas; MPs serão assinadas nesta quinta",
+        "Quem sai de 'A Fazenda 18' nesta quinta-feira? Enquete aponta resultado surpreendente"
+      ]
+    },
+    {
+      "topic": "immigration",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 52.5,
+      "sample_titles": [
+        "Finns Party unveils immigration plan: 10-year wait for benefits, zero refugee quota, revoking citizenship",
+        "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
+        "A realistic immigration deal is within reach — if Democrats actually want reform",
+        "immigration USA"
+      ]
+    },
+    {
+      "topic": "digital",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
       "score": 45.0,
       "sample_titles": [
-        "Dólar e diversificação global: CIO da XP explica por que investir lá fora em 2027",
-        "Após alívio com Trabuco, até onde o dólar pode ir em dezembro?",
-        "Dólar avança quase 1% em dia de Ptax de fim de mês, exterior adverso e Caged fraco",
-        "O que explica a alta do dólar em sessão de alta do Ibovespa?",
-        "Day Trade hoje (2): Ibovespa recua 2% enquanto dólar defende suporte importante"
+        "'Não ignorem isso': gigantes da tecnologia fazem alerta conjunto sobre os impactos da IA na segurança digital",
+        "digital marketing tips"
       ]
     },
     {
-      "topic": "abrir",
+      "topic": "trabalho",
       "platforms": [
         "news",
         "google_trends"
       ],
       "count": 2,
-      "score": 43.33,
+      "score": 45.0,
       "sample_titles": [
-        "Fernanda Cortes: 5 passos para empresários que querem abrir um negócio nos EUA",
-        "Minidólar (WDOF27): superação de resistência pode abrir espaço para novas altas",
-        "abrir empresa nos EUA"
+        "Uso de IA no trabalho é quase duas vezes maior nas classes A e B, mostra pesquisa",
+        "trabalho home office"
       ]
     },
     {
-      "topic": "quanto",
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "count": 2,
-      "score": 42.5,
-      "sample_titles": [
-        "Ford Ka é o carro usado tão econômico quanto o Pulse híbrido e por menos de R$ 40 mil",
-        "\"Dá para ver o quanto ele treina\": Arnold Schwarzenegger se orgulha do filho que seguiu seus passos como fisiculturista",
-        "De quanto era a fortuna de Warren Buffett? Investidor estava entre as 10 pessoas mais ricas do mundo",
-        "quanto custa viajar para os EUA"
-      ]
-    },
-    {
-      "topic": "aprender",
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "count": 2,
-      "score": 35.0,
-      "sample_titles": [
-        "'Um homem que nunca deixou de aprender e de ensinar': sucessor de Warren Buffett divulga carta de despedida",
-        "como aprender inglês"
-      ]
-    },
-    {
-      "topic": "everything",
+      "topic": "fazer",
       "platforms": [
         "youtube",
         "news"
       ],
       "count": 2,
-      "score": 31.89,
+      "score": 40.15,
       "sample_titles": [
-        "Honest Trailers | You Can See Everything",
-        "Jake Paul attacks boxing reform bill: 'Goes against everything that these fighters are working for'"
+        "QUE DIABOS VÃO FAZER COM ONE PUNCH MAN 3!?",
+        "IA da Meta agora pode fazer compras por você na Natura ou na Avon"
       ]
     },
     {
-      "topic": "harry",
+      "topic": "homem",
       "platforms": [
         "youtube",
         "news"
       ],
       "count": 2,
-      "score": 30.09,
+      "score": 40.06,
       "sample_titles": [
-        "ISSO É O MELHOR QUE A SÉRIE DE HARRY POTTER JÁ MOSTROU!",
-        "Deputy chief of staff to Harry Reid discusses the vote on Democratic Senate leadership"
+        "MEGA URGENTE! VAZOU CENA PÓS-CRÉDITOS VINGADORES DOOMSDAY EM HOMEM-ARANHA UM NOVO DIA! QUEM APARECE?",
+        "ICE arrasta homem em mercado e joga spray de pimenta em quem tenta ajudar",
+        "Policiais nos EUA acham cobra, tartaruga gigante e filhotes de raposa em carro de homem desmaiado; VÍDEO"
       ]
     },
     {
-      "topic": "empresa",
+      "topic": "feira",
       "platforms": [
-        "news",
-        "google_trends"
+        "youtube",
+        "news"
       ],
       "count": 2,
-      "score": 30.0,
+      "score": 40.02,
       "sample_titles": [
-        "Fernanda Cortes: 5 passos para empresários que querem abrir um negócio nos EUA",
-        "O que é a Berkshire Hathaway, empresa que Buffett transformou em um império de US$ 1 trilhão",
-        "abrir empresa nos EUA"
+        "Quinta feira 3 de Dezembro - Izael Lopes | Bom dia Deus 🙏🏻",
+        "Quem sai de 'A Fazenda 18' nesta quinta-feira? Enquete aponta resultado surpreendente"
       ]
     },
     {
-      "topic": "deportation",
+      "topic": "quinta feira",
       "platforms": [
-        "news",
-        "google_trends"
+        "youtube",
+        "news"
       ],
       "count": 2,
-      "score": 30.0,
+      "score": 40.02,
       "sample_titles": [
-        "Judge Orders Deportation of Georgetown Fellow Tied to Hamas Adviser",
-        "Georgetown scholar loses bid to block deportation over anti-Israel activism",
-        "deportation"
+        "Quinta feira 3 de Dezembro - Izael Lopes | Bom dia Deus 🙏🏻",
+        "Quem sai de 'A Fazenda 18' nesta quinta-feira? Enquete aponta resultado surpreendente"
       ]
     },
     {
-      "topic": "brasileiro",
+      "topic": "maior",
       "platforms": [
-        "news",
-        "google_trends"
+        "youtube",
+        "news"
       ],
       "count": 2,
-      "score": 25.0,
+      "score": 40.01,
       "sample_titles": [
-        "A ‘Lei da Dosimetria’ e o realismo trágico brasileiro",
-        "brasileiro nos EUA"
+        "Herança + Promessa Maior",
+        "Maior encontro da engenharia e agronomia do país movimenta a economia e gera oportunidades",
+        "Uso de IA no trabalho é quase duas vezes maior nas classes A e B, mostra pesquisa"
       ]
     },
     {
-      "topic": "green card",
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "count": 2,
-      "score": 25.0,
-      "sample_titles": [
-        "Awaiting US green card, married to American: Why ICE arrested Finnish woman",
-        "green card"
-      ]
-    },
-    {
-      "topic": "green",
+      "topic": "minimum",
       "platforms": [
         "news",
         "google_trends"
@@ -767,233 +824,189 @@
       "count": 2,
       "score": 25.0,
       "sample_titles": [
-        "Awaiting US green card, married to American: Why ICE arrested Finnish woman",
-        "green card"
+        "Planning to work in Singapore? Employment Pass minimum salary rises to S$6,000 from January 2027; check new requirements for Indian graduates and financial professionals",
+        "minimum wage"
       ]
     },
     {
-      "topic": "living",
+      "topic": "negra",
       "platforms": [
-        "news",
-        "google_trends"
+        "youtube",
+        "news"
       ],
       "count": 2,
-      "score": 25.0,
+      "score": 15.02,
       "sample_titles": [
-        "Even as Elon Musk calls philanthropy ‘very hard,’ everyday Americans gave a record $617 billion—despite feeling the squeeze over the cost of living",
-        "cost of living"
-      ]
-    },
-    {
-      "topic": "cost living",
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "count": 2,
-      "score": 25.0,
-      "sample_titles": [
-        "Even as Elon Musk calls philanthropy ‘very hard,’ everyday Americans gave a record $617 billion—despite feeling the squeeze over the cost of living",
-        "cost of living"
-      ]
-    },
-    {
-      "topic": "business",
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "count": 2,
-      "score": 25.0,
-      "sample_titles": [
-        "MLB is in a great place financially, the Padres' new owners mean business and other pre-lockout takeaways",
-        "start a business USA"
-      ]
-    },
-    {
-      "topic": "imposto",
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "count": 2,
-      "score": 15.0,
-      "sample_titles": [
-        "Justiça dos EUA derruba limite de permanência de estudantes imposto por Trump",
-        "imposto nos EUA"
+        "💿RAÇA NEGRA SÓ RECORDAÇÕES ANTIGAS AS MELHORES🎶",
+        "STF: 'Sem uma mulher negra ocupando uma cadeira, o povo não alcança a Suprema Corte', diz advogada"
       ]
     }
   ],
   "niche_ideas": [
     {
       "main_topic": "Dólar",
-      "subtopic": "Impacto do dólar na vida dos imigrantes",
-      "why_trending": "O dólar está em alta devido a incertezas econômicas e decisões do Federal Reserve, afetando diretamente brasileiros que vivem nos EUA.",
-      "niche_angle": "Explorar como a valorização do dólar impacta o custo de vida, envio de remessas e compras no Brasil para os imigrantes.",
+      "subtopic": "Impacto do dólar na vida do imigrante",
+      "why_trending": "O dólar está superando R$ 5,60, afetando diretamente o custo de vida e o poder de compra dos brasileiros nos EUA.",
+      "niche_angle": "Explorar como a alta do dólar influencia o custo de produtos e serviços para brasileiros imigrantes, além de dicas de como se proteger financeiramente.",
       "video_format": "long",
       "urgency": "high",
       "ease": 7,
-      "source": "news",
-      "region": "US",
-      "links": [],
+      "source": "G1 Economia",
+      "region": "BR",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/03/dolar-ibovespa.ghtml"
+      ],
       "platforms": [
         "news",
         "google_trends"
       ],
-      "collected_at": "2026-12-02T10:19:25.179451"
+      "collected_at": "2026-12-03T14:40:05.268692"
     },
     {
-      "main_topic": "Abrir empresa",
-      "subtopic": "Passos para abrir um negócio nos EUA",
-      "why_trending": "A demanda por informações sobre como abrir negócios nos EUA está crescendo com a alta de brasileiros buscando empreender no exterior.",
-      "niche_angle": "Fornecer um guia prático sobre como abrir uma empresa nos EUA, focando nas particularidades que brasileiros enfrentam.",
-      "video_format": "long",
+      "main_topic": "Imigração",
+      "subtopic": "Reformas e mudanças nas leis de imigração",
+      "why_trending": "Discussões sobre reformas na imigração estão em alta, com propostas que podem impactar a vida de muitos imigrantes nos EUA.",
+      "niche_angle": "Discutir como as reformas propostas podem afetar brasileiros vivendo nos EUA e quais são os direitos e deveres de imigrantes nesse contexto.",
+      "video_format": "both",
       "urgency": "high",
       "ease": 6,
       "source": "news",
       "region": "US",
-      "links": [],
+      "links": [
+        "https://thehill.com/opinion/campaign/6255036-healthcare-midterm-loss-analysis/"
+      ],
       "platforms": [
         "news",
         "google_trends"
       ],
-      "collected_at": "2026-12-02T10:19:25.179458"
+      "collected_at": "2026-12-03T14:40:05.268702"
     },
     {
-      "main_topic": "Aprender inglês",
-      "subtopic": "Métodos eficazes para aprender inglês",
-      "why_trending": "A busca por aprendizado do inglês cresce, especialmente entre imigrantes que precisam se integrar na sociedade americana.",
-      "niche_angle": "Compartilhar métodos práticos e recursos acessíveis para brasileiros que desejam aprender inglês rapidamente enquanto vivem nos EUA.",
+      "main_topic": "Educação",
+      "subtopic": "Estatuto do Aprendiz e oportunidades de trabalho",
+      "why_trending": "O Senado brasileiro aprovou o Estatuto do Aprendiz, que pode abrir novas oportunidades para jovens e imigrantes brasileiros.",
+      "niche_angle": "Analisar como essa nova legislação pode beneficiar brasileiros que buscam trabalhar legalmente nos EUA e quais são as opções disponíveis.",
       "video_format": "long",
       "urgency": "medium",
       "ease": 5,
-      "source": "news",
-      "region": "US",
-      "links": [],
-      "platforms": [
-        "news",
-        "google_trends"
+      "source": "G1 Economia",
+      "region": "BR",
+      "links": [
+        "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/03/estatudo-aprendiz-senado.ghtml"
       ],
-      "collected_at": "2026-12-02T10:19:25.179462"
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-03T14:40:05.268708"
     },
     {
-      "main_topic": "Deportação",
-      "subtopic": "O que os imigrantes precisam saber sobre deportação",
-      "why_trending": "Casos recentes de deportação estão gerando preocupação entre a comunidade imigrante, especialmente com novas políticas de imigração.",
-      "niche_angle": "Discutir os direitos dos imigrantes e como se proteger contra a deportação nos EUA, além de esclarecer mitos comuns.",
-      "video_format": "long",
-      "urgency": "high",
-      "ease": 6,
-      "source": "news",
-      "region": "US",
-      "links": [],
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "collected_at": "2026-12-02T10:19:25.179464"
-    },
-    {
-      "main_topic": "Green Card",
-      "subtopic": "Como obter o green card nos EUA",
-      "why_trending": "A busca por informações sobre green card aumenta com as mudanças nas leis de imigração e o desejo de estabilidade dos imigrantes.",
-      "niche_angle": "Explicar o processo de obtenção do green card, incluindo dicas e armadilhas a evitar, focando na experiência de brasileiros.",
-      "video_format": "long",
-      "urgency": "medium",
-      "ease": 5,
-      "source": "news",
-      "region": "US",
-      "links": [],
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "collected_at": "2026-12-02T10:19:25.179467"
-    },
-    {
-      "main_topic": "Empreendedorismo",
-      "subtopic": "Como usar IA para impulsionar pequenos negócios",
-      "why_trending": "A IA está revolucionando o mundo dos negócios, e pequenos empreendedores estão buscando formas de implementá-la.",
-      "niche_angle": "Mostrar como pequenos empresários brasileiros nos EUA podem utilizar ferramentas de IA para otimizar seus negócios e aumentar vendas.",
+      "main_topic": "Trabalho",
+      "subtopic": "Uso de IA no mercado de trabalho",
+      "why_trending": "Estudos mostram que o uso de IA no trabalho está crescendo, especialmente nas classes A e B, o que pode impactar a empregabilidade.",
+      "niche_angle": "Explorar como brasileiros imigrantes podem se adaptar a essa nova realidade e quais habilidades estão em alta demanda no mercado americano.",
       "video_format": "both",
       "urgency": "medium",
-      "ease": 4,
-      "source": "news",
-      "region": "US",
-      "links": [],
-      "platforms": [
-        "news",
-        "exame"
+      "ease": 6,
+      "source": "Exame",
+      "region": "BR",
+      "links": [
+        "https://exame.com/inteligencia-artificial/uso-de-ia-no-trabalho-e-quase-duas-vezes-maior-nas-classes-a-e-b-mostra-pesquisa/"
       ],
-      "collected_at": "2026-12-02T10:19:25.179473"
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-03T14:40:05.268712"
     },
     {
-      "main_topic": "Custo de vida",
-      "subtopic": "Comparação do custo de vida entre Brasil e EUA",
-      "why_trending": "Com a inflação e o aumento do custo de vida nos EUA, muitos brasileiros estão avaliando suas finanças e opções.",
-      "niche_angle": "Analisar como o custo de vida nos EUA se compara ao Brasil, focando em categorias como moradia, transporte e alimentação.",
+      "main_topic": "Finanças",
+      "subtopic": "Como ganhar dinheiro online",
+      "why_trending": "O interesse por formas de renda extra e investimentos online está crescendo, com muitos buscando alternativas para aumentar sua renda.",
+      "niche_angle": "Criar um guia prático sobre como brasileiros nos EUA podem explorar oportunidades de renda online e quais plataformas são mais adequadas.",
       "video_format": "long",
       "urgency": "medium",
-      "ease": 6,
-      "source": "news",
-      "region": "US",
-      "links": [],
+      "ease": 7,
+      "source": "InfoMoney",
+      "region": "BR",
+      "links": [
+        "https://www.infomoney.com.br/onde-investir/quer-ganhar-mais-com-fiis-analista-sugere-parar-de-mexer-na-carteira/"
+      ],
       "platforms": [
         "news",
         "google_trends"
       ],
-      "collected_at": "2026-12-02T10:19:25.179476"
+      "collected_at": "2026-12-03T14:40:05.268717"
     },
     {
-      "main_topic": "Renda extra",
-      "subtopic": "Como gerar renda extra nos EUA",
-      "why_trending": "A crescente inflação e o aumento do custo de vida têm levado muitas pessoas a buscar fontes de renda extra.",
-      "niche_angle": "Oferecer dicas práticas e ideias de como brasileiros que vivem nos EUA podem gerar renda extra, seja online ou offline.",
-      "video_format": "both",
+      "main_topic": "Viagem",
+      "subtopic": "Foz do Iguaçu e Orlando como destinos favoritos",
+      "why_trending": "Foz do Iguaçu e Orlando estão entre os destinos que mais cresceram nas buscas, especialmente entre os brasileiros.",
+      "niche_angle": "Discutir o que torna esses destinos populares entre brasileiros nos EUA e como planejar uma viagem acessível.",
+      "video_format": "long",
       "urgency": "medium",
       "ease": 5,
-      "source": "news",
-      "region": "US",
-      "links": [],
-      "platforms": [
-        "news",
-        "google_trends"
+      "source": "InfoMoney",
+      "region": "BR",
+      "links": [
+        "https://www.infomoney.com.br/consumo/destinos-favoritos-brasileiros-2026/"
       ],
-      "collected_at": "2026-12-02T10:19:25.179482"
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-03T14:40:05.268724"
     },
     {
       "main_topic": "Tecnologia",
-      "subtopic": "Como a tecnologia está mudando o mercado de trabalho",
-      "why_trending": "A adoção de novas tecnologias, especialmente IA, está transformando as habilidades exigidas no mercado de trabalho.",
-      "niche_angle": "Discutir como brasileiros nos EUA podem se adaptar a essas mudanças e quais habilidades são mais valorizadas atualmente.",
-      "video_format": "long",
+      "subtopic": "Impactos da IA na segurança digital",
+      "why_trending": "Gigantes da tecnologia alertaram sobre os impactos da IA na segurança digital, um tema relevante dada a crescente digitalização.",
+      "niche_angle": "Abordar como brasileiros nos EUA podem se proteger de fraudes e golpes online, especialmente com o uso crescente de IA.",
+      "video_format": "both",
       "urgency": "medium",
       "ease": 6,
-      "source": "news",
-      "region": "US",
-      "links": [],
-      "platforms": [
-        "news",
-        "npr"
+      "source": "G1 Economia",
+      "region": "BR",
+      "links": [
+        "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/03/openai-google-seguranca-digital.ghtml"
       ],
-      "collected_at": "2026-12-02T10:19:25.179485"
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-03T14:40:05.268729"
     },
     {
-      "main_topic": "Direitos do trabalhador",
-      "subtopic": "Direitos dos trabalhadores no fim do ano",
-      "why_trending": "Muitas pessoas estão se preparando para o fim do ano e buscando entender seus direitos trabalhistas, incluindo 13º salário e férias.",
-      "niche_angle": "Esclarecer quais são os direitos dos trabalhadores brasileiros nos EUA e como reivindicá-los, principalmente no final do ano.",
+      "main_topic": "Economia",
+      "subtopic": "Pedidos de auxílio-desemprego nos EUA",
+      "why_trending": "Os pedidos semanais de auxílio-desemprego nos EUA diminuíram, indicando uma possível recuperação econômica.",
+      "niche_angle": "Analisar como a recuperação econômica pode impactar os brasileiros imigrantes e suas perspectivas de emprego.",
       "video_format": "long",
       "urgency": "medium",
       "ease": 5,
-      "source": "news",
+      "source": "InfoMoney",
       "region": "US",
-      "links": [],
-      "platforms": [
-        "news",
-        "g1"
+      "links": [
+        "https://www.infomoney.com.br/economia/pedidos-semanais-de-auxilio-desemprego-nos-eua-diminuem-ainda-mais/"
       ],
-      "collected_at": "2026-12-02T10:19:25.179488"
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-03T14:40:05.268738"
+    },
+    {
+      "main_topic": "Digital",
+      "subtopic": "Marketing digital e oportunidades",
+      "why_trending": "O marketing digital continua a ser uma área em crescimento, com muitos buscando formas de se destacar nesse mercado competitivo.",
+      "niche_angle": "Explorar como brasileiros nos EUA podem utilizar estratégias de marketing digital para promover seus negócios ou carreiras.",
+      "video_format": "both",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "G1 Economia",
+      "region": "BR",
+      "links": [
+        "https://g1.globo.com/tecnologia/noticia/2026/12/03/meta-pode-ser-multada-por-nao-proteger-usuarios-contra-golpes.ghtml"
+      ],
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-03T14:40:05.268746"
     }
   ]
 }

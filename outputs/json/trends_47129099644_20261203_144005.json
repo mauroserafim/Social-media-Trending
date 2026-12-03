@@ -1,0 +1,1012 @@
+{
+  "generated_at": "2026-12-03T14:40:05.273458",
+  "run_id": "47129099644",
+  "summary": {
+    "total_br": 30,
+    "total_us": 29,
+    "br_us_connections": 10,
+    "cross_platform_topics": 15,
+    "niche_ideas": 9
+  },
+  "sections_br": [
+    {
+      "platform": "youtube",
+      "region": "BR",
+      "label": "YouTube (BR)",
+      "trends": [
+        {
+          "title": "Avengers: Doomsday | “Consequences” Trailer | Marvel Studios",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=HDNkz2OC8l8",
+          "score": 8.13,
+          "region": "BR",
+          "views": 2698025
+        },
+        {
+          "title": "AVENGERS: DOOMSDAY \"Doctor Strange\" Trailer (NEW 2026)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=u_G0rZLElpw",
+          "score": 7.79,
+          "region": "BR",
+          "views": 1025608
+        },
+        {
+          "title": "Love is Blind (Feat. Jung Kook of BTS)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=12s3TIigzeI",
+          "score": 7.41,
+          "region": "BR",
+          "views": 394136
+        },
+        {
+          "title": "ENCONTRE A JUJUBA NO MEIO DE 1.000.000 DE BOLINHAS *Nivel hard",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=G5sz0e3_W2I",
+          "score": 4.78,
+          "region": "BR",
+          "views": 1380468
+        },
+        {
+          "title": "Ferrugem - Legado: Ferrugem Canta Alcione (Ao Vivo)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=htN9B6Gi1d8",
+          "score": 2.53,
+          "region": "BR",
+          "views": 483318
+        },
+        {
+          "title": "TODOS OS PERSONAGENS ESCONDIDOS NO TRAILER FINAL DE DOOMSDAY!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=jGS7JSQfIXY",
+          "score": 2.46,
+          "region": "BR",
+          "views": 677544
+        },
+        {
+          "title": "Avengers Doomsday e o Photoshop DISASTER desse trailer | Gaveta",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=FO9Jc84e98U",
+          "score": 1.73,
+          "region": "BR",
+          "views": 482260
+        },
+        {
+          "title": "Voltron | Teaser Oficial | Prime Video",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=eyc044Tyma4",
+          "score": 1.49,
+          "region": "BR",
+          "views": 480767
+        },
+        {
+          "title": "THE ONE PIECE | Trailer oficial | Netflix",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=EvwqBJKzcOY",
+          "score": 1.47,
+          "region": "BR",
+          "views": 281106
+        },
+        {
+          "title": "INVADI O EXERCITO E ROUBEI UM CAÇA E ELIMINEI TODO MUNDO !",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=NvLRXk6htws",
+          "score": 1.16,
+          "region": "BR",
+          "views": 161343
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "BR",
+      "label": "Notícias (BR)",
+      "trends": [
+        {
+          "title": "Senado aprova Estatuto do Aprendiz, que estabelece regras para contratos e cotas de jovens nas empresas",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/03/estatudo-aprendiz-senado.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Ataque russo atinge shopping na capital da Ucrânia e deixa 4 mortos; VÍDEO",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/03/ataque-russo-a-shopping-em-kiev-mata-4-pessoas-video.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "VÍDEO mostra momento que projétil russo atinge centro de Kiev e causa explosão",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/03/video-mostra-momento-projetil-russo-atinge-centro-kiev.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Comissão do Vaticano critica Igreja Católica por 'manipular' vítimas de abuso",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/03/comissao-do-vaticano-critica-igreja-catolica-por-manipular-vitimas-de-abuso.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Foz do Iguaçu e Orlando são os destinos que mais cresceram nas buscas em 2026",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/consumo/destinos-favoritos-brasileiros-2026/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Dólar hoje avança acima de R$ 5,60 com exterior e transição na Fazenda no radar",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "PMI de serviços do Brasil sobe a 46,8 pontos em novembro, de 44,5 em outubro",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/pmi-de-servicos-do-brasil-sobe-a-468-pontos-em-novembro-de-445-em-outubro/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Embraer entregou 19 aeronaves em novembro, segundo relatório do Citi",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/embraer-entregou-19-aeronaves-em-novembro-segundo-relatorio-do-citi/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Raízen passará a concentrar produção de E2G na unidade Univalem, em São Paulo",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/raizen-passara-a-concentrar-producao-de-e2g-na-unidade-univalem-em-sao-paulo/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Pedidos semanais de auxílio-desemprego nos EUA diminuem ainda mais",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/pedidos-semanais-de-auxilio-desemprego-nos-eua-diminuem-ainda-mais/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "BR",
+      "label": "Google Trends (BR)",
+      "trends": [
+        {
+          "title": "dólar hoje",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=dólar hoje&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "visto americano",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visto americano&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imigração EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imigração EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "brasileiro nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=brasileiro nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "green card",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=green card&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "abrir empresa nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=abrir empresa nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "quanto custa viajar para os EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=quanto custa viajar para os EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "inteligência artificial 2025",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=inteligência artificial 2025&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imposto nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imposto nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "saúde nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=saúde nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "sections_us": [
+    {
+      "platform": "youtube",
+      "region": "US",
+      "label": "YouTube (US)",
+      "trends": [
+        {
+          "title": "bella is in love with me..",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=-RGXQ06r-ZQ",
+          "score": 8.41,
+          "region": "US",
+          "views": 1088219
+        },
+        {
+          "title": "It's Finally Over...",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=kxVG4-kF5lk",
+          "score": 7.9,
+          "region": "US",
+          "views": 1185770
+        },
+        {
+          "title": "WOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOW",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=mcxsRSLTVB0",
+          "score": 7.09,
+          "region": "US",
+          "views": 1175817
+        },
+        {
+          "title": "AVENGERS: DOOMSDAY \"Deadpool & Wolverine\" Trailer (NEW 2026)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=BHutV8ZDgkU",
+          "score": 4.22,
+          "region": "US",
+          "views": 816656
+        },
+        {
+          "title": "AVENGERS DOOMSDAY Plot Leak Breakdown",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=e-4mC75fGFw",
+          "score": 1.07,
+          "region": "US",
+          "views": 188095
+        },
+        {
+          "title": "New Doomsday Post Credit, Spider-Verse Trailer Date, King Kong Movie Disaster & MORE!!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=JN83vT9ThfI",
+          "score": 1.04,
+          "region": "US",
+          "views": 114631
+        },
+        {
+          "title": "Power: Origins | Official Teaser 3 | STARZ",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=i6E5zlnnwgM",
+          "score": 0.92,
+          "region": "US",
+          "views": 157414
+        },
+        {
+          "title": "ImDontai Reacts To NEW Trailers + More",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=Qf3qIkO9B8w",
+          "score": 0.5,
+          "region": "US",
+          "views": 61715
+        },
+        {
+          "title": "9 CT LAUMA (Tasik Yard) 2026 PNG Music",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=_Dg2tLlPqW0",
+          "score": 0.06,
+          "region": "US",
+          "views": 32163
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "US",
+      "label": "Notícias (US)",
+      "trends": [
+        {
+          "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "JD Vance learned the real lesson of the midterms. Will his party?",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/opinion/campaign/6255036-healthcare-midterm-loss-analysis/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Fort Hood gunman asks Supreme Court to delay scheduled Saturday execution",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/regulation/court-battles/6256148-nidal-hasan-fort-hood-execution-supreme-court/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Trump denies report he is asking allies about Hegseth replacement",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/administration/6256143-donald-trump-blasts-washington-post-reporting-pete-hegseth-replacements/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Ready to find a new life purpose? Here's a tool to map your next chapter",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "NFL sets new Thanksgiving Day viewership record",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/03/nfl-thanksgiving-day-viewership-record",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Tom Cotton turns on Trump",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/03/tom-cotton-trump-white-house",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "US",
+      "label": "Google Trends (US)",
+      "trends": [
+        {
+          "title": "minimum wage",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=minimum wage&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "cost of living",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=cost of living&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "visa application",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visa application&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "AI automation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=AI automation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "viral trends",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=viral trends&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "moving to USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=moving to USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "start a business USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=start a business USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "passive income ideas",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=passive income ideas&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "immigration USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=immigration USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "deportation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=deportation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "br_us_connections": [
+    {
+      "topic": "trailer",
+      "count": 12,
+      "score": 2.0,
+      "sample_titles": [
+        "THE ONE PIECE | Trailer oficial | Netflix",
+        "TODOS OS PERSONAGENS ESCONDIDOS NO TRAILER FINAL DE DOOMSDAY!",
+        "The Chosen Crucificação | Trailer Oficial Dublado",
+        "AVENGERS: DOOMSDAY \"Deadpool & Wolverine\" Trailer (NEW 2026)",
+        "New Doomsday Post Credit, Spider-Verse Trailer Date, King Kong Movie Disaster & MORE!!"
+      ]
+    },
+    {
+      "topic": "trump",
+      "count": 9,
+      "score": 47.5,
+      "sample_titles": [
+        "Trump chama Comitê Nobel de \"profundamente político\" após não renovação do mandato do presidente",
+        "Obama-Appointed Federal Judge Tosses Gov. JB Pritzker and Brandon Johnson’s Bogus Lawsuit Against Trump Administration Over ‘Operation Midway Blitz’ — Rules They Have NO Standing",
+        "Trump Pledges To ‘Clean Up’ Virginia County Overrun By Illegals And Crime",
+        "Immigration advocates are turning to an obscure law to try to sue the Trump administration"
+      ]
+    },
+    {
+      "topic": "doomsday",
+      "count": 8,
+      "score": 3.05,
+      "sample_titles": [
+        "TODOS OS PERSONAGENS ESCONDIDOS NO TRAILER FINAL DE DOOMSDAY!",
+        "Avengers Doomsday e o Photoshop DISASTER desse trailer | Gaveta",
+        "AVENGERS: DOOMSDAY \"Doctor Strange\" Trailer (NEW 2026)",
+        "AVENGERS: DOOMSDAY \"Deadpool & Wolverine\" Trailer (NEW 2026)",
+        "New Doomsday Post Credit, Spider-Verse Trailer Date, King Kong Movie Disaster & MORE!!"
+      ]
+    },
+    {
+      "topic": "avengers doomsday",
+      "count": 5,
+      "score": 4.59,
+      "sample_titles": [
+        "Avengers Doomsday e o Photoshop DISASTER desse trailer | Gaveta",
+        "AVENGERS: DOOMSDAY \"Doctor Strange\" Trailer (NEW 2026)",
+        "Avengers: Doomsday | “Consequences” Trailer | Marvel Studios",
+        "AVENGERS: DOOMSDAY \"Deadpool & Wolverine\" Trailer (NEW 2026)",
+        "AVENGERS DOOMSDAY Plot Leak Breakdown"
+      ]
+    },
+    {
+      "topic": "avengers",
+      "count": 5,
+      "score": 4.59,
+      "sample_titles": [
+        "Avengers Doomsday e o Photoshop DISASTER desse trailer | Gaveta",
+        "AVENGERS: DOOMSDAY \"Doctor Strange\" Trailer (NEW 2026)",
+        "Avengers: Doomsday | “Consequences” Trailer | Marvel Studios",
+        "AVENGERS: DOOMSDAY \"Deadpool & Wolverine\" Trailer (NEW 2026)",
+        "AVENGERS DOOMSDAY Plot Leak Breakdown"
+      ]
+    },
+    {
+      "topic": "buffett",
+      "count": 4,
+      "score": 50.0,
+      "sample_titles": [
+        "De agricultor a presidente da Berkshire: o caminho improvável de Howard Buffett",
+        "Como as ações da Berkshire reagiram à morte de Buffett e ficaram abaixo de sua previsão",
+        "Legendary investor Warren Buffett dies",
+        "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett"
+      ]
+    },
+    {
+      "topic": "federal",
+      "count": 3,
+      "score": 33.33,
+      "sample_titles": [
+        "Dino dá 5 dias para governo federal detalhar regras sobre fim da escala 6x1",
+        "Obama-Appointed Federal Judge Tosses Gov. JB Pritzker and Brandon Johnson’s Bogus Lawsuit Against Trump Administration Over ‘Operation Midway Blitz’ — Rules They Have NO Standing",
+        "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024"
+      ]
+    },
+    {
+      "topic": "teaser",
+      "count": 3,
+      "score": 0.92,
+      "sample_titles": [
+        "STAR WARS - STARFIGHTER (filme 2027) |  TEASER Trailer EXPLICADO",
+        "Voltron | Teaser Oficial | Prime Video",
+        "Power: Origins | Official Teaser 3 | STARZ"
+      ]
+    },
+    {
+      "topic": "digital",
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "'Não ignorem isso': gigantes da tecnologia fazem alerta conjunto sobre os impactos da IA na segurança digital",
+        "digital marketing tips"
+      ]
+    },
+    {
+      "topic": "animal",
+      "count": 2,
+      "score": 30.0,
+      "sample_titles": [
+        "Jacaré de 2 metros é resgatado dentro do campus do Ifap em Macapá; é o 2º animal em 17 dias",
+        "Animal Spirits: The Economy is Booming"
+      ]
+    }
+  ],
+  "cross_platform": [
+    {
+      "topic": "ainda",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 60.02,
+      "sample_titles": [
+        "DEUS NÃO ME ESQUECEU 🙏 Ele Ainda Cuida de Você | 3 Minutos Pra Brilhar | Show de Talentos 2026",
+        "Aliados de Lula em apuros na Europa complicam ainda mais xadrez global para o Brasil em 2027",
+        "Pedidos semanais de auxílio-desemprego nos EUA diminuem ainda mais"
+      ]
+    },
+    {
+      "topic": "dólar hoje",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 55.0,
+      "sample_titles": [
+        "Dólar hoje avança acima de R$ 5,60 com exterior e transição na Fazenda no radar",
+        "dólar hoje"
+      ]
+    },
+    {
+      "topic": "ganhar",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 55.0,
+      "sample_titles": [
+        "Quer ganhar mais com FIIs? Analista sugere parar de mexer na carteira",
+        "como ganhar dinheiro online"
+      ]
+    },
+    {
+      "topic": "dólar",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 54.0,
+      "sample_titles": [
+        "No Japão, iene atinge mínima em 4 meses ante dólar e eleva alerta para intervenção",
+        "Economia dos EUA e fatores internos indicam que dólar deve seguir em alta",
+        "Dólar supera R$ 5,60 com produção industrial e pacote fiscal no radar; Ibovespa cai",
+        "Dólar hoje avança acima de R$ 5,60 com exterior e transição na Fazenda no radar",
+        "dólar hoje"
+      ]
+    },
+    {
+      "topic": "quinta",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 53.35,
+      "sample_titles": [
+        "Quinta feira 3 de Dezembro - Izael Lopes | Bom dia Deus 🙏🏻",
+        "Governo prepara medidas para beneficiar companhias aéreas; MPs serão assinadas nesta quinta",
+        "Quem sai de 'A Fazenda 18' nesta quinta-feira? Enquete aponta resultado surpreendente"
+      ]
+    },
+    {
+      "topic": "immigration",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 52.5,
+      "sample_titles": [
+        "Finns Party unveils immigration plan: 10-year wait for benefits, zero refugee quota, revoking citizenship",
+        "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
+        "A realistic immigration deal is within reach — if Democrats actually want reform",
+        "immigration USA"
+      ]
+    },
+    {
+      "topic": "digital",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "'Não ignorem isso': gigantes da tecnologia fazem alerta conjunto sobre os impactos da IA na segurança digital",
+        "digital marketing tips"
+      ]
+    },
+    {
+      "topic": "trabalho",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Uso de IA no trabalho é quase duas vezes maior nas classes A e B, mostra pesquisa",
+        "trabalho home office"
+      ]
+    },
+    {
+      "topic": "fazer",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.15,
+      "sample_titles": [
+        "QUE DIABOS VÃO FAZER COM ONE PUNCH MAN 3!?",
+        "IA da Meta agora pode fazer compras por você na Natura ou na Avon"
+      ]
+    },
+    {
+      "topic": "homem",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.06,
+      "sample_titles": [
+        "MEGA URGENTE! VAZOU CENA PÓS-CRÉDITOS VINGADORES DOOMSDAY EM HOMEM-ARANHA UM NOVO DIA! QUEM APARECE?",
+        "ICE arrasta homem em mercado e joga spray de pimenta em quem tenta ajudar",
+        "Policiais nos EUA acham cobra, tartaruga gigante e filhotes de raposa em carro de homem desmaiado; VÍDEO"
+      ]
+    },
+    {
+      "topic": "feira",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.02,
+      "sample_titles": [
+        "Quinta feira 3 de Dezembro - Izael Lopes | Bom dia Deus 🙏🏻",
+        "Quem sai de 'A Fazenda 18' nesta quinta-feira? Enquete aponta resultado surpreendente"
+      ]
+    },
+    {
+      "topic": "quinta feira",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.02,
+      "sample_titles": [
+        "Quinta feira 3 de Dezembro - Izael Lopes | Bom dia Deus 🙏🏻",
+        "Quem sai de 'A Fazenda 18' nesta quinta-feira? Enquete aponta resultado surpreendente"
+      ]
+    },
+    {
+      "topic": "maior",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.01,
+      "sample_titles": [
+        "Herança + Promessa Maior",
+        "Maior encontro da engenharia e agronomia do país movimenta a economia e gera oportunidades",
+        "Uso de IA no trabalho é quase duas vezes maior nas classes A e B, mostra pesquisa"
+      ]
+    },
+    {
+      "topic": "minimum",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Planning to work in Singapore? Employment Pass minimum salary rises to S$6,000 from January 2027; check new requirements for Indian graduates and financial professionals",
+        "minimum wage"
+      ]
+    },
+    {
+      "topic": "negra",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 15.02,
+      "sample_titles": [
+        "💿RAÇA NEGRA SÓ RECORDAÇÕES ANTIGAS AS MELHORES🎶",
+        "STF: 'Sem uma mulher negra ocupando uma cadeira, o povo não alcança a Suprema Corte', diz advogada"
+      ]
+    }
+  ],
+  "niche_ideas": [
+    {
+      "main_topic": "Dólar",
+      "subtopic": "Impacto do dólar na vida do imigrante",
+      "why_trending": "O dólar está superando R$ 5,60, afetando diretamente o custo de vida e o poder de compra dos brasileiros nos EUA.",
+      "niche_angle": "Explorar como a alta do dólar influencia o custo de produtos e serviços para brasileiros imigrantes, além de dicas de como se proteger financeiramente.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 7,
+      "source": "G1 Economia",
+      "region": "BR",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/03/dolar-ibovespa.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-03T14:40:05.268692"
+    },
+    {
+      "main_topic": "Imigração",
+      "subtopic": "Reformas e mudanças nas leis de imigração",
+      "why_trending": "Discussões sobre reformas na imigração estão em alta, com propostas que podem impactar a vida de muitos imigrantes nos EUA.",
+      "niche_angle": "Discutir como as reformas propostas podem afetar brasileiros vivendo nos EUA e quais são os direitos e deveres de imigrantes nesse contexto.",
+      "video_format": "both",
+      "urgency": "high",
+      "ease": 6,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://thehill.com/opinion/campaign/6255036-healthcare-midterm-loss-analysis/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-03T14:40:05.268702"
+    },
+    {
+      "main_topic": "Educação",
+      "subtopic": "Estatuto do Aprendiz e oportunidades de trabalho",
+      "why_trending": "O Senado brasileiro aprovou o Estatuto do Aprendiz, que pode abrir novas oportunidades para jovens e imigrantes brasileiros.",
+      "niche_angle": "Analisar como essa nova legislação pode beneficiar brasileiros que buscam trabalhar legalmente nos EUA e quais são as opções disponíveis.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "G1 Economia",
+      "region": "BR",
+      "links": [
+        "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/03/estatudo-aprendiz-senado.ghtml"
+      ],
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-03T14:40:05.268708"
+    },
+    {
+      "main_topic": "Trabalho",
+      "subtopic": "Uso de IA no mercado de trabalho",
+      "why_trending": "Estudos mostram que o uso de IA no trabalho está crescendo, especialmente nas classes A e B, o que pode impactar a empregabilidade.",
+      "niche_angle": "Explorar como brasileiros imigrantes podem se adaptar a essa nova realidade e quais habilidades estão em alta demanda no mercado americano.",
+      "video_format": "both",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "Exame",
+      "region": "BR",
+      "links": [
+        "https://exame.com/inteligencia-artificial/uso-de-ia-no-trabalho-e-quase-duas-vezes-maior-nas-classes-a-e-b-mostra-pesquisa/"
+      ],
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-03T14:40:05.268712"
+    },
+    {
+      "main_topic": "Finanças",
+      "subtopic": "Como ganhar dinheiro online",
+      "why_trending": "O interesse por formas de renda extra e investimentos online está crescendo, com muitos buscando alternativas para aumentar sua renda.",
+      "niche_angle": "Criar um guia prático sobre como brasileiros nos EUA podem explorar oportunidades de renda online e quais plataformas são mais adequadas.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 7,
+      "source": "InfoMoney",
+      "region": "BR",
+      "links": [
+        "https://www.infomoney.com.br/onde-investir/quer-ganhar-mais-com-fiis-analista-sugere-parar-de-mexer-na-carteira/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-03T14:40:05.268717"
+    },
+    {
+      "main_topic": "Viagem",
+      "subtopic": "Foz do Iguaçu e Orlando como destinos favoritos",
+      "why_trending": "Foz do Iguaçu e Orlando estão entre os destinos que mais cresceram nas buscas, especialmente entre os brasileiros.",
+      "niche_angle": "Discutir o que torna esses destinos populares entre brasileiros nos EUA e como planejar uma viagem acessível.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "InfoMoney",
+      "region": "BR",
+      "links": [
+        "https://www.infomoney.com.br/consumo/destinos-favoritos-brasileiros-2026/"
+      ],
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-03T14:40:05.268724"
+    },
+    {
+      "main_topic": "Tecnologia",
+      "subtopic": "Impactos da IA na segurança digital",
+      "why_trending": "Gigantes da tecnologia alertaram sobre os impactos da IA na segurança digital, um tema relevante dada a crescente digitalização.",
+      "niche_angle": "Abordar como brasileiros nos EUA podem se proteger de fraudes e golpes online, especialmente com o uso crescente de IA.",
+      "video_format": "both",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "G1 Economia",
+      "region": "BR",
+      "links": [
+        "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/03/openai-google-seguranca-digital.ghtml"
+      ],
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-03T14:40:05.268729"
+    },
+    {
+      "main_topic": "Economia",
+      "subtopic": "Pedidos de auxílio-desemprego nos EUA",
+      "why_trending": "Os pedidos semanais de auxílio-desemprego nos EUA diminuíram, indicando uma possível recuperação econômica.",
+      "niche_angle": "Analisar como a recuperação econômica pode impactar os brasileiros imigrantes e suas perspectivas de emprego.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "InfoMoney",
+      "region": "US",
+      "links": [
+        "https://www.infomoney.com.br/economia/pedidos-semanais-de-auxilio-desemprego-nos-eua-diminuem-ainda-mais/"
+      ],
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-03T14:40:05.268738"
+    },
+    {
+      "main_topic": "Digital",
+      "subtopic": "Marketing digital e oportunidades",
+      "why_trending": "O marketing digital continua a ser uma área em crescimento, com muitos buscando formas de se destacar nesse mercado competitivo.",
+      "niche_angle": "Explorar como brasileiros nos EUA podem utilizar estratégias de marketing digital para promover seus negócios ou carreiras.",
+      "video_format": "both",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "G1 Economia",
+      "region": "BR",
+      "links": [
+        "https://g1.globo.com/tecnologia/noticia/2026/12/03/meta-pode-ser-multada-por-nao-proteger-usuarios-contra-golpes.ghtml"
+      ],
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-03T14:40:05.268746"
+    }
+  ]
+}

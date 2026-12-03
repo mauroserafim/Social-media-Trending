@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 02/12/2026 10:19 UTC
+# 📊 Tendências em Alta — 03/12/2026 14:40 UTC
 
-**Run:** `46859790748` | **BR:** 30 trends | **US:** 26 trends | **Nicho:** 10 ideias
+**Run:** `47129099644` | **BR:** 30 trends | **US:** 29 trends | **Nicho:** 9 ideias
 
 
 ---
@@ -11,29 +11,29 @@
 
 #### 📺 YouTube (BR) — Top 10
 
- 1. Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027 · [https://youtube.com/watch?v=-2--8j4JRcI](https://youtube.com/watch?v=-2--8j4JRcI)
- 2. Avengers: Doomsday | “Consequences” Trailer | Marvel Studios · [https://youtube.com/watch?v=HDNkz2OC8l8](https://youtube.com/watch?v=HDNkz2OC8l8)
- 3. ENCONTRE A JUJUBA NO MEIO DE 1.000.000 DE BOLINHAS *Nivel hard · [https://youtube.com/watch?v=G5sz0e3_W2I](https://youtube.com/watch?v=G5sz0e3_W2I)
- 4. Seungmin "FOR.EVER" | [Stray Kids : SKZ-PLAYER] · [https://youtube.com/watch?v=iaFyJacajwY](https://youtube.com/watch?v=iaFyJacajwY)
- 5. TODOS OS PERSONAGENS ESCONDIDOS NO TRAILER FINAL DE DOOMSDAY! · [https://youtube.com/watch?v=jGS7JSQfIXY](https://youtube.com/watch?v=jGS7JSQfIXY)
- 6. Avengers Doomsday e o Photoshop DISASTER desse trailer | Gaveta · [https://youtube.com/watch?v=FO9Jc84e98U](https://youtube.com/watch?v=FO9Jc84e98U)
- 7. NUEVO TRÁILER TEMPORADA 7 EPISODIO 7! 🐞 CAMILO ~ PRODIGIOSA: LAS AVENTURAS DE LADYBUG 🐾 · [https://youtube.com/watch?v=usKVG5iqqRE](https://youtube.com/watch?v=usKVG5iqqRE)
- 8. Se a Rockstar NÃO FIZER, a galera vai fazer! · [https://youtube.com/watch?v=ktups57mTWA](https://youtube.com/watch?v=ktups57mTWA)
- 9. the eternal sunshine tour: A Two-Part Event | Official Trailer | Peacock Original · [https://youtube.com/watch?v=IUJJ1FEQFE8](https://youtube.com/watch?v=IUJJ1FEQFE8)
-10. O Assalto | Teaser oficial | Netflix · [https://youtube.com/watch?v=DpDuIk5tseI](https://youtube.com/watch?v=DpDuIk5tseI)
+ 1. Avengers: Doomsday | “Consequences” Trailer | Marvel Studios · [https://youtube.com/watch?v=HDNkz2OC8l8](https://youtube.com/watch?v=HDNkz2OC8l8)
+ 2. AVENGERS: DOOMSDAY "Doctor Strange" Trailer (NEW 2026) · [https://youtube.com/watch?v=u_G0rZLElpw](https://youtube.com/watch?v=u_G0rZLElpw)
+ 3. Love is Blind (Feat. Jung Kook of BTS) · [https://youtube.com/watch?v=12s3TIigzeI](https://youtube.com/watch?v=12s3TIigzeI)
+ 4. ENCONTRE A JUJUBA NO MEIO DE 1.000.000 DE BOLINHAS *Nivel hard · [https://youtube.com/watch?v=G5sz0e3_W2I](https://youtube.com/watch?v=G5sz0e3_W2I)
+ 5. Ferrugem - Legado: Ferrugem Canta Alcione (Ao Vivo) · [https://youtube.com/watch?v=htN9B6Gi1d8](https://youtube.com/watch?v=htN9B6Gi1d8)
+ 6. TODOS OS PERSONAGENS ESCONDIDOS NO TRAILER FINAL DE DOOMSDAY! · [https://youtube.com/watch?v=jGS7JSQfIXY](https://youtube.com/watch?v=jGS7JSQfIXY)
+ 7. Avengers Doomsday e o Photoshop DISASTER desse trailer | Gaveta · [https://youtube.com/watch?v=FO9Jc84e98U](https://youtube.com/watch?v=FO9Jc84e98U)
+ 8. Voltron | Teaser Oficial | Prime Video · [https://youtube.com/watch?v=eyc044Tyma4](https://youtube.com/watch?v=eyc044Tyma4)
+ 9. THE ONE PIECE | Trailer oficial | Netflix · [https://youtube.com/watch?v=EvwqBJKzcOY](https://youtube.com/watch?v=EvwqBJKzcOY)
+10. INVADI O EXERCITO E ROUBEI UM CAÇA E ELIMINEI TODO MUNDO ! · [https://youtube.com/watch?v=NvLRXk6htws](https://youtube.com/watch?v=NvLRXk6htws)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. As imagens do julgamento em massa de mais de 560 acusados de participar de gangue em El Salvador · [https://g1.globo.com/mundo/noticia/2026/12/02/as-imagens-do-julgamento-em-massa-de-mais-de-560-acusados-de-participar-de-gangue-em-el-salvador.ghtml](https://g1.globo.com/mundo/noticia/2026/12/02/as-imagens-do-julgamento-em-massa-de-mais-de-560-acusados-de-participar-de-gangue-em-el-salvador.ghtml)
- 2. Vaticano condena ataques de colonos israelenses a igrejas na Cisjordânia · [https://g1.globo.com/mundo/noticia/2026/12/02/vaticano-condena-ataques-de-colonos-israelenses-a-igrejas-na-cisjordania.ghtml](https://g1.globo.com/mundo/noticia/2026/12/02/vaticano-condena-ataques-de-colonos-israelenses-a-igrejas-na-cisjordania.ghtml)
- 3. China diz se opor à corrida armamentista e à militarização do espaço sideral · [https://g1.globo.com/mundo/noticia/2026/12/02/china-diz-se-opor-a-corrida-armamentista-militarizacao-espaco-sideral.ghtml](https://g1.globo.com/mundo/noticia/2026/12/02/china-diz-se-opor-a-corrida-armamentista-militarizacao-espaco-sideral.ghtml)
- 4. Há risco de guerra da Ucrânia se espalhar para outros países, dizem EUA: 'Muito preocupados' · [https://g1.globo.com/mundo/noticia/2026/12/02/ha-risco-guerra-ucrania-se-espalhar-para-outros-paises-dizem-eua.ghtml](https://g1.globo.com/mundo/noticia/2026/12/02/ha-risco-guerra-ucrania-se-espalhar-para-outros-paises-dizem-eua.ghtml)
- 5. Minidólar (WDOF27): superação de resistência pode abrir espaço para novas altas · [https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-02122026/](https://www.infomoney.com.br/mercados/minidolar-hoje-futuro-do-dolar-wdof27-02122026/)
- 6. Mini-índice (WINZ26): perda de suporte pode acelerar queda após recuo de 2,63% · [https://www.infomoney.com.br/mercados/mini-indice-hoje-futuro-ibovespa-winz26-02122026/](https://www.infomoney.com.br/mercados/mini-indice-hoje-futuro-ibovespa-winz26-02122026/)
- 7. Day Trade hoje (2): Ibovespa recua 2% enquanto dólar defende suporte importante · [https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-02122026/](https://www.infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-02122026/)
- 8. BofA elege iene como a sua principal aposta no câmbio para 2027; entenda por quê · [https://www.infomoney.com.br/mercados/bofa-elege-iene-como-a-sua-principal-aposta-no-cambio-para-2027-entenda-por-que/](https://www.infomoney.com.br/mercados/bofa-elege-iene-como-a-sua-principal-aposta-no-cambio-para-2027-entenda-por-que/)
- 9. Boulos, Trabuco e ministérios expõem divisões na esquerda antes do Lula 4 · [https://www.infomoney.com.br/politica/boulos-trabuco-e-ministerios-expoem-divisoes-na-esquerda-antes-do-lula-4/](https://www.infomoney.com.br/politica/boulos-trabuco-e-ministerios-expoem-divisoes-na-esquerda-antes-do-lula-4/)
-10. Após recuperação do Ibovespa, Citi e XP discutem onde estão as oportunidades em 2027 · [https://www.infomoney.com.br/onde-investir/xp-citi-oportunidades-bolsa-2027/](https://www.infomoney.com.br/onde-investir/xp-citi-oportunidades-bolsa-2027/)
+ 1. Senado aprova Estatuto do Aprendiz, que estabelece regras para contratos e cotas de jovens nas empresas · [https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/03/estatudo-aprendiz-senado.ghtml](https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/03/estatudo-aprendiz-senado.ghtml)
+ 2. Ataque russo atinge shopping na capital da Ucrânia e deixa 4 mortos; VÍDEO · [https://g1.globo.com/mundo/noticia/2026/12/03/ataque-russo-a-shopping-em-kiev-mata-4-pessoas-video.ghtml](https://g1.globo.com/mundo/noticia/2026/12/03/ataque-russo-a-shopping-em-kiev-mata-4-pessoas-video.ghtml)
+ 3. VÍDEO mostra momento que projétil russo atinge centro de Kiev e causa explosão · [https://g1.globo.com/mundo/noticia/2026/12/03/video-mostra-momento-projetil-russo-atinge-centro-kiev.ghtml](https://g1.globo.com/mundo/noticia/2026/12/03/video-mostra-momento-projetil-russo-atinge-centro-kiev.ghtml)
+ 4. Comissão do Vaticano critica Igreja Católica por 'manipular' vítimas de abuso · [https://g1.globo.com/mundo/noticia/2026/12/03/comissao-do-vaticano-critica-igreja-catolica-por-manipular-vitimas-de-abuso.ghtml](https://g1.globo.com/mundo/noticia/2026/12/03/comissao-do-vaticano-critica-igreja-catolica-por-manipular-vitimas-de-abuso.ghtml)
+ 5. Foz do Iguaçu e Orlando são os destinos que mais cresceram nas buscas em 2026 · [https://www.infomoney.com.br/consumo/destinos-favoritos-brasileiros-2026/](https://www.infomoney.com.br/consumo/destinos-favoritos-brasileiros-2026/)
+ 6. Dólar hoje avança acima de R$ 5,60 com exterior e transição na Fazenda no radar · [https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/)
+ 7. PMI de serviços do Brasil sobe a 46,8 pontos em novembro, de 44,5 em outubro · [https://www.infomoney.com.br/mercados/pmi-de-servicos-do-brasil-sobe-a-468-pontos-em-novembro-de-445-em-outubro/](https://www.infomoney.com.br/mercados/pmi-de-servicos-do-brasil-sobe-a-468-pontos-em-novembro-de-445-em-outubro/)
+ 8. Embraer entregou 19 aeronaves em novembro, segundo relatório do Citi · [https://www.infomoney.com.br/mercados/embraer-entregou-19-aeronaves-em-novembro-segundo-relatorio-do-citi/](https://www.infomoney.com.br/mercados/embraer-entregou-19-aeronaves-em-novembro-segundo-relatorio-do-citi/)
+ 9. Raízen passará a concentrar produção de E2G na unidade Univalem, em São Paulo · [https://www.infomoney.com.br/mercados/raizen-passara-a-concentrar-producao-de-e2g-na-unidade-univalem-em-sao-paulo/](https://www.infomoney.com.br/mercados/raizen-passara-a-concentrar-producao-de-e2g-na-unidade-univalem-em-sao-paulo/)
+10. Pedidos semanais de auxílio-desemprego nos EUA diminuem ainda mais · [https://www.infomoney.com.br/economia/pedidos-semanais-de-auxilio-desemprego-nos-eua-diminuem-ainda-mais/](https://www.infomoney.com.br/economia/pedidos-semanais-de-auxilio-desemprego-nos-eua-diminuem-ainda-mais/)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -54,27 +54,30 @@
 ### 🇺🇸 EUA — Tendências Gerais
 
 
-#### 📺 YouTube (US) — Top 6
+#### 📺 YouTube (US) — Top 9
 
- 1. ABSOLUTELY UNBELIEVABLE Guess The Elo · [https://youtube.com/watch?v=pXSVNgRAodU](https://youtube.com/watch?v=pXSVNgRAodU)
- 2. Honest Trailers | You Can See Everything · [https://youtube.com/watch?v=VCrZUc-K9oU](https://youtube.com/watch?v=VCrZUc-K9oU)
- 3. VOLTRON TRAILER 2027 Henry Cavill Breakdown & Easter Eggs! · [https://youtube.com/watch?v=OlrM0WBl7Uw](https://youtube.com/watch?v=OlrM0WBl7Uw)
- 4. How Star Wars Accidentally Exposed The Biggest Threat To Conservatives · [https://youtube.com/watch?v=FwtYvw6sh7E](https://youtube.com/watch?v=FwtYvw6sh7E)
- 5. Ryan Gosling's Star Wars Trailer Is Here. Let's Talk About It. · [https://youtube.com/watch?v=pech0TW8Tw4](https://youtube.com/watch?v=pech0TW8Tw4)
- 6. 9 CT LAUMA (Tasik Yard) 2026 PNG Music · [https://youtube.com/watch?v=_Dg2tLlPqW0](https://youtube.com/watch?v=_Dg2tLlPqW0)
+ 1. bella is in love with me.. · [https://youtube.com/watch?v=-RGXQ06r-ZQ](https://youtube.com/watch?v=-RGXQ06r-ZQ)
+ 2. It's Finally Over... · [https://youtube.com/watch?v=kxVG4-kF5lk](https://youtube.com/watch?v=kxVG4-kF5lk)
+ 3. WOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOWOW · [https://youtube.com/watch?v=mcxsRSLTVB0](https://youtube.com/watch?v=mcxsRSLTVB0)
+ 4. AVENGERS: DOOMSDAY "Deadpool & Wolverine" Trailer (NEW 2026) · [https://youtube.com/watch?v=BHutV8ZDgkU](https://youtube.com/watch?v=BHutV8ZDgkU)
+ 5. AVENGERS DOOMSDAY Plot Leak Breakdown · [https://youtube.com/watch?v=e-4mC75fGFw](https://youtube.com/watch?v=e-4mC75fGFw)
+ 6. New Doomsday Post Credit, Spider-Verse Trailer Date, King Kong Movie Disaster & MORE!! · [https://youtube.com/watch?v=JN83vT9ThfI](https://youtube.com/watch?v=JN83vT9ThfI)
+ 7. Power: Origins | Official Teaser 3 | STARZ · [https://youtube.com/watch?v=i6E5zlnnwgM](https://youtube.com/watch?v=i6E5zlnnwgM)
+ 8. ImDontai Reacts To NEW Trailers + More · [https://youtube.com/watch?v=Qf3qIkO9B8w](https://youtube.com/watch?v=Qf3qIkO9B8w)
+ 9. 9 CT LAUMA (Tasik Yard) 2026 PNG Music · [https://youtube.com/watch?v=_Dg2tLlPqW0](https://youtube.com/watch?v=_Dg2tLlPqW0)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. Job hunting? Employers prefer critical-thinking skills to AI chops · [https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking](https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking)
- 2. A proposed rule to cut 6 million people off SNAP stems from this yearslong debate · [https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility](https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility)
- 3. U.S. faces likely population loss for first time in nation's history · [https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population](https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population)
- 4. Supreme Court  tackles its latest gun controversy in test of AR-15-style weapon bans · [https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban](https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban)
- 5. Morning news brief · [https://www.npr.org/2026/12/02/nx-s1-6047122/morning-news-brief](https://www.npr.org/2026/12/02/nx-s1-6047122/morning-news-brief)
- 6. Congress forces a reckoning over environmentalism · [https://www.axios.com/2026/12/02/congress-forces-reckoning-environmentalism](https://www.axios.com/2026/12/02/congress-forces-reckoning-environmentalism)
- 7. Warren Buffett, the last value investor · [https://www.axios.com/2026/12/02/buffett-value-investor-stocks](https://www.axios.com/2026/12/02/buffett-value-investor-stocks)
- 8. Schumer's theory of power · [https://www.axios.com/2026/12/02/chuck-schumer-senate-democrats-van-hollen](https://www.axios.com/2026/12/02/chuck-schumer-senate-democrats-van-hollen)
- 9. "The Axios Show": Microsoft's AI boss on the thin line between AI wealth and ruin · [https://www.axios.com/2026/12/02/mustafa-suleyman-microsoft-ai-axios-wealth-risks](https://www.axios.com/2026/12/02/mustafa-suleyman-microsoft-ai-axios-wealth-risks)
-10. Scoop: Sen. Bernie Sanders will declare AI a national emergency on the Senate floor Wednesday. · [https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency](https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency)
+ 1. India's parliament expansion draws scrutiny over gerrymandering, Modi gains · [https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains](https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains)
+ 2. JD Vance learned the real lesson of the midterms. Will his party? · [https://thehill.com/opinion/campaign/6255036-healthcare-midterm-loss-analysis/](https://thehill.com/opinion/campaign/6255036-healthcare-midterm-loss-analysis/)
+ 3. Fort Hood gunman asks Supreme Court to delay scheduled Saturday execution · [https://thehill.com/regulation/court-battles/6256148-nidal-hasan-fort-hood-execution-supreme-court/](https://thehill.com/regulation/court-battles/6256148-nidal-hasan-fort-hood-execution-supreme-court/)
+ 4. Trump denies report he is asking allies about Hegseth replacement · [https://thehill.com/homenews/administration/6256143-donald-trump-blasts-washington-post-reporting-pete-hegseth-replacements/](https://thehill.com/homenews/administration/6256143-donald-trump-blasts-washington-post-reporting-pete-hegseth-replacements/)
+ 5. SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers · [https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells](https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells)
+ 6. Ready to find a new life purpose? Here's a tool to map your next chapter · [https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife](https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife)
+ 7. Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks · [https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing](https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing)
+ 8. Immigration advocates are turning to an obscure law to try to sue the Trump administration · [https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration](https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration)
+ 9. NFL sets new Thanksgiving Day viewership record · [https://www.axios.com/2026/12/03/nfl-thanksgiving-day-viewership-record](https://www.axios.com/2026/12/03/nfl-thanksgiving-day-viewership-record)
+10. Tom Cotton turns on Trump · [https://www.axios.com/2026/12/03/tom-cotton-trump-white-house](https://www.axios.com/2026/12/03/tom-cotton-trump-white-house)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -96,13 +99,12 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🟠 🎬 | **Dólar** | Impacto do dólar na vida dos imigrantes | O dólar está em alta devido a incertezas econômicas e decisões do Federal Reserve, afetando diretamente brasileiros que  |
-| 2 🟠 🎬 | **Abrir empresa** | Passos para abrir um negócio nos EUA | A demanda por informações sobre como abrir negócios nos EUA está crescendo com a alta de brasileiros buscando empreender |
-| 3 🟡 🎬 | **Aprender inglês** | Métodos eficazes para aprender inglês | A busca por aprendizado do inglês cresce, especialmente entre imigrantes que precisam se integrar na sociedade americana |
-| 4 🟠 🎬 | **Deportação** | O que os imigrantes precisam saber sobre deportação | Casos recentes de deportação estão gerando preocupação entre a comunidade imigrante, especialmente com novas políticas d |
-| 5 🟡 🎬 | **Green Card** | Como obter o green card nos EUA | A busca por informações sobre green card aumenta com as mudanças nas leis de imigração e o desejo de estabilidade dos im |
-| 6 🟡 🎯 | **Empreendedorismo** | Como usar IA para impulsionar pequenos negócios | A IA está revolucionando o mundo dos negócios, e pequenos empreendedores estão buscando formas de implementá-la. |
-| 7 🟡 🎬 | **Custo de vida** | Comparação do custo de vida entre Brasil e EUA | Com a inflação e o aumento do custo de vida nos EUA, muitos brasileiros estão avaliando suas finanças e opções. |
-| 8 🟡 🎯 | **Renda extra** | Como gerar renda extra nos EUA | A crescente inflação e o aumento do custo de vida têm levado muitas pessoas a buscar fontes de renda extra. |
-| 9 🟡 🎬 | **Tecnologia** | Como a tecnologia está mudando o mercado de trabalho | A adoção de novas tecnologias, especialmente IA, está transformando as habilidades exigidas no mercado de trabalho. |
-| 10 🟡 🎬 | **Direitos do trabalhador** | Direitos dos trabalhadores no fim do ano | Muitas pessoas estão se preparando para o fim do ano e buscando entender seus direitos trabalhistas, incluindo 13º salár |
+| 1 🟠 🎬 | **Dólar** | Impacto do dólar na vida do imigrante | O dólar está superando R$ 5,60, afetando diretamente o custo de vida e o poder de compra dos brasileiros nos EUA. |
+| 2 🟠 🎯 | **Imigração** | Reformas e mudanças nas leis de imigração | Discussões sobre reformas na imigração estão em alta, com propostas que podem impactar a vida de muitos imigrantes nos E |
+| 3 🟡 🎬 | **Educação** | Estatuto do Aprendiz e oportunidades de trabalho | O Senado brasileiro aprovou o Estatuto do Aprendiz, que pode abrir novas oportunidades para jovens e imigrantes brasilei |
+| 4 🟡 🎯 | **Trabalho** | Uso de IA no mercado de trabalho | Estudos mostram que o uso de IA no trabalho está crescendo, especialmente nas classes A e B, o que pode impactar a empre |
+| 5 🟡 🎬 | **Finanças** | Como ganhar dinheiro online | O interesse por formas de renda extra e investimentos online está crescendo, com muitos buscando alternativas para aumen |
+| 6 🟡 🎬 | **Viagem** | Foz do Iguaçu e Orlando como destinos favoritos | Foz do Iguaçu e Orlando estão entre os destinos que mais cresceram nas buscas, especialmente entre os brasileiros. |
+| 7 🟡 🎯 | **Tecnologia** | Impactos da IA na segurança digital | Gigantes da tecnologia alertaram sobre os impactos da IA na segurança digital, um tema relevante dada a crescente digita |
+| 8 🟡 🎬 | **Economia** | Pedidos de auxílio-desemprego nos EUA | Os pedidos semanais de auxílio-desemprego nos EUA diminuíram, indicando uma possível recuperação econômica. |
+| 9 🟡 🎯 | **Digital** | Marketing digital e oportunidades | O marketing digital continua a ser uma área em crescimento, com muitos buscando formas de se destacar nesse mercado comp |
