@@ -1,0 +1,992 @@
+{
+  "generated_at": "2026-12-04T20:27:20.137005",
+  "run_id": "47418565979",
+  "summary": {
+    "total_br": 30,
+    "total_us": 24,
+    "br_us_connections": 10,
+    "cross_platform_topics": 15,
+    "niche_ideas": 10
+  },
+  "sections_br": [
+    {
+      "platform": "youtube",
+      "region": "BR",
+      "label": "YouTube (BR)",
+      "trends": [
+        {
+          "title": "Marvel’s Iron Man | Official Reveal Trailer",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=qb2ngsLuFd8",
+          "score": 66.57,
+          "region": "BR",
+          "views": 16566385
+        },
+        {
+          "title": "skibidi toilet 83 (part 3)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=e07HktRsbKk",
+          "score": 43.28,
+          "region": "BR",
+          "views": 2233650
+        },
+        {
+          "title": "Simaria - Como Você Fazia (Ao Vivo)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=mtdHlDa8kCs",
+          "score": 17.14,
+          "region": "BR",
+          "views": 877541
+        },
+        {
+          "title": "Love is Blind (Feat. Jung Kook of BTS)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=12s3TIigzeI",
+          "score": 15.07,
+          "region": "BR",
+          "views": 3941025
+        },
+        {
+          "title": "Pedro Paulo & Alex, @anacastelaoficial - Notícia na Cidade [Acústico PPA Deluxe Vol.1]",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=GIyOtdjlv-o",
+          "score": 11.71,
+          "region": "BR",
+          "views": 598827
+        },
+        {
+          "title": "Panic Carefully | Official Teaser Trailer",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=sjLK-uc_axg",
+          "score": 11.01,
+          "region": "BR",
+          "views": 567989
+        },
+        {
+          "title": "STEEL BALL RUN JoJo’s Bizarre Adventure 4th STAGE | Official Teaser | Netflix Anime",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=13wjnh_3gx8",
+          "score": 9.12,
+          "region": "BR",
+          "views": 973541
+        },
+        {
+          "title": "Wesley Safadão - Devagarinho - Viva WS no Modo Prime",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=YlfnMZCLUVI",
+          "score": 8.59,
+          "region": "BR",
+          "views": 1628612
+        },
+        {
+          "title": "Hungria - Filho (Videoclipe Oficial) #Constelação",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=uEOygmCoYnQ",
+          "score": 7.65,
+          "region": "BR",
+          "views": 463174
+        },
+        {
+          "title": "SINDAROV Vs GUKESH - GUKESH OBRIGADO A VENCER!!!  MUNDIAL DE XADREZ AO VIVO!!!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=dPYJKpfPnJg",
+          "score": 6.5,
+          "region": "BR",
+          "views": 130148
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "BR",
+      "label": "Notícias (BR)",
+      "trends": [
+        {
+          "title": "IA da Meta pode dedurar quem não te segue de volta no Instagram; veja como fazer",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/04/descobrir-quem-nao-segue-de-volta-instagram.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Suprema Corte dos EUA rejeita pedido para suspender execução por fuzilamento marcada para amanhã",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/04/suprema-corte-dos-eua-nao-suspende-execucao-por-fuzilamento-de-autor-de-massacre-em-base-miliar.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Sob pressão, MP da Paraíba suspende pregão de R$ 13 mi para fornecer 280 iPhones",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/sob-pressao-mp-da-paraiba-suspende-pregao-de-r-13-mi-para-fornecer-280-iphones/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Dólar supera R$ 5,70 e avança 3,5% na semana, apesar de payroll fraco: o que explica?",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Lula diz que apoiadores de ministra negra para o STF ‘não podem ter pressa’",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/lula-diz-que-apoiadores-de-ministra-negra-para-o-stf-nao-podem-ter-pressa/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Agência da OMS diz que fumar maconha provavelmente causa câncer",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/agencia-da-oms-diz-que-fumar-maconha-provavelmente-causa-cancer/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Zanin vota contra pedido para obrigar Alcolumbre a criar CPI do caso Master",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/zanin-vota-contra-pedido-para-obrigar-alcolumbre-a-criar-cpi-do-caso-master/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Câmara adia votação sobre projeto para baterias; PL pode onerar conta de luz",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/brasil/camara-adia-votacao-sobre-projeto-para-baterias-pl-pode-onerar-conta-de-luz/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Delegada suspeita de namorar líder do PCC é exonerada da Polícia Civil de SP",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/brasil/delegada-suspeita-de-namorar-lider-do-pcc-e-exonerada-da-policia-civil-de-sp/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Como as tempestades de calor alimentam os incêndios apocalípticos",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/como-as-tempestades-de-calor-alimentam-os-incendios-apocalipticos/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "BR",
+      "label": "Google Trends (BR)",
+      "trends": [
+        {
+          "title": "dólar hoje",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=dólar hoje&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "visto americano",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visto americano&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imigração EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imigração EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "brasileiro nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=brasileiro nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "green card",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=green card&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "abrir empresa nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=abrir empresa nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "quanto custa viajar para os EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=quanto custa viajar para os EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "inteligência artificial 2025",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=inteligência artificial 2025&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imposto nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imposto nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "saúde nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=saúde nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "sections_us": [
+    {
+      "platform": "youtube",
+      "region": "US",
+      "label": "YouTube (US)",
+      "trends": [
+        {
+          "title": "AVENGERS: DOOMSDAY | Doom Battle (2026) Movie CLIP 4K",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=tK8Cbe7xozw",
+          "score": 4.27,
+          "region": "US",
+          "views": 287011
+        },
+        {
+          "title": "Avengers Doomsday New Footage Breakdown | Doctor Doom Dark Magic Revealed!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=5tJlmU6wE0w",
+          "score": 3.61,
+          "region": "US",
+          "views": 693189
+        },
+        {
+          "title": "X-MEN 2028 | Spider-Man Brand New Day Post Credit Scene!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=Rh-IZvqyPX8",
+          "score": 2.48,
+          "region": "US",
+          "views": 472574
+        },
+        {
+          "title": "Iron Man Got Pulled From The Game Awards",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=x2DU2LMuv0c",
+          "score": 1.12,
+          "region": "US",
+          "views": 30930
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "US",
+      "label": "Notícias (US)",
+      "trends": [
+        {
+          "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Jeffries creates a kitchen Cabinet of close allies",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/04/jeffries-house-democrats-delbene-horsford-dccc",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Supreme Court clears way for first U.S. military execution in 65 years",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/04/supreme-court-fort-hood-execution-nidal-hasan",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "How one GOP senator got Trump to stop tilting at windmills",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/04/shelly-moore-capito-trump-wind-windmills",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Merz to tell Holocaust survivors he is \"deeply ashamed\" of rising antisemitism in Germany",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/04/friedrich-merz-ashamed-antisemitism-germany",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "DoorDash impacted by an AI cyberattack: Here's what to know",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/policy/technology/6260030-doordash-ai-cybersecurity-breach-what-to-know/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Duffy to keep John Wayne Airport's name in FAA's system despite removal vote",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/state-watch/6260138-duffy-keeps-john-wayne-airport/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Trump reacts to 'sleazebag' Bolton's sentence: 'This is what should happen'",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/regulation/court-battles/6260107-donald-trump-john-bolton-sentencing-reaction/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Senate Commerce members push to join Lutnick hearing",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "US",
+      "label": "Google Trends (US)",
+      "trends": [
+        {
+          "title": "minimum wage",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=minimum wage&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "cost of living",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=cost of living&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "visa application",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visa application&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "AI automation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=AI automation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "viral trends",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=viral trends&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "moving to USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=moving to USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "start a business USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=start a business USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "passive income ideas",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=passive income ideas&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "immigration USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=immigration USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "deportation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=deportation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "br_us_connections": [
+    {
+      "topic": "trump",
+      "count": 13,
+      "score": 60.0,
+      "sample_titles": [
+        "Ex-assessor de Trump, John Bolton é condenado a 6 meses de prisão",
+        "Trump promove fábrica da TSMC enquanto escândalo da Nvidia ofusca aposta em IA",
+        "Trump’s Legacy Is an Uglier Capital and an Uglier World",
+        "Trump-Appointed Judge Rebukes ICE Over 'Nearly Unimaginable' Failures After Agency Deports Man in Defiance of Court Order",
+        "Report: Donald Trump, Hakeem Jeffries Discuss Healthcare, Immigration in First Conversation Since Election Day"
+      ]
+    },
+    {
+      "topic": "nvidia",
+      "count": 7,
+      "score": 60.0,
+      "sample_titles": [
+        "Chips da Nvidia são contrabandeados para fora dos EUA, admite CEO durante audiência no Senado",
+        "Trump promove fábrica da TSMC enquanto escândalo da Nvidia ofusca aposta em IA",
+        "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+        "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+        "What we learned from Nvidia CEO Jensen Huang's Senate testimony"
+      ]
+    },
+    {
+      "topic": "bolton",
+      "count": 6,
+      "score": 90.0,
+      "sample_titles": [
+        "Ex-assessor de Trump, John Bolton é condenado a 6 meses de prisão",
+        "John Bolton sentenced to 6 months in prison over sharing classified materials",
+        "Trump critic John Bolton gets six months behind bars",
+        "Trump reacts to 'sleazebag' Bolton's sentence: 'This is what should happen'"
+      ]
+    },
+    {
+      "topic": "john bolton",
+      "count": 5,
+      "score": 85.0,
+      "sample_titles": [
+        "Ex-assessor de Trump, John Bolton é condenado a 6 meses de prisão",
+        "John Bolton sentenced to 6 months in prison over sharing classified materials",
+        "Trump critic John Bolton gets six months behind bars",
+        "John Bolton sentenced to 6 months in prison in classified documents case"
+      ]
+    },
+    {
+      "topic": "online",
+      "count": 4,
+      "score": 25.0,
+      "sample_titles": [
+        "Projetos de lei sobre jogos online viabilizados pelo PSD",
+        "como ganhar dinheiro online",
+        "Report: ICE Deployed Recruits After a Few Hours of Online Training",
+        "how to learn online"
+      ]
+    },
+    {
+      "topic": "doomsday",
+      "count": 4,
+      "score": 2.55,
+      "sample_titles": [
+        "EXPLICADO! VINGADORES DOOMSDAY CENA EXTENDIDA TRAILER CCXP",
+        "AVENGERS: DOOMSDAY TV SPOT – THE  DOOM WORLD WILL BOW!",
+        "Avengers Doomsday New Footage Breakdown | Doctor Doom Dark Magic Revealed!",
+        "AVENGERS: DOOMSDAY | Doom Battle (2026) Movie CLIP 4K"
+      ]
+    },
+    {
+      "topic": "avengers doomsday",
+      "count": 3,
+      "score": 3.09,
+      "sample_titles": [
+        "AVENGERS: DOOMSDAY TV SPOT – THE  DOOM WORLD WILL BOW!",
+        "Avengers Doomsday New Footage Breakdown | Doctor Doom Dark Magic Revealed!",
+        "AVENGERS: DOOMSDAY | Doom Battle (2026) Movie CLIP 4K"
+      ]
+    },
+    {
+      "topic": "avengers",
+      "count": 3,
+      "score": 3.09,
+      "sample_titles": [
+        "AVENGERS: DOOMSDAY TV SPOT – THE  DOOM WORLD WILL BOW!",
+        "Avengers Doomsday New Footage Breakdown | Doctor Doom Dark Magic Revealed!",
+        "AVENGERS: DOOMSDAY | Doom Battle (2026) Movie CLIP 4K"
+      ]
+    },
+    {
+      "topic": "nolan",
+      "count": 2,
+      "score": 60.0,
+      "sample_titles": [
+        "Critics Choice 2027: 'A Odisseia', de Christopher Nolan, lidera com 19 indicações; veja a lista",
+        "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers"
+      ]
+    },
+    {
+      "topic": "warren",
+      "count": 2,
+      "score": 60.0,
+      "sample_titles": [
+        "Warren Buffett manteve o casamento enquanto vivia com outra mulher por quase 30 anos; entenda",
+        "Legendary investor Warren Buffett dies"
+      ]
+    }
+  ],
+  "cross_platform": [
+    {
+      "topic": "dólar",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 50.0,
+      "sample_titles": [
+        "Dólar fecha estável e termina o dia cotado a R$ 5,58",
+        "Dólar supera R$ 5,70 e avança 3,5% na semana, apesar de payroll fraco: o que explica?",
+        "dólar hoje"
+      ]
+    },
+    {
+      "topic": "digital",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Digital IDs raise underage drinking and privacy concerns",
+        "digital marketing tips"
+      ]
+    },
+    {
+      "topic": "amanhã",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 43.5,
+      "sample_titles": [
+        "Ferrugem - O Que Eu Faço Amanhã (Legado: Ferrugem Canta Alcione)",
+        "Suprema Corte dos EUA rejeita pedido para suspender execução por fuzilamento marcada para amanhã",
+        "Execução por fuzilamento de ex-major pode acontecer amanhã nos EUA"
+      ]
+    },
+    {
+      "topic": "visto",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 43.33,
+      "sample_titles": [
+        "O processo de paz visto de Moscovo",
+        "Jato é visto sobrevoando Cuba, que denuncia violação de seu espaço aéreo",
+        "visto americano"
+      ]
+    },
+    {
+      "topic": "mundial",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 43.25,
+      "sample_titles": [
+        "SINDAROV Vs GUKESH - GUKESH OBRIGADO A VENCER!!!  MUNDIAL DE XADREZ AO VIVO!!!",
+        "Christine Lagarde é eleita presidente do Fórum Econômico Mundial após saída de Klaus Schwab"
+      ]
+    },
+    {
+      "topic": "quando",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.08,
+      "sample_titles": [
+        "Me Ama Quando Bebe",
+        "Supermercados vão fechar até 2h mais cedo no ES com fim da escala 6x1; veja horários e quando começa"
+      ]
+    },
+    {
+      "topic": "healthcare",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 30.0,
+      "sample_titles": [
+        "Report: Donald Trump, Hakeem Jeffries Discuss Healthcare, Immigration in First Conversation Since Election Day",
+        "‘You Cut Medicaid by $1 Trillion’: Van Hollen Calls BS on JD Vance’s Populist Healthcare Pivot",
+        "healthcare cost"
+      ]
+    },
+    {
+      "topic": "online",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Projetos de lei sobre jogos online viabilizados pelo PSD",
+        "Report: ICE Deployed Recruits After a Few Hours of Online Training",
+        "como ganhar dinheiro online",
+        "how to learn online"
+      ]
+    },
+    {
+      "topic": "immigration",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Report: Donald Trump, Hakeem Jeffries Discuss Healthcare, Immigration in First Conversation Since Election Day",
+        "immigration USA"
+      ]
+    },
+    {
+      "topic": "deportation",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "ICE 'weakened officer readiness' for thousands of recruits in deportation wing by reducing training: watchdog",
+        "deportation"
+      ]
+    },
+    {
+      "topic": "netflix",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 24.56,
+      "sample_titles": [
+        "STEEL BALL RUN JoJo’s Bizarre Adventure 4th STAGE | Official Teaser | Netflix Anime",
+        "O melhor calmante para o coração é essa comédia romântica na Netflix"
+      ]
+    },
+    {
+      "topic": "xadrez",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 23.25,
+      "sample_titles": [
+        "SINDAROV Vs GUKESH - GUKESH OBRIGADO A VENCER!!!  MUNDIAL DE XADREZ AO VIVO!!!",
+        "Aliados de Lula em apuros na Europa complicam ainda mais xadrez global para o Brasil em 2027"
+      ]
+    },
+    {
+      "topic": "world",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 20.69,
+      "sample_titles": [
+        "AVENGERS: DOOMSDAY TV SPOT – THE  DOOM WORLD WILL BOW!",
+        "Trump’s Legacy Is an Uglier Capital and an Uglier World"
+      ]
+    },
+    {
+      "topic": "cidade",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 15.86,
+      "sample_titles": [
+        "Pedro Paulo & Alex, @anacastelaoficial - Notícia na Cidade [Acústico PPA Deluxe Vol.1]",
+        "Grupo empresarial deve pagar quase R$ 21 milhões por desvio de recursos da Cidade das Águas em Frutal"
+      ]
+    },
+    {
+      "topic": "michele",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 10.12,
+      "sample_titles": [
+        "Perfume Árabe - Michele Andrade e Netto Brito",
+        "Michele Maycoth interpreta sucessos de Maria Gadú em noite romântica no AP"
+      ]
+    }
+  ],
+  "niche_ideas": [
+    {
+      "main_topic": "Dólar",
+      "subtopic": "Como a alta do dólar afeta brasileiros nos EUA",
+      "why_trending": "O dólar está superando R$ 5,70, impactando diretamente o custo de vida e remessas para o Brasil.",
+      "niche_angle": "Explorar como a variação do dólar influencia o poder de compra de brasileiros nos EUA e a remessa de dinheiro para o Brasil.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 7,
+      "source": "InfoMoney",
+      "region": "BR|US",
+      "links": [
+        "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-04T20:27:20.126428"
+    },
+    {
+      "main_topic": "Visto",
+      "subtopic": "Atualizações sobre vistos: o que brasileiros precisam saber agora",
+      "why_trending": "Discussões sobre vistos americanos estão em alta, especialmente com recentes mudanças nas políticas de imigração.",
+      "niche_angle": "Informar os brasileiros sobre as últimas atualizações e o impacto nas suas situações de imigração nos EUA.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 6,
+      "source": "news",
+      "region": "BR|US",
+      "links": [
+        "https://g1.globo.com/mundo/noticia/2026/12/04/jato-e-visto-sobrevoando-cuba-que-denuncia-violacao-de-seu-espaco-aereo.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-04T20:27:20.126437"
+    },
+    {
+      "main_topic": "Imigração",
+      "subtopic": "Impactos das novas leis de imigração nos EUA",
+      "why_trending": "A imigração e as políticas relacionadas são tópicos quentes, especialmente com a recente conversa entre líderes sobre saúde e imigração.",
+      "niche_angle": "Debater como essas novas políticas podem afetar brasileiros que vivem nos EUA e suas perspectivas de permanência.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 5,
+      "source": "news",
+      "region": "BR|US",
+      "links": [
+        "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-04T20:27:20.126441"
+    },
+    {
+      "main_topic": "Healthcare",
+      "subtopic": "Custos de saúde nos EUA: o que esperar",
+      "why_trending": "As discussões sobre os custos de saúde nos EUA ganham força, especialmente com os recentes debates políticos.",
+      "niche_angle": "Analisar como os custos de saúde impactam brasileiros imigrantes e o que eles precisam saber para se proteger financeiramente.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news",
+      "region": "BR|US",
+      "links": [
+        "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-04T20:27:20.126447"
+    },
+    {
+      "main_topic": "Negócios Online",
+      "subtopic": "Como ganhar dinheiro online nos EUA",
+      "why_trending": "A busca por renda extra online cresce, especialmente entre imigrantes que buscam diversificar suas fontes de renda.",
+      "niche_angle": "Oferecer dicas práticas e estratégias para brasileiros nos EUA que querem iniciar negócios online.",
+      "video_format": "both",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news",
+      "region": "BR|US",
+      "links": [
+        "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-04T20:27:20.126453"
+    },
+    {
+      "main_topic": "Custo de Vida",
+      "subtopic": "Comparação do custo de vida nos EUA versus Brasil",
+      "why_trending": "As taxas de inflação e custos de vida estão em alta, gerando preocupação entre imigrantes.",
+      "niche_angle": "Comparar como as despesas básicas nos EUA se comparam com as do Brasil e o que isso significa para novos imigrantes.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news",
+      "region": "BR|US",
+      "links": [
+        "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-04T20:27:20.126456"
+    },
+    {
+      "main_topic": "Digital",
+      "subtopic": "A importância de IDs digitais e privacidade nos EUA",
+      "why_trending": "A discussão sobre a privacidade dos dados e a implementação de IDs digitais está crescendo, especialmente após recentes eventos.",
+      "niche_angle": "Debater como essas mudanças podem afetar a privacidade e segurança dos dados dos brasileiros imigrantes.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 7,
+      "source": "news",
+      "region": "BR|US",
+      "links": [
+        "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-04T20:27:20.126460"
+    },
+    {
+      "main_topic": "Entretenimento",
+      "subtopic": "Os melhores memes e trends de 2026",
+      "why_trending": "O TikTok e outras plataformas estão repletos de memes e trends, atraindo a atenção de muitos.",
+      "niche_angle": "Reunir e comentar sobre os memes mais engraçados e tendências que ressoam com a experiência de brasileiros nos EUA.",
+      "video_format": "short",
+      "urgency": "medium",
+      "ease": 4,
+      "source": "news",
+      "region": "BR|US",
+      "links": [
+        "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml"
+      ],
+      "platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "collected_at": "2026-12-04T20:27:20.126467"
+    },
+    {
+      "main_topic": "Direito & Legal",
+      "subtopic": "Mudanças nas leis de imigração e seus efeitos",
+      "why_trending": "As recentes decisões legais estão moldando o futuro da imigração nos EUA, especialmente após debates políticos.",
+      "niche_angle": "Discutir como as mudanças nas leis afetam os brasileiros vivendo nos EUA e o que eles precisam saber.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news",
+      "region": "BR|US",
+      "links": [
+        "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-04T20:27:20.126471"
+    },
+    {
+      "main_topic": "Economia & Mercado",
+      "subtopic": "O que esperar da economia americana em 2027",
+      "why_trending": "Análises sobre a economia estão em alta, especialmente com as previsões de inflação e crescimento.",
+      "niche_angle": "Explorar como as tendências econômicas podem impactar brasileiros imigrantes nos EUA em suas finanças pessoais.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news",
+      "region": "BR|US",
+      "links": [
+        "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-04T20:27:20.126475"
+    }
+  ]
+}
