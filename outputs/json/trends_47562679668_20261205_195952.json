@@ -1,0 +1,993 @@
+{
+  "generated_at": "2026-12-05T19:59:52.385398",
+  "run_id": "47562679668",
+  "summary": {
+    "total_br": 30,
+    "total_us": 26,
+    "br_us_connections": 10,
+    "cross_platform_topics": 15,
+    "niche_ideas": 9
+  },
+  "sections_br": [
+    {
+      "platform": "youtube",
+      "region": "BR",
+      "label": "YouTube (BR)",
+      "trends": [
+        {
+          "title": "Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=jvnKh_znwuE",
+          "score": 32.42,
+          "region": "BR",
+          "views": 5403723
+        },
+        {
+          "title": "Wesley Safadão - Devagarinho - Viva WS no Modo Prime",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=YlfnMZCLUVI",
+          "score": 14.29,
+          "region": "BR",
+          "views": 4564503
+        },
+        {
+          "title": "Thales Lessa, Panda, Humberto e Ronaldo, Ícaro e Gilmar, Cê Ta Doido - Tá Vivendo Errado",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=FHjoDIfg8oc",
+          "score": 10.35,
+          "region": "BR",
+          "views": 3162298
+        },
+        {
+          "title": "Hungria - Filho (Videoclipe Oficial) #Constelação",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=uEOygmCoYnQ",
+          "score": 9.69,
+          "region": "BR",
+          "views": 2235056
+        },
+        {
+          "title": "Pedro Paulo & Alex, @anacastelaoficial - Notícia na Cidade [Acústico PPA Deluxe Vol.1]",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=GIyOtdjlv-o",
+          "score": 8.66,
+          "region": "BR",
+          "views": 1944113
+        },
+        {
+          "title": "Avengers: Doomsday | New Teaser Trailer | Get Your Tickets and Assemble at TGV",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=rKNlJCtqrD8",
+          "score": 5.74,
+          "region": "BR",
+          "views": 896855
+        },
+        {
+          "title": "Simaria - Whisky com Saudade (Ao Vivo)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=DV3A98T6ERo",
+          "score": 4.45,
+          "region": "BR",
+          "views": 251176
+        },
+        {
+          "title": "Resenha dos Amigos 4.0 (feat. J.Eskine, Dlima7, Davi Motta, Iguzin, Ana Liz, Sofia Reis, Camila...",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=i-z6xtJuZEM",
+          "score": 1.79,
+          "region": "BR",
+          "views": 496000
+        },
+        {
+          "title": "Ferrugem - O Que Eu Faço Amanhã (Legado: Ferrugem Canta Alcione)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=6v8iaDNgP6E",
+          "score": 1.72,
+          "region": "BR",
+          "views": 386559
+        },
+        {
+          "title": "PEDRO SAMPAIO, MC Marsha, MC Iguinho CT, Gordinho Bolado - BATE COXA (Dance Video)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=6R17UPuUdyg",
+          "score": 1.39,
+          "region": "BR",
+          "views": 313094
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "BR",
+      "label": "Notícias (BR)",
+      "trends": [
+        {
+          "title": "Ex-major fuzilado nos EUA cometeu atentado contra base militar em 2009",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/05/ex-major-fuzilado-nos-eua-atentado-base-militar-2009.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "EUA executam por fuzilamento ex-major condenado por atentado a base militar",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/05/eua-executam-por-fuzilamento-ex-major-condenado-por-atentado-a-base-militar.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Mercedes fecha acordo trabalhista para evitar fechamento de fábricas na Alemanha",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/business/mercedes-fecha-acordo-trabalhista-para-evitar-fechamento-de-fabricas-na-alemanha/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Luigi Mangione pede em carta a juiza pena de, no máximo, 25 anos de prisão",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/luigi-mangione-pede-em-carta-a-juiza-pena-de-no-maximo-25-anos-de-prisao/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Moraes pede vista em julgamento sobre escola cívico-militar em São Paulo",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar-em-sao-paulo/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Homem está em estado grave após ser baleado por agente do ICE no Texas",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/homem-esta-em-estado-grave-apos-ser-baleado-por-agente-do-ice-no-texas/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA sobre segurança digital",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "'Bife de tartaruga' é vendido em mercados de Cuba; falta de combustível paralisou fiscalização de comércio ilegal",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/05/bife-de-tartaruga-e-vendido-em-mercados-de-cuba.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Arqueólogos descobrem tumbas reais maias intactas na Guatemala",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/ciencia/noticia/2026/12/05/arqueologos-descobrem-tumbas-reais-maias-intactas-na-guatemala.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Fuzilamento nos EUA: defesa de ex-major faz último apelo à Suprema Corte horas antes da sentença",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/05/fuzilamento-nos-eua-defesa-de-ex-major-recorre-a-suprema-corte-horas-antes-da-sentenca.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "BR",
+      "label": "Google Trends (BR)",
+      "trends": [
+        {
+          "title": "dólar hoje",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=dólar hoje&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "visto americano",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visto americano&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imigração EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imigração EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "brasileiro nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=brasileiro nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "green card",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=green card&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "abrir empresa nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=abrir empresa nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "quanto custa viajar para os EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=quanto custa viajar para os EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "inteligência artificial 2025",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=inteligência artificial 2025&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imposto nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imposto nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "saúde nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=saúde nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "sections_us": [
+    {
+      "platform": "youtube",
+      "region": "US",
+      "label": "YouTube (US)",
+      "trends": [
+        {
+          "title": "Marvel’s Iron Man | Official Reveal Trailer",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=qb2ngsLuFd8",
+          "score": 55.57,
+          "region": "US",
+          "views": 19008266
+        },
+        {
+          "title": "skibidi toilet 83 (part 3)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=e07HktRsbKk",
+          "score": 28.12,
+          "region": "US",
+          "views": 6320297
+        },
+        {
+          "title": "AVENGERS: DOOMSDAY | Doom Battle (2026) Movie CLIP 4K",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=tK8Cbe7xozw",
+          "score": 2.86,
+          "region": "US",
+          "views": 672810
+        },
+        {
+          "title": "Avengers Doomsday New Footage Breakdown | Doctor Doom Dark Magic Revealed!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=5tJlmU6wE0w",
+          "score": 2.44,
+          "region": "US",
+          "views": 781895
+        },
+        {
+          "title": "AVENGERS DOOMSDAY TRAILER CCXP Footage Breakdown & Easter Eggs",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=jqLGiBu8XxU",
+          "score": 2.02,
+          "region": "US",
+          "views": 398670
+        },
+        {
+          "title": "ImDontai Reacts To Marvel's Iron Man - Reveal Trailer",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=2jYQB3omkGI",
+          "score": 0.65,
+          "region": "US",
+          "views": 108757
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "US",
+      "label": "Notícias (US)",
+      "trends": [
+        {
+          "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "U.S. military executes Fort Hood shooter by firing squad",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/05/fort-hood-nidal-hasan-execution-firing-squad",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Fort Hood shooter Nidal Hasan executed by firing squad",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/administration/6260650-nidal-hasan-executed-fort-hood/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Supreme Court again denies Hasan's motion to delay execution",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/regulation/court-battles/6261242-court-denies-nidal-hasan-delay/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "America's surveillance system is bad — and it’s about to get much worse",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/opinion/technology/6259928-ai-agents-digital-surveillance/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Congress should fund foreign aid to prevent more than 14 million deaths",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/opinion/white-house/6260598-usaid-funding-deaths-trump-musk/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Why Waltz's move from the U.N. to press secretary is actually a promotion",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/05/waltz-press-secretary-trump-promotion",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "US",
+      "label": "Google Trends (US)",
+      "trends": [
+        {
+          "title": "minimum wage",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=minimum wage&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "cost of living",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=cost of living&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "visa application",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visa application&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "AI automation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=AI automation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "viral trends",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=viral trends&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "moving to USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=moving to USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "start a business USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=start a business USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "passive income ideas",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=passive income ideas&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "immigration USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=immigration USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "deportation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=deportation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "br_us_connections": [
+    {
+      "topic": "trump",
+      "count": 13,
+      "score": 52.0,
+      "sample_titles": [
+        "Não gostei das eleições no Brasil, mas gosto do Lula, diz Trump",
+        "De Billie Holiday a mecânicos e boxeador que não pagou imposto: a extensa lista de perdoados por Trump",
+        "How Melania Trump is working alone on Russia and Ukraine",
+        "Trump-Appointed Judge Rebukes ICE Over 'Nearly Unimaginable' Failures After Agency Deports Man in Defiance of Court Order",
+        "Trump pardons jazz singer Billie Holiday, dozens of others"
+      ]
+    },
+    {
+      "topic": "trailer",
+      "count": 9,
+      "score": 15.45,
+      "sample_titles": [
+        "HOMEM-ARANHA: ALÉM DO ARANHAVERSO Trailer Teaser (2027)",
+        "Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027)",
+        "JOGO DO HOMEM DE FERRO CHUTA BUNDAS NO PRIMEIRO TRAILER!",
+        "Marvel’s Iron Man | Official Reveal Trailer",
+        "AVENGERS DOOMSDAY TRAILER CCXP Footage Breakdown & Easter Eggs"
+      ]
+    },
+    {
+      "topic": "hasan",
+      "count": 5,
+      "score": 80.0,
+      "sample_titles": [
+        "Quem é Nidal Hasan, ex-major que deve ser o 1º militar fuzilado pelas Forças Armadas dos EUA desde 1945",
+        "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+        "Fort Hood shooter Nidal Hasan executed by firing squad",
+        "Supreme Court again denies Hasan's motion to delay execution"
+      ]
+    },
+    {
+      "topic": "doomsday",
+      "count": 5,
+      "score": 2.76,
+      "sample_titles": [
+        "EXPLICADO! VINGADORES DOOMSDAY CENA EXTENDIDA TRAILER CCXP",
+        "Avengers: Doomsday | New Teaser Trailer | Get Your Tickets and Assemble at TGV",
+        "AVENGERS DOOMSDAY TRAILER CCXP Footage Breakdown & Easter Eggs",
+        "AVENGERS: DOOMSDAY | Doom Battle (2026) Movie CLIP 4K",
+        "Avengers Doomsday New Footage Breakdown | Doctor Doom Dark Magic Revealed!"
+      ]
+    },
+    {
+      "topic": "nidal",
+      "count": 4,
+      "score": 75.0,
+      "sample_titles": [
+        "Quem é Nidal Hasan, ex-major que deve ser o 1º militar fuzilado pelas Forças Armadas dos EUA desde 1945",
+        "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+        "Fort Hood shooter Nidal Hasan executed by firing squad",
+        "Live updates: Nidal Hasan executed at Fort Hood"
+      ]
+    },
+    {
+      "topic": "nidal hasan",
+      "count": 4,
+      "score": 75.0,
+      "sample_titles": [
+        "Quem é Nidal Hasan, ex-major que deve ser o 1º militar fuzilado pelas Forças Armadas dos EUA desde 1945",
+        "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+        "Fort Hood shooter Nidal Hasan executed by firing squad",
+        "Live updates: Nidal Hasan executed at Fort Hood"
+      ]
+    },
+    {
+      "topic": "warren buffett",
+      "count": 4,
+      "score": 45.0,
+      "sample_titles": [
+        "Quer investir como Warren Buffett? 4 livros e 1 leitura de graça explicam o método dele",
+        "Ilhan Omar faces backlash after saying that Warren Buffett is not an American icon; Riley Gaines says, 'You aren't even American'",
+        "How Warren Buffett's fortune quietly fueled global family planning efforts",
+        "Legendary investor Warren Buffett dies"
+      ]
+    },
+    {
+      "topic": "warren",
+      "count": 4,
+      "score": 45.0,
+      "sample_titles": [
+        "Quer investir como Warren Buffett? 4 livros e 1 leitura de graça explicam o método dele",
+        "Ilhan Omar faces backlash after saying that Warren Buffett is not an American icon; Riley Gaines says, 'You aren't even American'",
+        "How Warren Buffett's fortune quietly fueled global family planning efforts",
+        "Legendary investor Warren Buffett dies"
+      ]
+    },
+    {
+      "topic": "buffett",
+      "count": 4,
+      "score": 45.0,
+      "sample_titles": [
+        "Quer investir como Warren Buffett? 4 livros e 1 leitura de graça explicam o método dele",
+        "Ilhan Omar faces backlash after saying that Warren Buffett is not an American icon; Riley Gaines says, 'You aren't even American'",
+        "How Warren Buffett's fortune quietly fueled global family planning efforts",
+        "Legendary investor Warren Buffett dies"
+      ]
+    },
+    {
+      "topic": "avengers",
+      "count": 4,
+      "score": 3.26,
+      "sample_titles": [
+        "Avengers: Doomsday | New Teaser Trailer | Get Your Tickets and Assemble at TGV",
+        "AVENGERS DOOMSDAY TRAILER CCXP Footage Breakdown & Easter Eggs",
+        "AVENGERS: DOOMSDAY | Doom Battle (2026) Movie CLIP 4K",
+        "Avengers Doomsday New Footage Breakdown | Doctor Doom Dark Magic Revealed!"
+      ]
+    }
+  ],
+  "cross_platform": [
+    {
+      "topic": "paulo",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 54.33,
+      "sample_titles": [
+        "Pedro Paulo & Alex, @anacastelaoficial - Notícia na Cidade [Acústico PPA Deluxe Vol.1]",
+        "Moraes pede vista em julgamento sobre escola cívico-militar em São Paulo"
+      ]
+    },
+    {
+      "topic": "vista",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 50.02,
+      "sample_titles": [
+        "Ponto de Vista",
+        "Moraes pede vista em julgamento sobre escola cívico-militar em São Paulo"
+      ]
+    },
+    {
+      "topic": "official",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 49.33,
+      "sample_titles": [
+        "Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027)",
+        "Marvel’s Iron Man | Official Reveal Trailer",
+        "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage"
+      ]
+    },
+    {
+      "topic": "mundo",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 45.17,
+      "sample_titles": [
+        "A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 - DG e Batidão Stronda, MC Jvila e Convidados",
+        "Luanda- cidade mais cara do mundo e fala português",
+        "Como é o jato executivo que entrou para o Guinness como o mais rápido do mundo",
+        "Cientistas descobrem duas novas espécies do 'animal mais resistente do mundo'"
+      ]
+    },
+    {
+      "topic": "digital",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA sobre segurança digital",
+        "digital marketing tips"
+      ]
+    },
+    {
+      "topic": "estados",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Após 81 anos, Estados Unidos executam condenado por fuzilamento",
+        "vida nos Estados Unidos"
+      ]
+    },
+    {
+      "topic": "estados unidos",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Após 81 anos, Estados Unidos executam condenado por fuzilamento",
+        "vida nos Estados Unidos"
+      ]
+    },
+    {
+      "topic": "unidos",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Após 81 anos, Estados Unidos executam condenado por fuzilamento",
+        "vida nos Estados Unidos"
+      ]
+    },
+    {
+      "topic": "empresa",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "'Game of Thrones' na vida real? Empresa anuncia nascimento de mais dois 'lobos-terríveis'",
+        "abrir empresa nos EUA"
+      ]
+    },
+    {
+      "topic": "visto",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 43.33,
+      "sample_titles": [
+        "Helinho de Souza capacita assessores de visto americano",
+        "Como esconder o visto por último e o online no WhatsApp só de algumas pessoas",
+        "visto americano"
+      ]
+    },
+    {
+      "topic": "maior",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.34,
+      "sample_titles": [
+        "A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 - DG e Batidão Stronda, MC Jvila e Convidados",
+        "O Brasil pode ser duas vezes maior para a PepsiCo: falta chegar aonde ela não está"
+      ]
+    },
+    {
+      "topic": "found",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 36.21,
+      "sample_titles": [
+        "Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027)",
+        "“I used to think salary is safety”: Bengaluru man leaves corporate career after 6 years to trade in steel, says he has finally found “Peace” away from PIP and layoff fears"
+      ]
+    },
+    {
+      "topic": "imposto",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 35.0,
+      "sample_titles": [
+        "De Billie Holiday a mecânicos e boxeador que não pagou imposto: a extensa lista de perdoados por Trump",
+        "imposto nos EUA"
+      ]
+    },
+    {
+      "topic": "online",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 33.33,
+      "sample_titles": [
+        "Como esconder o visto por último e o online no WhatsApp só de algumas pessoas",
+        "como ganhar dinheiro online",
+        "how to learn online"
+      ]
+    },
+    {
+      "topic": "homem",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 32.01,
+      "sample_titles": [
+        "HOMEM-ARANHA: ALÉM DO ARANHAVERSO Trailer Teaser (2027)",
+        "JOGO DO HOMEM DE FERRO CHUTA BUNDAS NO PRIMEIRO TRAILER!",
+        "ICE arrasta homem em mercado e joga spray de pimenta em quem tenta ajudar",
+        "Homem de Ferro: Confira todos os heróis e vilões icônicos que apareceram no trailer",
+        "Homem está em estado grave após ser baleado por agente do ICE no Texas"
+      ]
+    }
+  ],
+  "niche_ideas": [
+    {
+      "main_topic": "execução de militar nos EUA",
+      "subtopic": "como o caso Nidal Hasan impacta a segurança e direitos civis",
+      "why_trending": "A execução de Nidal Hasan marca um momento histórico, sendo a primeira desde 1945, gerando debates sobre segurança e direitos humanos nos EUA.",
+      "niche_angle": "Explorar como esse caso afeta a percepção dos brasileiros sobre o sistema judicial americano e suas implicações para imigrantes.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 6,
+      "source": "news:The Hill",
+      "region": "US",
+      "links": [
+        "https://thehill.com/homenews/administration/6260956-live-trump-press-secretary-army-execution/"
+      ],
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "collected_at": "2026-12-05T19:59:52.364460"
+    },
+    {
+      "main_topic": "mercado de criptomoedas",
+      "subtopic": "impacto do alerta dos EUA sobre segurança digital",
+      "why_trending": "O mercado de criptomoedas perdeu mais de US$ 200 bilhões em um dia após alertas sobre segurança, refletindo a instabilidade do setor.",
+      "niche_angle": "Discutir como brasileiros nos EUA podem proteger seus investimentos em criptomoedas e o que isso significa para a economia local.",
+      "video_format": "both",
+      "urgency": "high",
+      "ease": 5,
+      "source": "news:G1 Economia",
+      "region": "BR",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-05T19:59:52.364469"
+    },
+    {
+      "main_topic": "visto americano",
+      "subtopic": "dicas para brasileiros sobre como evitar problemas",
+      "why_trending": "O tema do visto voltou à tona com várias notícias sobre imigrantes enfrentando dificuldades nos EUA.",
+      "niche_angle": "Oferecer conselhos práticos para brasileiros sobre como lidar com questões de visto e imigração nos EUA, baseando-se nas experiências recentes.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 7,
+      "source": "news:Exame",
+      "region": "BR",
+      "links": [
+        "https://exame.com/tecnologia/examelab/como-esconder-o-visto-por-ultimo-e-o-online-no-whatsapp-so-de-algumas-pessoas/"
+      ],
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-05T19:59:52.364478"
+    },
+    {
+      "main_topic": "empresas nos EUA",
+      "subtopic": "abrindo uma empresa na América",
+      "why_trending": "Com o aumento do empreendedorismo, muitos brasileiros buscam informações sobre como abrir e administrar uma empresa nos EUA.",
+      "niche_angle": "Explorar as etapas práticas para brasileiros que desejam abrir um negócio nos EUA, destacando os desafios e oportunidades.",
+      "video_format": "both",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news:Exame",
+      "region": "BR",
+      "links": [
+        "https://exame.com/ciencia/game-of-thrones-na-vida-real-empresa-anuncia-nascimento-de-mais-dois-lobos-terriveis/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-05T19:59:52.364482"
+    },
+    {
+      "main_topic": "direitos civis nos EUA",
+      "subtopic": "o que a execução de militares significa para os imigrantes",
+      "why_trending": "A execução de Nidal Hasan levanta questões sobre direitos civis e o sistema legal americano.",
+      "niche_angle": "Analisar como eventos como esse afetam os direitos dos imigrantes e o que eles precisam saber para se proteger.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news:The Hill",
+      "region": "US",
+      "links": [
+        "https://thehill.com/homenews/administration/6260956-live-trump-press-secretary-army-execution/"
+      ],
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-05T19:59:52.364486"
+    },
+    {
+      "main_topic": "educação e segurança digital",
+      "subtopic": "como proteger seus dados nos EUA",
+      "why_trending": "Com o aumento das preocupações sobre segurança digital, especialmente após alertas dos EUA, é crucial entender como se proteger.",
+      "niche_angle": "Fornecer dicas práticas para brasileiros sobre como manter seus dados seguros enquanto vivem nos EUA.",
+      "video_format": "both",
+      "urgency": "medium",
+      "ease": 4,
+      "source": "news:Axios",
+      "region": "US",
+      "links": [
+        "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears"
+      ],
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-05T19:59:52.364492"
+    },
+    {
+      "main_topic": "economia e mercado",
+      "subtopic": "o que a inflação significa para os brasileiros nos EUA",
+      "why_trending": "Os desafios econômicos enfrentados pelos EUA estão causando preocupações sobre o custo de vida e inflação.",
+      "niche_angle": "Discutir como a inflação nos EUA impacta os brasileiros que vivem e trabalham aqui, incluindo dicas de economia.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 7,
+      "source": "news:G1 Economia",
+      "region": "BR",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-05T19:59:52.364496"
+    },
+    {
+      "main_topic": "estilo de vida nos EUA",
+      "subtopic": "rotina de brasileiros e o que mudou",
+      "why_trending": "Com as mudanças sociais e econômicas, muitos brasileiros estão adaptando suas rotinas ao viver nos EUA.",
+      "niche_angle": "Compartilhar histórias pessoais e desafios que brasileiros enfrentam na adaptação à vida americana.",
+      "video_format": "short",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news:G1 Mundo",
+      "region": "BR",
+      "links": [
+        "https://g1.globo.com/mundo/noticia/2026/12/05/quem-e-nidal-hasan-ex-major-que-deve-ser-o-1o-militar-fuzilado-pelas-forcas-armadas-dos-eua-desde-1945.ghtml"
+      ],
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-05T19:59:52.364504"
+    },
+    {
+      "main_topic": "trabalho e renda nos EUA",
+      "subtopic": "como se adaptar a novas realidades de trabalho",
+      "why_trending": "A evolução do mercado de trabalho nos EUA está gerando novas oportunidades e desafios para imigrantes.",
+      "niche_angle": "Fornecer insights sobre como brasileiros podem se adaptar e prosperar no mercado de trabalho americano.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news:InfoMoney",
+      "region": "BR",
+      "links": [
+        "https://www.infomoney.com.br/mundo/luigi-mangione-pede-em-carta-a-juiza-pena-de-no-maximo-25-anos-de-prisao/"
+      ],
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-05T19:59:52.364508"
+    }
+  ]
+}

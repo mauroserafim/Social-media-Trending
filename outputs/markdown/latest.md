@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 04/12/2026 20:27 UTC
+# 📊 Tendências em Alta — 05/12/2026 19:59 UTC
 
-**Run:** `47418565979` | **BR:** 30 trends | **US:** 24 trends | **Nicho:** 10 ideias
+**Run:** `47562679668` | **BR:** 30 trends | **US:** 26 trends | **Nicho:** 9 ideias
 
 
 ---
@@ -11,29 +11,29 @@
 
 #### 📺 YouTube (BR) — Top 10
 
- 1. Marvel’s Iron Man | Official Reveal Trailer · [https://youtube.com/watch?v=qb2ngsLuFd8](https://youtube.com/watch?v=qb2ngsLuFd8)
- 2. skibidi toilet 83 (part 3) · [https://youtube.com/watch?v=e07HktRsbKk](https://youtube.com/watch?v=e07HktRsbKk)
- 3. Simaria - Como Você Fazia (Ao Vivo) · [https://youtube.com/watch?v=mtdHlDa8kCs](https://youtube.com/watch?v=mtdHlDa8kCs)
- 4. Love is Blind (Feat. Jung Kook of BTS) · [https://youtube.com/watch?v=12s3TIigzeI](https://youtube.com/watch?v=12s3TIigzeI)
+ 1. Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027) · [https://youtube.com/watch?v=jvnKh_znwuE](https://youtube.com/watch?v=jvnKh_znwuE)
+ 2. Wesley Safadão - Devagarinho - Viva WS no Modo Prime · [https://youtube.com/watch?v=YlfnMZCLUVI](https://youtube.com/watch?v=YlfnMZCLUVI)
+ 3. Thales Lessa, Panda, Humberto e Ronaldo, Ícaro e Gilmar, Cê Ta Doido - Tá Vivendo Errado · [https://youtube.com/watch?v=FHjoDIfg8oc](https://youtube.com/watch?v=FHjoDIfg8oc)
+ 4. Hungria - Filho (Videoclipe Oficial) #Constelação · [https://youtube.com/watch?v=uEOygmCoYnQ](https://youtube.com/watch?v=uEOygmCoYnQ)
  5. Pedro Paulo & Alex, @anacastelaoficial - Notícia na Cidade [Acústico PPA Deluxe Vol.1] · [https://youtube.com/watch?v=GIyOtdjlv-o](https://youtube.com/watch?v=GIyOtdjlv-o)
- 6. Panic Carefully | Official Teaser Trailer · [https://youtube.com/watch?v=sjLK-uc_axg](https://youtube.com/watch?v=sjLK-uc_axg)
- 7. STEEL BALL RUN JoJo’s Bizarre Adventure 4th STAGE | Official Teaser | Netflix Anime · [https://youtube.com/watch?v=13wjnh_3gx8](https://youtube.com/watch?v=13wjnh_3gx8)
- 8. Wesley Safadão - Devagarinho - Viva WS no Modo Prime · [https://youtube.com/watch?v=YlfnMZCLUVI](https://youtube.com/watch?v=YlfnMZCLUVI)
- 9. Hungria - Filho (Videoclipe Oficial) #Constelação · [https://youtube.com/watch?v=uEOygmCoYnQ](https://youtube.com/watch?v=uEOygmCoYnQ)
-10. SINDAROV Vs GUKESH - GUKESH OBRIGADO A VENCER!!!  MUNDIAL DE XADREZ AO VIVO!!! · [https://youtube.com/watch?v=dPYJKpfPnJg](https://youtube.com/watch?v=dPYJKpfPnJg)
+ 6. Avengers: Doomsday | New Teaser Trailer | Get Your Tickets and Assemble at TGV · [https://youtube.com/watch?v=rKNlJCtqrD8](https://youtube.com/watch?v=rKNlJCtqrD8)
+ 7. Simaria - Whisky com Saudade (Ao Vivo) · [https://youtube.com/watch?v=DV3A98T6ERo](https://youtube.com/watch?v=DV3A98T6ERo)
+ 8. Resenha dos Amigos 4.0 (feat. J.Eskine, Dlima7, Davi Motta, Iguzin, Ana Liz, Sofia Reis, Camila... · [https://youtube.com/watch?v=i-z6xtJuZEM](https://youtube.com/watch?v=i-z6xtJuZEM)
+ 9. Ferrugem - O Que Eu Faço Amanhã (Legado: Ferrugem Canta Alcione) · [https://youtube.com/watch?v=6v8iaDNgP6E](https://youtube.com/watch?v=6v8iaDNgP6E)
+10. PEDRO SAMPAIO, MC Marsha, MC Iguinho CT, Gordinho Bolado - BATE COXA (Dance Video) · [https://youtube.com/watch?v=6R17UPuUdyg](https://youtube.com/watch?v=6R17UPuUdyg)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. IA da Meta pode dedurar quem não te segue de volta no Instagram; veja como fazer · [https://g1.globo.com/tecnologia/noticia/2026/12/04/descobrir-quem-nao-segue-de-volta-instagram.ghtml](https://g1.globo.com/tecnologia/noticia/2026/12/04/descobrir-quem-nao-segue-de-volta-instagram.ghtml)
- 2. Suprema Corte dos EUA rejeita pedido para suspender execução por fuzilamento marcada para amanhã · [https://g1.globo.com/mundo/noticia/2026/12/04/suprema-corte-dos-eua-nao-suspende-execucao-por-fuzilamento-de-autor-de-massacre-em-base-miliar.ghtml](https://g1.globo.com/mundo/noticia/2026/12/04/suprema-corte-dos-eua-nao-suspende-execucao-por-fuzilamento-de-autor-de-massacre-em-base-miliar.ghtml)
- 3. Sob pressão, MP da Paraíba suspende pregão de R$ 13 mi para fornecer 280 iPhones · [https://www.infomoney.com.br/politica/sob-pressao-mp-da-paraiba-suspende-pregao-de-r-13-mi-para-fornecer-280-iphones/](https://www.infomoney.com.br/politica/sob-pressao-mp-da-paraiba-suspende-pregao-de-r-13-mi-para-fornecer-280-iphones/)
- 4. Dólar supera R$ 5,70 e avança 3,5% na semana, apesar de payroll fraco: o que explica? · [https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/)
- 5. Lula diz que apoiadores de ministra negra para o STF ‘não podem ter pressa’ · [https://www.infomoney.com.br/politica/lula-diz-que-apoiadores-de-ministra-negra-para-o-stf-nao-podem-ter-pressa/](https://www.infomoney.com.br/politica/lula-diz-que-apoiadores-de-ministra-negra-para-o-stf-nao-podem-ter-pressa/)
- 6. Agência da OMS diz que fumar maconha provavelmente causa câncer · [https://www.infomoney.com.br/mundo/agencia-da-oms-diz-que-fumar-maconha-provavelmente-causa-cancer/](https://www.infomoney.com.br/mundo/agencia-da-oms-diz-que-fumar-maconha-provavelmente-causa-cancer/)
- 7. Zanin vota contra pedido para obrigar Alcolumbre a criar CPI do caso Master · [https://www.infomoney.com.br/politica/zanin-vota-contra-pedido-para-obrigar-alcolumbre-a-criar-cpi-do-caso-master/](https://www.infomoney.com.br/politica/zanin-vota-contra-pedido-para-obrigar-alcolumbre-a-criar-cpi-do-caso-master/)
- 8. Câmara adia votação sobre projeto para baterias; PL pode onerar conta de luz · [https://www.infomoney.com.br/brasil/camara-adia-votacao-sobre-projeto-para-baterias-pl-pode-onerar-conta-de-luz/](https://www.infomoney.com.br/brasil/camara-adia-votacao-sobre-projeto-para-baterias-pl-pode-onerar-conta-de-luz/)
- 9. Delegada suspeita de namorar líder do PCC é exonerada da Polícia Civil de SP · [https://www.infomoney.com.br/brasil/delegada-suspeita-de-namorar-lider-do-pcc-e-exonerada-da-policia-civil-de-sp/](https://www.infomoney.com.br/brasil/delegada-suspeita-de-namorar-lider-do-pcc-e-exonerada-da-policia-civil-de-sp/)
-10. Como as tempestades de calor alimentam os incêndios apocalípticos · [https://www.infomoney.com.br/mundo/como-as-tempestades-de-calor-alimentam-os-incendios-apocalipticos/](https://www.infomoney.com.br/mundo/como-as-tempestades-de-calor-alimentam-os-incendios-apocalipticos/)
+ 1. Ex-major fuzilado nos EUA cometeu atentado contra base militar em 2009 · [https://g1.globo.com/mundo/noticia/2026/12/05/ex-major-fuzilado-nos-eua-atentado-base-militar-2009.ghtml](https://g1.globo.com/mundo/noticia/2026/12/05/ex-major-fuzilado-nos-eua-atentado-base-militar-2009.ghtml)
+ 2. EUA executam por fuzilamento ex-major condenado por atentado a base militar · [https://g1.globo.com/mundo/noticia/2026/12/05/eua-executam-por-fuzilamento-ex-major-condenado-por-atentado-a-base-militar.ghtml](https://g1.globo.com/mundo/noticia/2026/12/05/eua-executam-por-fuzilamento-ex-major-condenado-por-atentado-a-base-militar.ghtml)
+ 3. Mercedes fecha acordo trabalhista para evitar fechamento de fábricas na Alemanha · [https://www.infomoney.com.br/business/mercedes-fecha-acordo-trabalhista-para-evitar-fechamento-de-fabricas-na-alemanha/](https://www.infomoney.com.br/business/mercedes-fecha-acordo-trabalhista-para-evitar-fechamento-de-fabricas-na-alemanha/)
+ 4. Luigi Mangione pede em carta a juiza pena de, no máximo, 25 anos de prisão · [https://www.infomoney.com.br/mundo/luigi-mangione-pede-em-carta-a-juiza-pena-de-no-maximo-25-anos-de-prisao/](https://www.infomoney.com.br/mundo/luigi-mangione-pede-em-carta-a-juiza-pena-de-no-maximo-25-anos-de-prisao/)
+ 5. Moraes pede vista em julgamento sobre escola cívico-militar em São Paulo · [https://www.infomoney.com.br/politica/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar-em-sao-paulo/](https://www.infomoney.com.br/politica/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar-em-sao-paulo/)
+ 6. Homem está em estado grave após ser baleado por agente do ICE no Texas · [https://www.infomoney.com.br/mundo/homem-esta-em-estado-grave-apos-ser-baleado-por-agente-do-ice-no-texas/](https://www.infomoney.com.br/mundo/homem-esta-em-estado-grave-apos-ser-baleado-por-agente-do-ice-no-texas/)
+ 7. Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA sobre segurança digital · [https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml](https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml)
+ 8. 'Bife de tartaruga' é vendido em mercados de Cuba; falta de combustível paralisou fiscalização de comércio ilegal · [https://g1.globo.com/mundo/noticia/2026/12/05/bife-de-tartaruga-e-vendido-em-mercados-de-cuba.ghtml](https://g1.globo.com/mundo/noticia/2026/12/05/bife-de-tartaruga-e-vendido-em-mercados-de-cuba.ghtml)
+ 9. Arqueólogos descobrem tumbas reais maias intactas na Guatemala · [https://g1.globo.com/ciencia/noticia/2026/12/05/arqueologos-descobrem-tumbas-reais-maias-intactas-na-guatemala.ghtml](https://g1.globo.com/ciencia/noticia/2026/12/05/arqueologos-descobrem-tumbas-reais-maias-intactas-na-guatemala.ghtml)
+10. Fuzilamento nos EUA: defesa de ex-major faz último apelo à Suprema Corte horas antes da sentença · [https://g1.globo.com/mundo/noticia/2026/12/05/fuzilamento-nos-eua-defesa-de-ex-major-recorre-a-suprema-corte-horas-antes-da-sentenca.ghtml](https://g1.globo.com/mundo/noticia/2026/12/05/fuzilamento-nos-eua-defesa-de-ex-major-recorre-a-suprema-corte-horas-antes-da-sentenca.ghtml)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -54,25 +54,27 @@
 ### 🇺🇸 EUA — Tendências Gerais
 
 
-#### 📺 YouTube (US) — Top 4
+#### 📺 YouTube (US) — Top 6
 
- 1. AVENGERS: DOOMSDAY | Doom Battle (2026) Movie CLIP 4K · [https://youtube.com/watch?v=tK8Cbe7xozw](https://youtube.com/watch?v=tK8Cbe7xozw)
- 2. Avengers Doomsday New Footage Breakdown | Doctor Doom Dark Magic Revealed! · [https://youtube.com/watch?v=5tJlmU6wE0w](https://youtube.com/watch?v=5tJlmU6wE0w)
- 3. X-MEN 2028 | Spider-Man Brand New Day Post Credit Scene! · [https://youtube.com/watch?v=Rh-IZvqyPX8](https://youtube.com/watch?v=Rh-IZvqyPX8)
- 4. Iron Man Got Pulled From The Game Awards · [https://youtube.com/watch?v=x2DU2LMuv0c](https://youtube.com/watch?v=x2DU2LMuv0c)
+ 1. Marvel’s Iron Man | Official Reveal Trailer · [https://youtube.com/watch?v=qb2ngsLuFd8](https://youtube.com/watch?v=qb2ngsLuFd8)
+ 2. skibidi toilet 83 (part 3) · [https://youtube.com/watch?v=e07HktRsbKk](https://youtube.com/watch?v=e07HktRsbKk)
+ 3. AVENGERS: DOOMSDAY | Doom Battle (2026) Movie CLIP 4K · [https://youtube.com/watch?v=tK8Cbe7xozw](https://youtube.com/watch?v=tK8Cbe7xozw)
+ 4. Avengers Doomsday New Footage Breakdown | Doctor Doom Dark Magic Revealed! · [https://youtube.com/watch?v=5tJlmU6wE0w](https://youtube.com/watch?v=5tJlmU6wE0w)
+ 5. AVENGERS DOOMSDAY TRAILER CCXP Footage Breakdown & Easter Eggs · [https://youtube.com/watch?v=jqLGiBu8XxU](https://youtube.com/watch?v=jqLGiBu8XxU)
+ 6. ImDontai Reacts To Marvel's Iron Man - Reveal Trailer · [https://youtube.com/watch?v=2jYQB3omkGI](https://youtube.com/watch?v=2jYQB3omkGI)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter · [https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus](https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus)
- 2. John Bolton sentenced to 6 months in prison over sharing classified materials · [https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material](https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material)
- 3. Jeffries creates a kitchen Cabinet of close allies · [https://www.axios.com/2026/12/04/jeffries-house-democrats-delbene-horsford-dccc](https://www.axios.com/2026/12/04/jeffries-house-democrats-delbene-horsford-dccc)
- 4. Supreme Court clears way for first U.S. military execution in 65 years · [https://www.axios.com/2026/12/04/supreme-court-fort-hood-execution-nidal-hasan](https://www.axios.com/2026/12/04/supreme-court-fort-hood-execution-nidal-hasan)
- 5. How one GOP senator got Trump to stop tilting at windmills · [https://www.axios.com/2026/12/04/shelly-moore-capito-trump-wind-windmills](https://www.axios.com/2026/12/04/shelly-moore-capito-trump-wind-windmills)
- 6. Merz to tell Holocaust survivors he is "deeply ashamed" of rising antisemitism in Germany · [https://www.axios.com/2026/12/04/friedrich-merz-ashamed-antisemitism-germany](https://www.axios.com/2026/12/04/friedrich-merz-ashamed-antisemitism-germany)
- 7. DoorDash impacted by an AI cyberattack: Here's what to know · [https://thehill.com/policy/technology/6260030-doordash-ai-cybersecurity-breach-what-to-know/](https://thehill.com/policy/technology/6260030-doordash-ai-cybersecurity-breach-what-to-know/)
- 8. Duffy to keep John Wayne Airport's name in FAA's system despite removal vote · [https://thehill.com/homenews/state-watch/6260138-duffy-keeps-john-wayne-airport/](https://thehill.com/homenews/state-watch/6260138-duffy-keeps-john-wayne-airport/)
- 9. Trump reacts to 'sleazebag' Bolton's sentence: 'This is what should happen' · [https://thehill.com/regulation/court-battles/6260107-donald-trump-john-bolton-sentencing-reaction/](https://thehill.com/regulation/court-battles/6260107-donald-trump-john-bolton-sentencing-reaction/)
-10. Senate Commerce members push to join Lutnick hearing · [https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/](https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/)
+ 1. 'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing · [https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter](https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter)
+ 2. U.S. military executes Fort Hood shooter by firing squad · [https://www.axios.com/2026/12/05/fort-hood-nidal-hasan-execution-firing-squad](https://www.axios.com/2026/12/05/fort-hood-nidal-hasan-execution-firing-squad)
+ 3. Fort Hood shooter Nidal Hasan executed by firing squad · [https://thehill.com/homenews/administration/6260650-nidal-hasan-executed-fort-hood/](https://thehill.com/homenews/administration/6260650-nidal-hasan-executed-fort-hood/)
+ 4. Supreme Court again denies Hasan's motion to delay execution · [https://thehill.com/regulation/court-battles/6261242-court-denies-nidal-hasan-delay/](https://thehill.com/regulation/court-battles/6261242-court-denies-nidal-hasan-delay/)
+ 5. America's surveillance system is bad — and it’s about to get much worse · [https://thehill.com/opinion/technology/6259928-ai-agents-digital-surveillance/](https://thehill.com/opinion/technology/6259928-ai-agents-digital-surveillance/)
+ 6. Congress should fund foreign aid to prevent more than 14 million deaths · [https://thehill.com/opinion/white-house/6260598-usaid-funding-deaths-trump-musk/](https://thehill.com/opinion/white-house/6260598-usaid-funding-deaths-trump-musk/)
+ 7. Trump pardons jazz singer Billie Holiday, dozens of others · [https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday](https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday)
+ 8. Communities in Atlanta are still recovering from the storm that hit Florida's coast · [https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast](https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast)
+ 9. "The world is not ending": U.S., AI labs coordinate to quell encryption fears · [https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears](https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears)
+10. Why Waltz's move from the U.N. to press secretary is actually a promotion · [https://www.axios.com/2026/12/05/waltz-press-secretary-trump-promotion](https://www.axios.com/2026/12/05/waltz-press-secretary-trump-promotion)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -94,13 +96,12 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🟠 🎬 | **Dólar** | Como a alta do dólar afeta brasileiros nos EUA | O dólar está superando R$ 5,70, impactando diretamente o custo de vida e remessas para o Brasil. |
-| 2 🟠 🎬 | **Visto** | Atualizações sobre vistos: o que brasileiros precisam saber agora | Discussões sobre vistos americanos estão em alta, especialmente com recentes mudanças nas políticas de imigração. |
-| 3 🟠 🎬 | **Imigração** | Impactos das novas leis de imigração nos EUA | A imigração e as políticas relacionadas são tópicos quentes, especialmente com a recente conversa entre líderes sobre sa |
-| 4 🟡 🎬 | **Healthcare** | Custos de saúde nos EUA: o que esperar | As discussões sobre os custos de saúde nos EUA ganham força, especialmente com os recentes debates políticos. |
-| 5 🟡 🎯 | **Negócios Online** | Como ganhar dinheiro online nos EUA | A busca por renda extra online cresce, especialmente entre imigrantes que buscam diversificar suas fontes de renda. |
-| 6 🟡 🎬 | **Custo de Vida** | Comparação do custo de vida nos EUA versus Brasil | As taxas de inflação e custos de vida estão em alta, gerando preocupação entre imigrantes. |
-| 7 🟡 🎬 | **Digital** | A importância de IDs digitais e privacidade nos EUA | A discussão sobre a privacidade dos dados e a implementação de IDs digitais está crescendo, especialmente após recentes  |
-| 8 🟡 ⚡ | **Entretenimento** | Os melhores memes e trends de 2026 | O TikTok e outras plataformas estão repletos de memes e trends, atraindo a atenção de muitos. |
-| 9 🟡 🎬 | **Direito & Legal** | Mudanças nas leis de imigração e seus efeitos | As recentes decisões legais estão moldando o futuro da imigração nos EUA, especialmente após debates políticos. |
-| 10 🟡 🎬 | **Economia & Mercado** | O que esperar da economia americana em 2027 | Análises sobre a economia estão em alta, especialmente com as previsões de inflação e crescimento. |
+| 1 🟠 🎬 | **execução de militar nos EUA** | como o caso Nidal Hasan impacta a segurança e direitos civis | A execução de Nidal Hasan marca um momento histórico, sendo a primeira desde 1945, gerando debates sobre segurança e dir |
+| 2 🟠 🎯 | **mercado de criptomoedas** | impacto do alerta dos EUA sobre segurança digital | O mercado de criptomoedas perdeu mais de US$ 200 bilhões em um dia após alertas sobre segurança, refletindo a instabilid |
+| 3 🟡 🎬 | **visto americano** | dicas para brasileiros sobre como evitar problemas | O tema do visto voltou à tona com várias notícias sobre imigrantes enfrentando dificuldades nos EUA. |
+| 4 🟡 🎯 | **empresas nos EUA** | abrindo uma empresa na América | Com o aumento do empreendedorismo, muitos brasileiros buscam informações sobre como abrir e administrar uma empresa nos  |
+| 5 🟡 🎬 | **direitos civis nos EUA** | o que a execução de militares significa para os imigrantes | A execução de Nidal Hasan levanta questões sobre direitos civis e o sistema legal americano. |
+| 6 🟡 🎯 | **educação e segurança digital** | como proteger seus dados nos EUA | Com o aumento das preocupações sobre segurança digital, especialmente após alertas dos EUA, é crucial entender como se p |
+| 7 🟡 🎬 | **economia e mercado** | o que a inflação significa para os brasileiros nos EUA | Os desafios econômicos enfrentados pelos EUA estão causando preocupações sobre o custo de vida e inflação. |
+| 8 🟡 ⚡ | **estilo de vida nos EUA** | rotina de brasileiros e o que mudou | Com as mudanças sociais e econômicas, muitos brasileiros estão adaptando suas rotinas ao viver nos EUA. |
+| 9 🟡 🎬 | **trabalho e renda nos EUA** | como se adaptar a novas realidades de trabalho | A evolução do mercado de trabalho nos EUA está gerando novas oportunidades e desafios para imigrantes. |
