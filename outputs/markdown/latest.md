@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 05/12/2026 19:59 UTC
+# 📊 Tendências em Alta — 06/12/2026 19:59 UTC
 
-**Run:** `47562679668` | **BR:** 30 trends | **US:** 26 trends | **Nicho:** 9 ideias
+**Run:** `47694668231` | **BR:** 30 trends | **US:** 24 trends | **Nicho:** 9 ideias
 
 
 ---
@@ -12,28 +12,28 @@
 #### 📺 YouTube (BR) — Top 10
 
  1. Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027) · [https://youtube.com/watch?v=jvnKh_znwuE](https://youtube.com/watch?v=jvnKh_znwuE)
- 2. Wesley Safadão - Devagarinho - Viva WS no Modo Prime · [https://youtube.com/watch?v=YlfnMZCLUVI](https://youtube.com/watch?v=YlfnMZCLUVI)
- 3. Thales Lessa, Panda, Humberto e Ronaldo, Ícaro e Gilmar, Cê Ta Doido - Tá Vivendo Errado · [https://youtube.com/watch?v=FHjoDIfg8oc](https://youtube.com/watch?v=FHjoDIfg8oc)
- 4. Hungria - Filho (Videoclipe Oficial) #Constelação · [https://youtube.com/watch?v=uEOygmCoYnQ](https://youtube.com/watch?v=uEOygmCoYnQ)
- 5. Pedro Paulo & Alex, @anacastelaoficial - Notícia na Cidade [Acústico PPA Deluxe Vol.1] · [https://youtube.com/watch?v=GIyOtdjlv-o](https://youtube.com/watch?v=GIyOtdjlv-o)
- 6. Avengers: Doomsday | New Teaser Trailer | Get Your Tickets and Assemble at TGV · [https://youtube.com/watch?v=rKNlJCtqrD8](https://youtube.com/watch?v=rKNlJCtqrD8)
- 7. Simaria - Whisky com Saudade (Ao Vivo) · [https://youtube.com/watch?v=DV3A98T6ERo](https://youtube.com/watch?v=DV3A98T6ERo)
- 8. Resenha dos Amigos 4.0 (feat. J.Eskine, Dlima7, Davi Motta, Iguzin, Ana Liz, Sofia Reis, Camila... · [https://youtube.com/watch?v=i-z6xtJuZEM](https://youtube.com/watch?v=i-z6xtJuZEM)
- 9. Ferrugem - O Que Eu Faço Amanhã (Legado: Ferrugem Canta Alcione) · [https://youtube.com/watch?v=6v8iaDNgP6E](https://youtube.com/watch?v=6v8iaDNgP6E)
-10. PEDRO SAMPAIO, MC Marsha, MC Iguinho CT, Gordinho Bolado - BATE COXA (Dance Video) · [https://youtube.com/watch?v=6R17UPuUdyg](https://youtube.com/watch?v=6R17UPuUdyg)
+ 2. Thales Lessa, Panda, Humberto e Ronaldo, Ícaro e Gilmar, Cê Ta Doido - Tá Vivendo Errado · [https://youtube.com/watch?v=FHjoDIfg8oc](https://youtube.com/watch?v=FHjoDIfg8oc)
+ 3. AVENGERS: DOOMSDAY "Magneto Vs Incursion" Trailer (2026) Marvel · [https://youtube.com/watch?v=ULq_c8vdXSs](https://youtube.com/watch?v=ULq_c8vdXSs)
+ 4. Flatbed Truck Mcqueen | Transportation with Truck - Pothole vs Car # - BeamNG.Drive · [https://youtube.com/watch?v=kkdV9107SCg](https://youtube.com/watch?v=kkdV9107SCg)
+ 5. Dom Vitor & Vinícius - Eu Tinha Você (Clipe Oficial) · [https://youtube.com/watch?v=gjaKinL8ooM](https://youtube.com/watch?v=gjaKinL8ooM)
+ 6. Bruno Rosa - Começar De Novo / Deu Medo (DVD Moda Que Não Sai De Moda) · [https://youtube.com/watch?v=BX-iOPn_qK8](https://youtube.com/watch?v=BX-iOPn_qK8)
+ 7. Ferrugem - O Que Eu Faço Amanhã (Legado: Ferrugem Canta Alcione) · [https://youtube.com/watch?v=6v8iaDNgP6E](https://youtube.com/watch?v=6v8iaDNgP6E)
+ 8. Huntrix Prom Makeover | From High School to College | DJ LULI BI – Same Crew, New Chapter (AMV 2026) · [https://youtube.com/watch?v=EVvOUA9OR60](https://youtube.com/watch?v=EVvOUA9OR60)
+ 9. Simaria - A Casa Mais Solitária da Rua (Ao Vivo) · [https://youtube.com/watch?v=snoECwZ71qs](https://youtube.com/watch?v=snoECwZ71qs)
+10. Vought - A Origem | Trailer Oficial | Prime Video · [https://youtube.com/watch?v=TBjWBKAudEU](https://youtube.com/watch?v=TBjWBKAudEU)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. Ex-major fuzilado nos EUA cometeu atentado contra base militar em 2009 · [https://g1.globo.com/mundo/noticia/2026/12/05/ex-major-fuzilado-nos-eua-atentado-base-militar-2009.ghtml](https://g1.globo.com/mundo/noticia/2026/12/05/ex-major-fuzilado-nos-eua-atentado-base-militar-2009.ghtml)
- 2. EUA executam por fuzilamento ex-major condenado por atentado a base militar · [https://g1.globo.com/mundo/noticia/2026/12/05/eua-executam-por-fuzilamento-ex-major-condenado-por-atentado-a-base-militar.ghtml](https://g1.globo.com/mundo/noticia/2026/12/05/eua-executam-por-fuzilamento-ex-major-condenado-por-atentado-a-base-militar.ghtml)
- 3. Mercedes fecha acordo trabalhista para evitar fechamento de fábricas na Alemanha · [https://www.infomoney.com.br/business/mercedes-fecha-acordo-trabalhista-para-evitar-fechamento-de-fabricas-na-alemanha/](https://www.infomoney.com.br/business/mercedes-fecha-acordo-trabalhista-para-evitar-fechamento-de-fabricas-na-alemanha/)
- 4. Luigi Mangione pede em carta a juiza pena de, no máximo, 25 anos de prisão · [https://www.infomoney.com.br/mundo/luigi-mangione-pede-em-carta-a-juiza-pena-de-no-maximo-25-anos-de-prisao/](https://www.infomoney.com.br/mundo/luigi-mangione-pede-em-carta-a-juiza-pena-de-no-maximo-25-anos-de-prisao/)
- 5. Moraes pede vista em julgamento sobre escola cívico-militar em São Paulo · [https://www.infomoney.com.br/politica/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar-em-sao-paulo/](https://www.infomoney.com.br/politica/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar-em-sao-paulo/)
- 6. Homem está em estado grave após ser baleado por agente do ICE no Texas · [https://www.infomoney.com.br/mundo/homem-esta-em-estado-grave-apos-ser-baleado-por-agente-do-ice-no-texas/](https://www.infomoney.com.br/mundo/homem-esta-em-estado-grave-apos-ser-baleado-por-agente-do-ice-no-texas/)
- 7. Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA sobre segurança digital · [https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml](https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml)
- 8. 'Bife de tartaruga' é vendido em mercados de Cuba; falta de combustível paralisou fiscalização de comércio ilegal · [https://g1.globo.com/mundo/noticia/2026/12/05/bife-de-tartaruga-e-vendido-em-mercados-de-cuba.ghtml](https://g1.globo.com/mundo/noticia/2026/12/05/bife-de-tartaruga-e-vendido-em-mercados-de-cuba.ghtml)
- 9. Arqueólogos descobrem tumbas reais maias intactas na Guatemala · [https://g1.globo.com/ciencia/noticia/2026/12/05/arqueologos-descobrem-tumbas-reais-maias-intactas-na-guatemala.ghtml](https://g1.globo.com/ciencia/noticia/2026/12/05/arqueologos-descobrem-tumbas-reais-maias-intactas-na-guatemala.ghtml)
-10. Fuzilamento nos EUA: defesa de ex-major faz último apelo à Suprema Corte horas antes da sentença · [https://g1.globo.com/mundo/noticia/2026/12/05/fuzilamento-nos-eua-defesa-de-ex-major-recorre-a-suprema-corte-horas-antes-da-sentenca.ghtml](https://g1.globo.com/mundo/noticia/2026/12/05/fuzilamento-nos-eua-defesa-de-ex-major-recorre-a-suprema-corte-horas-antes-da-sentenca.ghtml)
+ 1. Israel: Gadi Einsenkot anuncia formação de novo governo para tentar tirar Netanyahu do poder · [https://g1.globo.com/mundo/noticia/2026/12/06/opositor-de-netanyahu-declara-que-conseguiu-formar-novo-governo-para-israel.ghtml](https://g1.globo.com/mundo/noticia/2026/12/06/opositor-de-netanyahu-declara-que-conseguiu-formar-novo-governo-para-israel.ghtml)
+ 2. Milei acusa Lula de se unir aos que 'puseram duas bombas' na Argentina e critica discurso do petista no Mercosul · [https://g1.globo.com/mundo/noticia/2026/12/06/milei-acusa-lula-de-se-unir-aos-que-puseram-duas-bombas-na-argentina.ghtml](https://g1.globo.com/mundo/noticia/2026/12/06/milei-acusa-lula-de-se-unir-aos-que-puseram-duas-bombas-na-argentina.ghtml)
+ 3. Filhos de Bolsonaro criticam aliados após Nikolas deixar de segui-los nas redes · [https://www.infomoney.com.br/politica/filhos-bolsonaro-criticas-aliados-atritos-nikolas-ferreira/](https://www.infomoney.com.br/politica/filhos-bolsonaro-criticas-aliados-atritos-nikolas-ferreira/)
+ 4. Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo · [https://www.infomoney.com.br/mercados/hedge-funds-volatilidade-acoes-ia-2027/](https://www.infomoney.com.br/mercados/hedge-funds-volatilidade-acoes-ia-2027/)
+ 5. Mega-Sena 3095: aposta simples do Ceará leva quase R$ 130 milhões; confira os números sorteados · [https://g1.globo.com/loterias/mega-sena/noticia/2026/12/06/mega-sena-3095-confira-os-numeros-sorteados.ghtml](https://g1.globo.com/loterias/mega-sena/noticia/2026/12/06/mega-sena-3095-confira-os-numeros-sorteados.ghtml)
+ 6. Líder democrata no Senado dos EUA, Chuck Schumer vai se aposentar em 2028 · [https://g1.globo.com/mundo/noticia/2026/12/06/lider-democrata-no-senado-dos-eua-chuck-schumer-vai-se-aposentar-em-2028.ghtml](https://g1.globo.com/mundo/noticia/2026/12/06/lider-democrata-no-senado-dos-eua-chuck-schumer-vai-se-aposentar-em-2028.ghtml)
+ 7. Líder da extrema-direita francesa defende aliança com Itália e Espanha para reformar União Europeia · [https://g1.globo.com/mundo/noticia/2026/12/06/lider-da-extrema-direita-francesa-defende-alianca-com-italia-e-espanha-para-reformar-uniao-europeia.ghtml](https://g1.globo.com/mundo/noticia/2026/12/06/lider-da-extrema-direita-francesa-defende-alianca-com-italia-e-espanha-para-reformar-uniao-europeia.ghtml)
+ 8. Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte · [https://g1.globo.com/politica/noticia/2026/12/06/por-que-filho-de-jango-apoia-tese-de-que-ex-presidente-foi-envenenado-50-anos-apos-sua-morte.ghtml](https://g1.globo.com/politica/noticia/2026/12/06/por-que-filho-de-jango-apoia-tese-de-que-ex-presidente-foi-envenenado-50-anos-apos-sua-morte.ghtml)
+ 9. Lula critica 'lambe-botas' no Mercosul e chama de 'asneira' fala de Macron sobre carne brasileira · [https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml](https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml)
+10. O que está por trás da ascensão de churrascarias na Coreia do Norte? · [https://g1.globo.com/mundo/noticia/2026/12/06/o-que-esta-por-tras-da-ascensao-de-churrascarias-na-coreia-do-norte.ghtml](https://g1.globo.com/mundo/noticia/2026/12/06/o-que-esta-por-tras-da-ascensao-de-churrascarias-na-coreia-do-norte.ghtml)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -54,27 +54,25 @@
 ### 🇺🇸 EUA — Tendências Gerais
 
 
-#### 📺 YouTube (US) — Top 6
+#### 📺 YouTube (US) — Top 4
 
  1. Marvel’s Iron Man | Official Reveal Trailer · [https://youtube.com/watch?v=qb2ngsLuFd8](https://youtube.com/watch?v=qb2ngsLuFd8)
- 2. skibidi toilet 83 (part 3) · [https://youtube.com/watch?v=e07HktRsbKk](https://youtube.com/watch?v=e07HktRsbKk)
- 3. AVENGERS: DOOMSDAY | Doom Battle (2026) Movie CLIP 4K · [https://youtube.com/watch?v=tK8Cbe7xozw](https://youtube.com/watch?v=tK8Cbe7xozw)
- 4. Avengers Doomsday New Footage Breakdown | Doctor Doom Dark Magic Revealed! · [https://youtube.com/watch?v=5tJlmU6wE0w](https://youtube.com/watch?v=5tJlmU6wE0w)
- 5. AVENGERS DOOMSDAY TRAILER CCXP Footage Breakdown & Easter Eggs · [https://youtube.com/watch?v=jqLGiBu8XxU](https://youtube.com/watch?v=jqLGiBu8XxU)
- 6. ImDontai Reacts To Marvel's Iron Man - Reveal Trailer · [https://youtube.com/watch?v=2jYQB3omkGI](https://youtube.com/watch?v=2jYQB3omkGI)
+ 2. This New Movie Convinced Everyone Something's Coming · [https://youtube.com/watch?v=lNpffXoNdBg](https://youtube.com/watch?v=lNpffXoNdBg)
+ 3. THE BOYS VOUGHT RISING TRAILER 2027 What Happens After Homelander · [https://youtube.com/watch?v=SzXn9cY0fM4](https://youtube.com/watch?v=SzXn9cY0fM4)
+ 4. 9 CT LAUMA (Tasik Yard) 2026 PNG Music · [https://youtube.com/watch?v=_Dg2tLlPqW0](https://youtube.com/watch?v=_Dg2tLlPqW0)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. 'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing · [https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter](https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter)
- 2. U.S. military executes Fort Hood shooter by firing squad · [https://www.axios.com/2026/12/05/fort-hood-nidal-hasan-execution-firing-squad](https://www.axios.com/2026/12/05/fort-hood-nidal-hasan-execution-firing-squad)
- 3. Fort Hood shooter Nidal Hasan executed by firing squad · [https://thehill.com/homenews/administration/6260650-nidal-hasan-executed-fort-hood/](https://thehill.com/homenews/administration/6260650-nidal-hasan-executed-fort-hood/)
- 4. Supreme Court again denies Hasan's motion to delay execution · [https://thehill.com/regulation/court-battles/6261242-court-denies-nidal-hasan-delay/](https://thehill.com/regulation/court-battles/6261242-court-denies-nidal-hasan-delay/)
- 5. America's surveillance system is bad — and it’s about to get much worse · [https://thehill.com/opinion/technology/6259928-ai-agents-digital-surveillance/](https://thehill.com/opinion/technology/6259928-ai-agents-digital-surveillance/)
- 6. Congress should fund foreign aid to prevent more than 14 million deaths · [https://thehill.com/opinion/white-house/6260598-usaid-funding-deaths-trump-musk/](https://thehill.com/opinion/white-house/6260598-usaid-funding-deaths-trump-musk/)
- 7. Trump pardons jazz singer Billie Holiday, dozens of others · [https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday](https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday)
- 8. Communities in Atlanta are still recovering from the storm that hit Florida's coast · [https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast](https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast)
- 9. "The world is not ending": U.S., AI labs coordinate to quell encryption fears · [https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears](https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears)
-10. Why Waltz's move from the U.N. to press secretary is actually a promotion · [https://www.axios.com/2026/12/05/waltz-press-secretary-trump-promotion](https://www.axios.com/2026/12/05/waltz-press-secretary-trump-promotion)
+ 1. Israel's Eisenkot announces he's formed a government, vote expected this week · [https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu](https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu)
+ 2. A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis · [https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis](https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis)
+ 3. Israeli strike kills Hamas military chief in Gaza · [https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza](https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza)
+ 4. Chuck Schumer won't seek reelection in 2028 · [https://www.axios.com/2026/12/06/chuck-schumer-retire-2028](https://www.axios.com/2026/12/06/chuck-schumer-retire-2028)
+ 5. Scoop: White House warns Venezuela's Machado not to interfere with oil deals · [https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil](https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil)
+ 6. Exclusive: The NSA's secret scramble to slow down AI · [https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models](https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models)
+ 7. Behind the Curtain: Two lame ducks · [https://www.axios.com/2026/12/06/schumer-trump-lame-duck](https://www.axios.com/2026/12/06/schumer-trump-lame-duck)
+ 8. How Vance will play his cards in the run-up to 2028 · [https://www.axios.com/2026/12/06/vance-strategy-2028-trump](https://www.axios.com/2026/12/06/vance-strategy-2028-trump)
+ 9. AI's growing "cry wolf" problem strikes again as encryption fears spark $200B crypto rout · [https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic](https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic)
+10. Pair of bipartisan veteran lawmakers expresses concern over Trump defense spending ask · [https://thehill.com/policy/defense/6262124-ernst-crow-defense-spending/](https://thehill.com/policy/defense/6262124-ernst-crow-defense-spending/)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -96,12 +94,12 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🟠 🎬 | **execução de militar nos EUA** | como o caso Nidal Hasan impacta a segurança e direitos civis | A execução de Nidal Hasan marca um momento histórico, sendo a primeira desde 1945, gerando debates sobre segurança e dir |
-| 2 🟠 🎯 | **mercado de criptomoedas** | impacto do alerta dos EUA sobre segurança digital | O mercado de criptomoedas perdeu mais de US$ 200 bilhões em um dia após alertas sobre segurança, refletindo a instabilid |
-| 3 🟡 🎬 | **visto americano** | dicas para brasileiros sobre como evitar problemas | O tema do visto voltou à tona com várias notícias sobre imigrantes enfrentando dificuldades nos EUA. |
-| 4 🟡 🎯 | **empresas nos EUA** | abrindo uma empresa na América | Com o aumento do empreendedorismo, muitos brasileiros buscam informações sobre como abrir e administrar uma empresa nos  |
-| 5 🟡 🎬 | **direitos civis nos EUA** | o que a execução de militares significa para os imigrantes | A execução de Nidal Hasan levanta questões sobre direitos civis e o sistema legal americano. |
-| 6 🟡 🎯 | **educação e segurança digital** | como proteger seus dados nos EUA | Com o aumento das preocupações sobre segurança digital, especialmente após alertas dos EUA, é crucial entender como se p |
-| 7 🟡 🎬 | **economia e mercado** | o que a inflação significa para os brasileiros nos EUA | Os desafios econômicos enfrentados pelos EUA estão causando preocupações sobre o custo de vida e inflação. |
-| 8 🟡 ⚡ | **estilo de vida nos EUA** | rotina de brasileiros e o que mudou | Com as mudanças sociais e econômicas, muitos brasileiros estão adaptando suas rotinas ao viver nos EUA. |
-| 9 🟡 🎬 | **trabalho e renda nos EUA** | como se adaptar a novas realidades de trabalho | A evolução do mercado de trabalho nos EUA está gerando novas oportunidades e desafios para imigrantes. |
+| 1 🟠 🎬 | **dinheiro** | 'Safety Tax': O que é e como afeta as mulheres nos EUA | A discussão sobre 'safety tax' está em alta devido a um aumento na violência e ao custo que as mulheres enfrentam para s |
+| 2 🟠 🎬 | **saúde** | Os altos custos da saúde nos EUA | Os custos de saúde nos EUA continuam a crescer, com novas políticas e debates sobre acesso e cobertura. Um número cresce |
+| 3 🟡 🎯 | **custa** | Quanto custa viajar para os EUA? | Com a aproximação de férias e feriados, muitos estão planejando viagens e buscando informações sobre custos. |
+| 4 🟡 🎬 | **empresa** | Como abrir uma empresa nos EUA | O empreendedorismo está em alta, com muitos brasileiros buscando iniciar negócios nos EUA, especialmente após a pandemia |
+| 5 🟡 🎯 | **renda** | Renda extra nos EUA: Oportunidades e dicas | Muitos brasileiros estão buscando maneiras de aumentar sua renda, especialmente em tempos de incerteza econômica. |
+| 6 🟡 🎬 | **dólar** | Como o dólar afeta a vida dos brasileiros nos EUA? | As flutuações do dólar sempre geram interesse, especialmente entre brasileiros que vivem nos EUA e que frequentemente en |
+| 7 🟡 🎬 | **healthcare** | Os desafios do sistema de saúde americano | Com as recentes discussões sobre reforma da saúde e custos, a atenção sobre o sistema de saúde dos EUA está maior do que |
+| 8 🟡 🎬 | **economia** | Como a inflação nos EUA impacta os brasileiros | A inflação continua a ser um tema quente, com aumentos de preços afetando o poder de compra dos consumidores. |
+| 9 🟡 🎬 | **direito** | Vistos e imigração: O que você precisa saber | As mudanças nas políticas de imigração estão sempre em pauta, especialmente com as novas administrações. |

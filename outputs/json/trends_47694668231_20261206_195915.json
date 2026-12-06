@@ -1,0 +1,973 @@
+{
+  "generated_at": "2026-12-06T19:59:15.469000",
+  "run_id": "47694668231",
+  "summary": {
+    "total_br": 30,
+    "total_us": 24,
+    "br_us_connections": 10,
+    "cross_platform_topics": 15,
+    "niche_ideas": 9
+  },
+  "sections_br": [
+    {
+      "platform": "youtube",
+      "region": "BR",
+      "label": "YouTube (BR)",
+      "trends": [
+        {
+          "title": "Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=jvnKh_znwuE",
+          "score": 27.12,
+          "region": "BR",
+          "views": 8285141
+        },
+        {
+          "title": "Thales Lessa, Panda, Humberto e Ronaldo, Ícaro e Gilmar, Cê Ta Doido - Tá Vivendo Errado",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=FHjoDIfg8oc",
+          "score": 12.27,
+          "region": "BR",
+          "views": 4964225
+        },
+        {
+          "title": "AVENGERS: DOOMSDAY \"Magneto Vs Incursion\" Trailer (2026) Marvel",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=ULq_c8vdXSs",
+          "score": 11.15,
+          "region": "BR",
+          "views": 1591302
+        },
+        {
+          "title": "Flatbed Truck Mcqueen | Transportation with Truck - Pothole vs Car # - BeamNG.Drive",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=kkdV9107SCg",
+          "score": 7.43,
+          "region": "BR",
+          "views": 548921
+        },
+        {
+          "title": "Dom Vitor & Vinícius - Eu Tinha Você (Clipe Oficial)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=gjaKinL8ooM",
+          "score": 3.92,
+          "region": "BR",
+          "views": 1543679
+        },
+        {
+          "title": "Bruno Rosa - Começar De Novo / Deu Medo (DVD Moda Que Não Sai De Moda)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=BX-iOPn_qK8",
+          "score": 3.0,
+          "region": "BR",
+          "views": 1039857
+        },
+        {
+          "title": "Ferrugem - O Que Eu Faço Amanhã (Legado: Ferrugem Canta Alcione)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=6v8iaDNgP6E",
+          "score": 2.56,
+          "region": "BR",
+          "views": 885511
+        },
+        {
+          "title": "Huntrix Prom Makeover | From High School to College | DJ LULI BI – Same Crew, New Chapter (AMV 2026)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=EVvOUA9OR60",
+          "score": 2.32,
+          "region": "BR",
+          "views": 1863645
+        },
+        {
+          "title": "Simaria - A Casa Mais Solitária da Rua (Ao Vivo)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=snoECwZ71qs",
+          "score": 2.3,
+          "region": "BR",
+          "views": 139981
+        },
+        {
+          "title": "Vought - A Origem | Trailer Oficial | Prime Video",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=TBjWBKAudEU",
+          "score": 1.82,
+          "region": "BR",
+          "views": 322071
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "BR",
+      "label": "Notícias (BR)",
+      "trends": [
+        {
+          "title": "Israel: Gadi Einsenkot anuncia formação de novo governo para tentar tirar Netanyahu do poder",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/06/opositor-de-netanyahu-declara-que-conseguiu-formar-novo-governo-para-israel.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Milei acusa Lula de se unir aos que 'puseram duas bombas' na Argentina e critica discurso do petista no Mercosul",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/06/milei-acusa-lula-de-se-unir-aos-que-puseram-duas-bombas-na-argentina.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Filhos de Bolsonaro criticam aliados após Nikolas deixar de segui-los nas redes",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/filhos-bolsonaro-criticas-aliados-atritos-nikolas-ferreira/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/hedge-funds-volatilidade-acoes-ia-2027/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Mega-Sena 3095: aposta simples do Ceará leva quase R$ 130 milhões; confira os números sorteados",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/06/mega-sena-3095-confira-os-numeros-sorteados.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Líder democrata no Senado dos EUA, Chuck Schumer vai se aposentar em 2028",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/06/lider-democrata-no-senado-dos-eua-chuck-schumer-vai-se-aposentar-em-2028.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Líder da extrema-direita francesa defende aliança com Itália e Espanha para reformar União Europeia",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/06/lider-da-extrema-direita-francesa-defende-alianca-com-italia-e-espanha-para-reformar-uniao-europeia.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/06/por-que-filho-de-jango-apoia-tese-de-que-ex-presidente-foi-envenenado-50-anos-apos-sua-morte.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Lula critica 'lambe-botas' no Mercosul e chama de 'asneira' fala de Macron sobre carne brasileira",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "O que está por trás da ascensão de churrascarias na Coreia do Norte?",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/06/o-que-esta-por-tras-da-ascensao-de-churrascarias-na-coreia-do-norte.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "BR",
+      "label": "Google Trends (BR)",
+      "trends": [
+        {
+          "title": "dólar hoje",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=dólar hoje&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "visto americano",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visto americano&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imigração EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imigração EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "brasileiro nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=brasileiro nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "green card",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=green card&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "abrir empresa nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=abrir empresa nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "quanto custa viajar para os EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=quanto custa viajar para os EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "inteligência artificial 2025",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=inteligência artificial 2025&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imposto nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imposto nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "saúde nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=saúde nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "sections_us": [
+    {
+      "platform": "youtube",
+      "region": "US",
+      "label": "YouTube (US)",
+      "trends": [
+        {
+          "title": "Marvel’s Iron Man | Official Reveal Trailer",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=qb2ngsLuFd8",
+          "score": 45.96,
+          "region": "US",
+          "views": 19842798
+        },
+        {
+          "title": "This New Movie Convinced Everyone Something's Coming",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=lNpffXoNdBg",
+          "score": 1.46,
+          "region": "US",
+          "views": 301740
+        },
+        {
+          "title": "THE BOYS VOUGHT RISING TRAILER 2027 What Happens After Homelander",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=SzXn9cY0fM4",
+          "score": 0.9,
+          "region": "US",
+          "views": 136369
+        },
+        {
+          "title": "9 CT LAUMA (Tasik Yard) 2026 PNG Music",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=_Dg2tLlPqW0",
+          "score": 0.07,
+          "region": "US",
+          "views": 49072
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "US",
+      "label": "Notícias (US)",
+      "trends": [
+        {
+          "title": "Israel's Eisenkot announces he's formed a government, vote expected this week",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Israeli strike kills Hamas military chief in Gaza",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Chuck Schumer won't seek reelection in 2028",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Scoop: White House warns Venezuela's Machado not to interfere with oil deals",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Exclusive: The NSA's secret scramble to slow down AI",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Behind the Curtain: Two lame ducks",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/06/schumer-trump-lame-duck",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "How Vance will play his cards in the run-up to 2028",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/06/vance-strategy-2028-trump",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Pair of bipartisan veteran lawmakers expresses concern over Trump defense spending ask",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/policy/defense/6262124-ernst-crow-defense-spending/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "US",
+      "label": "Google Trends (US)",
+      "trends": [
+        {
+          "title": "minimum wage",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=minimum wage&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "cost of living",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=cost of living&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "visa application",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visa application&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "AI automation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=AI automation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "viral trends",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=viral trends&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "moving to USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=moving to USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "start a business USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=start a business USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "passive income ideas",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=passive income ideas&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "immigration USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=immigration USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "deportation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=deportation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "br_us_connections": [
+    {
+      "topic": "trump",
+      "count": 13,
+      "score": 48.0,
+      "sample_titles": [
+        "Breve história do patrimonialismo, dos caciques a Trump",
+        "Trump pede corte 'gigante' de juros, mas mercado espera alta do Fed na quarta",
+        "Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches",
+        "The REAL Reason Why Trump Killed the Penny?",
+        "The GOP Fight to Succeed Trump Is Off to a Messy Start"
+      ]
+    },
+    {
+      "topic": "trailer",
+      "count": 9,
+      "score": 10.11,
+      "sample_titles": [
+        "O MAIOR e MAIS COMPLETO REACT do trailer patético dos VINGADORES",
+        "HENRY CAVILL VOLTOU! VOLTRON - ANÁLISE COMPLETA DO TRAILER",
+        "Vought - A Origem | Trailer Oficial | Prime Video",
+        "Marvel’s Iron Man | Official Reveal Trailer",
+        "THE BOYS VOUGHT RISING TRAILER 2027 What Happens After Homelander"
+      ]
+    },
+    {
+      "topic": "schumer",
+      "count": 7,
+      "score": 70.0,
+      "sample_titles": [
+        "Líder democrata no Senado dos EUA, Chuck Schumer vai se aposentar em 2028",
+        "​Democratic leader Chuck Schumer to retire at the end of 2028",
+        "Politics chat: Huang hearing, G20 summit, Schumer's last term",
+        "Chuck Schumer won't seek reelection in 2028"
+      ]
+    },
+    {
+      "topic": "israel",
+      "count": 6,
+      "score": 65.0,
+      "sample_titles": [
+        "Israel: Gadi Einsenkot anuncia formação de novo governo para tentar tirar Netanyahu do poder",
+        "Eisenkot diz ter formado governo e pode tirar Netanyahu do poder em Israel",
+        "Eisenkot diz que formará \"governo de emergência\" minoritário em Israel",
+        "Israel's Eisenkot announces he's formed a government, vote expected this week"
+      ]
+    },
+    {
+      "topic": "eisenkot",
+      "count": 5,
+      "score": 47.5,
+      "sample_titles": [
+        "Eisenkot diz ter formado governo e pode tirar Netanyahu do poder em Israel",
+        "Eisenkot diz que formará \"governo de emergência\" minoritário em Israel",
+        "Eisenkot anuncia ao presidente de Israel que está em posição de formar governo",
+        "Israel's Eisenkot announces he's formed a government, vote expected this week"
+      ]
+    },
+    {
+      "topic": "huang",
+      "count": 4,
+      "score": 45.0,
+      "sample_titles": [
+        "CIA indica que Alice Huang, amante de CEO da Nvidia, repassa dados à China",
+        "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+        "Politics chat: Huang hearing, G20 summit, Schumer's last term",
+        "Week in Politics: Jensen Huang's Senate hearing; sticking points on funding bill"
+      ]
+    },
+    {
+      "topic": "houthis",
+      "count": 3,
+      "score": 80.0,
+      "sample_titles": [
+        "Houthis fazem ataque com drone em primeiro arranha-céu da Arábia Saudita sem deixar vítimas",
+        "Houthis assumem autoria do ataque que atingiu a Torre Faisaliah, em Riad",
+        "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis"
+      ]
+    },
+    {
+      "topic": "chuck schumer",
+      "count": 3,
+      "score": 73.33,
+      "sample_titles": [
+        "Líder democrata no Senado dos EUA, Chuck Schumer vai se aposentar em 2028",
+        "​Democratic leader Chuck Schumer to retire at the end of 2028",
+        "Chuck Schumer won't seek reelection in 2028"
+      ]
+    },
+    {
+      "topic": "chuck",
+      "count": 3,
+      "score": 73.33,
+      "sample_titles": [
+        "Líder democrata no Senado dos EUA, Chuck Schumer vai se aposentar em 2028",
+        "​Democratic leader Chuck Schumer to retire at the end of 2028",
+        "Chuck Schumer won't seek reelection in 2028"
+      ]
+    },
+    {
+      "topic": "nvidia",
+      "count": 3,
+      "score": 46.67,
+      "sample_titles": [
+        "Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares",
+        "CIA indica que Alice Huang, amante de CEO da Nvidia, repassa dados à China",
+        "What we learned from Nvidia CEO Jensen Huang's Senate testimony"
+      ]
+    }
+  ],
+  "cross_platform": [
+    {
+      "topic": "dinheiro",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 47.5,
+      "sample_titles": [
+        "Entenda o que é 'safety tax', dinheiro que mulheres gastam com medidas para evitar sofrer violência",
+        "Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares",
+        "Lula: ‘Fazenda que se prepare porque vamos precisar de dinheiro na Segurança Pública’",
+        "como ganhar dinheiro online"
+      ]
+    },
+    {
+      "topic": "custa",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Casas Bahia pode ser despejada? A briga por galpão que custa R$ 4,6 milhões por mês",
+        "quanto custa viajar para os EUA"
+      ]
+    },
+    {
+      "topic": "saúde",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Lula diz que não haverá cortes na Saúde e na Educação às vésperas de ajuste fiscal",
+        "saúde nos EUA"
+      ]
+    },
+    {
+      "topic": "healthcare",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "To improve healthcare, unlock the power of nurse practitioners",
+        "healthcare cost"
+      ]
+    },
+    {
+      "topic": "reveal",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 42.98,
+      "sample_titles": [
+        "Marvel’s Iron Man | Official Reveal Trailer",
+        "Experts reveal the most mispronounced words of 2026 — including names that dominated the headlines"
+      ]
+    },
+    {
+      "topic": "vídeo",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.07,
+      "sample_titles": [
+        "Resenha 075 - Official Vídeo",
+        "Estônia faz exercício militar surpresa com reservistas em meio a tensões com a Rússia; VÍDEO"
+      ]
+    },
+    {
+      "topic": "espera",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.03,
+      "sample_titles": [
+        "Marcelo Markes - Sua Noiva Te Espera (Ao Vivo)",
+        "Dólar tem leve alta de olho em fiscal e à espera do ‘payroll’",
+        "Trump pede corte 'gigante' de juros, mas mercado espera alta do Fed na quarta"
+      ]
+    },
+    {
+      "topic": "renda",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 35.0,
+      "sample_titles": [
+        "Produção de maracujá cresce perto de grandes cidades no ES e vira alternativa de renda para agricultores",
+        "renda extra"
+      ]
+    },
+    {
+      "topic": "empresa",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 35.0,
+      "sample_titles": [
+        "Por que a maturidade tecnológica de uma empresa começa pelo CEO",
+        "abrir empresa nos EUA"
+      ]
+    },
+    {
+      "topic": "dólar",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 30.0,
+      "sample_titles": [
+        "Ajuste fiscal crível no Brasil pode fazer dólar cair a R$ 5,45, aponta Goldman Sachs",
+        "Dólar tem leve alta de olho em fiscal e à espera do ‘payroll’",
+        "dólar hoje"
+      ]
+    },
+    {
+      "topic": "green",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "‘Aggressive’: Dems avoided ‘Green New Deal’ during campaign, but now moving at warp speed",
+        "green card"
+      ]
+    },
+    {
+      "topic": "moving",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "‘Aggressive’: Dems avoided ‘Green New Deal’ during campaign, but now moving at warp speed",
+        "moving to USA"
+      ]
+    },
+    {
+      "topic": "cost living",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Cost of Living in Greece: Where Your Money Actually Goes",
+        "cost of living"
+      ]
+    },
+    {
+      "topic": "living",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Cost of Living in Greece: Where Your Money Actually Goes",
+        "cost of living"
+      ]
+    },
+    {
+      "topic": "start",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "The GOP Fight to Succeed Trump Is Off to a Messy Start",
+        "start a business USA"
+      ]
+    }
+  ],
+  "niche_ideas": [
+    {
+      "main_topic": "dinheiro",
+      "subtopic": "'Safety Tax': O que é e como afeta as mulheres nos EUA",
+      "why_trending": "A discussão sobre 'safety tax' está em alta devido a um aumento na violência e ao custo que as mulheres enfrentam para se proteger. Recentemente, vários estudos mostraram que as mulheres gastam mais em segurança pessoal.",
+      "niche_angle": "Explorar como esse custo afeta as finanças das brasileiras que vivem nos EUA e dicas práticas de como gerenciar esse tipo de gasto.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 6,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://www.infomoney.com.br/politica/lula-fazenda-que-se-prepare-porque-vamos-precisar-de-dinheiro-na-seguranca-publica/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-06T19:59:15.464173"
+    },
+    {
+      "main_topic": "saúde",
+      "subtopic": "Os altos custos da saúde nos EUA",
+      "why_trending": "Os custos de saúde nos EUA continuam a crescer, com novas políticas e debates sobre acesso e cobertura. Um número crescente de pessoas questiona o sistema de saúde atual.",
+      "niche_angle": "Discutir como os brasileiros podem se preparar financeiramente para os altos custos de saúde nos EUA e quais opções de seguro são mais adequadas.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://www.infomoney.com.br/saude/ansiedade-domingo-sunday-scaries-dificuldade-dormir/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-06T19:59:15.464184"
+    },
+    {
+      "main_topic": "custa",
+      "subtopic": "Quanto custa viajar para os EUA?",
+      "why_trending": "Com a aproximação de férias e feriados, muitos estão planejando viagens e buscando informações sobre custos.",
+      "niche_angle": "Criar um guia prático sobre os custos envolvidos em viajar para os EUA, incluindo passagens, hospedagem e alimentação, focando nas experiências de brasileiros.",
+      "video_format": "both",
+      "urgency": "medium",
+      "ease": 7,
+      "source": "news",
+      "region": "BR",
+      "links": [
+        "https://g1.globo.com/mundo/noticia/2026/12/06/quanto-custa-viajar-para-os-eua"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-06T19:59:15.464193"
+    },
+    {
+      "main_topic": "empresa",
+      "subtopic": "Como abrir uma empresa nos EUA",
+      "why_trending": "O empreendedorismo está em alta, com muitos brasileiros buscando iniciar negócios nos EUA, especialmente após a pandemia.",
+      "niche_angle": "Apresentar um passo a passo detalhado sobre como abrir uma empresa nos EUA, incluindo custos, tipos de licença e impostos, para brasileiros que desejam empreender.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 4,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://exame.com/mercado-imobiliario/casas-bahia-pode-ser-despejada-a-briga-por-um-galpao-que-custa-r-46-milhoes-por-mes/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-06T19:59:15.464198"
+    },
+    {
+      "main_topic": "renda",
+      "subtopic": "Renda extra nos EUA: Oportunidades e dicas",
+      "why_trending": "Muitos brasileiros estão buscando maneiras de aumentar sua renda, especialmente em tempos de incerteza econômica.",
+      "niche_angle": "Discutir diversas opções de renda extra disponíveis para brasileiros nos EUA, como freelancing, venda de produtos online e serviços locais.",
+      "video_format": "both",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://www.infomoney.com.br/mercados/todo-minerio-de-ferro-e-igual/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-06T19:59:15.464202"
+    },
+    {
+      "main_topic": "dólar",
+      "subtopic": "Como o dólar afeta a vida dos brasileiros nos EUA?",
+      "why_trending": "As flutuações do dólar sempre geram interesse, especialmente entre brasileiros que vivem nos EUA e que frequentemente enviam dinheiro para o Brasil.",
+      "niche_angle": "Analisar como as mudanças na taxa do dólar impactam os brasileiros nos EUA, incluindo remessas, preços de produtos e serviços.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 4,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/06/dolar-hoje"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-06T19:59:15.464210"
+    },
+    {
+      "main_topic": "healthcare",
+      "subtopic": "Os desafios do sistema de saúde americano",
+      "why_trending": "Com as recentes discussões sobre reforma da saúde e custos, a atenção sobre o sistema de saúde dos EUA está maior do que nunca.",
+      "niche_angle": "Explorar as dificuldades que os brasileiros enfrentam ao acessar serviços de saúde nos EUA e como contornar essas barreiras.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://thehill.com/opinion/healthcare/6260819-np-physician-shortage-laws/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-06T19:59:15.464215"
+    },
+    {
+      "main_topic": "economia",
+      "subtopic": "Como a inflação nos EUA impacta os brasileiros",
+      "why_trending": "A inflação continua a ser um tema quente, com aumentos de preços afetando o poder de compra dos consumidores.",
+      "niche_angle": "Abordar como a inflação nos EUA afeta a vida cotidiana dos brasileiros, desde o custo de vida até o envio de dinheiro para o Brasil.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/06/lula-critica-lambe-botas-no-mercosul-e-chama-de-asneira-fala-de-macron-sobre-carne-brasileira"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-06T19:59:15.464224"
+    },
+    {
+      "main_topic": "direito",
+      "subtopic": "Vistos e imigração: O que você precisa saber",
+      "why_trending": "As mudanças nas políticas de imigração estão sempre em pauta, especialmente com as novas administrações.",
+      "niche_angle": "Explicar os diferentes tipos de vistos disponíveis para brasileiros e como o processo de imigração funciona nos EUA.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/mundo/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-06T19:59:15.464229"
+    }
+  ]
+}
