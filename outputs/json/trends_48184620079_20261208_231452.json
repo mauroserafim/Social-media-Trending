@@ -1,0 +1,1008 @@
+{
+  "generated_at": "2026-12-08T23:14:52.042350",
+  "run_id": "48184620079",
+  "summary": {
+    "total_br": 30,
+    "total_us": 25,
+    "br_us_connections": 10,
+    "cross_platform_topics": 15,
+    "niche_ideas": 10
+  },
+  "sections_br": [
+    {
+      "platform": "youtube",
+      "region": "BR",
+      "label": "YouTube (BR)",
+      "trends": [
+        {
+          "title": "Avengers: Doomsday | In Theaters December 18",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=iUmHyeNfcXo",
+          "score": 34.12,
+          "region": "BR",
+          "views": 5753120
+        },
+        {
+          "title": "\"Godzilla x Kong: Supernova | Teaser Trailer Tomorrow \"",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=OHL_fhyJGQk",
+          "score": 10.38,
+          "region": "BR",
+          "views": 2346894
+        },
+        {
+          "title": "Homem-Aranha: Além do Aranhaverso | Trailer Oficial (Dublado)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=GBmLNRQM9xs",
+          "score": 7.5,
+          "region": "BR",
+          "views": 1823355
+        },
+        {
+          "title": "FUJA DESSA FABRICA ANTES DE SER PEGO !  *Pop play time 1",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=Pi5MpQsS1Nc",
+          "score": 6.19,
+          "region": "BR",
+          "views": 307929
+        },
+        {
+          "title": "Sonic 4 - O Filme | Teaser | Anúncio de Trailer",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=qHf9EvdE_vA",
+          "score": 3.95,
+          "region": "BR",
+          "views": 201036
+        },
+        {
+          "title": "Godzilla e Kong: Supernova l Trailer Teaser Oficial Dublado",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=NcB0h2bB_0Y",
+          "score": 3.86,
+          "region": "BR",
+          "views": 226631
+        },
+        {
+          "title": "GUKESH Vs SINDAROV - GUKESH OBRIGADO A VENCER!!!  MUNDIAL DE XADREZ AO VIVO!!!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=LS3BUMD7Q-w",
+          "score": 3.53,
+          "region": "BR",
+          "views": 186748
+        },
+        {
+          "title": "Harry Potter e a Pedra Filosofal | Trailer Oficial | HBO Max",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=16V2-AIFDls",
+          "score": 3.38,
+          "region": "BR",
+          "views": 226733
+        },
+        {
+          "title": "GODZILLA E KONG: SUPERNOVA Trailer Dublado Oficial (2027)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=mtkv8z9BMl0",
+          "score": 2.94,
+          "region": "BR",
+          "views": 168616
+        },
+        {
+          "title": "Lukas Graham - 7 Years (Lyrics)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=nNwnoKEgaqk",
+          "score": 1.81,
+          "region": "BR",
+          "views": 741184
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "BR",
+      "label": "Notícias (BR)",
+      "trends": [
+        {
+          "title": "Tombo da IA esvaziou a bolha e deixou Bolsa americana atrativa, diz J.P. Morgan Asset",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/onde-investir/tombo-da-ia-esvaziou-a-bolha-e-deixou-bolsa-americana-atrativa-diz-j-p-morgan-asset/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Senado aprova urgência de projeto que pune bancos que recusem políticos",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/senado-aprova-urgencia-de-projeto-que-pune-bancos-que-recusem-politicos/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Diretor de comunicações da Casa Branca deixará governo Trump em 2027",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/diretor-de-comunicacoes-da-casa-branca-deixara-governo-trump-em-2027/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Ao vivo: XP e Citi apontam onde estão as oportunidades na Bolsa em 2027",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-acoes-bolsa-investimentos/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Jaques: Tendência é que corte de emendas se concentre apenas em emendas de bancada",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/jaques-tendencia-e-que-corte-de-emendas-se-concentre-apenas-em-emendas-de-bancada/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Novo pacote fiscal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram IR, diz CNA",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "É #FAKE que mudanças nas regras previdenciárias para 2027 tenham a ver com reeleição de Lula",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/08/e-fake-que-mudancas-nas-regras-previdenciarias-para-2027-tenham-a-ver-com-reeleicao-de-lula.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "INSS divulga calendário de pagamentos de benefícios de 2027; veja datas",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/08/inss-divulga-calendario-de-pagamentos-de-beneficios-de-2027-veja-datas.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Crise do BRB: governo do DF pede aval da Câmara Legislativa para federalizar ou privatizar o banco",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/08/brb-governo-df-celina-leao-camara-legislativa-federalizar-privatizar-banco.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "CEO da Ferrari admite erro na cor do primeiro carro elétrico da marca, Luce: 'Erramos'",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/carros/noticia/2026/12/08/ceo-da-ferrari-admite-erro-na-cor-do-primeiro-carro-eletrico-da-marca-luce-erramos.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "BR",
+      "label": "Google Trends (BR)",
+      "trends": [
+        {
+          "title": "dólar hoje",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=dólar hoje&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "visto americano",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visto americano&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imigração EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imigração EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "brasileiro nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=brasileiro nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "green card",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=green card&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "abrir empresa nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=abrir empresa nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "quanto custa viajar para os EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=quanto custa viajar para os EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "inteligência artificial 2025",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=inteligência artificial 2025&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imposto nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imposto nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "saúde nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=saúde nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "sections_us": [
+    {
+      "platform": "youtube",
+      "region": "US",
+      "label": "YouTube (US)",
+      "trends": [
+        {
+          "title": "BRILLIANT QUEEN SACRIFICE AT WORLD CHESS CHAMPIONSHIP!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=00HGDLmo5Tk",
+          "score": 15.49,
+          "region": "US",
+          "views": 832110
+        },
+        {
+          "title": "Honest Trailers | Street Fighter (2026)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=q8GIhzN8x1M",
+          "score": 5.61,
+          "region": "US",
+          "views": 278544
+        },
+        {
+          "title": "AVENGERS DOOMSDAY Doctor Doom vs God Breakdown & Easter Eggs",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=5u2l0XMJ0b4",
+          "score": 2.81,
+          "region": "US",
+          "views": 62137
+        },
+        {
+          "title": "GODZILLA X KONG: SUPERNOVA (2027) TRAILER REACTION – KONG… WHAT HAPPENED TO YOU?!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=muPhrUyHzjE",
+          "score": 1.69,
+          "region": "US",
+          "views": 79867
+        },
+        {
+          "title": "GODZILLA x KONG: SUPERNOVA TRAILER REACTION!! Space Godzilla Incoming?!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=U3NW562m8xA",
+          "score": 1.3,
+          "region": "US",
+          "views": 65369
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "US",
+      "label": "Notícias (US)",
+      "trends": [
+        {
+          "title": "Ex-head of USAID responds to Trump administration posting agency's internal documents",
+          "source": "news:NPR Politics",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6068640/ex-head-of-usaid-responds-to-trump-administration-posting-agencys-internal-documents",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Senators slam Pete Hegseth over memo suspending Ukraine aid in shutdown",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/policy/defense/6267347-senators-slam-ukraine-aid-cuts/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "In a major shift, Jeffries endorses term limits for Democratic committee chairs",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/house/6267345-jeffries-committee-chair-term-limits-support/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "DOJ releases new charges in Nvidia chip smuggling case",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/newsletters/technology/6267339-chinese-ceo-faces-new-indictment-over-nvidia-chips-smuggling/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "NYPD adds 100 officers, Hochul promises National Guard troops after deadly subway attack",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/state-watch/6267226-nypd-national-guard-deployment-subway-killing/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "AOC stakes out populist lane in Senate bid",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/newsletters/business-economy/6267270-aoc-stakes-out-populist-lane-senate-bid/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "How AOC 'exploded the possibility' of who can be in politics",
+          "source": "news:NPR Politics",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069485/how-aoc-exploded-the-possibility-of-who-can-be-in-politics",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "US",
+      "label": "Google Trends (US)",
+      "trends": [
+        {
+          "title": "minimum wage",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=minimum wage&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "cost of living",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=cost of living&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "visa application",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visa application&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "AI automation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=AI automation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "viral trends",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=viral trends&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "moving to USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=moving to USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "start a business USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=start a business USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "passive income ideas",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=passive income ideas&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "immigration USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=immigration USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "deportation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=deportation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "br_us_connections": [
+    {
+      "topic": "trailer",
+      "count": 14,
+      "score": 2.84,
+      "sample_titles": [
+        "Harry Potter e a Pedra Filosofal | Trailer Oficial | HBO Max",
+        "Godzilla e Kong: Supernova l Trailer Teaser Oficial Dublado",
+        "Sonic 4 - O Filme | Teaser | Anúncio de Trailer",
+        "GODZILLA X KONG: SUPERNOVA (2027) TRAILER REACTION – KONG… WHAT HAPPENED TO YOU?!",
+        "GODZILLA x KONG: SUPERNOVA TRAILER REACTION!! Space Godzilla Incoming?!"
+      ]
+    },
+    {
+      "topic": "trump",
+      "count": 13,
+      "score": 55.0,
+      "sample_titles": [
+        "Diretor de comunicações da Casa Branca deixará governo Trump em 2027",
+        "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+        "‘I Have No Choice!’ James Carville Concedes His Hate for Trump May Be Clouding His Judgment",
+        "Trump's Deportation Strategy Faces Supreme Court Showdown After Migrant Was Sent to Country Where She Feared Persecution"
+      ]
+    },
+    {
+      "topic": "fiscal",
+      "count": 11,
+      "score": 40.0,
+      "sample_titles": [
+        "Juro alto é “anticorpo” contra irresponsabilidade fiscal, diz Gustavo Franco",
+        "Pacote fiscal enfrenta dúvidas sobre impacto nas contas e aprovação no Congresso",
+        "Pacote fiscal sozinho não estabiliza a dívida, diz Guilherme Mello, do Planejamento",
+        "Incoming ECB chief stresses need for sound fiscal policies"
+      ]
+    },
+    {
+      "topic": "godzilla",
+      "count": 6,
+      "score": 2.16,
+      "sample_titles": [
+        "Godzilla e Kong: Supernova l Trailer Teaser Oficial Dublado",
+        "GODZILLA E KONG: SUPERNOVA Trailer Dublado Oficial (2027)",
+        "REAGINDO AO TRAILER DE GODZILLA X KONG: SUPERNOVA",
+        "GODZILLA X KONG: SUPERNOVA (2027) TRAILER REACTION – KONG… WHAT HAPPENED TO YOU?!",
+        "GODZILLA x KONG: SUPERNOVA TRAILER REACTION!! Space Godzilla Incoming?!"
+      ]
+    },
+    {
+      "topic": "godzilla kong",
+      "count": 6,
+      "score": 2.16,
+      "sample_titles": [
+        "Godzilla e Kong: Supernova l Trailer Teaser Oficial Dublado",
+        "GODZILLA E KONG: SUPERNOVA Trailer Dublado Oficial (2027)",
+        "REAGINDO AO TRAILER DE GODZILLA X KONG: SUPERNOVA",
+        "GODZILLA X KONG: SUPERNOVA (2027) TRAILER REACTION – KONG… WHAT HAPPENED TO YOU?!",
+        "GODZILLA x KONG: SUPERNOVA TRAILER REACTION!! Space Godzilla Incoming?!"
+      ]
+    },
+    {
+      "topic": "kong supernova",
+      "count": 6,
+      "score": 2.16,
+      "sample_titles": [
+        "Godzilla e Kong: Supernova l Trailer Teaser Oficial Dublado",
+        "GODZILLA E KONG: SUPERNOVA Trailer Dublado Oficial (2027)",
+        "REAGINDO AO TRAILER DE GODZILLA X KONG: SUPERNOVA",
+        "GODZILLA X KONG: SUPERNOVA (2027) TRAILER REACTION – KONG… WHAT HAPPENED TO YOU?!",
+        "GODZILLA x KONG: SUPERNOVA TRAILER REACTION!! Space Godzilla Incoming?!"
+      ]
+    },
+    {
+      "topic": "supernova",
+      "count": 6,
+      "score": 2.16,
+      "sample_titles": [
+        "Godzilla e Kong: Supernova l Trailer Teaser Oficial Dublado",
+        "GODZILLA E KONG: SUPERNOVA Trailer Dublado Oficial (2027)",
+        "REAGINDO AO TRAILER DE GODZILLA X KONG: SUPERNOVA",
+        "GODZILLA X KONG: SUPERNOVA (2027) TRAILER REACTION – KONG… WHAT HAPPENED TO YOU?!",
+        "GODZILLA x KONG: SUPERNOVA TRAILER REACTION!! Space Godzilla Incoming?!"
+      ]
+    },
+    {
+      "topic": "house",
+      "count": 5,
+      "score": 65.0,
+      "sample_titles": [
+        "Menos IA e mais criatividade humana: o que esperar da SP House no SXSW 2027",
+        "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?",
+        "Trump's communications director to leave White House in new year",
+        "Why AOC passed on a run for the White House"
+      ]
+    },
+    {
+      "topic": "nvidia",
+      "count": 4,
+      "score": 70.0,
+      "sample_titles": [
+        "Executivo chinês desviou chips da Nvidia para a China, diz governo dos EUA",
+        "Executivos de companhia citada no escândalo da Nvidia mantiveram contato com agência de espionagem da China, diz jornal",
+        "Nvidia's secret deal with China",
+        "DOJ releases new charges in Nvidia chip smuggling case"
+      ]
+    },
+    {
+      "topic": "china",
+      "count": 4,
+      "score": 60.0,
+      "sample_titles": [
+        "Executivo chinês desviou chips da Nvidia para a China, diz governo dos EUA",
+        "Executivos de companhia citada no escândalo da Nvidia mantiveram contato com agência de espionagem da China, diz jornal",
+        "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+        "Nvidia's secret deal with China"
+      ]
+    }
+  ],
+  "cross_platform": [
+    {
+      "topic": "trabalho",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Quando é o Carnaval de 2027? Entenda quem tem folga e quando o trabalho vale em dobro",
+        "trabalho home office"
+      ]
+    },
+    {
+      "topic": "vídeo",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.1,
+      "sample_titles": [
+        "VITINHO, YAN - Minando (Vídeo Oficial )",
+        "VÍDEO mostra prisão onde atleta brasileira está detida na Rússia: 'Lugar horrível', diz advogada"
+      ]
+    },
+    {
+      "topic": "years",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 30.91,
+      "sample_titles": [
+        "Lukas Graham - 7 Years (Lyrics)",
+        "Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'"
+      ]
+    },
+    {
+      "topic": "dólar",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 30.0,
+      "sample_titles": [
+        "Dólar fecha em queda, mas fica distante das mínimas após apresentação da PEC de ajuste fiscal",
+        "XP volta a ver corte da Selic em junho de 2027 com alívio no dólar e “ressaca” do PIB",
+        "dólar hoje"
+      ]
+    },
+    {
+      "topic": "deportation",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 30.0,
+      "sample_titles": [
+        "Trump's Deportation Strategy Faces Supreme Court Showdown After Migrant Was Sent to Country Where She Feared Persecution",
+        "Andreas Malm’s Deportation From France Is an All-Out Attack on the Left",
+        "deportation"
+      ]
+    },
+    {
+      "topic": "tools",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Diagnosing Chagas disease in 2026: Scenario-specific algorithms, validation gaps, and emerging tools",
+        "AI tools for work"
+      ]
+    },
+    {
+      "topic": "antes",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 23.09,
+      "sample_titles": [
+        "FUJA DESSA FABRICA ANTES DE SER PEGO !  *Pop play time 1",
+        "Stranger Than Heaven: suposto anúncio de demo aparece antes da hora e TGA vira aposta para a revelação"
+      ]
+    },
+    {
+      "topic": "incoming",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 20.65,
+      "sample_titles": [
+        "GODZILLA x KONG: SUPERNOVA TRAILER REACTION!! Space Godzilla Incoming?!",
+        "Incoming ECB chief stresses need for sound fiscal policies"
+      ]
+    },
+    {
+      "topic": "reage",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 20.16,
+      "sample_titles": [
+        "\"EU PROMETO QUE...\" Lucas A.R.T. Reage a Homem-Aranha: Além do Aranhaverso | Trailer Oficial",
+        "Bolsa perde força após anúncio de pacote fiscal e mercado reage às falas de Trabuco"
+      ]
+    },
+    {
+      "topic": "country",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 20.04,
+      "sample_titles": [
+        "Leon Ortiz - Abençoa Nosso Dia | Sertanejo Country Gospel | Oração da Manhã",
+        "Trump's Deportation Strategy Faces Supreme Court Showdown After Migrant Was Sent to Country Where She Feared Persecution"
+      ]
+    },
+    {
+      "topic": "extra",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 20.0,
+      "sample_titles": [
+        "Editora Globo encerra jornal Extra após quase 30 anos de publicação",
+        "renda extra"
+      ]
+    },
+    {
+      "topic": "motta",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 15.05,
+      "sample_titles": [
+        "RESENHA DOS AMIGOS 4.0 -  J.Eskine, Ze Vaqueiro, Davi Motta, Iguzin, Ana Liz, Sofia Reis, Camila.",
+        "PT faz ofensiva junto a Motta para adiar votação da redução da maioridade"
+      ]
+    },
+    {
+      "topic": "homem",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 13.82,
+      "sample_titles": [
+        "Homem-Aranha: Além do Aranhaverso | Trailer Oficial (Dublado)",
+        "ALÉM DO ARANHAVERSO (2027) - TRAILER EXPLICADO | MILES vai QUEBRAR o CÂNONE do HOMEM-ARANHA?",
+        "VINGADORES DOOMSDAY COM TOBEY HOMEM-ARANHA EM NOVO TEASER",
+        "\"EU PROMETO QUE...\" Lucas A.R.T. Reage a Homem-Aranha: Além do Aranhaverso | Trailer Oficial",
+        "Revista alemã chamou Ulrich Siegmund de 'o homem mais perigoso da Alemanha'; entenda"
+      ]
+    },
+    {
+      "topic": "xadrez",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 11.77,
+      "sample_titles": [
+        "GUKESH Vs SINDAROV - GUKESH OBRIGADO A VENCER!!!  MUNDIAL DE XADREZ AO VIVO!!!",
+        "Aliados de Lula em apuros na Europa complicam ainda mais xadrez global para o Brasil em 2027"
+      ]
+    },
+    {
+      "topic": "ainda",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 10.13,
+      "sample_titles": [
+        "Bruno Rosa - Diga Que Ainda Me Ama / O Cheiro dela (DVD Moda Que Não Sai De Moda)",
+        "Aliados de Lula em apuros na Europa complicam ainda mais xadrez global para o Brasil em 2027"
+      ]
+    }
+  ],
+  "niche_ideas": [
+    {
+      "main_topic": "Dólar",
+      "subtopic": "Impacto da queda do dólar nos imigrantes brasileiros",
+      "why_trending": "O dólar está em queda, influenciado por políticas fiscais e a expectativa de cortes na Selic, o que pode impactar diretamente os brasileiros que vivem nos EUA.",
+      "niche_angle": "Explorar como a oscilação do dólar afeta a vida financeira dos brasileiros nos EUA, incluindo remessas e investimentos.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 7,
+      "source": "news:InfoMoney",
+      "region": "BR",
+      "links": [
+        "https://www.infomoney.com.br/onde-investir/tombo-da-ia-esvaziou-a-bolha-e-deixou-bolsa-americana-atrativa-diz-j-p-morgan-asset/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-08T23:14:52.005516"
+    },
+    {
+      "main_topic": "Deportação",
+      "subtopic": "Nova estratégia de deportação nos EUA e seus impactos",
+      "why_trending": "Recentes decisões judiciais sobre a estratégia de deportação de Trump estão gerando discussões acaloradas sobre direitos dos imigrantes.",
+      "niche_angle": "Abordar o que a nova estratégia de deportação significa para brasileiros que vivem nos EUA e seus direitos legais.",
+      "video_format": "both",
+      "urgency": "high",
+      "ease": 6,
+      "source": "news:NPR Politics",
+      "region": "US",
+      "links": [
+        "https://thehill.com/policy/defense/6267347-senators-slam-ukraine-aid-cuts/"
+      ],
+      "platforms": [
+        "news",
+        "reddit"
+      ],
+      "collected_at": "2026-12-08T23:14:52.005526"
+    },
+    {
+      "main_topic": "Trabalho",
+      "subtopic": "Home office e o futuro do trabalho nos EUA",
+      "why_trending": "Com o aumento da popularidade do trabalho remoto, as discussões sobre legislação e direitos dos trabalhadores estão em alta.",
+      "niche_angle": "Examinar como os brasileiros nos EUA estão se adaptando ao home office e as oportunidades que surgem nesse cenário.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news:InfoMoney",
+      "region": "US",
+      "links": [
+        "https://www.infomoney.com.br/onde-investir/onde-investir-2027-acoes-bolsa-investimentos/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-08T23:14:52.005532"
+    },
+    {
+      "main_topic": "Renda Extra",
+      "subtopic": "Como brasileiros podem gerar renda extra nos EUA",
+      "why_trending": "Com a inflação crescente, muitos estão buscando formas de aumentar sua renda através de trabalhos paralelos.",
+      "niche_angle": "Oferecer estratégias práticas e acessíveis para brasileiros nos EUA aumentarem sua renda através de negócios online e freelancing.",
+      "video_format": "both",
+      "urgency": "medium",
+      "ease": 4,
+      "source": "news:InfoMoney",
+      "region": "US",
+      "links": [
+        "https://www.infomoney.com.br/politica/senado-aprova-urgencia-de-projeto-que-pune-bancos-que-recusem-politicos/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-08T23:14:52.005536"
+    },
+    {
+      "main_topic": "Tecnologia",
+      "subtopic": "Ferramentas de IA para trabalho e produtividade",
+      "why_trending": "O uso de ferramentas de IA está em ascensão, especialmente em ambientes de trabalho, com empresários buscando eficiência.",
+      "niche_angle": "Explorar como brasileiros podem usar essas ferramentas para melhorar a produtividade no trabalho e potencializar seus negócios nos EUA.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news:InfoMoney",
+      "region": "US",
+      "links": [
+        "https://exame.com/blog-saint-paul/capital-de-giro-o-que-e-como-calcular-e-gerir/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-08T23:14:52.005546"
+    },
+    {
+      "main_topic": "Economia",
+      "subtopic": "Impacto do novo pacote fiscal nos brasileiros nos EUA",
+      "why_trending": "Mudanças na política fiscal e seu impacto nos trabalhadores e pequenas empresas estão em destaque.",
+      "niche_angle": "Discutir como as novas políticas fiscais nos EUA podem afetar os brasileiros que trabalham e empreendem no país.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news:InfoMoney",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-08T23:14:52.005551"
+    },
+    {
+      "main_topic": "Direitos",
+      "subtopic": "Direitos dos imigrantes e mudanças legislativas",
+      "why_trending": "A discussão sobre os direitos dos imigrantes e as recentes mudanças na legislação estão sendo amplamente debatidas.",
+      "niche_angle": "Informar os brasileiros sobre suas opções legais e direitos em relação a novas leis e políticas que afetam a imigração.",
+      "video_format": "both",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news:NPR Politics",
+      "region": "US",
+      "links": [
+        "https://thehill.com/homenews/state-watch/6267226-nypd-national-guard-deployment-subway-killing/"
+      ],
+      "platforms": [
+        "news",
+        "reddit"
+      ],
+      "collected_at": "2026-12-08T23:14:52.005555"
+    },
+    {
+      "main_topic": "Empreendedorismo",
+      "subtopic": "Como abrir um negócio nos EUA",
+      "why_trending": "O aumento do empreendedorismo entre imigrantes está em alta, com muitos buscando alternativas para estabilidade financeira.",
+      "niche_angle": "Fornecer um guia prático para brasileiros que desejam abrir seus próprios negócios nos EUA, abordando desde a documentação até marketing.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 7,
+      "source": "news:InfoMoney",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/08/brb-governo-df-celina-leao-camara-legislativa-federalizar-privatizar-banco.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-08T23:14:52.005564"
+    },
+    {
+      "main_topic": "Trabalho",
+      "subtopic": "Tendências de trabalho remoto e suas implicações",
+      "why_trending": "O trabalho remoto se tornou uma norma, levando a discussões sobre leis trabalhistas e direitos dos trabalhadores.",
+      "niche_angle": "Analisar como o trabalho remoto está mudando a dinâmica do emprego para brasileiros nos EUA e as oportunidades que surgem.",
+      "video_format": "both",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news:InfoMoney",
+      "region": "US",
+      "links": [
+        "https://www.infomoney.com.br/mercados/ibovespa-081226-frustracao-com-novo-pacote-fiscal-queda-forte/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-08T23:14:52.005569"
+    },
+    {
+      "main_topic": "Viagem",
+      "subtopic": "Como a inflação nos EUA pode afetar suas viagens",
+      "why_trending": "A inflação está impactando o custo de vida e as despesas com viagens dos imigrantes.",
+      "niche_angle": "Discutir como a inflação e as mudanças no mercado podem afetar os planos de viagem dos brasileiros nos EUA.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news:InfoMoney",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-08T23:14:52.005573"
+    }
+  ]
+}
