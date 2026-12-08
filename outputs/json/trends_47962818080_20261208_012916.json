@@ -1,0 +1,990 @@
+{
+  "generated_at": "2026-12-08T01:29:16.542568",
+  "run_id": "47962818080",
+  "summary": {
+    "total_br": 30,
+    "total_us": 26,
+    "br_us_connections": 10,
+    "cross_platform_topics": 15,
+    "niche_ideas": 9
+  },
+  "sections_br": [
+    {
+      "platform": "youtube",
+      "region": "BR",
+      "label": "YouTube (BR)",
+      "trends": [
+        {
+          "title": "\"Godzilla x Kong: Supernova | Teaser Trailer Tomorrow \"",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=OHL_fhyJGQk",
+          "score": 12.69,
+          "region": "BR",
+          "views": 882371
+        },
+        {
+          "title": "AVENGERS: DOOMSDAY \"Magneto Vs Incursion\" Trailer (2026) Marvel",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=ULq_c8vdXSs",
+          "score": 12.01,
+          "region": "BR",
+          "views": 3793703
+        },
+        {
+          "title": "The Simpsons vs. The Future: The Movie - Official Teaser Trailer (2027)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=BqYaOBks3Co",
+          "score": 9.87,
+          "region": "BR",
+          "views": 705617
+        },
+        {
+          "title": "MENINOS VS MENINAS: QUEM SERÁ QUE GANHOU? 😱👗",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=bQIdLb_jJFw",
+          "score": 6.41,
+          "region": "BR",
+          "views": 244772
+        },
+        {
+          "title": "Homem-Aranha: Além do Aranhaverso | Trailer Oficial (Dublado)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=GBmLNRQM9xs",
+          "score": 6.19,
+          "region": "BR",
+          "views": 580118
+        },
+        {
+          "title": "Don Toliver - VOGUE (feat. Tame Impala & FKA twigs) [Official Video]",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=1QVc2oudTYU",
+          "score": 4.91,
+          "region": "BR",
+          "views": 210297
+        },
+        {
+          "title": "VIVI o INCIDENTE de JÚPITER 2011... E Fui O ÚNICO Que VOLTOU",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=WHp3Ar_Jfv8",
+          "score": 2.68,
+          "region": "BR",
+          "views": 275708
+        },
+        {
+          "title": "Simaria - Problema (Ao Vivo)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=93ZYshEXzak",
+          "score": 2.56,
+          "region": "BR",
+          "views": 263520
+        },
+        {
+          "title": "Escolinha no Gilla Vr (Eu sou o professor)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=yAQJT8TNwDo",
+          "score": 2.51,
+          "region": "BR",
+          "views": 77749
+        },
+        {
+          "title": "100 Louvores Para Encher Sua Alma Com Deus | Top Gospel 2026 | Louvor e Adoração, Fé, Poder de Deus",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=AfpA5X9vwC8",
+          "score": 1.88,
+          "region": "BR",
+          "views": 89745
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "BR",
+      "label": "Notícias (BR)",
+      "trends": [
+        {
+          "title": "Seria 'importante' aproveitar a disposição do Congresso para avançar nas indicações ao BC, diz Durigan",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/07/seria-importante-aproveitar-a-disposicao-do-congresso-para-avancar-nas-indicacoes-ao-bc-diz-durigan.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Corte de emendas, freio nos gastos e aumento de impostos: entenda o novo pacote fiscal do governo",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/07/entenda-o-novo-pacote-fiscal-do-governo.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Governo apresenta novo pacote de ajuste fiscal para reduzir gastos públicos em R$ 100 bilhões",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/politica/ao-vivo/ajuste-fiscal-anuncio-governo-nova-etapa.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Governo propõe programa permanente para combater fraudes na Previdência",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/07/governo-propoe-programa-permanente-para-combater-fraudes-previdenciarias-e-diz-que-vai-manter-bonus-para-servidores.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Polícia da Austrália prende homem suspeito de espionagem para a China",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/07/policia-da-australia-prende-homem-suspeito-de-espionagem-para-a-china.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "EUA preparam suspensão de ajuda à Ucrânia e retirada de tropas da Europa em caso de 'shutdown', diz jornal",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/07/eua-preparam-suspensao-de-ajuda-a-ucrania-e-retirada-de-tropas-da-europa-em-caso-de-shutdown-diz-jornal.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "VÍDEO: Homem é preso após dar soco em menina de 1 ano em shopping de Nova York",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/07/homem-e-preso-apos-dar-soco-em-menina-de-1-ano-em-shopping-de-nova-york.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Brasil e outros 132 países assinam declaração para defender regras de guerra",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/07/brasil-e-outros-132-paises-assinam-declaracao-para-defender-regras-de-guerra.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Aprovação de Trump na economia vai de 25% para 27%, aponta pesquisa",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/07/aprovacao-de-trump-na-economia-sobe-para-27percent-aponta-pesquisa.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Trump vai usar R$ 2 bilhões de acordo com TikTok para construir Arco do Triunfo nos EUA",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/07/governo-trump-vai-usar-milhoes-de-acordo-com-tiktok-para-construir-arco-do-triunfo.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "BR",
+      "label": "Google Trends (BR)",
+      "trends": [
+        {
+          "title": "dólar hoje",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=dólar hoje&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "visto americano",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visto americano&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imigração EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imigração EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "brasileiro nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=brasileiro nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "green card",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=green card&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "abrir empresa nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=abrir empresa nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "quanto custa viajar para os EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=quanto custa viajar para os EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "inteligência artificial 2025",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=inteligência artificial 2025&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imposto nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imposto nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "saúde nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=saúde nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "sections_us": [
+    {
+      "platform": "youtube",
+      "region": "US",
+      "label": "YouTube (US)",
+      "trends": [
+        {
+          "title": "HE WON! HE WON! HE WON! UNBELIEVABLE!!!!!!!!!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=xXT-pgJvN9s",
+          "score": 14.86,
+          "region": "US",
+          "views": 833165
+        },
+        {
+          "title": "YE - OUT OF MY MIND (VISUALIZER)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=mimgWuGJKqE",
+          "score": 4.01,
+          "region": "US",
+          "views": 313011
+        },
+        {
+          "title": "SPIDER-MAN BEYOND THE SPIDER-VERSE TRAILER 2027 Breakdown & Avengers Doomsday Easter Eggs",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=1_vNC6Ydq_A",
+          "score": 1.63,
+          "region": "US",
+          "views": 111816
+        },
+        {
+          "title": "Beyond The Spider-Verse Trailer Looks...",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=A9FHSSGeCh0",
+          "score": 1.1,
+          "region": "US",
+          "views": 87302
+        },
+        {
+          "title": "SPIDER-MAN: BEYOND THE SPIDER-VERSE TRAILER REACTION – MILES VS. MILES?!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=fEtvkNUPt5w",
+          "score": 0.85,
+          "region": "US",
+          "views": 79381
+        },
+        {
+          "title": "SPIDER-MAN BEYOND THE SPIDER-VERSE TRAILER REACTION!! ",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=z7zFcP38OPs",
+          "score": 0.74,
+          "region": "US",
+          "views": 109719
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "US",
+      "label": "Notícias (US)",
+      "trends": [
+        {
+          "title": "Schumer's Project 2029",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/08/schumer-trump-senate-project-2028",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "House lawmakers release closed-door testimony from Nvidia's general counsel",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/policy/technology/6264729-house-lawmakers-release-closed-door-testimony-from-nvidias-general-counsel/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Blumenthal questions Huang over alleged pay-to-play White House ballroom donation",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/senate/6264720-blumenthal-nvida-ballroom-probe/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "How 23/5 stock trading could change the markets",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "What DSA-backed lawmakers might learn from the rise of Alexandria Ocasio-Cortez",
+          "source": "news:NPR Politics",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-5946873/what-dsa-backed-lawmakers-might-learn-from-the-rise-of-alexandria-ocasio-cortez",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Netanyahu minister falsely claims imminent Iran strike amid government struggle",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/07/netanyahu-defense-minister-falsely-claims-iran-attack",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise.",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "US",
+      "label": "Google Trends (US)",
+      "trends": [
+        {
+          "title": "minimum wage",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=minimum wage&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "cost of living",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=cost of living&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "visa application",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visa application&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "AI automation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=AI automation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "viral trends",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=viral trends&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "moving to USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=moving to USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "start a business USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=start a business USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "passive income ideas",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=passive income ideas&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "immigration USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=immigration USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "deportation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=deportation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "br_us_connections": [
+    {
+      "topic": "trailer",
+      "count": 15,
+      "score": 3.82,
+      "sample_titles": [
+        "Homem-Aranha: Além do Aranhaverso | Trailer Oficial (Dublado)",
+        "\"Godzilla x Kong: Supernova | Teaser Trailer Tomorrow \"",
+        "MATADOR DE ALUGUEL 2 Trailer Dublado Oficial (2027) Jake Gyllenhaal",
+        "SPIDER-MAN BEYOND THE SPIDER-VERSE TRAILER 2027 Breakdown & Avengers Doomsday Easter Eggs",
+        "Beyond The Spider-Verse Trailer Looks..."
+      ]
+    },
+    {
+      "topic": "trump",
+      "count": 10,
+      "score": 65.0,
+      "sample_titles": [
+        "Aprovação de Trump na economia vai de 25% para 27%, aponta pesquisa",
+        "Trump vai usar R$ 2 bilhões de acordo com TikTok para construir Arco do Triunfo nos EUA",
+        "Irã amplia ataques a petroleiros enquanto Trump aposta em esperar",
+        "Stephen Miller's master plan for advancing Trump's agenda is revealed as he taps into little-known laws to fight back against Democrats",
+        "Federal court blocks Trump administration's posting of unredacted 'USAID files'"
+      ]
+    },
+    {
+      "topic": "doomsday",
+      "count": 6,
+      "score": 0.92,
+      "sample_titles": [
+        "VINGADORES DOOMSDAY COM TOBEY HOMEM-ARANHA EM NOVO TEASER",
+        "[NOVAS IMAGENS] Steve, Thor, Coisa e Ciclope | Vingadores: Doomsday",
+        "Vingadores: Doomsday — o verdadeiro inimigo não é o Doom! ANÁLISE DETALHADA DO TRAILER FINAL",
+        "SPIDER-MAN BEYOND THE SPIDER-VERSE TRAILER 2027 Breakdown & Avengers Doomsday Easter Eggs"
+      ]
+    },
+    {
+      "topic": "white",
+      "count": 4,
+      "score": 85.0,
+      "sample_titles": [
+        "'The White Lotus' prepara despedida com retorno de personagens de outras temporadas",
+        "Blumenthal questions Huang over alleged pay-to-play White House ballroom donation",
+        "Knicks owner gifts Trump championship ring during White House visit without players",
+        "Trump adds empty presidential portrait to White House colonnade teasing 2028 successor"
+      ]
+    },
+    {
+      "topic": "tiktok",
+      "count": 3,
+      "score": 80.0,
+      "sample_titles": [
+        "Trump vai usar R$ 2 bilhões de acordo com TikTok para construir Arco do Triunfo nos EUA",
+        "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+        "Trump faces congressional backlash over using TikTok funds for memorials"
+      ]
+    },
+    {
+      "topic": "global",
+      "count": 3,
+      "score": 46.67,
+      "sample_titles": [
+        "Aliados de Lula em apuros na Europa complicam ainda mais xadrez global para o Brasil em 2027",
+        "How Warren Buffett's fortune quietly fueled global family planning efforts",
+        "Global civil rights index rates US as ‘obstructed’ for second year in a row"
+      ]
+    },
+    {
+      "topic": "green",
+      "count": 3,
+      "score": 23.33,
+      "sample_titles": [
+        "green card",
+        "In 2008, a Turkish couple moved to the United States on a religious visa and went on to run a New Jersey restaurant; 18 years later, the family is preparing for the father's deportation hearing as their green card application remains unresolved",
+        "‘Aggressive’: Dems avoided ‘Green New Deal’ during campaign, but now moving at warp speed"
+      ]
+    },
+    {
+      "topic": "shutdown",
+      "count": 2,
+      "score": 80.0,
+      "sample_titles": [
+        "EUA preparam suspensão de ajuda à Ucrânia e retirada de tropas da Europa em caso de 'shutdown', diz jornal",
+        "Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise."
+      ]
+    },
+    {
+      "topic": "green card",
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "green card",
+        "In 2008, a Turkish couple moved to the United States on a religious visa and went on to run a New Jersey restaurant; 18 years later, the family is preparing for the father's deportation hearing as their green card application remains unresolved"
+      ]
+    },
+    {
+      "topic": "online",
+      "count": 2,
+      "score": 10.0,
+      "sample_titles": [
+        "como ganhar dinheiro online",
+        "how to learn online"
+      ]
+    }
+  ],
+  "cross_platform": [
+    {
+      "topic": "contra",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 47.55,
+      "sample_titles": [
+        "OS SIMPSONS CONTRA O FUTURO : O FILME Trailer Dublado Oficial (2027)",
+        "Cientistas identificam em iguanas uma defesa natural contra o vírus da dengue",
+        "Juro alto é “anticorpo” contra irresponsabilidade fiscal, diz Gustavo Franco",
+        "Promotor pede investigação de tiro de agente do ICE contra migrante nos EUA"
+      ]
+    },
+    {
+      "topic": "learn",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "What DSA-backed lawmakers might learn from the rise of Alexandria Ocasio-Cortez",
+        "how to learn online"
+      ]
+    },
+    {
+      "topic": "healthcare",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Healthcare provisions making it into the year-end package and the ones that aren't",
+        "healthcare cost"
+      ]
+    },
+    {
+      "topic": "brasileiro",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 35.0,
+      "sample_titles": [
+        "Brasileiro sequestrado no Paraguai é libertado após mais de 12 horas",
+        "brasileiro nos EUA"
+      ]
+    },
+    {
+      "topic": "trabalho",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 35.0,
+      "sample_titles": [
+        "Inteligência artificial e o impacto invisível sobre o bem-estar no trabalho",
+        "trabalho home office"
+      ]
+    },
+    {
+      "topic": "homem",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 31.23,
+      "sample_titles": [
+        "Homem-Aranha: Além do Aranhaverso | Trailer Oficial (Dublado)",
+        "VINGADORES DOOMSDAY COM TOBEY HOMEM-ARANHA EM NOVO TEASER",
+        "FLOW GAMES REAGE: trailer do JOGO DO HOMEM DE FERRO! #FGN",
+        "ICE arrasta homem em mercado e joga spray de pimenta em quem tenta ajudar",
+        "Polícia da Austrália prende homem suspeito de espionagem para a China"
+      ]
+    },
+    {
+      "topic": "dinheiro",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 30.0,
+      "sample_titles": [
+        "Lula: ‘Fazenda que se prepare porque vamos precisar de dinheiro na Segurança Pública’",
+        "Lula: 'Fazenda que vá se preparando porque vamos precisar de dinheiro na Segurança Pública'",
+        "como ganhar dinheiro online"
+      ]
+    },
+    {
+      "topic": "deportation",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 30.0,
+      "sample_titles": [
+        "In 2008, a Turkish couple moved to the United States on a religious visa and went on to run a New Jersey restaurant; 18 years later, the family is preparing for the father's deportation hearing as their green card application remains unresolved",
+        "Migrants avoid deportation - in case they're persecuted over links to Islamist terror groups",
+        "deportation"
+      ]
+    },
+    {
+      "topic": "inteligência",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 26.67,
+      "sample_titles": [
+        "Inteligência artificial e o impacto invisível sobre o bem-estar no trabalho",
+        "inteligência artificial 2025",
+        "como usar inteligência artificial"
+      ]
+    },
+    {
+      "topic": "artificial",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 26.67,
+      "sample_titles": [
+        "Inteligência artificial e o impacto invisível sobre o bem-estar no trabalho",
+        "inteligência artificial 2025",
+        "como usar inteligência artificial"
+      ]
+    },
+    {
+      "topic": "inteligência artificial",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 26.67,
+      "sample_titles": [
+        "Inteligência artificial e o impacto invisível sobre o bem-estar no trabalho",
+        "inteligência artificial 2025",
+        "como usar inteligência artificial"
+      ]
+    },
+    {
+      "topic": "morar",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Mônica Salmaso e Teco Cardoso Quarteto homenageiam João Bosco em “show de morar”",
+        "morar nos EUA"
+      ]
+    },
+    {
+      "topic": "green card",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "In 2008, a Turkish couple moved to the United States on a religious visa and went on to run a New Jersey restaurant; 18 years later, the family is preparing for the father's deportation hearing as their green card application remains unresolved",
+        "green card"
+      ]
+    },
+    {
+      "topic": "application",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "In 2008, a Turkish couple moved to the United States on a religious visa and went on to run a New Jersey restaurant; 18 years later, the family is preparing for the father's deportation hearing as their green card application remains unresolved",
+        "visa application"
+      ]
+    },
+    {
+      "topic": "inflation",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Paul Volcker tamed inflation in 1980. A new study says workers are still living with the wage gap he left behind",
+        "inflation"
+      ]
+    }
+  ],
+  "niche_ideas": [
+    {
+      "main_topic": "deportação",
+      "subtopic": "Como a deportação afeta brasileiros nos EUA?",
+      "why_trending": "Recentes histórias de deportações e a incerteza quanto à imigração nos EUA têm gerado preocupação entre a comunidade imigrante.",
+      "niche_angle": "Explorar casos de brasileiros enfrentando deportação e as consequências legais, ajudando a comunidade a entender seus direitos e opções.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 6,
+      "source": "news:Google Trends",
+      "region": "US",
+      "links": [
+        "https://www.axios.com/2026/12/08/schumer-trump-senate-project-2028"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-08T01:29:16.537756"
+    },
+    {
+      "main_topic": "dinheiro",
+      "subtopic": "Como ganhar dinheiro online nos EUA?",
+      "why_trending": "A busca por renda extra continua em alta, especialmente com o crescimento do trabalho remoto e digital.",
+      "niche_angle": "Analisar as melhores formas de ganhar dinheiro online, com foco em brasileiros que buscam alternativas de renda nos EUA, incluindo dropshipping e marketing de afiliados.",
+      "video_format": "both",
+      "urgency": "high",
+      "ease": 5,
+      "source": "news:Google Trends",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/07/entenda-o-novo-pacote-fiscal-do-governo.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-08T01:29:16.537767"
+    },
+    {
+      "main_topic": "trabalho",
+      "subtopic": "Impacto da inteligência artificial no trabalho nos EUA",
+      "why_trending": "A inteligência artificial está mudando a dinâmica do mercado de trabalho, levantando preocupações sobre emprego e bem-estar.",
+      "niche_angle": "Discutir como a IA está afetando o mercado de trabalho para brasileiros nos EUA, incluindo dicas sobre como se adaptar e se preparar para essas mudanças.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 7,
+      "source": "news:Google Trends",
+      "region": "US",
+      "links": [
+        "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-08T01:29:16.537772"
+    },
+    {
+      "main_topic": "educação",
+      "subtopic": "Como aprender inglês online de forma eficaz?",
+      "why_trending": "Com a crescente demanda por habilidades em inglês, muitos buscam maneiras de aprender de forma acessível e prática.",
+      "niche_angle": "Criar um guia prático para brasileiros nos EUA sobre os melhores recursos e plataformas para aprender inglês online, adaptando-se ao ambiente americano.",
+      "video_format": "both",
+      "urgency": "medium",
+      "ease": 4,
+      "source": "news:Google Trends",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/07/seria-importante-aproveitar-a-disposicao-do-congresso-para-avancar-nas-indicacoes-ao-bc-diz-durigan.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-08T01:29:16.537777"
+    },
+    {
+      "main_topic": "saúde",
+      "subtopic": "Custos de saúde nos EUA: o que você precisa saber?",
+      "why_trending": "O aumento dos custos de saúde está gerando debates e preocupações na sociedade americana.",
+      "niche_angle": "Analisar o sistema de saúde americano e como ele afeta os brasileiros imigrantes, oferecendo dicas sobre como economizar e acessar serviços de saúde.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news:Google Trends",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/07/governo-propoe-programa-permanente-para-combater-fraudes-na-previdencia.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-08T01:29:16.537783"
+    },
+    {
+      "main_topic": "vida nos EUA",
+      "subtopic": "O que significa morar nos EUA para brasileiros?",
+      "why_trending": "As experiências de brasileiros vivendo nos EUA estão se tornando cada vez mais relevantes, especialmente com mudanças nas políticas de imigração.",
+      "niche_angle": "Contar histórias de brasileiros e suas experiências ao morar nos EUA, abordando desafios e sucessos, e como isso impacta novos imigrantes.",
+      "video_format": "short",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news:Google Trends",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/mundo/noticia/2026/12/07/homem-e-preso-apos-dar-soco-em-menina-de-1-ano-em-shopping-de-nova-york.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-08T01:29:16.537789"
+    },
+    {
+      "main_topic": "economia",
+      "subtopic": "Como a inflação nos EUA afeta os brasileiros?",
+      "why_trending": "A inflação alta está impactando diretamente o custo de vida e as finanças pessoais nos EUA.",
+      "niche_angle": "Analisar como a inflação e as políticas econômicas afetam a vida dos brasileiros imigrantes, oferecendo dicas para gerenciar finanças durante este período difícil.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news:Google Trends",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/07/corte-de-emendas-freio-nos-gastos-e-aumento-de-impostos-entenda-o-novo-pacote-fiscal-do-governo.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-08T01:29:16.537795"
+    },
+    {
+      "main_topic": "tecnologia",
+      "subtopic": "Ferramentas de IA para empreendedores: como usar?",
+      "why_trending": "A adoção de inteligência artificial está revolucionando o empreendedorismo, oferecendo novas oportunidades.",
+      "niche_angle": "Discutir como empreendedores brasileiros podem usar ferramentas de IA para impulsionar seus negócios nos EUA, explorando práticas e tendências atuais.",
+      "video_format": "both",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news:Google Trends",
+      "region": "US",
+      "links": [
+        "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-08T01:29:16.537810"
+    },
+    {
+      "main_topic": "comunidade",
+      "subtopic": "Desafios da comunidade brasileira nos EUA",
+      "why_trending": "As questões sociais e de direitos civis estão em destaque, especialmente em comunidades de imigrantes.",
+      "niche_angle": "Debater os desafios enfrentados pela comunidade brasileira nos EUA, buscando soluções e promovendo o diálogo entre os imigrantes.",
+      "video_format": "short",
+      "urgency": "medium",
+      "ease": 7,
+      "source": "news:Google Trends",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/mundo/noticia/2026/12/07/policia-da-australia-prende-homem-suspeito-de-espionagem-para-a-china.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-08T01:29:16.537818"
+    }
+  ]
+}

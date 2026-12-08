@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 06/12/2026 19:59 UTC
+# 📊 Tendências em Alta — 08/12/2026 01:29 UTC
 
-**Run:** `47694668231` | **BR:** 30 trends | **US:** 24 trends | **Nicho:** 9 ideias
+**Run:** `47962818080` | **BR:** 30 trends | **US:** 26 trends | **Nicho:** 9 ideias
 
 
 ---
@@ -11,29 +11,29 @@
 
 #### 📺 YouTube (BR) — Top 10
 
- 1. Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027) · [https://youtube.com/watch?v=jvnKh_znwuE](https://youtube.com/watch?v=jvnKh_znwuE)
- 2. Thales Lessa, Panda, Humberto e Ronaldo, Ícaro e Gilmar, Cê Ta Doido - Tá Vivendo Errado · [https://youtube.com/watch?v=FHjoDIfg8oc](https://youtube.com/watch?v=FHjoDIfg8oc)
- 3. AVENGERS: DOOMSDAY "Magneto Vs Incursion" Trailer (2026) Marvel · [https://youtube.com/watch?v=ULq_c8vdXSs](https://youtube.com/watch?v=ULq_c8vdXSs)
- 4. Flatbed Truck Mcqueen | Transportation with Truck - Pothole vs Car # - BeamNG.Drive · [https://youtube.com/watch?v=kkdV9107SCg](https://youtube.com/watch?v=kkdV9107SCg)
- 5. Dom Vitor & Vinícius - Eu Tinha Você (Clipe Oficial) · [https://youtube.com/watch?v=gjaKinL8ooM](https://youtube.com/watch?v=gjaKinL8ooM)
- 6. Bruno Rosa - Começar De Novo / Deu Medo (DVD Moda Que Não Sai De Moda) · [https://youtube.com/watch?v=BX-iOPn_qK8](https://youtube.com/watch?v=BX-iOPn_qK8)
- 7. Ferrugem - O Que Eu Faço Amanhã (Legado: Ferrugem Canta Alcione) · [https://youtube.com/watch?v=6v8iaDNgP6E](https://youtube.com/watch?v=6v8iaDNgP6E)
- 8. Huntrix Prom Makeover | From High School to College | DJ LULI BI – Same Crew, New Chapter (AMV 2026) · [https://youtube.com/watch?v=EVvOUA9OR60](https://youtube.com/watch?v=EVvOUA9OR60)
- 9. Simaria - A Casa Mais Solitária da Rua (Ao Vivo) · [https://youtube.com/watch?v=snoECwZ71qs](https://youtube.com/watch?v=snoECwZ71qs)
-10. Vought - A Origem | Trailer Oficial | Prime Video · [https://youtube.com/watch?v=TBjWBKAudEU](https://youtube.com/watch?v=TBjWBKAudEU)
+ 1. "Godzilla x Kong: Supernova | Teaser Trailer Tomorrow " · [https://youtube.com/watch?v=OHL_fhyJGQk](https://youtube.com/watch?v=OHL_fhyJGQk)
+ 2. AVENGERS: DOOMSDAY "Magneto Vs Incursion" Trailer (2026) Marvel · [https://youtube.com/watch?v=ULq_c8vdXSs](https://youtube.com/watch?v=ULq_c8vdXSs)
+ 3. The Simpsons vs. The Future: The Movie - Official Teaser Trailer (2027) · [https://youtube.com/watch?v=BqYaOBks3Co](https://youtube.com/watch?v=BqYaOBks3Co)
+ 4. MENINOS VS MENINAS: QUEM SERÁ QUE GANHOU? 😱👗 · [https://youtube.com/watch?v=bQIdLb_jJFw](https://youtube.com/watch?v=bQIdLb_jJFw)
+ 5. Homem-Aranha: Além do Aranhaverso | Trailer Oficial (Dublado) · [https://youtube.com/watch?v=GBmLNRQM9xs](https://youtube.com/watch?v=GBmLNRQM9xs)
+ 6. Don Toliver - VOGUE (feat. Tame Impala & FKA twigs) [Official Video] · [https://youtube.com/watch?v=1QVc2oudTYU](https://youtube.com/watch?v=1QVc2oudTYU)
+ 7. VIVI o INCIDENTE de JÚPITER 2011... E Fui O ÚNICO Que VOLTOU · [https://youtube.com/watch?v=WHp3Ar_Jfv8](https://youtube.com/watch?v=WHp3Ar_Jfv8)
+ 8. Simaria - Problema (Ao Vivo) · [https://youtube.com/watch?v=93ZYshEXzak](https://youtube.com/watch?v=93ZYshEXzak)
+ 9. Escolinha no Gilla Vr (Eu sou o professor) · [https://youtube.com/watch?v=yAQJT8TNwDo](https://youtube.com/watch?v=yAQJT8TNwDo)
+10. 100 Louvores Para Encher Sua Alma Com Deus | Top Gospel 2026 | Louvor e Adoração, Fé, Poder de Deus · [https://youtube.com/watch?v=AfpA5X9vwC8](https://youtube.com/watch?v=AfpA5X9vwC8)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. Israel: Gadi Einsenkot anuncia formação de novo governo para tentar tirar Netanyahu do poder · [https://g1.globo.com/mundo/noticia/2026/12/06/opositor-de-netanyahu-declara-que-conseguiu-formar-novo-governo-para-israel.ghtml](https://g1.globo.com/mundo/noticia/2026/12/06/opositor-de-netanyahu-declara-que-conseguiu-formar-novo-governo-para-israel.ghtml)
- 2. Milei acusa Lula de se unir aos que 'puseram duas bombas' na Argentina e critica discurso do petista no Mercosul · [https://g1.globo.com/mundo/noticia/2026/12/06/milei-acusa-lula-de-se-unir-aos-que-puseram-duas-bombas-na-argentina.ghtml](https://g1.globo.com/mundo/noticia/2026/12/06/milei-acusa-lula-de-se-unir-aos-que-puseram-duas-bombas-na-argentina.ghtml)
- 3. Filhos de Bolsonaro criticam aliados após Nikolas deixar de segui-los nas redes · [https://www.infomoney.com.br/politica/filhos-bolsonaro-criticas-aliados-atritos-nikolas-ferreira/](https://www.infomoney.com.br/politica/filhos-bolsonaro-criticas-aliados-atritos-nikolas-ferreira/)
- 4. Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo · [https://www.infomoney.com.br/mercados/hedge-funds-volatilidade-acoes-ia-2027/](https://www.infomoney.com.br/mercados/hedge-funds-volatilidade-acoes-ia-2027/)
- 5. Mega-Sena 3095: aposta simples do Ceará leva quase R$ 130 milhões; confira os números sorteados · [https://g1.globo.com/loterias/mega-sena/noticia/2026/12/06/mega-sena-3095-confira-os-numeros-sorteados.ghtml](https://g1.globo.com/loterias/mega-sena/noticia/2026/12/06/mega-sena-3095-confira-os-numeros-sorteados.ghtml)
- 6. Líder democrata no Senado dos EUA, Chuck Schumer vai se aposentar em 2028 · [https://g1.globo.com/mundo/noticia/2026/12/06/lider-democrata-no-senado-dos-eua-chuck-schumer-vai-se-aposentar-em-2028.ghtml](https://g1.globo.com/mundo/noticia/2026/12/06/lider-democrata-no-senado-dos-eua-chuck-schumer-vai-se-aposentar-em-2028.ghtml)
- 7. Líder da extrema-direita francesa defende aliança com Itália e Espanha para reformar União Europeia · [https://g1.globo.com/mundo/noticia/2026/12/06/lider-da-extrema-direita-francesa-defende-alianca-com-italia-e-espanha-para-reformar-uniao-europeia.ghtml](https://g1.globo.com/mundo/noticia/2026/12/06/lider-da-extrema-direita-francesa-defende-alianca-com-italia-e-espanha-para-reformar-uniao-europeia.ghtml)
- 8. Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte · [https://g1.globo.com/politica/noticia/2026/12/06/por-que-filho-de-jango-apoia-tese-de-que-ex-presidente-foi-envenenado-50-anos-apos-sua-morte.ghtml](https://g1.globo.com/politica/noticia/2026/12/06/por-que-filho-de-jango-apoia-tese-de-que-ex-presidente-foi-envenenado-50-anos-apos-sua-morte.ghtml)
- 9. Lula critica 'lambe-botas' no Mercosul e chama de 'asneira' fala de Macron sobre carne brasileira · [https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml](https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml)
-10. O que está por trás da ascensão de churrascarias na Coreia do Norte? · [https://g1.globo.com/mundo/noticia/2026/12/06/o-que-esta-por-tras-da-ascensao-de-churrascarias-na-coreia-do-norte.ghtml](https://g1.globo.com/mundo/noticia/2026/12/06/o-que-esta-por-tras-da-ascensao-de-churrascarias-na-coreia-do-norte.ghtml)
+ 1. Seria 'importante' aproveitar a disposição do Congresso para avançar nas indicações ao BC, diz Durigan · [https://g1.globo.com/economia/noticia/2026/12/07/seria-importante-aproveitar-a-disposicao-do-congresso-para-avancar-nas-indicacoes-ao-bc-diz-durigan.ghtml](https://g1.globo.com/economia/noticia/2026/12/07/seria-importante-aproveitar-a-disposicao-do-congresso-para-avancar-nas-indicacoes-ao-bc-diz-durigan.ghtml)
+ 2. Corte de emendas, freio nos gastos e aumento de impostos: entenda o novo pacote fiscal do governo · [https://g1.globo.com/economia/noticia/2026/12/07/entenda-o-novo-pacote-fiscal-do-governo.ghtml](https://g1.globo.com/economia/noticia/2026/12/07/entenda-o-novo-pacote-fiscal-do-governo.ghtml)
+ 3. Governo apresenta novo pacote de ajuste fiscal para reduzir gastos públicos em R$ 100 bilhões · [https://g1.globo.com/politica/ao-vivo/ajuste-fiscal-anuncio-governo-nova-etapa.ghtml](https://g1.globo.com/politica/ao-vivo/ajuste-fiscal-anuncio-governo-nova-etapa.ghtml)
+ 4. Governo propõe programa permanente para combater fraudes na Previdência · [https://g1.globo.com/economia/noticia/2026/12/07/governo-propoe-programa-permanente-para-combater-fraudes-previdenciarias-e-diz-que-vai-manter-bonus-para-servidores.ghtml](https://g1.globo.com/economia/noticia/2026/12/07/governo-propoe-programa-permanente-para-combater-fraudes-previdenciarias-e-diz-que-vai-manter-bonus-para-servidores.ghtml)
+ 5. Polícia da Austrália prende homem suspeito de espionagem para a China · [https://g1.globo.com/mundo/noticia/2026/12/07/policia-da-australia-prende-homem-suspeito-de-espionagem-para-a-china.ghtml](https://g1.globo.com/mundo/noticia/2026/12/07/policia-da-australia-prende-homem-suspeito-de-espionagem-para-a-china.ghtml)
+ 6. EUA preparam suspensão de ajuda à Ucrânia e retirada de tropas da Europa em caso de 'shutdown', diz jornal · [https://g1.globo.com/mundo/noticia/2026/12/07/eua-preparam-suspensao-de-ajuda-a-ucrania-e-retirada-de-tropas-da-europa-em-caso-de-shutdown-diz-jornal.ghtml](https://g1.globo.com/mundo/noticia/2026/12/07/eua-preparam-suspensao-de-ajuda-a-ucrania-e-retirada-de-tropas-da-europa-em-caso-de-shutdown-diz-jornal.ghtml)
+ 7. VÍDEO: Homem é preso após dar soco em menina de 1 ano em shopping de Nova York · [https://g1.globo.com/mundo/noticia/2026/12/07/homem-e-preso-apos-dar-soco-em-menina-de-1-ano-em-shopping-de-nova-york.ghtml](https://g1.globo.com/mundo/noticia/2026/12/07/homem-e-preso-apos-dar-soco-em-menina-de-1-ano-em-shopping-de-nova-york.ghtml)
+ 8. Brasil e outros 132 países assinam declaração para defender regras de guerra · [https://g1.globo.com/mundo/noticia/2026/12/07/brasil-e-outros-132-paises-assinam-declaracao-para-defender-regras-de-guerra.ghtml](https://g1.globo.com/mundo/noticia/2026/12/07/brasil-e-outros-132-paises-assinam-declaracao-para-defender-regras-de-guerra.ghtml)
+ 9. Aprovação de Trump na economia vai de 25% para 27%, aponta pesquisa · [https://g1.globo.com/mundo/noticia/2026/12/07/aprovacao-de-trump-na-economia-sobe-para-27percent-aponta-pesquisa.ghtml](https://g1.globo.com/mundo/noticia/2026/12/07/aprovacao-de-trump-na-economia-sobe-para-27percent-aponta-pesquisa.ghtml)
+10. Trump vai usar R$ 2 bilhões de acordo com TikTok para construir Arco do Triunfo nos EUA · [https://g1.globo.com/mundo/noticia/2026/12/07/governo-trump-vai-usar-milhoes-de-acordo-com-tiktok-para-construir-arco-do-triunfo.ghtml](https://g1.globo.com/mundo/noticia/2026/12/07/governo-trump-vai-usar-milhoes-de-acordo-com-tiktok-para-construir-arco-do-triunfo.ghtml)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -54,25 +54,27 @@
 ### 🇺🇸 EUA — Tendências Gerais
 
 
-#### 📺 YouTube (US) — Top 4
+#### 📺 YouTube (US) — Top 6
 
- 1. Marvel’s Iron Man | Official Reveal Trailer · [https://youtube.com/watch?v=qb2ngsLuFd8](https://youtube.com/watch?v=qb2ngsLuFd8)
- 2. This New Movie Convinced Everyone Something's Coming · [https://youtube.com/watch?v=lNpffXoNdBg](https://youtube.com/watch?v=lNpffXoNdBg)
- 3. THE BOYS VOUGHT RISING TRAILER 2027 What Happens After Homelander · [https://youtube.com/watch?v=SzXn9cY0fM4](https://youtube.com/watch?v=SzXn9cY0fM4)
- 4. 9 CT LAUMA (Tasik Yard) 2026 PNG Music · [https://youtube.com/watch?v=_Dg2tLlPqW0](https://youtube.com/watch?v=_Dg2tLlPqW0)
+ 1. HE WON! HE WON! HE WON! UNBELIEVABLE!!!!!!!!! · [https://youtube.com/watch?v=xXT-pgJvN9s](https://youtube.com/watch?v=xXT-pgJvN9s)
+ 2. YE - OUT OF MY MIND (VISUALIZER) · [https://youtube.com/watch?v=mimgWuGJKqE](https://youtube.com/watch?v=mimgWuGJKqE)
+ 3. SPIDER-MAN BEYOND THE SPIDER-VERSE TRAILER 2027 Breakdown & Avengers Doomsday Easter Eggs · [https://youtube.com/watch?v=1_vNC6Ydq_A](https://youtube.com/watch?v=1_vNC6Ydq_A)
+ 4. Beyond The Spider-Verse Trailer Looks... · [https://youtube.com/watch?v=A9FHSSGeCh0](https://youtube.com/watch?v=A9FHSSGeCh0)
+ 5. SPIDER-MAN: BEYOND THE SPIDER-VERSE TRAILER REACTION – MILES VS. MILES?! · [https://youtube.com/watch?v=fEtvkNUPt5w](https://youtube.com/watch?v=fEtvkNUPt5w)
+ 6. SPIDER-MAN BEYOND THE SPIDER-VERSE TRAILER REACTION!!  · [https://youtube.com/watch?v=z7zFcP38OPs](https://youtube.com/watch?v=z7zFcP38OPs)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. Israel's Eisenkot announces he's formed a government, vote expected this week · [https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu](https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu)
- 2. A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis · [https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis](https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis)
- 3. Israeli strike kills Hamas military chief in Gaza · [https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza](https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza)
- 4. Chuck Schumer won't seek reelection in 2028 · [https://www.axios.com/2026/12/06/chuck-schumer-retire-2028](https://www.axios.com/2026/12/06/chuck-schumer-retire-2028)
- 5. Scoop: White House warns Venezuela's Machado not to interfere with oil deals · [https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil](https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil)
- 6. Exclusive: The NSA's secret scramble to slow down AI · [https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models](https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models)
- 7. Behind the Curtain: Two lame ducks · [https://www.axios.com/2026/12/06/schumer-trump-lame-duck](https://www.axios.com/2026/12/06/schumer-trump-lame-duck)
- 8. How Vance will play his cards in the run-up to 2028 · [https://www.axios.com/2026/12/06/vance-strategy-2028-trump](https://www.axios.com/2026/12/06/vance-strategy-2028-trump)
- 9. AI's growing "cry wolf" problem strikes again as encryption fears spark $200B crypto rout · [https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic](https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic)
-10. Pair of bipartisan veteran lawmakers expresses concern over Trump defense spending ask · [https://thehill.com/policy/defense/6262124-ernst-crow-defense-spending/](https://thehill.com/policy/defense/6262124-ernst-crow-defense-spending/)
+ 1. Schumer's Project 2029 · [https://www.axios.com/2026/12/08/schumer-trump-senate-project-2028](https://www.axios.com/2026/12/08/schumer-trump-senate-project-2028)
+ 2. House lawmakers release closed-door testimony from Nvidia's general counsel · [https://thehill.com/policy/technology/6264729-house-lawmakers-release-closed-door-testimony-from-nvidias-general-counsel/](https://thehill.com/policy/technology/6264729-house-lawmakers-release-closed-door-testimony-from-nvidias-general-counsel/)
+ 3. Blumenthal questions Huang over alleged pay-to-play White House ballroom donation · [https://thehill.com/homenews/senate/6264720-blumenthal-nvida-ballroom-probe/](https://thehill.com/homenews/senate/6264720-blumenthal-nvida-ballroom-probe/)
+ 4. Federal court blocks Trump administration's posting of unredacted 'USAID files' · [https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid](https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid)
+ 5. First images from NASA's Roman Space Telescope capture the universe like never before · [https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos](https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos)
+ 6. Trump wants to fund his arch with TikTok settlement money. Critics call it illegal · [https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money](https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money)
+ 7. How 23/5 stock trading could change the markets · [https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets](https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets)
+ 8. What DSA-backed lawmakers might learn from the rise of Alexandria Ocasio-Cortez · [https://www.npr.org/2026/12/07/nx-s1-5946873/what-dsa-backed-lawmakers-might-learn-from-the-rise-of-alexandria-ocasio-cortez](https://www.npr.org/2026/12/07/nx-s1-5946873/what-dsa-backed-lawmakers-might-learn-from-the-rise-of-alexandria-ocasio-cortez)
+ 9. Netanyahu minister falsely claims imminent Iran strike amid government struggle · [https://www.axios.com/2026/12/07/netanyahu-defense-minister-falsely-claims-iran-attack](https://www.axios.com/2026/12/07/netanyahu-defense-minister-falsely-claims-iran-attack)
+10. Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise. · [https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline](https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -94,12 +96,12 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🟠 🎬 | **dinheiro** | 'Safety Tax': O que é e como afeta as mulheres nos EUA | A discussão sobre 'safety tax' está em alta devido a um aumento na violência e ao custo que as mulheres enfrentam para s |
-| 2 🟠 🎬 | **saúde** | Os altos custos da saúde nos EUA | Os custos de saúde nos EUA continuam a crescer, com novas políticas e debates sobre acesso e cobertura. Um número cresce |
-| 3 🟡 🎯 | **custa** | Quanto custa viajar para os EUA? | Com a aproximação de férias e feriados, muitos estão planejando viagens e buscando informações sobre custos. |
-| 4 🟡 🎬 | **empresa** | Como abrir uma empresa nos EUA | O empreendedorismo está em alta, com muitos brasileiros buscando iniciar negócios nos EUA, especialmente após a pandemia |
-| 5 🟡 🎯 | **renda** | Renda extra nos EUA: Oportunidades e dicas | Muitos brasileiros estão buscando maneiras de aumentar sua renda, especialmente em tempos de incerteza econômica. |
-| 6 🟡 🎬 | **dólar** | Como o dólar afeta a vida dos brasileiros nos EUA? | As flutuações do dólar sempre geram interesse, especialmente entre brasileiros que vivem nos EUA e que frequentemente en |
-| 7 🟡 🎬 | **healthcare** | Os desafios do sistema de saúde americano | Com as recentes discussões sobre reforma da saúde e custos, a atenção sobre o sistema de saúde dos EUA está maior do que |
-| 8 🟡 🎬 | **economia** | Como a inflação nos EUA impacta os brasileiros | A inflação continua a ser um tema quente, com aumentos de preços afetando o poder de compra dos consumidores. |
-| 9 🟡 🎬 | **direito** | Vistos e imigração: O que você precisa saber | As mudanças nas políticas de imigração estão sempre em pauta, especialmente com as novas administrações. |
+| 1 🟠 🎬 | **deportação** | Como a deportação afeta brasileiros nos EUA? | Recentes histórias de deportações e a incerteza quanto à imigração nos EUA têm gerado preocupação entre a comunidade imi |
+| 2 🟠 🎯 | **dinheiro** | Como ganhar dinheiro online nos EUA? | A busca por renda extra continua em alta, especialmente com o crescimento do trabalho remoto e digital. |
+| 3 🟡 🎬 | **trabalho** | Impacto da inteligência artificial no trabalho nos EUA | A inteligência artificial está mudando a dinâmica do mercado de trabalho, levantando preocupações sobre emprego e bem-es |
+| 4 🟡 🎯 | **educação** | Como aprender inglês online de forma eficaz? | Com a crescente demanda por habilidades em inglês, muitos buscam maneiras de aprender de forma acessível e prática. |
+| 5 🟡 🎬 | **saúde** | Custos de saúde nos EUA: o que você precisa saber? | O aumento dos custos de saúde está gerando debates e preocupações na sociedade americana. |
+| 6 🟡 ⚡ | **vida nos EUA** | O que significa morar nos EUA para brasileiros? | As experiências de brasileiros vivendo nos EUA estão se tornando cada vez mais relevantes, especialmente com mudanças na |
+| 7 🟡 🎬 | **economia** | Como a inflação nos EUA afeta os brasileiros? | A inflação alta está impactando diretamente o custo de vida e as finanças pessoais nos EUA. |
+| 8 🟡 🎯 | **tecnologia** | Ferramentas de IA para empreendedores: como usar? | A adoção de inteligência artificial está revolucionando o empreendedorismo, oferecendo novas oportunidades. |
+| 9 🟡 ⚡ | **comunidade** | Desafios da comunidade brasileira nos EUA | As questões sociais e de direitos civis estão em destaque, especialmente em comunidades de imigrantes. |
