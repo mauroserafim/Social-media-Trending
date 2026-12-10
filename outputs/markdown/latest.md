@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 08/12/2026 23:14 UTC
+# 📊 Tendências em Alta — 10/12/2026 02:34 UTC
 
-**Run:** `48184620079` | **BR:** 30 trends | **US:** 25 trends | **Nicho:** 10 ideias
+**Run:** `48457438766` | **BR:** 30 trends | **US:** 27 trends | **Nicho:** 10 ideias
 
 
 ---
@@ -11,29 +11,29 @@
 
 #### 📺 YouTube (BR) — Top 10
 
- 1. Avengers: Doomsday | In Theaters December 18 · [https://youtube.com/watch?v=iUmHyeNfcXo](https://youtube.com/watch?v=iUmHyeNfcXo)
- 2. "Godzilla x Kong: Supernova | Teaser Trailer Tomorrow " · [https://youtube.com/watch?v=OHL_fhyJGQk](https://youtube.com/watch?v=OHL_fhyJGQk)
- 3. Homem-Aranha: Além do Aranhaverso | Trailer Oficial (Dublado) · [https://youtube.com/watch?v=GBmLNRQM9xs](https://youtube.com/watch?v=GBmLNRQM9xs)
- 4. FUJA DESSA FABRICA ANTES DE SER PEGO !  *Pop play time 1 · [https://youtube.com/watch?v=Pi5MpQsS1Nc](https://youtube.com/watch?v=Pi5MpQsS1Nc)
- 5. Sonic 4 - O Filme | Teaser | Anúncio de Trailer · [https://youtube.com/watch?v=qHf9EvdE_vA](https://youtube.com/watch?v=qHf9EvdE_vA)
- 6. Godzilla e Kong: Supernova l Trailer Teaser Oficial Dublado · [https://youtube.com/watch?v=NcB0h2bB_0Y](https://youtube.com/watch?v=NcB0h2bB_0Y)
- 7. GUKESH Vs SINDAROV - GUKESH OBRIGADO A VENCER!!!  MUNDIAL DE XADREZ AO VIVO!!! · [https://youtube.com/watch?v=LS3BUMD7Q-w](https://youtube.com/watch?v=LS3BUMD7Q-w)
- 8. Harry Potter e a Pedra Filosofal | Trailer Oficial | HBO Max · [https://youtube.com/watch?v=16V2-AIFDls](https://youtube.com/watch?v=16V2-AIFDls)
- 9. GODZILLA E KONG: SUPERNOVA Trailer Dublado Oficial (2027) · [https://youtube.com/watch?v=mtkv8z9BMl0](https://youtube.com/watch?v=mtkv8z9BMl0)
-10. Lukas Graham - 7 Years (Lyrics) · [https://youtube.com/watch?v=nNwnoKEgaqk](https://youtube.com/watch?v=nNwnoKEgaqk)
+ 1. Sonic 4 - O Filme | Trailer Oficial Dublado · [https://youtube.com/watch?v=MI4ft4z1tT0](https://youtube.com/watch?v=MI4ft4z1tT0)
+ 2. Godzilla e Kong: Supernova l Trailer Teaser Oficial Dublado · [https://youtube.com/watch?v=NcB0h2bB_0Y](https://youtube.com/watch?v=NcB0h2bB_0Y)
+ 3. COZINHAMOS COMIDAS DE NATAL E FOI UM CAOS! 🎅 · [https://youtube.com/watch?v=kX_GHjErcus](https://youtube.com/watch?v=kX_GHjErcus)
+ 4. GODZILLA E KONG: SUPERNOVA Trailer Dublado Oficial (2027) · [https://youtube.com/watch?v=mtkv8z9BMl0](https://youtube.com/watch?v=mtkv8z9BMl0)
+ 5. Torturando meus alunos na aula de educação física no Gilla Vr... · [https://youtube.com/watch?v=0THfrkWcIsU](https://youtube.com/watch?v=0THfrkWcIsU)
+ 6. Harry Potter e a Pedra Filosofal | Trailer Oficial | HBO Max · [https://youtube.com/watch?v=16V2-AIFDls](https://youtube.com/watch?v=16V2-AIFDls)
+ 7. Bruno Mars - It Will Rain (Lyrics) · [https://youtube.com/watch?v=zyeGflfEodQ](https://youtube.com/watch?v=zyeGflfEodQ)
+ 8. Zé Felipe, @felipeamorim, @AcerteiProducõess - Ai Bebê (Clipe Oficial) · [https://youtube.com/watch?v=zbX0rOT4swc](https://youtube.com/watch?v=zbX0rOT4swc)
+ 9. 100 Louvores Para Sentir a Presença de Deus em Sua Casa 🙏 Top Gospel 2026 | Oração e Esperança · [https://youtube.com/watch?v=xo6CPGDlOTM](https://youtube.com/watch?v=xo6CPGDlOTM)
+10. Teto - Original ft. Raysson · [https://youtube.com/watch?v=rfvTR4t4-o8](https://youtube.com/watch?v=rfvTR4t4-o8)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. Tombo da IA esvaziou a bolha e deixou Bolsa americana atrativa, diz J.P. Morgan Asset · [https://www.infomoney.com.br/onde-investir/tombo-da-ia-esvaziou-a-bolha-e-deixou-bolsa-americana-atrativa-diz-j-p-morgan-asset/](https://www.infomoney.com.br/onde-investir/tombo-da-ia-esvaziou-a-bolha-e-deixou-bolsa-americana-atrativa-diz-j-p-morgan-asset/)
- 2. Senado aprova urgência de projeto que pune bancos que recusem políticos · [https://www.infomoney.com.br/politica/senado-aprova-urgencia-de-projeto-que-pune-bancos-que-recusem-politicos/](https://www.infomoney.com.br/politica/senado-aprova-urgencia-de-projeto-que-pune-bancos-que-recusem-politicos/)
- 3. Diretor de comunicações da Casa Branca deixará governo Trump em 2027 · [https://www.infomoney.com.br/mundo/diretor-de-comunicacoes-da-casa-branca-deixara-governo-trump-em-2027/](https://www.infomoney.com.br/mundo/diretor-de-comunicacoes-da-casa-branca-deixara-governo-trump-em-2027/)
- 4. Ao vivo: XP e Citi apontam onde estão as oportunidades na Bolsa em 2027 · [https://www.infomoney.com.br/onde-investir/onde-investir-2027-acoes-bolsa-investimentos/](https://www.infomoney.com.br/onde-investir/onde-investir-2027-acoes-bolsa-investimentos/)
- 5. Jaques: Tendência é que corte de emendas se concentre apenas em emendas de bancada · [https://www.infomoney.com.br/politica/jaques-tendencia-e-que-corte-de-emendas-se-concentre-apenas-em-emendas-de-bancada/](https://www.infomoney.com.br/politica/jaques-tendencia-e-que-corte-de-emendas-se-concentre-apenas-em-emendas-de-bancada/)
- 6. Novo pacote fiscal deve afetar 537 mil produtores rurais, o equivalente a 55% dos que declaram IR, diz CNA · [https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml](https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/cna-novo-pacote-fiscal.ghtml)
- 7. É #FAKE que mudanças nas regras previdenciárias para 2027 tenham a ver com reeleição de Lula · [https://g1.globo.com/fato-ou-fake/noticia/2026/12/08/e-fake-que-mudancas-nas-regras-previdenciarias-para-2027-tenham-a-ver-com-reeleicao-de-lula.ghtml](https://g1.globo.com/fato-ou-fake/noticia/2026/12/08/e-fake-que-mudancas-nas-regras-previdenciarias-para-2027-tenham-a-ver-com-reeleicao-de-lula.ghtml)
- 8. INSS divulga calendário de pagamentos de benefícios de 2027; veja datas · [https://g1.globo.com/economia/noticia/2026/12/08/inss-divulga-calendario-de-pagamentos-de-beneficios-de-2027-veja-datas.ghtml](https://g1.globo.com/economia/noticia/2026/12/08/inss-divulga-calendario-de-pagamentos-de-beneficios-de-2027-veja-datas.ghtml)
- 9. Crise do BRB: governo do DF pede aval da Câmara Legislativa para federalizar ou privatizar o banco · [https://g1.globo.com/df/distrito-federal/noticia/2026/12/08/brb-governo-df-celina-leao-camara-legislativa-federalizar-privatizar-banco.ghtml](https://g1.globo.com/df/distrito-federal/noticia/2026/12/08/brb-governo-df-celina-leao-camara-legislativa-federalizar-privatizar-banco.ghtml)
-10. CEO da Ferrari admite erro na cor do primeiro carro elétrico da marca, Luce: 'Erramos' · [https://g1.globo.com/carros/noticia/2026/12/08/ceo-da-ferrari-admite-erro-na-cor-do-primeiro-carro-eletrico-da-marca-luce-erramos.ghtml](https://g1.globo.com/carros/noticia/2026/12/08/ceo-da-ferrari-admite-erro-na-cor-do-primeiro-carro-eletrico-da-marca-luce-erramos.ghtml)
+ 1. Câmara aprova projeto que taxa big techs e aumenta imposto sobre bancos · [https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml](https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml)
+ 2. Quanta água e energia o ChatGPT gasta? OpenAI divulga dados sobre impacto ambiental de sua IA · [https://g1.globo.com/tecnologia/noticia/2026/12/09/openai-chatgpt-consumo-agua-energia.ghtml](https://g1.globo.com/tecnologia/noticia/2026/12/09/openai-chatgpt-consumo-agua-energia.ghtml)
+ 3. Ajuste fiscal: Câmara aprova projeto que taxa big techs e aumenta imposto sobre bancos; veja pontos · [https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-camara-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-veja-pontos.ghtml](https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-camara-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-veja-pontos.ghtml)
+ 4. Senado discute PEC que prevê corte de emendas parlamentares e redução de gastos públicos · [https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml](https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml)
+ 5. Senado aprova regulação do streaming com cota de conteúdo nacional e contribuição de até 3% das plataformas · [https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-regulacao-do-streaming-com-cota-de-conteudo-nacional-e-contribuicao-de-ate-3percent-das-plataformas.ghtml](https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-regulacao-do-streaming-com-cota-de-conteudo-nacional-e-contribuicao-de-ate-3percent-das-plataformas.ghtml)
+ 6. Senado aprova alíquota de 10,5% para novo tributo do governo sobre consumo em 2027 · [https://g1.globo.com/economia/noticia/2026/12/09/senado-federal-aprova-aliquota-de-105percent-para-novo-tributo-do-governo-sobre-consumo-em-2027.ghtml](https://g1.globo.com/economia/noticia/2026/12/09/senado-federal-aprova-aliquota-de-105percent-para-novo-tributo-do-governo-sobre-consumo-em-2027.ghtml)
+ 7. Morre Bruno Quick, diretor técnico do Sebrae e referência na defesa dos pequenos negócios no Brasil · [https://g1.globo.com/empreendedorismo/noticia/2026/12/09/morre-bruno-quick-sebrae.ghtml](https://g1.globo.com/empreendedorismo/noticia/2026/12/09/morre-bruno-quick-sebrae.ghtml)
+ 8. Jensen Huang, CEO da Nvidia, terá salário de apenas US$ 1 por ano até 2028 · [https://g1.globo.com/economia/noticia/2026/12/09/jensen-huang-ceo-da-nvidia-tera-salario-de-apenas-us-1-por-ano-ate-2028.ghtml](https://g1.globo.com/economia/noticia/2026/12/09/jensen-huang-ceo-da-nvidia-tera-salario-de-apenas-us-1-por-ano-ate-2028.ghtml)
+ 9. Brasil cai para 3º no ranking de maiores juros reais do mundo após Copom manter Selic; veja lista · [https://g1.globo.com/economia/noticia/2026/12/09/ranking-juro-real-dezembro.ghtml](https://g1.globo.com/economia/noticia/2026/12/09/ranking-juro-real-dezembro.ghtml)
+10. Copom mantém taxa básica de juros da economia em 13,75% ao ano · [https://g1.globo.com/economia/noticia/2026/12/09/copom-mantem-taxa-basica-de-juros-da-economia-em-1375percent-ao-ano.ghtml](https://g1.globo.com/economia/noticia/2026/12/09/copom-mantem-taxa-basica-de-juros-da-economia-em-1375percent-ao-ano.ghtml)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -54,26 +54,28 @@
 ### 🇺🇸 EUA — Tendências Gerais
 
 
-#### 📺 YouTube (US) — Top 5
+#### 📺 YouTube (US) — Top 7
 
- 1. BRILLIANT QUEEN SACRIFICE AT WORLD CHESS CHAMPIONSHIP! · [https://youtube.com/watch?v=00HGDLmo5Tk](https://youtube.com/watch?v=00HGDLmo5Tk)
- 2. Honest Trailers | Street Fighter (2026) · [https://youtube.com/watch?v=q8GIhzN8x1M](https://youtube.com/watch?v=q8GIhzN8x1M)
- 3. AVENGERS DOOMSDAY Doctor Doom vs God Breakdown & Easter Eggs · [https://youtube.com/watch?v=5u2l0XMJ0b4](https://youtube.com/watch?v=5u2l0XMJ0b4)
- 4. GODZILLA X KONG: SUPERNOVA (2027) TRAILER REACTION – KONG… WHAT HAPPENED TO YOU?! · [https://youtube.com/watch?v=muPhrUyHzjE](https://youtube.com/watch?v=muPhrUyHzjE)
- 5. GODZILLA x KONG: SUPERNOVA TRAILER REACTION!! Space Godzilla Incoming?! · [https://youtube.com/watch?v=U3NW562m8xA](https://youtube.com/watch?v=U3NW562m8xA)
+ 1. Neuromancer — Vitals | Official Teaser | Apple TV · [https://youtube.com/watch?v=jH0_d4i72WQ](https://youtube.com/watch?v=jH0_d4i72WQ)
+ 2. This Is Just Sad · [https://youtube.com/watch?v=YjppXTflPX4](https://youtube.com/watch?v=YjppXTflPX4)
+ 3. Jynxzi Is Speedrunning Chess (It's Insane) · [https://youtube.com/watch?v=A1eIVz_QYsw](https://youtube.com/watch?v=A1eIVz_QYsw)
+ 4. New $80 Million Game Already Shutting Down · [https://youtube.com/watch?v=CrnbVS0qjW4](https://youtube.com/watch?v=CrnbVS0qjW4)
+ 5. AVENGERS DOOMSDAY Doctor Doom vs God Breakdown & Easter Eggs · [https://youtube.com/watch?v=5u2l0XMJ0b4](https://youtube.com/watch?v=5u2l0XMJ0b4)
+ 6. SONIC THE HEDGEHOG 4 (2027) TRAILER REACTION – METAL SONIC IS A PROBLEM! · [https://youtube.com/watch?v=SN4ZlDfBQtA](https://youtube.com/watch?v=SN4ZlDfBQtA)
+ 7. Sonic Movie 4 Trailer Looks... (Full Breakdown) · [https://youtube.com/watch?v=Hz29ZVr6xDQ](https://youtube.com/watch?v=Hz29ZVr6xDQ)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. Ex-head of USAID responds to Trump administration posting agency's internal documents · [https://www.npr.org/2026/12/08/nx-s1-6068640/ex-head-of-usaid-responds-to-trump-administration-posting-agencys-internal-documents](https://www.npr.org/2026/12/08/nx-s1-6068640/ex-head-of-usaid-responds-to-trump-administration-posting-agencys-internal-documents)
- 2. Senators slam Pete Hegseth over memo suspending Ukraine aid in shutdown · [https://thehill.com/policy/defense/6267347-senators-slam-ukraine-aid-cuts/](https://thehill.com/policy/defense/6267347-senators-slam-ukraine-aid-cuts/)
- 3. In a major shift, Jeffries endorses term limits for Democratic committee chairs · [https://thehill.com/homenews/house/6267345-jeffries-committee-chair-term-limits-support/](https://thehill.com/homenews/house/6267345-jeffries-committee-chair-term-limits-support/)
- 4. DOJ releases new charges in Nvidia chip smuggling case · [https://thehill.com/newsletters/technology/6267339-chinese-ceo-faces-new-indictment-over-nvidia-chips-smuggling/](https://thehill.com/newsletters/technology/6267339-chinese-ceo-faces-new-indictment-over-nvidia-chips-smuggling/)
- 5. NYPD adds 100 officers, Hochul promises National Guard troops after deadly subway attack · [https://thehill.com/homenews/state-watch/6267226-nypd-national-guard-deployment-subway-killing/](https://thehill.com/homenews/state-watch/6267226-nypd-national-guard-deployment-subway-killing/)
- 6. AOC stakes out populist lane in Senate bid · [https://thehill.com/newsletters/business-economy/6267270-aoc-stakes-out-populist-lane-senate-bid/](https://thehill.com/newsletters/business-economy/6267270-aoc-stakes-out-populist-lane-senate-bid/)
- 7. 'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza · [https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers](https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers)
- 8. Trump cut funding for an Arctic climate report. Scientists produced it anyway · [https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic](https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic)
- 9. Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex · [https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment](https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment)
-10. How AOC 'exploded the possibility' of who can be in politics · [https://www.npr.org/2026/12/08/nx-s1-6069485/how-aoc-exploded-the-possibility-of-who-can-be-in-politics](https://www.npr.org/2026/12/08/nx-s1-6069485/how-aoc-exploded-the-possibility-of-who-can-be-in-politics)
+ 1. House passes bill that would ban lawmakers from buying stocks · [https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban](https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban)
+ 2. Nvidia board reduced Huang's base salary to $1 after reinstatement · [https://thehill.com/business/6270606-nvidia-cuts-jensen-huang-pay/](https://thehill.com/business/6270606-nvidia-cuts-jensen-huang-pay/)
+ 3. Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker · [https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary](https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary)
+ 4. 82 attorneys' law licenses are suspended over tampered bar exam scores in Arkansas · [https://www.npr.org/2026/12/09/nx-s1-6069818/82-attorneys-law-licenses-are-suspended-over-tampered-bar-exam-scores-in-arkansas](https://www.npr.org/2026/12/09/nx-s1-6069818/82-attorneys-law-licenses-are-suspended-over-tampered-bar-exam-scores-in-arkansas)
+ 5. Thune's nightmare before Christmas · [https://www.axios.com/2026/12/10/thune-senate-government-shutdown-farm-bill-ndaa](https://www.axios.com/2026/12/10/thune-senate-government-shutdown-farm-bill-ndaa)
+ 6. Nvidia just filed its delayed quarterly financial report · [https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed](https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed)
+ 7. Fed raises rates, sees more to come in '27 · [https://www.axios.com/2026/12/09/fed-rates-warsh-trump](https://www.axios.com/2026/12/09/fed-rates-warsh-trump)
+ 8. Vance backs Gruters amid fight to remain RNC chair · [https://thehill.com/homenews/administration/6270516-vance-backs-rnc-chair-gruters/](https://thehill.com/homenews/administration/6270516-vance-backs-rnc-chair-gruters/)
+ 9. House passes tweaks to permitting bill aimed at mitigating tribal concerns, sending them to Trump · [https://thehill.com/policy/energy-environment/6269638-baaja-permitting-reform-tribes-data-centers/](https://thehill.com/policy/energy-environment/6269638-baaja-permitting-reform-tribes-data-centers/)
+10. Trump lets Congress flail as shutdown fight nears deadline · [https://thehill.com/homenews/administration/6270528-trump-stays-sidelines-funding-battle/](https://thehill.com/homenews/administration/6270528-trump-stays-sidelines-funding-battle/)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -95,13 +97,13 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🟠 🎬 | **Dólar** | Impacto da queda do dólar nos imigrantes brasileiros | O dólar está em queda, influenciado por políticas fiscais e a expectativa de cortes na Selic, o que pode impactar direta |
-| 2 🟠 🎯 | **Deportação** | Nova estratégia de deportação nos EUA e seus impactos | Recentes decisões judiciais sobre a estratégia de deportação de Trump estão gerando discussões acaloradas sobre direitos |
-| 3 🟡 🎬 | **Trabalho** | Home office e o futuro do trabalho nos EUA | Com o aumento da popularidade do trabalho remoto, as discussões sobre legislação e direitos dos trabalhadores estão em a |
-| 4 🟡 🎯 | **Renda Extra** | Como brasileiros podem gerar renda extra nos EUA | Com a inflação crescente, muitos estão buscando formas de aumentar sua renda através de trabalhos paralelos. |
-| 5 🟡 🎬 | **Tecnologia** | Ferramentas de IA para trabalho e produtividade | O uso de ferramentas de IA está em ascensão, especialmente em ambientes de trabalho, com empresários buscando eficiência |
-| 6 🟡 🎬 | **Economia** | Impacto do novo pacote fiscal nos brasileiros nos EUA | Mudanças na política fiscal e seu impacto nos trabalhadores e pequenas empresas estão em destaque. |
-| 7 🟡 🎯 | **Direitos** | Direitos dos imigrantes e mudanças legislativas | A discussão sobre os direitos dos imigrantes e as recentes mudanças na legislação estão sendo amplamente debatidas. |
-| 8 🟡 🎬 | **Empreendedorismo** | Como abrir um negócio nos EUA | O aumento do empreendedorismo entre imigrantes está em alta, com muitos buscando alternativas para estabilidade financei |
-| 9 🟡 🎯 | **Trabalho** | Tendências de trabalho remoto e suas implicações | O trabalho remoto se tornou uma norma, levando a discussões sobre leis trabalhistas e direitos dos trabalhadores. |
-| 10 🟡 🎬 | **Viagem** | Como a inflação nos EUA pode afetar suas viagens | A inflação está impactando o custo de vida e as despesas com viagens dos imigrantes. |
+| 1 🟠 🎬 | **imposto** | impacto da taxação de big techs nos serviços digitais | A Câmara dos Deputados no Brasil aprovou um projeto que taxa big techs, o que pode aumentar os custos de serviços digita |
+| 2 🟠 🎬 | **deportation** | políticas de deportação e seus impactos | O Supremo Tribunal dos EUA está considerando um novo modelo de deportação que pode afetar muitos imigrantes. |
+| 3 🟡 🎬 | **renda** | o que fazer com a queda das taxas de renda fixa | As taxas de renda fixa nos EUA estão caindo, o que gera incertezas para investidores. |
+| 4 🟡 🎬 | **start** | abrindo um negócio nos EUA | O número de brasileiros que desejam empreender nos EUA está crescendo, especialmente após a pandemia. |
+| 5 🟡 🎬 | **economia** | impactos da inflação nos EUA | A inflação nos EUA continua a ser uma preocupação, afetando preços e poder de compra. |
+| 6 🟡 🎯 | **tecnologia** | impacto ambiental da IA | OpenAI divulgou dados sobre o consumo de água e energia do ChatGPT, gerando debate sobre sustentabilidade. |
+| 7 🟡 🎬 | **dólar** | o impacto da alta do dólar para brasileiros nos EUA | O dólar está em alta, afetando o poder de compra e os investimentos de brasileiros. |
+| 8 🟡 🎬 | **super** | custo de vida em grandes eventos | Eventos como o Super Bowl atraem atenção, mas também geram preocupação com os altos custos. |
+| 9 🟡 🎬 | **business** | tendências em startups nos EUA | O BTG Pactual intensifica sua aproximação com startups, indicando um crescimento no setor. |
+| 10 🟡 🎬 | **direito** | novas leis que afetam imigrantes | Mudanças nas políticas de imigração estão em pauta, gerando incertezas para muitos. |
