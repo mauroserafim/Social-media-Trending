@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 10/12/2026 02:34 UTC
+# 📊 Tendências em Alta — 11/12/2026 05:28 UTC
 
-**Run:** `48457438766` | **BR:** 30 trends | **US:** 27 trends | **Nicho:** 10 ideias
+**Run:** `48720759091` | **BR:** 30 trends | **US:** 23 trends | **Nicho:** 9 ideias
 
 
 ---
@@ -11,29 +11,29 @@
 
 #### 📺 YouTube (BR) — Top 10
 
- 1. Sonic 4 - O Filme | Trailer Oficial Dublado · [https://youtube.com/watch?v=MI4ft4z1tT0](https://youtube.com/watch?v=MI4ft4z1tT0)
- 2. Godzilla e Kong: Supernova l Trailer Teaser Oficial Dublado · [https://youtube.com/watch?v=NcB0h2bB_0Y](https://youtube.com/watch?v=NcB0h2bB_0Y)
- 3. COZINHAMOS COMIDAS DE NATAL E FOI UM CAOS! 🎅 · [https://youtube.com/watch?v=kX_GHjErcus](https://youtube.com/watch?v=kX_GHjErcus)
- 4. GODZILLA E KONG: SUPERNOVA Trailer Dublado Oficial (2027) · [https://youtube.com/watch?v=mtkv8z9BMl0](https://youtube.com/watch?v=mtkv8z9BMl0)
- 5. Torturando meus alunos na aula de educação física no Gilla Vr... · [https://youtube.com/watch?v=0THfrkWcIsU](https://youtube.com/watch?v=0THfrkWcIsU)
- 6. Harry Potter e a Pedra Filosofal | Trailer Oficial | HBO Max · [https://youtube.com/watch?v=16V2-AIFDls](https://youtube.com/watch?v=16V2-AIFDls)
- 7. Bruno Mars - It Will Rain (Lyrics) · [https://youtube.com/watch?v=zyeGflfEodQ](https://youtube.com/watch?v=zyeGflfEodQ)
- 8. Zé Felipe, @felipeamorim, @AcerteiProducõess - Ai Bebê (Clipe Oficial) · [https://youtube.com/watch?v=zbX0rOT4swc](https://youtube.com/watch?v=zbX0rOT4swc)
- 9. 100 Louvores Para Sentir a Presença de Deus em Sua Casa 🙏 Top Gospel 2026 | Oração e Esperança · [https://youtube.com/watch?v=xo6CPGDlOTM](https://youtube.com/watch?v=xo6CPGDlOTM)
-10. Teto - Original ft. Raysson · [https://youtube.com/watch?v=rfvTR4t4-o8](https://youtube.com/watch?v=rfvTR4t4-o8)
+ 1. A Knight of the Seven Kingdoms Season 2 | Official Teaser | HBO Max · [https://youtube.com/watch?v=FO7n-DOtRaQ](https://youtube.com/watch?v=FO7n-DOtRaQ)
+ 2. O MAIOR ENCONTRO DO ANO AO VIVO - RESENHA 062 | Funk e Sertanejo Juntos · [https://youtube.com/watch?v=JBl3zhHpnzo](https://youtube.com/watch?v=JBl3zhHpnzo)
+ 3. Sonic 4 - O Filme | Trailer Oficial Dublado · [https://youtube.com/watch?v=MI4ft4z1tT0](https://youtube.com/watch?v=MI4ft4z1tT0)
+ 4. Como Treinar o Seu Dragão 2 | Trailer Oficial Dublado (Universal Pictures) - HD · [https://youtube.com/watch?v=u8rrxygj1BA](https://youtube.com/watch?v=u8rrxygj1BA)
+ 5. SOBREVIVEMOS NO MUNDO DOS INSETOS POR 24 HORAS! · [https://youtube.com/watch?v=DtbSbdZb-64](https://youtube.com/watch?v=DtbSbdZb-64)
+ 6. HOMEM-ARANHA: ALÉM DO ARANHAVERSO - ANÁLISE COMPLETA DO TRAILER · [https://youtube.com/watch?v=iQXjhreo4fY](https://youtube.com/watch?v=iQXjhreo4fY)
+ 7. DENNIS, Luísa Sonza, Melody - PICOLÉ  · [https://youtube.com/watch?v=iWr6sKxuArE](https://youtube.com/watch?v=iWr6sKxuArE)
+ 8. Eu Não Queria ir Pra Escola Então… FINGI ESTAR DOENTE · [https://youtube.com/watch?v=fIpWE6iUuw0](https://youtube.com/watch?v=fIpWE6iUuw0)
+ 9. O Cavaleiro dos Sete Reinos - Temporada 2 | Teaser Oficial | HBO Max · [https://youtube.com/watch?v=3M5m71bTR2Y](https://youtube.com/watch?v=3M5m71bTR2Y)
+10. Ferrugem - Meu Vício É Você (Legado: Ferrugem Canta Alcione) · [https://youtube.com/watch?v=8GowLmjcKUE](https://youtube.com/watch?v=8GowLmjcKUE)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. Câmara aprova projeto que taxa big techs e aumenta imposto sobre bancos · [https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml](https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml)
- 2. Quanta água e energia o ChatGPT gasta? OpenAI divulga dados sobre impacto ambiental de sua IA · [https://g1.globo.com/tecnologia/noticia/2026/12/09/openai-chatgpt-consumo-agua-energia.ghtml](https://g1.globo.com/tecnologia/noticia/2026/12/09/openai-chatgpt-consumo-agua-energia.ghtml)
- 3. Ajuste fiscal: Câmara aprova projeto que taxa big techs e aumenta imposto sobre bancos; veja pontos · [https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-camara-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-veja-pontos.ghtml](https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-camara-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-veja-pontos.ghtml)
- 4. Senado discute PEC que prevê corte de emendas parlamentares e redução de gastos públicos · [https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml](https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml)
- 5. Senado aprova regulação do streaming com cota de conteúdo nacional e contribuição de até 3% das plataformas · [https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-regulacao-do-streaming-com-cota-de-conteudo-nacional-e-contribuicao-de-ate-3percent-das-plataformas.ghtml](https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-regulacao-do-streaming-com-cota-de-conteudo-nacional-e-contribuicao-de-ate-3percent-das-plataformas.ghtml)
- 6. Senado aprova alíquota de 10,5% para novo tributo do governo sobre consumo em 2027 · [https://g1.globo.com/economia/noticia/2026/12/09/senado-federal-aprova-aliquota-de-105percent-para-novo-tributo-do-governo-sobre-consumo-em-2027.ghtml](https://g1.globo.com/economia/noticia/2026/12/09/senado-federal-aprova-aliquota-de-105percent-para-novo-tributo-do-governo-sobre-consumo-em-2027.ghtml)
- 7. Morre Bruno Quick, diretor técnico do Sebrae e referência na defesa dos pequenos negócios no Brasil · [https://g1.globo.com/empreendedorismo/noticia/2026/12/09/morre-bruno-quick-sebrae.ghtml](https://g1.globo.com/empreendedorismo/noticia/2026/12/09/morre-bruno-quick-sebrae.ghtml)
- 8. Jensen Huang, CEO da Nvidia, terá salário de apenas US$ 1 por ano até 2028 · [https://g1.globo.com/economia/noticia/2026/12/09/jensen-huang-ceo-da-nvidia-tera-salario-de-apenas-us-1-por-ano-ate-2028.ghtml](https://g1.globo.com/economia/noticia/2026/12/09/jensen-huang-ceo-da-nvidia-tera-salario-de-apenas-us-1-por-ano-ate-2028.ghtml)
- 9. Brasil cai para 3º no ranking de maiores juros reais do mundo após Copom manter Selic; veja lista · [https://g1.globo.com/economia/noticia/2026/12/09/ranking-juro-real-dezembro.ghtml](https://g1.globo.com/economia/noticia/2026/12/09/ranking-juro-real-dezembro.ghtml)
-10. Copom mantém taxa básica de juros da economia em 13,75% ao ano · [https://g1.globo.com/economia/noticia/2026/12/09/copom-mantem-taxa-basica-de-juros-da-economia-em-1375percent-ao-ano.ghtml](https://g1.globo.com/economia/noticia/2026/12/09/copom-mantem-taxa-basica-de-juros-da-economia-em-1375percent-ao-ano.ghtml)
+ 1. Dona de confecção que fatura até R$ 100 mil por mês usa inteligência artificial para organizar as finanças · [https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/11/dona-de-confeccao-que-fatura-ate-r-100-mil-por-mes-usa-inteligencia-artificial-para-organizar-as-financas.ghtml](https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/11/dona-de-confeccao-que-fatura-ate-r-100-mil-por-mes-usa-inteligencia-artificial-para-organizar-as-financas.ghtml)
+ 2. VÍDEO: carro híbrido economiza mesmo? Fizemos as contas · [https://g1.globo.com/carros/noticia/2026/12/11/video-carro-hibrido-economiza-mesmo-fizemos-as-contas.ghtml](https://g1.globo.com/carros/noticia/2026/12/11/video-carro-hibrido-economiza-mesmo-fizemos-as-contas.ghtml)
+ 3. Fim dos isentos? Como ficam LCI, LCA e outros títulos com novo IR de 5% · [https://www.infomoney.com.br/onde-investir/fim-dos-isentos-como-ficam-lci-lca-e-outros-titulos-com-novo-ir-de-5/](https://www.infomoney.com.br/onde-investir/fim-dos-isentos-como-ficam-lci-lca-e-outros-titulos-com-novo-ir-de-5/)
+ 4. Ajuste fiscal: Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto de lei que taxa big techs · [https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml](https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml)
+ 5. Fachin se reúne com Trabuco e diz que fiscal precisa respeitar equilibrio institucional · [https://g1.globo.com/economia/blog/ana-flor/post/2026/12/10/fachin-se-reune-com-trabuco-e-diz-que-fiscal-precisa-respeitar-equilibrio-institucional.ghtml](https://g1.globo.com/economia/blog/ana-flor/post/2026/12/10/fachin-se-reune-com-trabuco-e-diz-que-fiscal-precisa-respeitar-equilibrio-institucional.ghtml)
+ 6. Mega-Sena 3.097 acumula e prêmio vai a R$ 12 milhões; veja os números sorteados · [https://g1.globo.com/loterias/mega-sena/noticia/2026/12/10/mega-sena-concurso-3097-veja-os-numeros-sorteados.ghtml](https://g1.globo.com/loterias/mega-sena/noticia/2026/12/10/mega-sena-concurso-3097-veja-os-numeros-sorteados.ghtml)
+ 7. Transferência internacional: como enviar dinheiro para outros países pelo celular? · [https://g1.globo.com/economia/especial-publicitario/western-union/noticia/2026/12/10/transferencia-internacional-como-enviar-dinheiro-para-outros-paises-pelo-celular.ghtml](https://g1.globo.com/economia/especial-publicitario/western-union/noticia/2026/12/10/transferencia-internacional-como-enviar-dinheiro-para-outros-paises-pelo-celular.ghtml)
+ 8. A vitória dos extremistas e a sombra do nazismo na Alemanha - O Assunto #1864 · [https://g1.globo.com/podcast/o-assunto/noticia/2026/12/11/a-vitoria-dos-extremistas-e-a-sombra-do-nazismo-na-alemanha-o-assunto-1864.ghtml](https://g1.globo.com/podcast/o-assunto/noticia/2026/12/11/a-vitoria-dos-extremistas-e-a-sombra-do-nazismo-na-alemanha-o-assunto-1864.ghtml)
+ 9. Netanyahu pode ser preso? Ex-premiê enfrenta na Justiça três processos por corrupção em Israel · [https://g1.globo.com/mundo/noticia/2026/12/11/netanyahu-enfrenta-na-justica-tres-processos-por-corrupcao-em-israel.ghtml](https://g1.globo.com/mundo/noticia/2026/12/11/netanyahu-enfrenta-na-justica-tres-processos-por-corrupcao-em-israel.ghtml)
+10. Museu chileno é o comprador do 'vestido da vingança' de Lady Di, vendido por mais de R$ 30 milhões · [https://g1.globo.com/mundo/noticia/2026/12/10/museu-chileno-e-o-comprador-do-vestido-da-vinganca-de-lady-di-vendido-por-mais-de-r-30-milhoes.ghtml](https://g1.globo.com/mundo/noticia/2026/12/10/museu-chileno-e-o-comprador-do-vestido-da-vinganca-de-lady-di-vendido-por-mais-de-r-30-milhoes.ghtml)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -54,28 +54,24 @@
 ### 🇺🇸 EUA — Tendências Gerais
 
 
-#### 📺 YouTube (US) — Top 7
+#### 📺 YouTube (US) — Top 3
 
- 1. Neuromancer — Vitals | Official Teaser | Apple TV · [https://youtube.com/watch?v=jH0_d4i72WQ](https://youtube.com/watch?v=jH0_d4i72WQ)
- 2. This Is Just Sad · [https://youtube.com/watch?v=YjppXTflPX4](https://youtube.com/watch?v=YjppXTflPX4)
- 3. Jynxzi Is Speedrunning Chess (It's Insane) · [https://youtube.com/watch?v=A1eIVz_QYsw](https://youtube.com/watch?v=A1eIVz_QYsw)
- 4. New $80 Million Game Already Shutting Down · [https://youtube.com/watch?v=CrnbVS0qjW4](https://youtube.com/watch?v=CrnbVS0qjW4)
- 5. AVENGERS DOOMSDAY Doctor Doom vs God Breakdown & Easter Eggs · [https://youtube.com/watch?v=5u2l0XMJ0b4](https://youtube.com/watch?v=5u2l0XMJ0b4)
- 6. SONIC THE HEDGEHOG 4 (2027) TRAILER REACTION – METAL SONIC IS A PROBLEM! · [https://youtube.com/watch?v=SN4ZlDfBQtA](https://youtube.com/watch?v=SN4ZlDfBQtA)
- 7. Sonic Movie 4 Trailer Looks... (Full Breakdown) · [https://youtube.com/watch?v=Hz29ZVr6xDQ](https://youtube.com/watch?v=Hz29ZVr6xDQ)
+ 1. THRILLING THURSDAY STREAM · [https://youtube.com/watch?v=CyBVDYI13zo](https://youtube.com/watch?v=CyBVDYI13zo)
+ 2. I Built a SECRET Underground Base to Escape Village.. · [https://youtube.com/watch?v=7DIJxttpDtg](https://youtube.com/watch?v=7DIJxttpDtg)
+ 3. Gilla VR Is TOO Funny · [https://youtube.com/watch?v=HchsIkzneSw](https://youtube.com/watch?v=HchsIkzneSw)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. House passes bill that would ban lawmakers from buying stocks · [https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban](https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban)
- 2. Nvidia board reduced Huang's base salary to $1 after reinstatement · [https://thehill.com/business/6270606-nvidia-cuts-jensen-huang-pay/](https://thehill.com/business/6270606-nvidia-cuts-jensen-huang-pay/)
- 3. Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker · [https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary](https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary)
- 4. 82 attorneys' law licenses are suspended over tampered bar exam scores in Arkansas · [https://www.npr.org/2026/12/09/nx-s1-6069818/82-attorneys-law-licenses-are-suspended-over-tampered-bar-exam-scores-in-arkansas](https://www.npr.org/2026/12/09/nx-s1-6069818/82-attorneys-law-licenses-are-suspended-over-tampered-bar-exam-scores-in-arkansas)
- 5. Thune's nightmare before Christmas · [https://www.axios.com/2026/12/10/thune-senate-government-shutdown-farm-bill-ndaa](https://www.axios.com/2026/12/10/thune-senate-government-shutdown-farm-bill-ndaa)
- 6. Nvidia just filed its delayed quarterly financial report · [https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed](https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed)
- 7. Fed raises rates, sees more to come in '27 · [https://www.axios.com/2026/12/09/fed-rates-warsh-trump](https://www.axios.com/2026/12/09/fed-rates-warsh-trump)
- 8. Vance backs Gruters amid fight to remain RNC chair · [https://thehill.com/homenews/administration/6270516-vance-backs-rnc-chair-gruters/](https://thehill.com/homenews/administration/6270516-vance-backs-rnc-chair-gruters/)
- 9. House passes tweaks to permitting bill aimed at mitigating tribal concerns, sending them to Trump · [https://thehill.com/policy/energy-environment/6269638-baaja-permitting-reform-tribes-data-centers/](https://thehill.com/policy/energy-environment/6269638-baaja-permitting-reform-tribes-data-centers/)
-10. Trump lets Congress flail as shutdown fight nears deadline · [https://thehill.com/homenews/administration/6270528-trump-stays-sidelines-funding-battle/](https://thehill.com/homenews/administration/6270528-trump-stays-sidelines-funding-battle/)
+ 1. Democrats' new term limits poised to upend their party · [https://www.axios.com/2026/12/11/house-senate-democrats-term-limits-committee-old](https://www.axios.com/2026/12/11/house-senate-democrats-term-limits-committee-old)
+ 2. GOP rep: 'Every American should be concerned' Huang's Nvidia scandal · [https://thehill.com/homenews/house/6273770-nvidia-ceo-chip-scandal/](https://thehill.com/homenews/house/6273770-nvidia-ceo-chip-scandal/)
+ 3. Rick Scott expects 2028 presidential candidates to decide in 'the next 90 days' · [https://thehill.com/homenews/campaign/6273744-rick-scott-presidential-timeline/](https://thehill.com/homenews/campaign/6273744-rick-scott-presidential-timeline/)
+ 4. Outgoing Rep. Scott Perry to lead Freedom Caucus's fundraising arm · [https://thehill.com/homenews/house/6273657-house-freedom-caucus-fund-scott-perry/](https://thehill.com/homenews/house/6273657-house-freedom-caucus-fund-scott-perry/)
+ 5. Huang's closed-door testimony fails to win over lawmakers · [https://thehill.com/newsletters/technology/6273691-huang-nvida-house-intelligence-lawmakers-reaction/](https://thehill.com/newsletters/technology/6273691-huang-nvida-house-intelligence-lawmakers-reaction/)
+ 6. 2027 governor's contests lean GOP in first ratings of cycle: Cook Political Report · [https://thehill.com/homenews/campaign/6273623-cook-political-report-2027-governors/](https://thehill.com/homenews/campaign/6273623-cook-political-report-2027-governors/)
+ 7. DOJ charges UFC fighters with rigging fights for bribes · [https://thehill.com/policy/sports-gaming/6273621-doj-charges-ufc-fighters-bribery/](https://thehill.com/policy/sports-gaming/6273621-doj-charges-ufc-fighters-bribery/)
+ 8. House unveils standalone health package, eyes vote next week · [https://thehill.com/homenews/house/6273609-house-releases-health-package-shutdown-deadline/](https://thehill.com/homenews/house/6273609-house-releases-health-package-shutdown-deadline/)
+ 9. House Intel members left unsatisfied as Huang changes up briefing tone · [https://thehill.com/policy/technology/6273556-nvidia-ceo-house-intelligence-briefing/](https://thehill.com/policy/technology/6273556-nvidia-ceo-house-intelligence-briefing/)
+10. Mike Johnson: 'We haven't made any decisions' on serving full House term · [https://thehill.com/homenews/house/6273541-mike-johnson-house-future/](https://thehill.com/homenews/house/6273541-mike-johnson-house-future/)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -97,13 +93,12 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🟠 🎬 | **imposto** | impacto da taxação de big techs nos serviços digitais | A Câmara dos Deputados no Brasil aprovou um projeto que taxa big techs, o que pode aumentar os custos de serviços digita |
-| 2 🟠 🎬 | **deportation** | políticas de deportação e seus impactos | O Supremo Tribunal dos EUA está considerando um novo modelo de deportação que pode afetar muitos imigrantes. |
-| 3 🟡 🎬 | **renda** | o que fazer com a queda das taxas de renda fixa | As taxas de renda fixa nos EUA estão caindo, o que gera incertezas para investidores. |
-| 4 🟡 🎬 | **start** | abrindo um negócio nos EUA | O número de brasileiros que desejam empreender nos EUA está crescendo, especialmente após a pandemia. |
-| 5 🟡 🎬 | **economia** | impactos da inflação nos EUA | A inflação nos EUA continua a ser uma preocupação, afetando preços e poder de compra. |
-| 6 🟡 🎯 | **tecnologia** | impacto ambiental da IA | OpenAI divulgou dados sobre o consumo de água e energia do ChatGPT, gerando debate sobre sustentabilidade. |
-| 7 🟡 🎬 | **dólar** | o impacto da alta do dólar para brasileiros nos EUA | O dólar está em alta, afetando o poder de compra e os investimentos de brasileiros. |
-| 8 🟡 🎬 | **super** | custo de vida em grandes eventos | Eventos como o Super Bowl atraem atenção, mas também geram preocupação com os altos custos. |
-| 9 🟡 🎬 | **business** | tendências em startups nos EUA | O BTG Pactual intensifica sua aproximação com startups, indicando um crescimento no setor. |
-| 10 🟡 🎬 | **direito** | novas leis que afetam imigrantes | Mudanças nas políticas de imigração estão em pauta, gerando incertezas para muitos. |
+| 1 🟠 🎬 | **inflação** | impacto da inflação nos custos de vida nos EUA | A inflação nos EUA se manteve alta em 3,7%, mesmo com a queda nos preços dos combustíveis. Isso tem afetado diretamente  |
+| 2 🟠 🎬 | **dinheiro** | como enviar dinheiro para o Brasil de forma eficiente | A transferência internacional de dinheiro está se tornando um tema importante, com novas opções surgindo para facilitar  |
+| 3 🟡 🎬 | **inteligência artificial** | como usar IA para organizar finanças pessoais | O uso de inteligência artificial está crescendo entre empreendedores para otimizar processos, incluindo finanças. |
+| 4 🟡 🎬 | **abrir empresa** | abrindo um banco nos EUA: o caso do Itaú | O Itaú recebeu aval para abrir um banco nos EUA, destacando o interesse de empresas brasileiras no mercado americano. |
+| 5 🟡 🎬 | **impostos** | entendendo a nova taxa sobre big techs nos EUA | O Senado aprovou um projeto que taxa big techs e aumenta impostos sobre bancos, afetando diretamente o mercado digital. |
+| 6 🟡 🎬 | **dólar** | variações do dólar e seu impacto na comunidade brasileira | As flutuações do dólar têm se intensificado, afetando as remessas e investimentos de brasileiros nos EUA. |
+| 7 🟡 🎬 | **green card** | taxa de aprovação para green card entre brasileiros | Brasileiros têm uma taxa de aprovação menor que a média mundial para green cards, o que gera preocupação na comunidade. |
+| 8 🟡 🎬 | **impostos** | como a nova reforma tributária pode afetar brasileiros nos EUA | A nova reforma tributária no Brasil está em discussão e pode impactar a renda e investimentos de brasileiros no exterior |
+| 9 🟡 🎬 | **economia** | ajuste fiscal e seu impacto no Brasil e nos EUA | O Brasil está passando por um ajuste fiscal significativo que pode ter repercussões globais. |
