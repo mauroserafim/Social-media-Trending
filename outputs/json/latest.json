@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T05:28:07.381844",
-  "run_id": "48720759091",
+  "generated_at": "2026-12-12T05:21:31.123467",
+  "run_id": "48935662619",
   "summary": {
     "total_br": 30,
-    "total_us": 23,
-    "br_us_connections": 7,
+    "total_us": 25,
+    "br_us_connections": 10,
     "cross_platform_topics": 15,
     "niche_ideas": 9
   },
@@ -15,84 +15,84 @@
       "label": "YouTube (BR)",
       "trends": [
         {
-          "title": "A Knight of the Seven Kingdoms Season 2 | Official Teaser | HBO Max",
+          "title": "LOUD vs ZETA - Red Bull HomeGround -Watchparty presencial",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=FO7n-DOtRaQ",
-          "score": 35.86,
+          "url": "https://youtube.com/watch?v=oyBnv1rKcTY",
+          "score": 38.92,
           "region": "BR",
-          "views": 4253286
+          "views": 417291
+        },
+        {
+          "title": "Avengers: Doomsday – Sentry vs Doom Fight Scene | Doomsday Trailer",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=peU23nKPHG0",
+          "score": 13.68,
+          "region": "BR",
+          "views": 1836465
         },
         {
           "title": "O MAIOR ENCONTRO DO ANO AO VIVO - RESENHA 062 | Funk e Sertanejo Juntos",
           "source": "youtube",
           "url": "https://youtube.com/watch?v=JBl3zhHpnzo",
-          "score": 9.32,
+          "score": 11.74,
           "region": "BR",
-          "views": 1176759
-        },
-        {
-          "title": "Sonic 4 - O Filme | Trailer Oficial Dublado",
-          "source": "youtube",
-          "url": "https://youtube.com/watch?v=MI4ft4z1tT0",
-          "score": 8.85,
-          "region": "BR",
-          "views": 2483855
+          "views": 3252752
         },
         {
           "title": "Como Treinar o Seu Dragão 2 | Trailer Oficial Dublado (Universal Pictures) - HD",
           "source": "youtube",
           "url": "https://youtube.com/watch?v=u8rrxygj1BA",
-          "score": 8.73,
+          "score": 10.11,
           "region": "BR",
-          "views": 1035534
+          "views": 2749494
         },
         {
-          "title": "SOBREVIVEMOS NO MUNDO DOS INSETOS POR 24 HORAS!",
+          "title": "THE GAME AWARDS 2026 — COBERTURA FLOW GAMES",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=DtbSbdZb-64",
-          "score": 4.81,
+          "url": "https://youtube.com/watch?v=Y8eK-y20CXU",
+          "score": 8.02,
           "region": "BR",
-          "views": 494537
-        },
-        {
-          "title": "HOMEM-ARANHA: ALÉM DO ARANHAVERSO - ANÁLISE COMPLETA DO TRAILER",
-          "source": "youtube",
-          "url": "https://youtube.com/watch?v=iQXjhreo4fY",
-          "score": 2.02,
-          "region": "BR",
-          "views": 97840
+          "views": 1569637
         },
         {
           "title": "DENNIS, Luísa Sonza, Melody - PICOLÉ ",
           "source": "youtube",
           "url": "https://youtube.com/watch?v=iWr6sKxuArE",
-          "score": 1.8,
+          "score": 5.22,
           "region": "BR",
-          "views": 92960
+          "views": 1184794
         },
         {
-          "title": "Eu Não Queria ir Pra Escola Então… FINGI ESTAR DOENTE",
+          "title": "INJUSTICE 3 Trailer Dublado Oficial (2027) Batman",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=fIpWE6iUuw0",
-          "score": 1.63,
+          "url": "https://youtube.com/watch?v=gtQHtWvQYwQ",
+          "score": 2.85,
           "region": "BR",
-          "views": 141210
+          "views": 411017
         },
         {
-          "title": "O Cavaleiro dos Sete Reinos - Temporada 2 | Teaser Oficial | HBO Max",
+          "title": "7 Minutoz - PERFEIÇÃO | Cell (Dragon Ball Z)",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=3M5m71bTR2Y",
-          "score": 1.35,
+          "url": "https://youtube.com/watch?v=gmx1UMMsWYo",
+          "score": 2.69,
           "region": "BR",
-          "views": 159319
+          "views": 184076
         },
         {
-          "title": "Ferrugem - Meu Vício É Você (Legado: Ferrugem Canta Alcione)",
+          "title": "Injustice 3 | Trailer Oficial de Anúncio - DUBLADO",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=8GowLmjcKUE",
-          "score": 0.86,
+          "url": "https://youtube.com/watch?v=_iQu1vdXyUA",
+          "score": 1.91,
           "region": "BR",
-          "views": 210981
+          "views": 376476
+        },
+        {
+          "title": "Ferrugem - Você Me Vira A Cabeça (Me Tira Do Sério) (Legado: Ferrugem Canta Alcione)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=GA0krf5-X-k",
+          "score": 1.81,
+          "region": "BR",
+          "views": 227669
         }
       ]
     },
@@ -102,81 +102,81 @@
       "label": "Notícias (BR)",
       "trends": [
         {
-          "title": "Dona de confecção que fatura até R$ 100 mil por mês usa inteligência artificial para organizar as finanças",
-          "source": "news:G1 Economia",
-          "url": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/11/dona-de-confeccao-que-fatura-ate-r-100-mil-por-mes-usa-inteligencia-artificial-para-organizar-as-financas.ghtml",
+          "title": "Crocodilos usados para ocultar corpos são encontrados em centro de tortura no Equador",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/12/crocodilos-usados-para-ocultar-corpos-sao-encontrados-em-centro-de-tortura-no-equador.ghtml",
           "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "VÍDEO: carro híbrido economiza mesmo? Fizemos as contas",
+          "title": "Estado americano declara situação de emergência após onda de ataques cibernéticos",
           "source": "news:G1 Economia",
-          "url": "https://g1.globo.com/carros/noticia/2026/12/11/video-carro-hibrido-economiza-mesmo-fizemos-as-contas.ghtml",
-          "score": 100.0,
+          "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml",
+          "score": 80.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Fim dos isentos? Como ficam LCI, LCA e outros títulos com novo IR de 5%",
+          "title": "Ajuste fiscal: Congresso promulga PEC que trava gastos, e Câmara libera financiamento de empresas a campanhas",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Ceia de Natal fica mais cara: alimentos em casa sobem 8% em 12 meses, e porco e azeite ajudam a economizar",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/ceia-de-natal-fica-mais-cara-alimentos-em-casa-sobem-8percent-em-12-meses-e-porco-e-azeite-ajudam-a-economizar.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "China habilita mais sete estabelecimentos brasileiros para exportação de carnes, diz ministério",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes-diz-ministerio.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Ação militar dos EUA em Cuba aguarda aprovação de Trump e pode acontecer antes do Ano Novo, diz revista",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/11/acao-militar-dos-eua-em-cuba-aguarda-aprovacao-de-trump-e-pode-acontecer-antes-do-ano-novo-diz-revista.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Israel tem novo governo, e Gadi Eisenkot faz de investigação sobre ataques do Hamas uma prioridade",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/israel-tem-novo-governo-e-gadi-eisenkot-faz-de-investigacao-sobre-ataques-do-hamas-uma-prioridade.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Dia de Sorte: confira o resultado do concurso 1369 sorteado nesta sexta-feira (11)",
           "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/onde-investir/fim-dos-isentos-como-ficam-lci-lca-e-outros-titulos-com-novo-ir-de-5/",
-          "score": 100.0,
-          "region": "BR",
-          "views": null
-        },
-        {
-          "title": "Ajuste fiscal: Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto de lei que taxa big techs",
-          "source": "news:G1 Economia",
-          "url": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+          "url": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1369-sorteado-nesta-sexta-feira-11/",
           "score": 80.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Fachin se reúne com Trabuco e diz que fiscal precisa respeitar equilibrio institucional",
-          "source": "news:G1 Economia",
-          "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/10/fachin-se-reune-com-trabuco-e-diz-que-fiscal-precisa-respeitar-equilibrio-institucional.ghtml",
+          "title": "Lotomania: confira o resultado do concurso 3010 sorteado nesta sexta-feira (11)",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3010-sorteado-nesta-sexta-feira-11/",
           "score": 80.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Mega-Sena 3.097 acumula e prêmio vai a R$ 12 milhões; veja os números sorteados",
-          "source": "news:G1 Economia",
-          "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/10/mega-sena-concurso-3097-veja-os-numeros-sorteados.ghtml",
-          "score": 80.0,
-          "region": "BR",
-          "views": null
-        },
-        {
-          "title": "Transferência internacional: como enviar dinheiro para outros países pelo celular?",
-          "source": "news:G1 Economia",
-          "url": "https://g1.globo.com/economia/especial-publicitario/western-union/noticia/2026/12/10/transferencia-internacional-como-enviar-dinheiro-para-outros-paises-pelo-celular.ghtml",
-          "score": 80.0,
-          "region": "BR",
-          "views": null
-        },
-        {
-          "title": "A vitória dos extremistas e a sombra do nazismo na Alemanha - O Assunto #1864",
-          "source": "news:G1 Mundo",
-          "url": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/11/a-vitoria-dos-extremistas-e-a-sombra-do-nazismo-na-alemanha-o-assunto-1864.ghtml",
-          "score": 80.0,
-          "region": "BR",
-          "views": null
-        },
-        {
-          "title": "Netanyahu pode ser preso? Ex-premiê enfrenta na Justiça três processos por corrupção em Israel",
-          "source": "news:G1 Mundo",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/11/netanyahu-enfrenta-na-justica-tres-processos-por-corrupcao-em-israel.ghtml",
-          "score": 80.0,
-          "region": "BR",
-          "views": null
-        },
-        {
-          "title": "Museu chileno é o comprador do 'vestido da vingança' de Lady Di, vendido por mais de R$ 30 milhões",
-          "source": "news:G1 Mundo",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/10/museu-chileno-e-o-comprador-do-vestido-da-vinganca-de-lady-di-vendido-por-mais-de-r-30-milhoes.ghtml",
+          "title": "Quina hoje, concurso 7184: confira o resultado sorteado nesta sexta-feira (11)",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7184-confira-o-resultado-sorteado-nesta-sexta-feira-11/",
           "score": 80.0,
           "region": "BR",
           "views": null
@@ -278,28 +278,44 @@
       "label": "YouTube (US)",
       "trends": [
         {
-          "title": "THRILLING THURSDAY STREAM",
+          "title": "New Gotham Chess Bot (It's Terrifying)",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=CyBVDYI13zo",
-          "score": 17.47,
+          "url": "https://youtube.com/watch?v=R_DbzVz_1bo",
+          "score": 24.84,
           "region": "US",
-          "views": 662846
+          "views": 2411144
         },
         {
-          "title": "I Built a SECRET Underground Base to Escape Village..",
+          "title": "Knights of the Old Republic Remake™ | Announcement Trailer",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=7DIJxttpDtg",
-          "score": 4.39,
+          "url": "https://youtube.com/watch?v=NmhPnuzCcqk",
+          "score": 8.15,
           "region": "US",
-          "views": 554888
+          "views": 1646699
         },
         {
-          "title": "Gilla VR Is TOO Funny",
+          "title": "Dandy's World Christmas 2026 Devlog 🎁",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=HchsIkzneSw",
-          "score": 2.43,
+          "url": "https://youtube.com/watch?v=ZDkdL3JtlG0",
+          "score": 7.14,
           "region": "US",
-          "views": 178959
+          "views": 624861
+        },
+        {
+          "title": "I Became a REALISTIC PUPPY to Troll My Friends!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=quFBehZSliQ",
+          "score": 4.8,
+          "region": "US",
+          "views": 601907
+        },
+        {
+          "title": "SpaceGodzilla REVEAL - GxK SUPERNOVA Trailer In-Depth Analysis",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=0fphD_I0VEk",
+          "score": 2.64,
+          "region": "US",
+          "views": 203575
         }
       ]
     },
@@ -309,81 +325,81 @@
       "label": "Notícias (US)",
       "trends": [
         {
-          "title": "Democrats' new term limits poised to upend their party",
-          "source": "news:Axios",
-          "url": "https://www.axios.com/2026/12/11/house-senate-democrats-term-limits-committee-old",
+          "title": "Waters says congressional career 'will be over when I die'",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/house/6276497-maxine-waters-congressional-career-death-quip/",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "GOP rep: 'Every American should be concerned' Huang's Nvidia scandal",
+          "title": "What we know about the Milwaukee mosque shooting",
           "source": "news:The Hill",
-          "url": "https://thehill.com/homenews/house/6273770-nvidia-ceo-chip-scandal/",
+          "url": "https://thehill.com/homenews/state-watch/6276429-milwaukee-mosque-shooting-what-to-know/",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Rick Scott expects 2028 presidential candidates to decide in 'the next 90 days'",
+          "title": "Live updates: Senate passes bill to avoid government shutdown",
           "source": "news:The Hill",
-          "url": "https://thehill.com/homenews/campaign/6273744-rick-scott-presidential-timeline/",
+          "url": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Outgoing Rep. Scott Perry to lead Freedom Caucus's fundraising arm",
+          "title": "Senate passes bill to avoid government shutdown hours before deadline",
           "source": "news:The Hill",
-          "url": "https://thehill.com/homenews/house/6273657-house-freedom-caucus-fund-scott-perry/",
+          "url": "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Huang's closed-door testimony fails to win over lawmakers",
+          "title": "Biden jokes: 'I think I'm going to run again'",
           "source": "news:The Hill",
-          "url": "https://thehill.com/newsletters/technology/6273691-huang-nvida-house-intelligence-lawmakers-reaction/",
+          "url": "https://thehill.com/homenews/campaign/6276382-biden-jokes-2028-presidential-election-run/",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "2027 governor's contests lean GOP in first ratings of cycle: Cook Political Report",
+          "title": "Huffman says ballroom will be a Day 1 issue for Dems",
           "source": "news:The Hill",
-          "url": "https://thehill.com/homenews/campaign/6273623-cook-political-report-2027-governors/",
+          "url": "https://thehill.com/newsletters/energy-environment/6276332-huffman-says-ballroom-will-be-a-day-1-issue-for-dems/",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "DOJ charges UFC fighters with rigging fights for bribes",
+          "title": "Mamdani: NYPD will boost patrols around mosques after Milwaukee shooting",
           "source": "news:The Hill",
-          "url": "https://thehill.com/policy/sports-gaming/6273621-doj-charges-ufc-fighters-bribery/",
+          "url": "https://thehill.com/homenews/state-watch/6276253-nyc-increases-mosque-patrols/",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "House unveils standalone health package, eyes vote next week",
+          "title": "Incoming House committee chair says Democrats will take on Trump's ballroom on day 1",
           "source": "news:The Hill",
-          "url": "https://thehill.com/homenews/house/6273609-house-releases-health-package-shutdown-deadline/",
+          "url": "https://thehill.com/policy/energy-environment/6276284-trump-white-house-ballroom-house-natural-resources/",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "House Intel members left unsatisfied as Huang changes up briefing tone",
+          "title": "Kelly's big victory: Court rules Pentagon can't punish senator over video",
           "source": "news:The Hill",
-          "url": "https://thehill.com/policy/technology/6273556-nvidia-ceo-house-intelligence-briefing/",
+          "url": "https://thehill.com/newsletters/defense-national-security/6276236-kellys-big-victory-court-rules-pentagon-cant-punish-senator-over-video/",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Mike Johnson: 'We haven't made any decisions' on serving full House term",
+          "title": "Lawmakers scramble for tenuous healthcare package",
           "source": "news:The Hill",
-          "url": "https://thehill.com/homenews/house/6273541-mike-johnson-house-future/",
+          "url": "https://thehill.com/newsletters/healthcare/6276238-lawmakers-scramble-for-tenuous-healthcare-package/",
           "score": 80.0,
           "region": "US",
           "views": null
@@ -480,74 +496,112 @@
   ],
   "br_us_connections": [
     {
-      "topic": "trump",
-      "count": 12,
-      "score": 45.0,
+      "topic": "trailer",
+      "count": 10,
+      "score": 3.46,
       "sample_titles": [
-        "JBS, MBRF e proteína de laboratório: a nova briga de Trump contra o setor de carnes",
-        "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
-        "Trump Solicitor General John Sauer SCHOOLS Liberal SCOTUS Justices on Rapid Third-Country Deportations — Alito Warns Endless Litigation Could Put Hardened Criminals Back on American Streets",
-        "Watchdog Says Trump's Costly Change to 1040 Tax Form Has Only One Purpose: 'To Instill Fear'"
+        "GODZILLA & KONG: SUPERNOVA - ANÁLISE DO TRAILER",
+        "Injustice 3 | Trailer Oficial de Anúncio - DUBLADO",
+        "INJUSTICE 3 Trailer Dublado Oficial (2027) Batman",
+        "Knights of the Old Republic Remake™ | Announcement Trailer",
+        "SpaceGodzilla REVEAL - GxK SUPERNOVA Trailer In-Depth Analysis"
       ]
     },
     {
-      "topic": "netanyahu",
-      "count": 8,
+      "topic": "trump",
+      "count": 6,
+      "score": 56.0,
+      "sample_titles": [
+        "Ação militar dos EUA em Cuba aguarda aprovação de Trump e pode acontecer antes do Ano Novo, diz revista",
+        "Governo Trump pressiona líderes de Cuba a deixar ilha e se exilar na Turquia, diz jornal",
+        "Immigrants From Seven Countries Face New Trump Deportation Threat",
+        "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
+        "Trump on Netanyahu's departure: \"It was time\""
+      ]
+    },
+    {
+      "topic": "milwaukee",
+      "count": 5,
       "score": 65.0,
       "sample_titles": [
-        "Netanyahu pode ser preso? Ex-premiê enfrenta na Justiça três processos por corrupção em Israel",
-        "Quem é Gadi Eisenkot, ex-general que perdeu filho em Gaza e tirou Netanyahu do poder em Israel",
-        "Novo governo em Israel: os desafios de Eisenkot após tirar Netanyahu do poder",
-        "Eisenkot unseats Netanyahu to become Israeli prime minister"
+        "Atirador usando suástica abre fogo em centro islâmico de Milwaukee, nos EUA; uma pessoa morreu",
+        "What we know about the Milwaukee Islamic center shooting",
+        "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
+        "What we know about the Milwaukee mosque shooting"
+      ]
+    },
+    {
+      "topic": "nvidia",
+      "count": 5,
+      "score": 44.0,
+      "sample_titles": [
+        "Nvidia: Jensen Huang pede desculpas por “julgamento equivocado” em segurança",
+        "Huang, da Nvidia, dirá a parlamentares que cometeu ‘um erro de julgamento’ em caso extraconjugal",
+        "Can Jensen Huang survive as Nvidia CEO?",
+        "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
+        "How Nvidia has tried to influence congressional regulation"
       ]
     },
     {
       "topic": "eisenkot",
-      "count": 8,
+      "count": 4,
       "score": 60.0,
       "sample_titles": [
-        "Autoridade Palestina espera que Eisenkot seja 'aliado genuíno' pela paz; Líderes mundiais parabenizam vitória",
-        "Quem é Gadi Eisenkot, ex-general que perdeu filho em Gaza e tirou Netanyahu do poder em Israel",
-        "Novo governo em Israel: os desafios de Eisenkot após tirar Netanyahu do poder",
-        "Trump invites Eisenkot to White House, he tells Axios",
-        "Eisenkot unseats Netanyahu to become Israeli prime minister"
+        "Novo governo em Israel: conheça o primeiro-ministro Gadi Eisenkot",
+        "Israel tem novo governo, e Gadi Eisenkot faz de investigação sobre ataques do Hamas uma prioridade",
+        "Eisenkot ordena medidas contra colonos violentos; Netanyahu muda status para 'próximo primeiro-ministro'",
+        "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death"
       ]
     },
     {
       "topic": "israel",
-      "count": 7,
-      "score": 65.0,
+      "count": 4,
+      "score": 55.0,
       "sample_titles": [
-        "Netanyahu pode ser preso? Ex-premiê enfrenta na Justiça três processos por corrupção em Israel",
-        "Novo premiê de Israel promete criar comissão para investigar ataque terrorista do Hamas",
-        "Quem é Gadi Eisenkot, ex-general que perdeu filho em Gaza e tirou Netanyahu do poder em Israel",
+        "Novo governo em Israel: conheça o primeiro-ministro Gadi Eisenkot",
+        "Israel tem novo governo, e Gadi Eisenkot faz de investigação sobre ataques do Hamas uma prioridade",
+        "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
         "GOP leaders at odds on how to fund government. And, Israel to swear in a new government"
       ]
     },
     {
-      "topic": "young",
-      "count": 3,
-      "score": 26.88,
+      "topic": "green",
+      "count": 4,
+      "score": 32.5,
       "sample_titles": [
-        "Alphaville - Forever Young (Lyrics)",
-        "Vance warns Republicans risk losing young Americans to socialism, details El-Sayed meeting",
-        "Young voters reshape politics as rival parties fight for their support"
+        "Flávio contrata banca de Miami que obteve green card para atriz da Netflix",
+        "Brasileiros têm menos da metade da taxa mundial de aprovação em green card para profissionais qualificados",
+        "green card",
+        "US government increases minimum salaries for H-1B, H-1B1, E-3 temporary workers and some EB-2, EB-3 Green Card applicants"
       ]
     },
     {
-      "topic": "general",
-      "count": 2,
-      "score": 50.0,
+      "topic": "green card",
+      "count": 4,
+      "score": 32.5,
       "sample_titles": [
-        "Quem é Gadi Eisenkot, ex-general que perdeu filho em Gaza e tirou Netanyahu do poder em Israel",
-        "Trump Solicitor General John Sauer SCHOOLS Liberal SCOTUS Justices on Rapid Third-Country Deportations — Alito Warns Endless Litigation Could Put Hardened Criminals Back on American Streets"
+        "Flávio contrata banca de Miami que obteve green card para atriz da Netflix",
+        "Brasileiros têm menos da metade da taxa mundial de aprovação em green card para profissionais qualificados",
+        "green card",
+        "US government increases minimum salaries for H-1B, H-1B1, E-3 temporary workers and some EB-2, EB-3 Green Card applicants"
+      ]
+    },
+    {
+      "topic": "huang",
+      "count": 3,
+      "score": 46.67,
+      "sample_titles": [
+        "Nvidia: Jensen Huang pede desculpas por “julgamento equivocado” em segurança",
+        "Huang, da Nvidia, dirá a parlamentares que cometeu ‘um erro de julgamento’ em caso extraconjugal",
+        "Can Jensen Huang survive as Nvidia CEO?"
       ]
     },
     {
       "topic": "online",
-      "count": 2,
-      "score": 10.0,
+      "count": 3,
+      "score": 20.0,
       "sample_titles": [
+        "Mecânica Online® vence prêmio de melhor site automotivo",
         "como ganhar dinheiro online",
         "how to learn online"
       ]
@@ -555,23 +609,7 @@
   ],
   "cross_platform": [
     {
-      "topic": "inflation",
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "count": 2,
-      "score": 46.0,
-      "sample_titles": [
-        "Inflation likely stayed high last month even as gas prices fell - The Boston Globe",
-        "Inflation stays high at 3.7% in November even as gas prices fall",
-        "Americans get inflation relief — with a catch",
-        "U.S. inflation cools sharply as gasoline prices drop",
-        "inflation"
-      ]
-    },
-    {
-      "topic": "dinheiro",
+      "topic": "americano",
       "platforms": [
         "news",
         "google_trends"
@@ -579,76 +617,78 @@
       "count": 2,
       "score": 45.0,
       "sample_titles": [
-        "Transferência internacional: como enviar dinheiro para outros países pelo celular?",
-        "como ganhar dinheiro online"
+        "Estado americano declara situação de emergência após onda de ataques cibernéticos",
+        "visto americano"
       ]
     },
     {
-      "topic": "inteligência artificial",
+      "topic": "healthcare",
       "platforms": [
         "news",
         "google_trends"
       ],
       "count": 2,
-      "score": 40.0,
+      "score": 45.0,
       "sample_titles": [
-        "Dona de confecção que fatura até R$ 100 mil por mês usa inteligência artificial para organizar as finanças",
-        "inteligência artificial 2025",
-        "como usar inteligência artificial"
+        "Lawmakers scramble for tenuous healthcare package",
+        "healthcare cost"
       ]
     },
     {
-      "topic": "inteligência",
+      "topic": "mundo",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.56,
+      "sample_titles": [
+        "A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 - DG e Batidão Stronda, MC Jvila e Convidados",
+        "Britânica que substituiu brasileira como pessoa mais velha do mundo morre aos 117 anos",
+        "Ethel Caterham, a pessoa mais velha do mundo, morre aos 117 anos"
+      ]
+    },
+    {
+      "topic": "world",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 33.57,
+      "sample_titles": [
+        "Dandy's World Christmas 2026 Devlog 🎁",
+        "U.S. draw sets up Sweden showdown at 2027 Women's World Cup"
+      ]
+    },
+    {
+      "topic": "green",
       "platforms": [
         "news",
         "google_trends"
       ],
       "count": 2,
-      "score": 40.0,
+      "score": 32.5,
       "sample_titles": [
-        "Dona de confecção que fatura até R$ 100 mil por mês usa inteligência artificial para organizar as finanças",
-        "inteligência artificial 2025",
-        "como usar inteligência artificial"
+        "Flávio contrata banca de Miami que obteve green card para atriz da Netflix",
+        "Brasileiros têm menos da metade da taxa mundial de aprovação em green card para profissionais qualificados",
+        "US government increases minimum salaries for H-1B, H-1B1, E-3 temporary workers and some EB-2, EB-3 Green Card applicants",
+        "green card"
       ]
     },
     {
-      "topic": "artificial",
+      "topic": "green card",
       "platforms": [
         "news",
         "google_trends"
       ],
       "count": 2,
-      "score": 40.0,
+      "score": 32.5,
       "sample_titles": [
-        "Dona de confecção que fatura até R$ 100 mil por mês usa inteligência artificial para organizar as finanças",
-        "inteligência artificial 2025",
-        "como usar inteligência artificial"
-      ]
-    },
-    {
-      "topic": "abrir",
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "count": 2,
-      "score": 35.0,
-      "sample_titles": [
-        "Itaú recebe aval nos EUA para abrir banco e aguarda última autorização para operar no país",
-        "abrir empresa nos EUA"
-      ]
-    },
-    {
-      "topic": "imposto",
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "count": 2,
-      "score": 35.0,
-      "sample_titles": [
-        "Senado aprova projeto que taxa big techs e aumenta imposto sobre bancos",
-        "imposto nos EUA"
+        "Flávio contrata banca de Miami que obteve green card para atriz da Netflix",
+        "Brasileiros têm menos da metade da taxa mundial de aprovação em green card para profissionais qualificados",
+        "US government increases minimum salaries for H-1B, H-1B1, E-3 temporary workers and some EB-2, EB-3 Green Card applicants",
+        "green card"
       ]
     },
     {
@@ -660,42 +700,83 @@
       "count": 2,
       "score": 32.5,
       "sample_titles": [
-        "Dólar à vista cede em dia de Fed e diante de ajuste no risco local",
-        "Dólar a R$ 6,20 em 2027? O que R$ 1,2 bi em opções na B3 revelam sobre o câmbio",
-        "Dólar opera em queda com mercado à espera das reuniões de Fed e Copom",
+        "Dólar à vista avança com perspectiva de juros elevados nos EUA",
+        "Dólar tem alta firme em meio à desconfiança do mercado com o pacote fiscal",
+        "Dólar abre em alta a R$ 5,71 após decisões sobre juros e pacote fiscal",
         "dólar hoje"
       ]
     },
     {
-      "topic": "completa",
+      "topic": "became",
       "platforms": [
         "youtube",
         "news"
       ],
       "count": 2,
-      "score": 27.45,
+      "score": 32.4,
       "sample_titles": [
-        "HOMEM-ARANHA: ALÉM DO ARANHAVERSO - ANÁLISE COMPLETA DO TRAILER",
-        "CAFETINAGEM COMPLETA",
-        "Reforma exigirá revisão completa para garantir competitividade, dizem tributaristas"
+        "I Became a REALISTIC PUPPY to Troll My Friends!",
+        "Public Square: How a story about an election became a series about community"
       ]
     },
     {
-      "topic": "young",
+      "topic": "inflation",
       "platforms": [
-        "youtube",
-        "news"
+        "news",
+        "google_trends"
       ],
       "count": 2,
-      "score": 26.88,
+      "score": 30.0,
       "sample_titles": [
-        "Alphaville - Forever Young (Lyrics)",
-        "Vance warns Republicans risk losing young Americans to socialism, details El-Sayed meeting",
-        "Young voters reshape politics as rival parties fight for their support"
+        "Albo had one shot to slay the inflation dragon. Instead, he did nothing. It's astonishing: PETER VAN ONSELEN",
+        "Inflation stays high at 3.7% in November even as gas prices fall",
+        "inflation"
       ]
     },
     {
-      "topic": "green card",
+      "topic": "inteligência",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 26.67,
+      "sample_titles": [
+        "Inteligência artificial detecta 100% dos casos confirmados de câncer de rim em estudo",
+        "inteligência artificial 2025",
+        "como usar inteligência artificial"
+      ]
+    },
+    {
+      "topic": "inteligência artificial",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 26.67,
+      "sample_titles": [
+        "Inteligência artificial detecta 100% dos casos confirmados de câncer de rim em estudo",
+        "inteligência artificial 2025",
+        "como usar inteligência artificial"
+      ]
+    },
+    {
+      "topic": "artificial",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 26.67,
+      "sample_titles": [
+        "Inteligência artificial detecta 100% dos casos confirmados de câncer de rim em estudo",
+        "inteligência artificial 2025",
+        "como usar inteligência artificial"
+      ]
+    },
+    {
+      "topic": "renda",
       "platforms": [
         "news",
         "google_trends"
@@ -703,12 +784,12 @@
       "count": 2,
       "score": 25.0,
       "sample_titles": [
-        "Brasileiros têm menos da metade da taxa mundial de aprovação em green card para profissionais qualificados",
-        "green card"
+        "Após Copom manter Selic, desafio na renda fixa é dosar riscos, dizem XP e Monte Bravo",
+        "renda extra"
       ]
     },
     {
-      "topic": "green",
+      "topic": "minimum",
       "platforms": [
         "news",
         "google_trends"
@@ -716,21 +797,8 @@
       "count": 2,
       "score": 25.0,
       "sample_titles": [
-        "Brasileiros têm menos da metade da taxa mundial de aprovação em green card para profissionais qualificados",
-        "green card"
-      ]
-    },
-    {
-      "topic": "business",
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "count": 2,
-      "score": 25.0,
-      "sample_titles": [
-        "Economic Digest: A Snapshot of Nepal’s Business News",
-        "start a business USA"
+        "US government increases minimum salaries for H-1B, H-1B1, E-3 temporary workers and some EB-2, EB-3 Green Card applicants",
+        "minimum wage"
       ]
     },
     {
@@ -742,187 +810,176 @@
       "count": 2,
       "score": 25.0,
       "sample_titles": [
-        "CNN’s Elie Honig ‘Genuinely Surprised’ by Conservative Justices Grilling Trump Admin Over Deportation Policy",
+        "Immigrants From Seven Countries Face New Trump Deportation Threat",
         "deportation"
-      ]
-    },
-    {
-      "topic": "start",
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "count": 2,
-      "score": 25.0,
-      "sample_titles": [
-        "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
-        "start a business USA"
       ]
     }
   ],
   "niche_ideas": [
     {
-      "main_topic": "inflação",
-      "subtopic": "impacto da inflação nos custos de vida nos EUA",
-      "why_trending": "A inflação nos EUA se manteve alta em 3,7%, mesmo com a queda nos preços dos combustíveis. Isso tem afetado diretamente o poder de compra dos americanos.",
-      "niche_angle": "Explorar como a inflação nos EUA impacta o custo de vida dos brasileiros que moram aqui, principalmente em alimentos e aluguel.",
+      "main_topic": "visto americano",
+      "subtopic": "como o governo dos EUA está mudando as regras de imigração",
+      "why_trending": "Recentemente, o governo dos EUA anunciou mudanças nas políticas de visto, aumentando os salários mínimos para certas categorias de trabalhadores temporários.",
+      "niche_angle": "Explorar como essas mudanças afetam brasileiros que buscam oportunidades de trabalho nos EUA, incluindo dicas sobre como se preparar para as novas exigências.",
       "video_format": "long",
       "urgency": "high",
-      "ease": 5,
-      "source": "The Boston Globe",
-      "region": "US",
-      "links": [],
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "collected_at": "2026-12-11T05:28:07.376593"
-    },
-    {
-      "main_topic": "dinheiro",
-      "subtopic": "como enviar dinheiro para o Brasil de forma eficiente",
-      "why_trending": "A transferência internacional de dinheiro está se tornando um tema importante, com novas opções surgindo para facilitar o processo.",
-      "niche_angle": "Criar um guia prático sobre as melhores maneiras de enviar dinheiro para o Brasil, incluindo taxas e tempo de envio, focando nas opções mais vantajosas para brasileiros nos EUA.",
-      "video_format": "long",
-      "urgency": "high",
-      "ease": 6,
-      "source": "G1 Economia",
-      "region": "BR",
-      "links": [
-        "https://g1.globo.com/economia/especial-publicitario/western-union/noticia/2026/12/10/transferencia-internacional-como-enviar-dinheiro-para-outros-paises-pelo-celular.ghtml"
-      ],
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "collected_at": "2026-12-11T05:28:07.376603"
-    },
-    {
-      "main_topic": "inteligência artificial",
-      "subtopic": "como usar IA para organizar finanças pessoais",
-      "why_trending": "O uso de inteligência artificial está crescendo entre empreendedores para otimizar processos, incluindo finanças.",
-      "niche_angle": "Mostrar como brasileiros nos EUA podem usar ferramentas de IA para gerenciar melhor suas finanças e até mesmo aumentar sua renda.",
-      "video_format": "long",
-      "urgency": "medium",
       "ease": 7,
-      "source": "G1 Economia",
-      "region": "BR",
+      "source": "news:G1 Economia",
+      "region": "US",
       "links": [
-        "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/11/dona-de-confeccao-que-fatura-ate-r-100-mil-por-mes-usa-inteligencia-artificial-para-organizar-as-financas.ghtml"
+        "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml"
       ],
       "platforms": [
-        "news",
+        "youtube",
         "google_trends"
       ],
-      "collected_at": "2026-12-11T05:28:07.376608"
+      "collected_at": "2026-12-12T05:21:31.121668"
     },
     {
-      "main_topic": "abrir empresa",
-      "subtopic": "abrindo um banco nos EUA: o caso do Itaú",
-      "why_trending": "O Itaú recebeu aval para abrir um banco nos EUA, destacando o interesse de empresas brasileiras no mercado americano.",
-      "niche_angle": "Discutir as oportunidades e desafios de abrir uma empresa nos EUA, usando o Itaú como exemplo para brasileiros que desejam empreender.",
+      "main_topic": "custo de vida",
+      "subtopic": "impacto da inflação nos preços nos EUA",
+      "why_trending": "A inflação nos EUA está em 3.7%, afetando diretamente o custo de vida, incluindo alimentos e serviços básicos.",
+      "niche_angle": "Discutir como a inflação está impactando os brasileiros que vivem nos EUA, com dicas práticas sobre como economizar e se adaptar a esse novo cenário.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 6,
+      "source": "news:G1 Economia",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/ceia-de-natal-fica-mais-cara-alimentos-em-casa-sobem-8percent-em-12-meses-e-porco-e-azeite-ajudam-a-economizar.ghtml"
+      ],
+      "platforms": [
+        "youtube",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-12T05:21:31.121679"
+    },
+    {
+      "main_topic": "saúde",
+      "subtopic": "mudanças no sistema de saúde americano",
+      "why_trending": "Legisladores americanos estão lutando para aprovar um novo pacote de saúde que pode impactar milhões.",
+      "niche_angle": "Analisar como essas mudanças podem afetar os brasileiros nos EUA, especialmente em relação ao acesso a cuidados de saúde e custos.",
       "video_format": "long",
       "urgency": "medium",
       "ease": 5,
-      "source": "G1 Economia",
-      "region": "BR",
+      "source": "news:The Hill",
+      "region": "US",
       "links": [
-        "https://g1.globo.com/economia/noticia/2026/12/10/itau-recebe-aval-nos-eua-para-abrir-banco-e-aguarda-ultima-autorizacao-para-operar-no-pais.ghtml"
+        "https://thehill.com/newsletters/healthcare/6276238-lawmakers-scramble-for-tenuous-healthcare-package/"
       ],
       "platforms": [
-        "news",
+        "youtube",
         "google_trends"
       ],
-      "collected_at": "2026-12-11T05:28:07.376612"
-    },
-    {
-      "main_topic": "impostos",
-      "subtopic": "entendendo a nova taxa sobre big techs nos EUA",
-      "why_trending": "O Senado aprovou um projeto que taxa big techs e aumenta impostos sobre bancos, afetando diretamente o mercado digital.",
-      "niche_angle": "Analisar como essa nova tributação pode impactar brasileiros que trabalham com marketing digital ou possuem negócios online nos EUA.",
-      "video_format": "long",
-      "urgency": "medium",
-      "ease": 6,
-      "source": "G1 Economia",
-      "region": "BR",
-      "links": [
-        "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml"
-      ],
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "collected_at": "2026-12-11T05:28:07.376617"
-    },
-    {
-      "main_topic": "dólar",
-      "subtopic": "variações do dólar e seu impacto na comunidade brasileira",
-      "why_trending": "As flutuações do dólar têm se intensificado, afetando as remessas e investimentos de brasileiros nos EUA.",
-      "niche_angle": "Explicar como as mudanças na cotação do dólar afetam brasileiros que enviam dinheiro ao Brasil e como eles podem se preparar.",
-      "video_format": "long",
-      "urgency": "medium",
-      "ease": 6,
-      "source": "G1 Economia",
-      "region": "BR",
-      "links": [
-        "https://g1.globo.com/economia/noticia/2026/12/10/dolar-a-vista-cede-em-dia-de-fed-e-diante-de-ajuste-no-risco-local.ghtml"
-      ],
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "collected_at": "2026-12-11T05:28:07.376621"
+      "collected_at": "2026-12-12T05:21:31.121684"
     },
     {
       "main_topic": "green card",
-      "subtopic": "taxa de aprovação para green card entre brasileiros",
-      "why_trending": "Brasileiros têm uma taxa de aprovação menor que a média mundial para green cards, o que gera preocupação na comunidade.",
-      "niche_angle": "Debater as dificuldades que brasileiros enfrentam no processo de obtenção do green card e dicas para aumentar as chances de aprovação.",
+      "subtopic": "novas regras de aprovação de green card para brasileiros",
+      "why_trending": "O governo dos EUA anunciou que aumentará os salários mínimos para candidatos a green card, o que pode afetar a aprovação de muitos brasileiros.",
+      "niche_angle": "Discutir como essas novas regras impactam os brasileiros que buscam o green card e dar dicas práticas sobre como se preparar para o processo.",
       "video_format": "long",
       "urgency": "medium",
       "ease": 7,
-      "source": "G1 Economia",
-      "region": "BR",
-      "links": [],
+      "source": "news:G1 Economia",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml"
+      ],
       "platforms": [
-        "news",
+        "youtube",
         "google_trends"
       ],
-      "collected_at": "2026-12-11T05:28:07.376625"
+      "collected_at": "2026-12-12T05:21:31.121687"
     },
     {
-      "main_topic": "impostos",
-      "subtopic": "como a nova reforma tributária pode afetar brasileiros nos EUA",
-      "why_trending": "A nova reforma tributária no Brasil está em discussão e pode impactar a renda e investimentos de brasileiros no exterior.",
-      "niche_angle": "Explorar como essas mudanças tributárias no Brasil podem afetar brasileiros que vivem nos EUA e suas obrigações fiscais.",
-      "video_format": "long",
+      "main_topic": "tecnologia",
+      "subtopic": "uso de inteligência artificial na vida cotidiana",
+      "why_trending": "A IA está se tornando cada vez mais relevante, com novos avanços que prometem mudar a forma como vivemos e trabalhamos.",
+      "niche_angle": "Explorar como brasileiros nos EUA podem utilizar ferramentas de IA para facilitar o aprendizado de inglês e melhorar suas carreiras.",
+      "video_format": "both",
       "urgency": "medium",
-      "ease": 6,
-      "source": "InfoMoney",
-      "region": "BR",
-      "links": [],
-      "platforms": [
-        "news",
-        "rss"
+      "ease": 8,
+      "source": "news:G1 Economia",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml"
       ],
-      "collected_at": "2026-12-11T05:28:07.376633"
+      "platforms": [
+        "youtube",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-12T05:21:31.121691"
     },
     {
-      "main_topic": "economia",
-      "subtopic": "ajuste fiscal e seu impacto no Brasil e nos EUA",
-      "why_trending": "O Brasil está passando por um ajuste fiscal significativo que pode ter repercussões globais.",
-      "niche_angle": "Discutir como o ajuste fiscal no Brasil pode afetar a economia americana e, consequentemente, os brasileiros que lá residem.",
+      "main_topic": "dólar",
+      "subtopic": "flutuação do dólar e seu impacto nos brasileiros",
+      "why_trending": "O dólar está apresentando alta firme, o que influencia diretamente a vida dos brasileiros que vivem nos EUA.",
+      "niche_angle": "Analisar como a flutuação do dólar afeta o poder de compra dos brasileiros nos EUA e dar dicas sobre como se proteger contra essas variações.",
       "video_format": "long",
       "urgency": "medium",
       "ease": 5,
-      "source": "G1 Economia",
-      "region": "BR",
+      "source": "news:G1 Economia",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes-diz-ministerio.ghtml"
+      ],
+      "platforms": [
+        "youtube",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-12T05:21:31.121695"
+    },
+    {
+      "main_topic": "entretenimento",
+      "subtopic": "memes e cultura viral",
+      "why_trending": "Os memes estão dominando as redes sociais, e conteúdos virais estão atraindo atenção massiva.",
+      "niche_angle": "Criar um vídeo divertido que explique como os memes estão moldando a cultura brasileira e americana, destacando as diferenças e similaridades.",
+      "video_format": "short",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "youtube",
+      "region": "GLOBAL",
       "links": [],
       "platforms": [
-        "news",
-        "rss"
+        "youtube",
+        "tiktok"
       ],
-      "collected_at": "2026-12-11T05:28:07.376637"
+      "collected_at": "2026-12-12T05:21:31.121699"
+    },
+    {
+      "main_topic": "estilo de vida",
+      "subtopic": "rotinas de brasileiros nos EUA",
+      "why_trending": "A vida cotidiana de brasileiros nos EUA é um tema de grande interesse, especialmente sobre como se adaptar.",
+      "niche_angle": "Mostrar como é um dia típico na vida de um brasileiro nos EUA, incluindo desafios e conquistas, para conectar com a audiência.",
+      "video_format": "long",
+      "urgency": "low",
+      "ease": 4,
+      "source": "youtube",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "reddit"
+      ],
+      "collected_at": "2026-12-12T05:21:31.121706"
+    },
+    {
+      "main_topic": "direito & legal",
+      "subtopic": "como os imigrantes podem se proteger legalmente",
+      "why_trending": "Com as mudanças nas leis de imigração, muitos imigrantes estão buscando informações sobre seus direitos.",
+      "niche_angle": "Fornecer informações práticas sobre como os brasileiros podem se proteger legalmente nos EUA, especialmente em tempos de incerteza.",
+      "video_format": "long",
+      "urgency": "low",
+      "ease": 5,
+      "source": "news:G1 Economia",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-12T05:21:31.121710"
     }
   ]
 }

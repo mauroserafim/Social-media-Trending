@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 11/12/2026 05:28 UTC
+# 📊 Tendências em Alta — 12/12/2026 05:21 UTC
 
-**Run:** `48720759091` | **BR:** 30 trends | **US:** 23 trends | **Nicho:** 9 ideias
+**Run:** `48935662619` | **BR:** 30 trends | **US:** 25 trends | **Nicho:** 9 ideias
 
 
 ---
@@ -11,29 +11,29 @@
 
 #### 📺 YouTube (BR) — Top 10
 
- 1. A Knight of the Seven Kingdoms Season 2 | Official Teaser | HBO Max · [https://youtube.com/watch?v=FO7n-DOtRaQ](https://youtube.com/watch?v=FO7n-DOtRaQ)
- 2. O MAIOR ENCONTRO DO ANO AO VIVO - RESENHA 062 | Funk e Sertanejo Juntos · [https://youtube.com/watch?v=JBl3zhHpnzo](https://youtube.com/watch?v=JBl3zhHpnzo)
- 3. Sonic 4 - O Filme | Trailer Oficial Dublado · [https://youtube.com/watch?v=MI4ft4z1tT0](https://youtube.com/watch?v=MI4ft4z1tT0)
+ 1. LOUD vs ZETA - Red Bull HomeGround -Watchparty presencial · [https://youtube.com/watch?v=oyBnv1rKcTY](https://youtube.com/watch?v=oyBnv1rKcTY)
+ 2. Avengers: Doomsday – Sentry vs Doom Fight Scene | Doomsday Trailer · [https://youtube.com/watch?v=peU23nKPHG0](https://youtube.com/watch?v=peU23nKPHG0)
+ 3. O MAIOR ENCONTRO DO ANO AO VIVO - RESENHA 062 | Funk e Sertanejo Juntos · [https://youtube.com/watch?v=JBl3zhHpnzo](https://youtube.com/watch?v=JBl3zhHpnzo)
  4. Como Treinar o Seu Dragão 2 | Trailer Oficial Dublado (Universal Pictures) - HD · [https://youtube.com/watch?v=u8rrxygj1BA](https://youtube.com/watch?v=u8rrxygj1BA)
- 5. SOBREVIVEMOS NO MUNDO DOS INSETOS POR 24 HORAS! · [https://youtube.com/watch?v=DtbSbdZb-64](https://youtube.com/watch?v=DtbSbdZb-64)
- 6. HOMEM-ARANHA: ALÉM DO ARANHAVERSO - ANÁLISE COMPLETA DO TRAILER · [https://youtube.com/watch?v=iQXjhreo4fY](https://youtube.com/watch?v=iQXjhreo4fY)
- 7. DENNIS, Luísa Sonza, Melody - PICOLÉ  · [https://youtube.com/watch?v=iWr6sKxuArE](https://youtube.com/watch?v=iWr6sKxuArE)
- 8. Eu Não Queria ir Pra Escola Então… FINGI ESTAR DOENTE · [https://youtube.com/watch?v=fIpWE6iUuw0](https://youtube.com/watch?v=fIpWE6iUuw0)
- 9. O Cavaleiro dos Sete Reinos - Temporada 2 | Teaser Oficial | HBO Max · [https://youtube.com/watch?v=3M5m71bTR2Y](https://youtube.com/watch?v=3M5m71bTR2Y)
-10. Ferrugem - Meu Vício É Você (Legado: Ferrugem Canta Alcione) · [https://youtube.com/watch?v=8GowLmjcKUE](https://youtube.com/watch?v=8GowLmjcKUE)
+ 5. THE GAME AWARDS 2026 — COBERTURA FLOW GAMES · [https://youtube.com/watch?v=Y8eK-y20CXU](https://youtube.com/watch?v=Y8eK-y20CXU)
+ 6. DENNIS, Luísa Sonza, Melody - PICOLÉ  · [https://youtube.com/watch?v=iWr6sKxuArE](https://youtube.com/watch?v=iWr6sKxuArE)
+ 7. INJUSTICE 3 Trailer Dublado Oficial (2027) Batman · [https://youtube.com/watch?v=gtQHtWvQYwQ](https://youtube.com/watch?v=gtQHtWvQYwQ)
+ 8. 7 Minutoz - PERFEIÇÃO | Cell (Dragon Ball Z) · [https://youtube.com/watch?v=gmx1UMMsWYo](https://youtube.com/watch?v=gmx1UMMsWYo)
+ 9. Injustice 3 | Trailer Oficial de Anúncio - DUBLADO · [https://youtube.com/watch?v=_iQu1vdXyUA](https://youtube.com/watch?v=_iQu1vdXyUA)
+10. Ferrugem - Você Me Vira A Cabeça (Me Tira Do Sério) (Legado: Ferrugem Canta Alcione) · [https://youtube.com/watch?v=GA0krf5-X-k](https://youtube.com/watch?v=GA0krf5-X-k)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. Dona de confecção que fatura até R$ 100 mil por mês usa inteligência artificial para organizar as finanças · [https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/11/dona-de-confeccao-que-fatura-ate-r-100-mil-por-mes-usa-inteligencia-artificial-para-organizar-as-financas.ghtml](https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/11/dona-de-confeccao-que-fatura-ate-r-100-mil-por-mes-usa-inteligencia-artificial-para-organizar-as-financas.ghtml)
- 2. VÍDEO: carro híbrido economiza mesmo? Fizemos as contas · [https://g1.globo.com/carros/noticia/2026/12/11/video-carro-hibrido-economiza-mesmo-fizemos-as-contas.ghtml](https://g1.globo.com/carros/noticia/2026/12/11/video-carro-hibrido-economiza-mesmo-fizemos-as-contas.ghtml)
- 3. Fim dos isentos? Como ficam LCI, LCA e outros títulos com novo IR de 5% · [https://www.infomoney.com.br/onde-investir/fim-dos-isentos-como-ficam-lci-lca-e-outros-titulos-com-novo-ir-de-5/](https://www.infomoney.com.br/onde-investir/fim-dos-isentos-como-ficam-lci-lca-e-outros-titulos-com-novo-ir-de-5/)
- 4. Ajuste fiscal: Câmara aprova texto-base da PEC do corte de gastos em 1° turno e projeto de lei que taxa big techs · [https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml](https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml)
- 5. Fachin se reúne com Trabuco e diz que fiscal precisa respeitar equilibrio institucional · [https://g1.globo.com/economia/blog/ana-flor/post/2026/12/10/fachin-se-reune-com-trabuco-e-diz-que-fiscal-precisa-respeitar-equilibrio-institucional.ghtml](https://g1.globo.com/economia/blog/ana-flor/post/2026/12/10/fachin-se-reune-com-trabuco-e-diz-que-fiscal-precisa-respeitar-equilibrio-institucional.ghtml)
- 6. Mega-Sena 3.097 acumula e prêmio vai a R$ 12 milhões; veja os números sorteados · [https://g1.globo.com/loterias/mega-sena/noticia/2026/12/10/mega-sena-concurso-3097-veja-os-numeros-sorteados.ghtml](https://g1.globo.com/loterias/mega-sena/noticia/2026/12/10/mega-sena-concurso-3097-veja-os-numeros-sorteados.ghtml)
- 7. Transferência internacional: como enviar dinheiro para outros países pelo celular? · [https://g1.globo.com/economia/especial-publicitario/western-union/noticia/2026/12/10/transferencia-internacional-como-enviar-dinheiro-para-outros-paises-pelo-celular.ghtml](https://g1.globo.com/economia/especial-publicitario/western-union/noticia/2026/12/10/transferencia-internacional-como-enviar-dinheiro-para-outros-paises-pelo-celular.ghtml)
- 8. A vitória dos extremistas e a sombra do nazismo na Alemanha - O Assunto #1864 · [https://g1.globo.com/podcast/o-assunto/noticia/2026/12/11/a-vitoria-dos-extremistas-e-a-sombra-do-nazismo-na-alemanha-o-assunto-1864.ghtml](https://g1.globo.com/podcast/o-assunto/noticia/2026/12/11/a-vitoria-dos-extremistas-e-a-sombra-do-nazismo-na-alemanha-o-assunto-1864.ghtml)
- 9. Netanyahu pode ser preso? Ex-premiê enfrenta na Justiça três processos por corrupção em Israel · [https://g1.globo.com/mundo/noticia/2026/12/11/netanyahu-enfrenta-na-justica-tres-processos-por-corrupcao-em-israel.ghtml](https://g1.globo.com/mundo/noticia/2026/12/11/netanyahu-enfrenta-na-justica-tres-processos-por-corrupcao-em-israel.ghtml)
-10. Museu chileno é o comprador do 'vestido da vingança' de Lady Di, vendido por mais de R$ 30 milhões · [https://g1.globo.com/mundo/noticia/2026/12/10/museu-chileno-e-o-comprador-do-vestido-da-vinganca-de-lady-di-vendido-por-mais-de-r-30-milhoes.ghtml](https://g1.globo.com/mundo/noticia/2026/12/10/museu-chileno-e-o-comprador-do-vestido-da-vinganca-de-lady-di-vendido-por-mais-de-r-30-milhoes.ghtml)
+ 1. Crocodilos usados para ocultar corpos são encontrados em centro de tortura no Equador · [https://g1.globo.com/mundo/noticia/2026/12/12/crocodilos-usados-para-ocultar-corpos-sao-encontrados-em-centro-de-tortura-no-equador.ghtml](https://g1.globo.com/mundo/noticia/2026/12/12/crocodilos-usados-para-ocultar-corpos-sao-encontrados-em-centro-de-tortura-no-equador.ghtml)
+ 2. Estado americano declara situação de emergência após onda de ataques cibernéticos · [https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml](https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml)
+ 3. Ajuste fiscal: Congresso promulga PEC que trava gastos, e Câmara libera financiamento de empresas a campanhas · [https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml](https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml)
+ 4. Ceia de Natal fica mais cara: alimentos em casa sobem 8% em 12 meses, e porco e azeite ajudam a economizar · [https://g1.globo.com/jornal-nacional/noticia/2026/12/11/ceia-de-natal-fica-mais-cara-alimentos-em-casa-sobem-8percent-em-12-meses-e-porco-e-azeite-ajudam-a-economizar.ghtml](https://g1.globo.com/jornal-nacional/noticia/2026/12/11/ceia-de-natal-fica-mais-cara-alimentos-em-casa-sobem-8percent-em-12-meses-e-porco-e-azeite-ajudam-a-economizar.ghtml)
+ 5. China habilita mais sete estabelecimentos brasileiros para exportação de carnes, diz ministério · [https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes-diz-ministerio.ghtml](https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes-diz-ministerio.ghtml)
+ 6. Ação militar dos EUA em Cuba aguarda aprovação de Trump e pode acontecer antes do Ano Novo, diz revista · [https://g1.globo.com/mundo/noticia/2026/12/11/acao-militar-dos-eua-em-cuba-aguarda-aprovacao-de-trump-e-pode-acontecer-antes-do-ano-novo-diz-revista.ghtml](https://g1.globo.com/mundo/noticia/2026/12/11/acao-militar-dos-eua-em-cuba-aguarda-aprovacao-de-trump-e-pode-acontecer-antes-do-ano-novo-diz-revista.ghtml)
+ 7. Israel tem novo governo, e Gadi Eisenkot faz de investigação sobre ataques do Hamas uma prioridade · [https://g1.globo.com/jornal-nacional/noticia/2026/12/11/israel-tem-novo-governo-e-gadi-eisenkot-faz-de-investigacao-sobre-ataques-do-hamas-uma-prioridade.ghtml](https://g1.globo.com/jornal-nacional/noticia/2026/12/11/israel-tem-novo-governo-e-gadi-eisenkot-faz-de-investigacao-sobre-ataques-do-hamas-uma-prioridade.ghtml)
+ 8. Dia de Sorte: confira o resultado do concurso 1369 sorteado nesta sexta-feira (11) · [https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1369-sorteado-nesta-sexta-feira-11/](https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1369-sorteado-nesta-sexta-feira-11/)
+ 9. Lotomania: confira o resultado do concurso 3010 sorteado nesta sexta-feira (11) · [https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3010-sorteado-nesta-sexta-feira-11/](https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3010-sorteado-nesta-sexta-feira-11/)
+10. Quina hoje, concurso 7184: confira o resultado sorteado nesta sexta-feira (11) · [https://www.infomoney.com.br/consumo/quina-hoje-concurso-7184-confira-o-resultado-sorteado-nesta-sexta-feira-11/](https://www.infomoney.com.br/consumo/quina-hoje-concurso-7184-confira-o-resultado-sorteado-nesta-sexta-feira-11/)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -54,24 +54,26 @@
 ### 🇺🇸 EUA — Tendências Gerais
 
 
-#### 📺 YouTube (US) — Top 3
+#### 📺 YouTube (US) — Top 5
 
- 1. THRILLING THURSDAY STREAM · [https://youtube.com/watch?v=CyBVDYI13zo](https://youtube.com/watch?v=CyBVDYI13zo)
- 2. I Built a SECRET Underground Base to Escape Village.. · [https://youtube.com/watch?v=7DIJxttpDtg](https://youtube.com/watch?v=7DIJxttpDtg)
- 3. Gilla VR Is TOO Funny · [https://youtube.com/watch?v=HchsIkzneSw](https://youtube.com/watch?v=HchsIkzneSw)
+ 1. New Gotham Chess Bot (It's Terrifying) · [https://youtube.com/watch?v=R_DbzVz_1bo](https://youtube.com/watch?v=R_DbzVz_1bo)
+ 2. Knights of the Old Republic Remake™ | Announcement Trailer · [https://youtube.com/watch?v=NmhPnuzCcqk](https://youtube.com/watch?v=NmhPnuzCcqk)
+ 3. Dandy's World Christmas 2026 Devlog 🎁 · [https://youtube.com/watch?v=ZDkdL3JtlG0](https://youtube.com/watch?v=ZDkdL3JtlG0)
+ 4. I Became a REALISTIC PUPPY to Troll My Friends! · [https://youtube.com/watch?v=quFBehZSliQ](https://youtube.com/watch?v=quFBehZSliQ)
+ 5. SpaceGodzilla REVEAL - GxK SUPERNOVA Trailer In-Depth Analysis · [https://youtube.com/watch?v=0fphD_I0VEk](https://youtube.com/watch?v=0fphD_I0VEk)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. Democrats' new term limits poised to upend their party · [https://www.axios.com/2026/12/11/house-senate-democrats-term-limits-committee-old](https://www.axios.com/2026/12/11/house-senate-democrats-term-limits-committee-old)
- 2. GOP rep: 'Every American should be concerned' Huang's Nvidia scandal · [https://thehill.com/homenews/house/6273770-nvidia-ceo-chip-scandal/](https://thehill.com/homenews/house/6273770-nvidia-ceo-chip-scandal/)
- 3. Rick Scott expects 2028 presidential candidates to decide in 'the next 90 days' · [https://thehill.com/homenews/campaign/6273744-rick-scott-presidential-timeline/](https://thehill.com/homenews/campaign/6273744-rick-scott-presidential-timeline/)
- 4. Outgoing Rep. Scott Perry to lead Freedom Caucus's fundraising arm · [https://thehill.com/homenews/house/6273657-house-freedom-caucus-fund-scott-perry/](https://thehill.com/homenews/house/6273657-house-freedom-caucus-fund-scott-perry/)
- 5. Huang's closed-door testimony fails to win over lawmakers · [https://thehill.com/newsletters/technology/6273691-huang-nvida-house-intelligence-lawmakers-reaction/](https://thehill.com/newsletters/technology/6273691-huang-nvida-house-intelligence-lawmakers-reaction/)
- 6. 2027 governor's contests lean GOP in first ratings of cycle: Cook Political Report · [https://thehill.com/homenews/campaign/6273623-cook-political-report-2027-governors/](https://thehill.com/homenews/campaign/6273623-cook-political-report-2027-governors/)
- 7. DOJ charges UFC fighters with rigging fights for bribes · [https://thehill.com/policy/sports-gaming/6273621-doj-charges-ufc-fighters-bribery/](https://thehill.com/policy/sports-gaming/6273621-doj-charges-ufc-fighters-bribery/)
- 8. House unveils standalone health package, eyes vote next week · [https://thehill.com/homenews/house/6273609-house-releases-health-package-shutdown-deadline/](https://thehill.com/homenews/house/6273609-house-releases-health-package-shutdown-deadline/)
- 9. House Intel members left unsatisfied as Huang changes up briefing tone · [https://thehill.com/policy/technology/6273556-nvidia-ceo-house-intelligence-briefing/](https://thehill.com/policy/technology/6273556-nvidia-ceo-house-intelligence-briefing/)
-10. Mike Johnson: 'We haven't made any decisions' on serving full House term · [https://thehill.com/homenews/house/6273541-mike-johnson-house-future/](https://thehill.com/homenews/house/6273541-mike-johnson-house-future/)
+ 1. Waters says congressional career 'will be over when I die' · [https://thehill.com/homenews/house/6276497-maxine-waters-congressional-career-death-quip/](https://thehill.com/homenews/house/6276497-maxine-waters-congressional-career-death-quip/)
+ 2. What we know about the Milwaukee mosque shooting · [https://thehill.com/homenews/state-watch/6276429-milwaukee-mosque-shooting-what-to-know/](https://thehill.com/homenews/state-watch/6276429-milwaukee-mosque-shooting-what-to-know/)
+ 3. Live updates: Senate passes bill to avoid government shutdown · [https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/](https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/)
+ 4. Senate passes bill to avoid government shutdown hours before deadline · [https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/](https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/)
+ 5. Biden jokes: 'I think I'm going to run again' · [https://thehill.com/homenews/campaign/6276382-biden-jokes-2028-presidential-election-run/](https://thehill.com/homenews/campaign/6276382-biden-jokes-2028-presidential-election-run/)
+ 6. Huffman says ballroom will be a Day 1 issue for Dems · [https://thehill.com/newsletters/energy-environment/6276332-huffman-says-ballroom-will-be-a-day-1-issue-for-dems/](https://thehill.com/newsletters/energy-environment/6276332-huffman-says-ballroom-will-be-a-day-1-issue-for-dems/)
+ 7. Mamdani: NYPD will boost patrols around mosques after Milwaukee shooting · [https://thehill.com/homenews/state-watch/6276253-nyc-increases-mosque-patrols/](https://thehill.com/homenews/state-watch/6276253-nyc-increases-mosque-patrols/)
+ 8. Incoming House committee chair says Democrats will take on Trump's ballroom on day 1 · [https://thehill.com/policy/energy-environment/6276284-trump-white-house-ballroom-house-natural-resources/](https://thehill.com/policy/energy-environment/6276284-trump-white-house-ballroom-house-natural-resources/)
+ 9. Kelly's big victory: Court rules Pentagon can't punish senator over video · [https://thehill.com/newsletters/defense-national-security/6276236-kellys-big-victory-court-rules-pentagon-cant-punish-senator-over-video/](https://thehill.com/newsletters/defense-national-security/6276236-kellys-big-victory-court-rules-pentagon-cant-punish-senator-over-video/)
+10. Lawmakers scramble for tenuous healthcare package · [https://thehill.com/newsletters/healthcare/6276238-lawmakers-scramble-for-tenuous-healthcare-package/](https://thehill.com/newsletters/healthcare/6276238-lawmakers-scramble-for-tenuous-healthcare-package/)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -93,12 +95,12 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🟠 🎬 | **inflação** | impacto da inflação nos custos de vida nos EUA | A inflação nos EUA se manteve alta em 3,7%, mesmo com a queda nos preços dos combustíveis. Isso tem afetado diretamente  |
-| 2 🟠 🎬 | **dinheiro** | como enviar dinheiro para o Brasil de forma eficiente | A transferência internacional de dinheiro está se tornando um tema importante, com novas opções surgindo para facilitar  |
-| 3 🟡 🎬 | **inteligência artificial** | como usar IA para organizar finanças pessoais | O uso de inteligência artificial está crescendo entre empreendedores para otimizar processos, incluindo finanças. |
-| 4 🟡 🎬 | **abrir empresa** | abrindo um banco nos EUA: o caso do Itaú | O Itaú recebeu aval para abrir um banco nos EUA, destacando o interesse de empresas brasileiras no mercado americano. |
-| 5 🟡 🎬 | **impostos** | entendendo a nova taxa sobre big techs nos EUA | O Senado aprovou um projeto que taxa big techs e aumenta impostos sobre bancos, afetando diretamente o mercado digital. |
-| 6 🟡 🎬 | **dólar** | variações do dólar e seu impacto na comunidade brasileira | As flutuações do dólar têm se intensificado, afetando as remessas e investimentos de brasileiros nos EUA. |
-| 7 🟡 🎬 | **green card** | taxa de aprovação para green card entre brasileiros | Brasileiros têm uma taxa de aprovação menor que a média mundial para green cards, o que gera preocupação na comunidade. |
-| 8 🟡 🎬 | **impostos** | como a nova reforma tributária pode afetar brasileiros nos EUA | A nova reforma tributária no Brasil está em discussão e pode impactar a renda e investimentos de brasileiros no exterior |
-| 9 🟡 🎬 | **economia** | ajuste fiscal e seu impacto no Brasil e nos EUA | O Brasil está passando por um ajuste fiscal significativo que pode ter repercussões globais. |
+| 1 🟠 🎬 | **visto americano** | como o governo dos EUA está mudando as regras de imigração | Recentemente, o governo dos EUA anunciou mudanças nas políticas de visto, aumentando os salários mínimos para certas cat |
+| 2 🟠 🎬 | **custo de vida** | impacto da inflação nos preços nos EUA | A inflação nos EUA está em 3.7%, afetando diretamente o custo de vida, incluindo alimentos e serviços básicos. |
+| 3 🟡 🎬 | **saúde** | mudanças no sistema de saúde americano | Legisladores americanos estão lutando para aprovar um novo pacote de saúde que pode impactar milhões. |
+| 4 🟡 🎬 | **green card** | novas regras de aprovação de green card para brasileiros | O governo dos EUA anunciou que aumentará os salários mínimos para candidatos a green card, o que pode afetar a aprovação |
+| 5 🟡 🎯 | **tecnologia** | uso de inteligência artificial na vida cotidiana | A IA está se tornando cada vez mais relevante, com novos avanços que prometem mudar a forma como vivemos e trabalhamos. |
+| 6 🟡 🎬 | **dólar** | flutuação do dólar e seu impacto nos brasileiros | O dólar está apresentando alta firme, o que influencia diretamente a vida dos brasileiros que vivem nos EUA. |
+| 7 🟡 ⚡ | **entretenimento** | memes e cultura viral | Os memes estão dominando as redes sociais, e conteúdos virais estão atraindo atenção massiva. |
+| 8 🟢 🎬 | **estilo de vida** | rotinas de brasileiros nos EUA | A vida cotidiana de brasileiros nos EUA é um tema de grande interesse, especialmente sobre como se adaptar. |
+| 9 🟢 🎬 | **direito & legal** | como os imigrantes podem se proteger legalmente | Com as mudanças nas leis de imigração, muitos imigrantes estão buscando informações sobre seus direitos. |
