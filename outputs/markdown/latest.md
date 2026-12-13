@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 12/12/2026 05:21 UTC
+# 📊 Tendências em Alta — 13/12/2026 04:00 UTC
 
-**Run:** `48935662619` | **BR:** 30 trends | **US:** 25 trends | **Nicho:** 9 ideias
+**Run:** `49064319227` | **BR:** 30 trends | **US:** 23 trends | **Nicho:** 9 ideias
 
 
 ---
@@ -11,29 +11,29 @@
 
 #### 📺 YouTube (BR) — Top 10
 
- 1. LOUD vs ZETA - Red Bull HomeGround -Watchparty presencial · [https://youtube.com/watch?v=oyBnv1rKcTY](https://youtube.com/watch?v=oyBnv1rKcTY)
+ 1. O MAIOR ENCONTRO DO ANO AO VIVO - RESENHA 062 | Funk e Sertanejo Juntos · [https://youtube.com/watch?v=JBl3zhHpnzo](https://youtube.com/watch?v=JBl3zhHpnzo)
  2. Avengers: Doomsday – Sentry vs Doom Fight Scene | Doomsday Trailer · [https://youtube.com/watch?v=peU23nKPHG0](https://youtube.com/watch?v=peU23nKPHG0)
- 3. O MAIOR ENCONTRO DO ANO AO VIVO - RESENHA 062 | Funk e Sertanejo Juntos · [https://youtube.com/watch?v=JBl3zhHpnzo](https://youtube.com/watch?v=JBl3zhHpnzo)
- 4. Como Treinar o Seu Dragão 2 | Trailer Oficial Dublado (Universal Pictures) - HD · [https://youtube.com/watch?v=u8rrxygj1BA](https://youtube.com/watch?v=u8rrxygj1BA)
- 5. THE GAME AWARDS 2026 — COBERTURA FLOW GAMES · [https://youtube.com/watch?v=Y8eK-y20CXU](https://youtube.com/watch?v=Y8eK-y20CXU)
- 6. DENNIS, Luísa Sonza, Melody - PICOLÉ  · [https://youtube.com/watch?v=iWr6sKxuArE](https://youtube.com/watch?v=iWr6sKxuArE)
- 7. INJUSTICE 3 Trailer Dublado Oficial (2027) Batman · [https://youtube.com/watch?v=gtQHtWvQYwQ](https://youtube.com/watch?v=gtQHtWvQYwQ)
- 8. 7 Minutoz - PERFEIÇÃO | Cell (Dragon Ball Z) · [https://youtube.com/watch?v=gmx1UMMsWYo](https://youtube.com/watch?v=gmx1UMMsWYo)
- 9. Injustice 3 | Trailer Oficial de Anúncio - DUBLADO · [https://youtube.com/watch?v=_iQu1vdXyUA](https://youtube.com/watch?v=_iQu1vdXyUA)
-10. Ferrugem - Você Me Vira A Cabeça (Me Tira Do Sério) (Legado: Ferrugem Canta Alcione) · [https://youtube.com/watch?v=GA0krf5-X-k](https://youtube.com/watch?v=GA0krf5-X-k)
+ 3. Avengers Vs X-Men - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP 4K · [https://youtube.com/watch?v=myPUgE2tAkg](https://youtube.com/watch?v=myPUgE2tAkg)
+ 4. Virei  DENTISTA no Gilla Vr... BRUTAL · [https://youtube.com/watch?v=Q622eOBXGZ0](https://youtube.com/watch?v=Q622eOBXGZ0)
+ 5. A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 - DG e Batidão Stronda, MC Jvila e Convidados · [https://youtube.com/watch?v=BP_h600LJ5s](https://youtube.com/watch?v=BP_h600LJ5s)
+ 6. INJUSTICE 3 Trailer Dublado Oficial (2027) Batman · [https://youtube.com/watch?v=gtQHtWvQYwQ](https://youtube.com/watch?v=gtQHtWvQYwQ)
+ 7. Ferrugem - Você Me Vira A Cabeça (Me Tira Do Sério) (Legado: Ferrugem Canta Alcione) · [https://youtube.com/watch?v=GA0krf5-X-k](https://youtube.com/watch?v=GA0krf5-X-k)
+ 8. BANDAI DESTRUIU O PRÓXIMO SOLO LEVELING! · [https://youtube.com/watch?v=urzaMCc2N_8](https://youtube.com/watch?v=urzaMCc2N_8)
+ 9. ANÁLISE DO TRAILER DE GODZILLA E KONG: SUPERNOVA (2027) · [https://youtube.com/watch?v=dA2PozdlnYE](https://youtube.com/watch?v=dA2PozdlnYE)
+10. Dance Se Souber 2026 {tiktok} | Músicas Atualizadas 💃✨ · [https://youtube.com/watch?v=HeqL_z029sM](https://youtube.com/watch?v=HeqL_z029sM)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. Crocodilos usados para ocultar corpos são encontrados em centro de tortura no Equador · [https://g1.globo.com/mundo/noticia/2026/12/12/crocodilos-usados-para-ocultar-corpos-sao-encontrados-em-centro-de-tortura-no-equador.ghtml](https://g1.globo.com/mundo/noticia/2026/12/12/crocodilos-usados-para-ocultar-corpos-sao-encontrados-em-centro-de-tortura-no-equador.ghtml)
- 2. Estado americano declara situação de emergência após onda de ataques cibernéticos · [https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml](https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml)
- 3. Ajuste fiscal: Congresso promulga PEC que trava gastos, e Câmara libera financiamento de empresas a campanhas · [https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml](https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml)
- 4. Ceia de Natal fica mais cara: alimentos em casa sobem 8% em 12 meses, e porco e azeite ajudam a economizar · [https://g1.globo.com/jornal-nacional/noticia/2026/12/11/ceia-de-natal-fica-mais-cara-alimentos-em-casa-sobem-8percent-em-12-meses-e-porco-e-azeite-ajudam-a-economizar.ghtml](https://g1.globo.com/jornal-nacional/noticia/2026/12/11/ceia-de-natal-fica-mais-cara-alimentos-em-casa-sobem-8percent-em-12-meses-e-porco-e-azeite-ajudam-a-economizar.ghtml)
- 5. China habilita mais sete estabelecimentos brasileiros para exportação de carnes, diz ministério · [https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes-diz-ministerio.ghtml](https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes-diz-ministerio.ghtml)
- 6. Ação militar dos EUA em Cuba aguarda aprovação de Trump e pode acontecer antes do Ano Novo, diz revista · [https://g1.globo.com/mundo/noticia/2026/12/11/acao-militar-dos-eua-em-cuba-aguarda-aprovacao-de-trump-e-pode-acontecer-antes-do-ano-novo-diz-revista.ghtml](https://g1.globo.com/mundo/noticia/2026/12/11/acao-militar-dos-eua-em-cuba-aguarda-aprovacao-de-trump-e-pode-acontecer-antes-do-ano-novo-diz-revista.ghtml)
- 7. Israel tem novo governo, e Gadi Eisenkot faz de investigação sobre ataques do Hamas uma prioridade · [https://g1.globo.com/jornal-nacional/noticia/2026/12/11/israel-tem-novo-governo-e-gadi-eisenkot-faz-de-investigacao-sobre-ataques-do-hamas-uma-prioridade.ghtml](https://g1.globo.com/jornal-nacional/noticia/2026/12/11/israel-tem-novo-governo-e-gadi-eisenkot-faz-de-investigacao-sobre-ataques-do-hamas-uma-prioridade.ghtml)
- 8. Dia de Sorte: confira o resultado do concurso 1369 sorteado nesta sexta-feira (11) · [https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1369-sorteado-nesta-sexta-feira-11/](https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1369-sorteado-nesta-sexta-feira-11/)
- 9. Lotomania: confira o resultado do concurso 3010 sorteado nesta sexta-feira (11) · [https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3010-sorteado-nesta-sexta-feira-11/](https://www.infomoney.com.br/consumo/lotomania-confira-o-resultado-do-concurso-3010-sorteado-nesta-sexta-feira-11/)
-10. Quina hoje, concurso 7184: confira o resultado sorteado nesta sexta-feira (11) · [https://www.infomoney.com.br/consumo/quina-hoje-concurso-7184-confira-o-resultado-sorteado-nesta-sexta-feira-11/](https://www.infomoney.com.br/consumo/quina-hoje-concurso-7184-confira-o-resultado-sorteado-nesta-sexta-feira-11/)
+ 1. Trump diz que não planeja ação militar contra Cuba 'por enquanto' e vê situação da ilha como 'muito grave' · [https://g1.globo.com/mundo/noticia/2026/12/13/trump-diz-que-nao-planeja-acao-militar-contra-cuba.ghtml](https://g1.globo.com/mundo/noticia/2026/12/13/trump-diz-que-nao-planeja-acao-militar-contra-cuba.ghtml)
+ 2. Ajuste fiscal mira concessões de benefícios sociais por decisão judicial; entenda · [https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-mira-concessoes-de-beneficios-sociais-por-decisao-judicial-entenda.ghtml](https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-mira-concessoes-de-beneficios-sociais-por-decisao-judicial-entenda.ghtml)
+ 3. Israel registra protestos pró e contra novo governo · [https://g1.globo.com/mundo/noticia/2026/12/12/israel-registra-protestos-pro-e-contra-novo-governo.ghtml](https://g1.globo.com/mundo/noticia/2026/12/12/israel-registra-protestos-pro-e-contra-novo-governo.ghtml)
+ 4. Expulsão, desistência ou eliminação? Entenda como cada saída acontece no 'BBB' · [https://exame.com/pop/expulsao-desistencia-ou-eliminacao-entenda-como-cada-saida-acontece-no-bbb/](https://exame.com/pop/expulsao-desistencia-ou-eliminacao-entenda-como-cada-saida-acontece-no-bbb/)
+ 5. Canadá e Índia concluem negociações de acordo bilionário de livre comércio · [https://www.infomoney.com.br/mundo/canada-e-india-concluem-negociacoes-de-acordo-bilionario-de-livre-comercio/](https://www.infomoney.com.br/mundo/canada-e-india-concluem-negociacoes-de-acordo-bilionario-de-livre-comercio/)
+ 6. Turista do Rio é esfaqueado na rua Augusta, em SP; suspeito é preso · [https://www.infomoney.com.br/brasil/turista-do-rio-e-esfaqueado-na-rua-augusta-em-sp-suspeito-e-preso/](https://www.infomoney.com.br/brasil/turista-do-rio-e-esfaqueado-na-rua-augusta-em-sp-suspeito-e-preso/)
+ 7. Houthis reivindicam 5 ataques contra Arábia Saudita a instalações de óleo e gás · [https://www.infomoney.com.br/mundo/houthis-reivindicam-5-ataques-contra-arabia-saudita-a-instalacoes-de-oleo-e-gas/](https://www.infomoney.com.br/mundo/houthis-reivindicam-5-ataques-contra-arabia-saudita-a-instalacoes-de-oleo-e-gas/)
+ 8. Gravura ‘A Grande Onda’ é leiloada por R$ 16 mi; entenda o que a torna emblemática · [https://www.infomoney.com.br/mundo/gravura-a-grande-onda-e-leiloada-por-r-16-mi-entenda-o-que-a-torna-emblematica/](https://www.infomoney.com.br/mundo/gravura-a-grande-onda-e-leiloada-por-r-16-mi-entenda-o-que-a-torna-emblematica/)
+ 9. Quem era o policial morto a tiros após reagir a assalto na Castello Branco · [https://www.infomoney.com.br/brasil/quem-era-o-policial-morto-a-tiros-apos-reagir-a-assalto-na-castello-branco/](https://www.infomoney.com.br/brasil/quem-era-o-policial-morto-a-tiros-apos-reagir-a-assalto-na-castello-branco/)
+10. Milhares de pessoas protestam contra os preços das moradias em 18 cidades de Portugal · [https://www.infomoney.com.br/mundo/milhares-de-pessoas-protestam-contra-os-precos-das-moradias-em-18-cidades-de-portugal/](https://www.infomoney.com.br/mundo/milhares-de-pessoas-protestam-contra-os-precos-das-moradias-em-18-cidades-de-portugal/)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -54,26 +54,24 @@
 ### 🇺🇸 EUA — Tendências Gerais
 
 
-#### 📺 YouTube (US) — Top 5
+#### 📺 YouTube (US) — Top 3
 
  1. New Gotham Chess Bot (It's Terrifying) · [https://youtube.com/watch?v=R_DbzVz_1bo](https://youtube.com/watch?v=R_DbzVz_1bo)
  2. Knights of the Old Republic Remake™ | Announcement Trailer · [https://youtube.com/watch?v=NmhPnuzCcqk](https://youtube.com/watch?v=NmhPnuzCcqk)
- 3. Dandy's World Christmas 2026 Devlog 🎁 · [https://youtube.com/watch?v=ZDkdL3JtlG0](https://youtube.com/watch?v=ZDkdL3JtlG0)
- 4. I Became a REALISTIC PUPPY to Troll My Friends! · [https://youtube.com/watch?v=quFBehZSliQ](https://youtube.com/watch?v=quFBehZSliQ)
- 5. SpaceGodzilla REVEAL - GxK SUPERNOVA Trailer In-Depth Analysis · [https://youtube.com/watch?v=0fphD_I0VEk](https://youtube.com/watch?v=0fphD_I0VEk)
+ 3. AVENGERS DOOMSDAY TRAILER · [https://youtube.com/watch?v=dxKKDWP-MeE](https://youtube.com/watch?v=dxKKDWP-MeE)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. Waters says congressional career 'will be over when I die' · [https://thehill.com/homenews/house/6276497-maxine-waters-congressional-career-death-quip/](https://thehill.com/homenews/house/6276497-maxine-waters-congressional-career-death-quip/)
- 2. What we know about the Milwaukee mosque shooting · [https://thehill.com/homenews/state-watch/6276429-milwaukee-mosque-shooting-what-to-know/](https://thehill.com/homenews/state-watch/6276429-milwaukee-mosque-shooting-what-to-know/)
- 3. Live updates: Senate passes bill to avoid government shutdown · [https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/](https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/)
- 4. Senate passes bill to avoid government shutdown hours before deadline · [https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/](https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/)
- 5. Biden jokes: 'I think I'm going to run again' · [https://thehill.com/homenews/campaign/6276382-biden-jokes-2028-presidential-election-run/](https://thehill.com/homenews/campaign/6276382-biden-jokes-2028-presidential-election-run/)
- 6. Huffman says ballroom will be a Day 1 issue for Dems · [https://thehill.com/newsletters/energy-environment/6276332-huffman-says-ballroom-will-be-a-day-1-issue-for-dems/](https://thehill.com/newsletters/energy-environment/6276332-huffman-says-ballroom-will-be-a-day-1-issue-for-dems/)
- 7. Mamdani: NYPD will boost patrols around mosques after Milwaukee shooting · [https://thehill.com/homenews/state-watch/6276253-nyc-increases-mosque-patrols/](https://thehill.com/homenews/state-watch/6276253-nyc-increases-mosque-patrols/)
- 8. Incoming House committee chair says Democrats will take on Trump's ballroom on day 1 · [https://thehill.com/policy/energy-environment/6276284-trump-white-house-ballroom-house-natural-resources/](https://thehill.com/policy/energy-environment/6276284-trump-white-house-ballroom-house-natural-resources/)
- 9. Kelly's big victory: Court rules Pentagon can't punish senator over video · [https://thehill.com/newsletters/defense-national-security/6276236-kellys-big-victory-court-rules-pentagon-cant-punish-senator-over-video/](https://thehill.com/newsletters/defense-national-security/6276236-kellys-big-victory-court-rules-pentagon-cant-punish-senator-over-video/)
-10. Lawmakers scramble for tenuous healthcare package · [https://thehill.com/newsletters/healthcare/6276238-lawmakers-scramble-for-tenuous-healthcare-package/](https://thehill.com/newsletters/healthcare/6276238-lawmakers-scramble-for-tenuous-healthcare-package/)
+ 1. Milwaukee mosque leaders praise sacrifice of man killed by gunman · [https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman](https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman)
+ 2. Trump says Putin will join G20 via Zoom · [https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/](https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/)
+ 3. Moskowitz says he'll 'take a look' at 2028 Senate run against Ashley Moody · [https://thehill.com/homenews/campaign/6277077-moskowitz-considers-florida-senate-run/](https://thehill.com/homenews/campaign/6277077-moskowitz-considers-florida-senate-run/)
+ 4. How poetry can help you when you have a beauty emergency · [https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency](https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency)
+ 5. Why AOC's Senate bid didn't come as a surprise to those who were watching · [https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching](https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching)
+ 6. A majority of states will soon be led by Democratic governors · [https://www.npr.org/2026/12/12/nx-s1-6068103/a-majority-of-states-will-soon-be-led-by-democratic-governors](https://www.npr.org/2026/12/12/nx-s1-6068103/a-majority-of-states-will-soon-be-led-by-democratic-governors)
+ 7. Republican wins Louisiana runoff for Letlow seat · [https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/](https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/)
+ 8. Republican wins Fields's redistricted House seat in Louisiana · [https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/](https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/)
+ 9. Louisiana's Fields wins state Senate seat after declining House reelection bid · [https://thehill.com/homenews/campaign/6275713-fields-wins-louisiana-state-senate-election/](https://thehill.com/homenews/campaign/6275713-fields-wins-louisiana-state-senate-election/)
+10. Vance compares tablets in classrooms to cigarettes in WSJ interview · [https://thehill.com/homenews/administration/6277037-vance-criticizes-school-tablets/](https://thehill.com/homenews/administration/6277037-vance-criticizes-school-tablets/)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -95,12 +93,12 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🟠 🎬 | **visto americano** | como o governo dos EUA está mudando as regras de imigração | Recentemente, o governo dos EUA anunciou mudanças nas políticas de visto, aumentando os salários mínimos para certas cat |
-| 2 🟠 🎬 | **custo de vida** | impacto da inflação nos preços nos EUA | A inflação nos EUA está em 3.7%, afetando diretamente o custo de vida, incluindo alimentos e serviços básicos. |
-| 3 🟡 🎬 | **saúde** | mudanças no sistema de saúde americano | Legisladores americanos estão lutando para aprovar um novo pacote de saúde que pode impactar milhões. |
-| 4 🟡 🎬 | **green card** | novas regras de aprovação de green card para brasileiros | O governo dos EUA anunciou que aumentará os salários mínimos para candidatos a green card, o que pode afetar a aprovação |
-| 5 🟡 🎯 | **tecnologia** | uso de inteligência artificial na vida cotidiana | A IA está se tornando cada vez mais relevante, com novos avanços que prometem mudar a forma como vivemos e trabalhamos. |
-| 6 🟡 🎬 | **dólar** | flutuação do dólar e seu impacto nos brasileiros | O dólar está apresentando alta firme, o que influencia diretamente a vida dos brasileiros que vivem nos EUA. |
-| 7 🟡 ⚡ | **entretenimento** | memes e cultura viral | Os memes estão dominando as redes sociais, e conteúdos virais estão atraindo atenção massiva. |
-| 8 🟢 🎬 | **estilo de vida** | rotinas de brasileiros nos EUA | A vida cotidiana de brasileiros nos EUA é um tema de grande interesse, especialmente sobre como se adaptar. |
-| 9 🟢 🎬 | **direito & legal** | como os imigrantes podem se proteger legalmente | Com as mudanças nas leis de imigração, muitos imigrantes estão buscando informações sobre seus direitos. |
+| 1 🔴 🎬 | **Imigração** | Proteções de deportação: o que esperar? | Recentemente, a Suprema Corte dos EUA suspendeu ordens de proteção contra deportação, afetando milhares de imigrantes. |
+| 2 🟠 🎬 | **Visto** | Mudanças no visto EB-5 em 2027 | O visto EB-5 terá um reajuste significativo em 2027, que pode afetar investidores brasileiros. |
+| 3 🟡 🎬 | **Negócios & Dinheiro** | Como abrir uma empresa nos EUA em 2026 | Com a queda da taxa de desemprego e um ambiente econômico favorável, muitos brasileiros estão considerando empreender no |
+| 4 🟡 ⚡ | **Dólar** | Variação do dólar e seu impacto nos brasileiros | O dólar teve oscilações significativas recentemente, o que pode impactar brasileiros que enviam dinheiro para o Brasil. |
+| 5 🟡 🎬 | **Direito & Legal** | Direitos dos imigrantes em tempos de crise | Com debates sobre imigração em alta, é crucial entender os direitos dos imigrantes na atual legislação. |
+| 6 🟡 🎬 | **Economia & Mercado** | Como a inflação nos EUA afeta brasileiros | A inflação nos EUA está gerando preocupação, impactando preços e salários em várias áreas. |
+| 7 🟡 ⚡ | **Entretenimento** | Humor sobre a vida de imigrantes | O humor e memes sobre a vida de imigrantes estão em alta nas redes sociais. |
+| 8 🟡 🎬 | **Lifestyle** | Rotina de brasileiros nos EUA | Cresce o interesse em compartilhar experiências diárias de brasileiros que vivem nos EUA. |
+| 9 🟡 🎬 | **Tecnologia** | Cibersegurança e proteção de dados | Ataques cibernéticos estão aumentando, afetando diretamente dados pessoais e financeiros. |
