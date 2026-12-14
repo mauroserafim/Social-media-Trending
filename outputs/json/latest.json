@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T04:00:43.622347",
-  "run_id": "49064319227",
+  "generated_at": "2026-12-14T03:26:02.173546",
+  "run_id": "49205198636",
   "summary": {
     "total_br": 30,
-    "total_us": 23,
-    "br_us_connections": 10,
-    "cross_platform_topics": 14,
-    "niche_ideas": 9
+    "total_us": 21,
+    "br_us_connections": 9,
+    "cross_platform_topics": 15,
+    "niche_ideas": 7
   },
   "sections_br": [
     {
@@ -15,84 +15,84 @@
       "label": "YouTube (BR)",
       "trends": [
         {
-          "title": "O MAIOR ENCONTRO DO ANO AO VIVO - RESENHA 062 | Funk e Sertanejo Juntos",
+          "title": "AVENGERS: DOOMSDAY \"Storming The Castle\" Trailer (NEW 2026)",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=JBl3zhHpnzo",
-          "score": 13.73,
+          "url": "https://youtube.com/watch?v=qYu2tN97ulQ",
+          "score": 9.06,
           "region": "BR",
-          "views": 5202281
+          "views": 1277600
         },
         {
-          "title": "Avengers: Doomsday – Sentry vs Doom Fight Scene | Doomsday Trailer",
+          "title": "86 DETALHES que você PERDEU em STREET FIGHTER (Easter Eggs & Referências)",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=peU23nKPHG0",
-          "score": 13.15,
+          "url": "https://youtube.com/watch?v=0YEgBKBDwsQ",
+          "score": 2.52,
           "region": "BR",
-          "views": 3631615
-        },
-        {
-          "title": "Avengers Vs X-Men - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP 4K",
-          "source": "youtube",
-          "url": "https://youtube.com/watch?v=myPUgE2tAkg",
-          "score": 4.31,
-          "region": "BR",
-          "views": 394158
-        },
-        {
-          "title": "Virei  DENTISTA no Gilla Vr... BRUTAL",
-          "source": "youtube",
-          "url": "https://youtube.com/watch?v=Q622eOBXGZ0",
-          "score": 2.72,
-          "region": "BR",
-          "views": 155816
-        },
-        {
-          "title": "A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 - DG e Batidão Stronda, MC Jvila e Convidados",
-          "source": "youtube",
-          "url": "https://youtube.com/watch?v=BP_h600LJ5s",
-          "score": 2.48,
-          "region": "BR",
-          "views": 651108
-        },
-        {
-          "title": "INJUSTICE 3 Trailer Dublado Oficial (2027) Batman",
-          "source": "youtube",
-          "url": "https://youtube.com/watch?v=gtQHtWvQYwQ",
-          "score": 2.22,
-          "region": "BR",
-          "views": 629624
+          "views": 255219
         },
         {
           "title": "Ferrugem - Você Me Vira A Cabeça (Me Tira Do Sério) (Legado: Ferrugem Canta Alcione)",
           "source": "youtube",
           "url": "https://youtube.com/watch?v=GA0krf5-X-k",
-          "score": 2.21,
+          "score": 2.5,
           "region": "BR",
-          "views": 596369
+          "views": 941289
         },
         {
-          "title": "BANDAI DESTRUIU O PRÓXIMO SOLO LEVELING!",
+          "title": "Clean Bandit - Rockabye feat. Sean Paul & Anne-Marie (Lyrics)",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=urzaMCc2N_8",
-          "score": 0.73,
+          "url": "https://youtube.com/watch?v=bvaMXXmkT0U",
+          "score": 1.93,
           "region": "BR",
-          "views": 39566
+          "views": 414680
         },
         {
-          "title": "ANÁLISE DO TRAILER DE GODZILLA E KONG: SUPERNOVA (2027)",
+          "title": "INJUSTICE 3 Trailer Dublado Oficial (2027) Batman",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=dA2PozdlnYE",
-          "score": 0.67,
+          "url": "https://youtube.com/watch?v=gtQHtWvQYwQ",
+          "score": 1.91,
           "region": "BR",
-          "views": 44077
+          "views": 738582
         },
         {
-          "title": "Dance Se Souber 2026 {tiktok} | Músicas Atualizadas 💃✨",
+          "title": "Gladiator - Now We Are Free (DJ Vegas Remix) | ELUXA",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=HeqL_z029sM",
-          "score": 0.57,
+          "url": "https://youtube.com/watch?v=iFz0uZ-omDw",
+          "score": 1.68,
           "region": "BR",
-          "views": 69834
+          "views": 1163476
+        },
+        {
+          "title": "Virei  DENTISTA no Gilla Vr... BRUTAL",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=Q622eOBXGZ0",
+          "score": 1.62,
+          "region": "BR",
+          "views": 370065
+        },
+        {
+          "title": "Injustice 3 | Trailer Oficial de Anúncio - DUBLADO",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=_iQu1vdXyUA",
+          "score": 1.29,
+          "region": "BR",
+          "views": 532960
+        },
+        {
+          "title": "Bruno Mars - Just the Way You Are",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=8xfcsIBNl2U",
+          "score": 1.19,
+          "region": "BR",
+          "views": 241327
+        },
+        {
+          "title": "Bailando - Enrique Iglesias ft. Descemer Bueno, Gente De Zona (Letra en español)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=YEgqGv6k4Ow",
+          "score": 0.88,
+          "region": "BR",
+          "views": 210762
         }
       ]
     },
@@ -102,81 +102,81 @@
       "label": "Notícias (BR)",
       "trends": [
         {
-          "title": "Trump diz que não planeja ação militar contra Cuba 'por enquanto' e vê situação da ilha como 'muito grave'",
+          "title": "'Racismo' contra brancos, Israel e sanções: por que Trump barrou a África do Sul do G20 deste ano",
           "source": "news:G1 Mundo",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-diz-que-nao-planeja-acao-militar-contra-cuba.ghtml",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/14/racismo-contra-brancos-israel-e-sancoes-por-que-trump-barrou-a-africa-do-sul-do-g20-deste-ano.ghtml",
           "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Ajuste fiscal mira concessões de benefícios sociais por decisão judicial; entenda",
-          "source": "news:G1 Economia",
-          "url": "https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-mira-concessoes-de-beneficios-sociais-por-decisao-judicial-entenda.ghtml",
-          "score": 80.0,
-          "region": "BR",
-          "views": null
-        },
-        {
-          "title": "Israel registra protestos pró e contra novo governo",
+          "title": "G20 começa nesta 2ª com Brasil podendo liderar resistência à agenda de Trump",
           "source": "news:G1 Mundo",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/12/israel-registra-protestos-pro-e-contra-novo-governo.ghtml",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/14/g20-comeca-nesta-2a-com-brasil-podendo-liderar-resistencia-a-agenda-de-trump.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Enfraquecido, Trump abre cúpula do G20 em busca de holofotes",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-g20.ghtml",
           "score": 80.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Expulsão, desistência ou eliminação? Entenda como cada saída acontece no 'BBB'",
-          "source": "news:Exame",
-          "url": "https://exame.com/pop/expulsao-desistencia-ou-eliminacao-entenda-como-cada-saida-acontece-no-bbb/",
+          "title": "Terremoto deixa 39 mortos na China, diz agência",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/13/terremoto-china-gansu.ghtml",
           "score": 80.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Canadá e Índia concluem negociações de acordo bilionário de livre comércio",
+          "title": "Morre Paul Martin, ex-primeiro-ministro do Canadá, aos 88 anos",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/13/paul-martin-morre.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Copersucar adota biometano no transporte de etanol marítimo",
           "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/canada-e-india-concluem-negociacoes-de-acordo-bilionario-de-livre-comercio/",
+          "url": "https://www.infomoney.com.br/business/copersucar-adota-biometano-no-transporte-de-etanol-maritimo/",
           "score": 80.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Turista do Rio é esfaqueado na rua Augusta, em SP; suspeito é preso",
+          "title": "Lula viaja para reunião do G20 e prevê reuniões com líderes da China, Canadá e México",
           "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/turista-do-rio-e-esfaqueado-na-rua-augusta-em-sp-suspeito-e-preso/",
+          "url": "https://www.infomoney.com.br/politica/lula-viaja-para-reuniao-do-g20-e-preve-reunioes-com-lideres-da-china-canada-e-mexico/",
           "score": 80.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Houthis reivindicam 5 ataques contra Arábia Saudita a instalações de óleo e gás",
+          "title": "ICE usa Papai Noel para ameaçar imigrantes ilegais nos EUA: ‘Autodeportem-se’",
           "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/houthis-reivindicam-5-ataques-contra-arabia-saudita-a-instalacoes-de-oleo-e-gas/",
+          "url": "https://www.infomoney.com.br/mundo/ice-usa-papai-noel-para-ameacar-imigrantes-ilegais-nos-eua-autodeportem-se/",
           "score": 80.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Gravura ‘A Grande Onda’ é leiloada por R$ 16 mi; entenda o que a torna emblemática",
+          "title": "Dino antecipa voto para manter início da jornada 5×2 em 16 de dezembro",
           "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/gravura-a-grande-onda-e-leiloada-por-r-16-mi-entenda-o-que-a-torna-emblematica/",
+          "url": "https://www.infomoney.com.br/politica/dino-antecipa-voto-para-manter-inicio-da-jornada-5x2-em-16-de-dezembro/",
           "score": 80.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Quem era o policial morto a tiros após reagir a assalto na Castello Branco",
+          "title": "Presidente da Microsoft pede que Congresso acelere regras para IA",
           "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/brasil/quem-era-o-policial-morto-a-tiros-apos-reagir-a-assalto-na-castello-branco/",
-          "score": 80.0,
-          "region": "BR",
-          "views": null
-        },
-        {
-          "title": "Milhares de pessoas protestam contra os preços das moradias em 18 cidades de Portugal",
-          "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/milhares-de-pessoas-protestam-contra-os-precos-das-moradias-em-18-cidades-de-portugal/",
+          "url": "https://www.infomoney.com.br/business/presidente-da-microsoft-pede-que-congresso-acelere-regras-para-ia/",
           "score": 80.0,
           "region": "BR",
           "views": null
@@ -278,28 +278,12 @@
       "label": "YouTube (US)",
       "trends": [
         {
-          "title": "New Gotham Chess Bot (It's Terrifying)",
-          "source": "youtube",
-          "url": "https://youtube.com/watch?v=R_DbzVz_1bo",
-          "score": 24.1,
-          "region": "US",
-          "views": 6036267
-        },
-        {
           "title": "Knights of the Old Republic Remake™ | Announcement Trailer",
           "source": "youtube",
           "url": "https://youtube.com/watch?v=NmhPnuzCcqk",
-          "score": 7.1,
+          "score": 6.23,
           "region": "US",
-          "views": 2303000
-        },
-        {
-          "title": "AVENGERS DOOMSDAY TRAILER",
-          "source": "youtube",
-          "url": "https://youtube.com/watch?v=dxKKDWP-MeE",
-          "score": 2.22,
-          "region": "US",
-          "views": 471215
+          "views": 2592913
         }
       ]
     },
@@ -309,81 +293,81 @@
       "label": "Notícias (US)",
       "trends": [
         {
-          "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
-          "source": "news:NPR News",
-          "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
+          "title": "Johnson debating if he'd be a 'bigger influence on things' outside of Congress",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/house/6277995-mike-johnson-house-speaker-future/",
           "score": 100.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Trump says Putin will join G20 via Zoom",
-          "source": "news:The Hill",
-          "url": "https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/",
-          "score": 100.0,
-          "region": "US",
-          "views": null
-        },
-        {
-          "title": "Moskowitz says he'll 'take a look' at 2028 Senate run against Ashley Moody",
-          "source": "news:The Hill",
-          "url": "https://thehill.com/homenews/campaign/6277077-moskowitz-considers-florida-senate-run/",
-          "score": 100.0,
-          "region": "US",
-          "views": null
-        },
-        {
-          "title": "How poetry can help you when you have a beauty emergency",
+          "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
           "source": "news:NPR News",
-          "url": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
-          "source": "news:NPR News",
-          "url": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
+          "title": "White House counsel clears Grenell of wrongdoing in pay-for-play Kennedy Center case",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "A majority of states will soon be led by Democratic governors",
-          "source": "news:NPR Politics",
-          "url": "https://www.npr.org/2026/12/12/nx-s1-6068103/a-majority-of-states-will-soon-be-led-by-democratic-governors",
+          "title": "Scoop: Saudi defense minister lobbies Trump for deescalation in Iran",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Republican wins Louisiana runoff for Letlow seat",
+          "title": "Inside Rubio's presidential tease as 2028 looms",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/13/marco-rubio-president-tease-20289",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Unions warn Dems weighing 2028 campaigns: Don't ban data centers",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/13/unions-democrats-data-centers",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Scoop: Beshear starts hiring for expected '28 campaign",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/13/beshear-hiring-staff-2028-campaign",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Senior US officials believe there is 'good chance' of trade deal with India",
           "source": "news:The Hill",
-          "url": "https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/",
+          "url": "https://thehill.com/policy/international/6277958-us-india-trade-deal-likelihood/",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Republican wins Fields's redistricted House seat in Louisiana",
+          "title": "Philadelphia chosen to host 2028 Democratic National Convention",
           "source": "news:The Hill",
-          "url": "https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/",
+          "url": "https://thehill.com/policy/6277857-philadelphia-to-host-2028-dnc/",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Louisiana's Fields wins state Senate seat after declining House reelection bid",
+          "title": "Raimondo blasts Lutnick over chip export controls: ‘China’s laughing at us’",
           "source": "news:The Hill",
-          "url": "https://thehill.com/homenews/campaign/6275713-fields-wins-louisiana-state-senate-election/",
-          "score": 80.0,
-          "region": "US",
-          "views": null
-        },
-        {
-          "title": "Vance compares tablets in classrooms to cigarettes in WSJ interview",
-          "source": "news:The Hill",
-          "url": "https://thehill.com/homenews/administration/6277037-vance-criticizes-school-tablets/",
+          "url": "https://thehill.com/homenews/administration/6277837-raimondo-lutnick-nvidia-chips/",
           "score": 80.0,
           "region": "US",
           "views": null
@@ -481,112 +465,146 @@
   "br_us_connections": [
     {
       "topic": "trump",
-      "count": 9,
-      "score": 70.0,
+      "count": 16,
+      "score": 63.33,
       "sample_titles": [
-        "\"Israel? Trump tem tendência de se afastar dos derrotados\"",
-        "Trump diz que não planeja ação militar contra Cuba 'por enquanto' e vê situação da ilha como 'muito grave'",
-        "Trump e Xi Jinping terão jantar bilateral em meio a tensões comerciais entre EUA e China",
-        "‘Closing a 2-decade-old loophole’: Trump admin. delivers sweeping overhaul of scandal-plagued H-1B visa program",
-        "Trump says Putin will join G20 via Zoom"
-      ]
-    },
-    {
-      "topic": "trailer",
-      "count": 7,
-      "score": 2.5,
-      "sample_titles": [
-        "ANÁLISE DO TRAILER DE GODZILLA E KONG: SUPERNOVA (2027)",
-        "INJUSTICE 3 Trailer Dublado Oficial (2027) Batman",
-        "SUPER CHOQUE DO MAL?! OS DETALHES do TRAILER de INJUSTICE 3!! #FGN",
-        "Knights of the Old Republic Remake™ | Announcement Trailer",
-        "AVENGERS DOOMSDAY TRAILER"
-      ]
-    },
-    {
-      "topic": "vance",
-      "count": 5,
-      "score": 70.0,
-      "sample_titles": [
-        "Vance dirá a líderes empresariais que Trump ‘venceu debate’ sobre imigração",
-        "Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains",
-        "Vance compares tablets in classrooms to cigarettes in WSJ interview",
-        "Vance draws Trump-Reagan economic parallels, says globalism era 'is over'"
+        "Trump fala alto com Zelenski por telefone e o acusa de obstruir esforços de paz",
+        "Enfraquecido, Trump abre cúpula do G20 em busca de holofotes",
+        "'Racismo' contra brancos, Israel e sanções: por que Trump barrou a África do Sul do G20 deste ano",
+        "Putin agrees to New Year, Christmas ceasefire in Ukraine, says Trump",
+        "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp"
       ]
     },
     {
       "topic": "israel",
-      "count": 4,
-      "score": 55.0,
+      "count": 7,
+      "score": 64.0,
       "sample_titles": [
-        "\"Israel? Trump tem tendência de se afastar dos derrotados\"",
-        "Israel registra protestos pró e contra novo governo",
-        "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
-        "Eisenkot appoints Ron Prosor as Israel's new U.S. ambassador"
+        "Fim político em Israel, ou o \"mágico\" Bibi tem mais truques?",
+        "'Racismo' contra brancos, Israel e sanções: por que Trump barrou a África do Sul do G20 deste ano",
+        "Trump terá primeiro encontro com novo premiê de Israel na Flórida; Irã e Gaza estarão na pauta",
+        "Protest against Israel's new government leads to arrests",
+        "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes"
       ]
     },
     {
-      "topic": "scene",
-      "count": 3,
-      "score": 25.82,
+      "topic": "china",
+      "count": 6,
+      "score": 76.0,
       "sample_titles": [
-        "Avengers Vs X-Men - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP 4K",
-        "Avengers: Doomsday – Sentry vs Doom Fight Scene | Doomsday Trailer",
-        "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say"
+        "Terremoto deixa 39 mortos na China, diz agência",
+        "Lula viaja para reunião do G20 e prevê reuniões com líderes da China, Canadá e México",
+        "China habilita mais sete frigoríficos brasileiros para exportação de carnes",
+        "Raimondo blasts Lutnick over chip export controls: ‘China’s laughing at us’",
+        "Greer waves off concern about China retaliation with export controls"
       ]
     },
     {
-      "topic": "avengers",
-      "count": 3,
-      "score": 6.56,
+      "topic": "trailer",
+      "count": 5,
+      "score": 2.45,
       "sample_titles": [
-        "Avengers Vs X-Men - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP 4K",
-        "Avengers: Doomsday – Sentry vs Doom Fight Scene | Doomsday Trailer",
-        "AVENGERS DOOMSDAY TRAILER"
+        "ANÁLISE DO TRAILER DE GODZILLA E KONG: SUPERNOVA (2027)",
+        "INJUSTICE 3 Trailer Dublado Oficial (2027) Batman",
+        "Injustice 3 | Trailer Oficial de Anúncio - DUBLADO",
+        "Knights of the Old Republic Remake™ | Announcement Trailer"
       ]
     },
     {
-      "topic": "doomsday",
+      "topic": "agenda",
       "count": 3,
-      "score": 6.56,
+      "score": 60.0,
       "sample_titles": [
-        "Avengers Vs X-Men - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP 4K",
-        "Avengers: Doomsday – Sentry vs Doom Fight Scene | Doomsday Trailer",
-        "AVENGERS DOOMSDAY TRAILER"
+        "G20 começa nesta 2ª com Brasil podendo liderar resistência à agenda de Trump",
+        "Congress’ lame-duck agenda must include EB-5 immigrant investors",
+        "The left wants AI to reshape America's national security agenda"
       ]
     },
     {
-      "topic": "avengers doomsday",
+      "topic": "putin",
       "count": 3,
-      "score": 6.56,
+      "score": 53.33,
       "sample_titles": [
-        "Avengers Vs X-Men - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP 4K",
-        "Avengers: Doomsday – Sentry vs Doom Fight Scene | Doomsday Trailer",
-        "AVENGERS DOOMSDAY TRAILER"
+        "Lula embarca para o G20 e busca diálogo com Trump, Xi Jinping e Putin",
+        "Trump recebe G20 em Miami com Putin por vídeo e jantar com Xi",
+        "Putin agrees to New Year, Christmas ceasefire in Ukraine, says Trump"
       ]
     },
     {
       "topic": "miami",
-      "count": 2,
-      "score": 60.0,
+      "count": 3,
+      "score": 46.67,
       "sample_titles": [
         "Flávio contrata banca de Miami que obteve green card para atriz da Netflix",
-        "Sunday shows preview: Congress races through agenda after averting shutdown; G20 meets in Miami"
+        "Trump recebe G20 em Miami com Putin por vídeo e jantar com Xi",
+        "All eyes are on Trump and Xi at the Miami G20 summit"
       ]
     },
     {
-      "topic": "center",
+      "topic": "final",
       "count": 2,
-      "score": 35.0,
+      "score": 40.3,
       "sample_titles": [
-        "Megaprojetos de data center enfrentam resistência pelo país diante de vácuo sobre licenciamento",
-        "What we know about the Milwaukee Islamic center shooting"
+        "TODAS AS RESENHAS JUNTAS - AS MELHORES RESENHAS FINAL DO ANO",
+        "This week on The Hill: Republicans race against the clock in final stretch of power"
+      ]
+    },
+    {
+      "topic": "online",
+      "count": 2,
+      "score": 10.0,
+      "sample_titles": [
+        "como ganhar dinheiro online",
+        "how to learn online"
       ]
     }
   ],
   "cross_platform": [
     {
-      "topic": "imigração",
+      "topic": "final",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.3,
+      "sample_titles": [
+        "TODAS AS RESENHAS JUNTAS - AS MELHORES RESENHAS FINAL DO ANO",
+        "This week on The Hill: Republicans race against the clock in final stretch of power"
+      ]
+    },
+    {
+      "topic": "business",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 36.67,
+      "sample_titles": [
+        "Me & My Money: Her Pokemon card business raked in over $50k since March 2026 launch",
+        "Exclusive: Visa CEO Ryan McInerney elected Business Roundtable chair",
+        "start a business USA"
+      ]
+    },
+    {
+      "topic": "milhões",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 36.02,
+      "sample_titles": [
+        "NATANZINHO LIMA - DE BAR EM BAR 9 | 25 MILHÕES, UM BEIJO POR MINUTO E MAIS SUCESSOS",
+        "Cleitinho anuncia corte de patrocínio de R$ 15 milhões para carnaval de Belo Horizonte",
+        "Mega-Sena 3.098 acumula e prêmio vai a R$ 16 milhões; veja os números sorteados",
+        "Mega-Sena pode pagar R$ 12 milhões neste domingo; g1 transmite ao vivo",
+        "Grupo empresarial deve pagar quase R$ 21 milhões por desvio de recursos da Cidade das Águas em Frutal"
+      ]
+    },
+    {
+      "topic": "estados",
       "platforms": [
         "news",
         "google_trends"
@@ -594,50 +612,8 @@
       "count": 2,
       "score": 35.0,
       "sample_titles": [
-        "Vance dirá a líderes empresariais que Trump ‘venceu debate’ sobre imigração",
-        "imigração EUA"
-      ]
-    },
-    {
-      "topic": "mundo",
-      "platforms": [
-        "youtube",
-        "news"
-      ],
-      "count": 2,
-      "score": 34.16,
-      "sample_titles": [
-        "A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 - DG e Batidão Stronda, MC Jvila e Convidados",
-        "Ranking das melhores bibliotecas do mundo tem seis brasileiras; veja quais são e o top 10",
-        "Bondinho do Pão de Açúcar é eleito o melhor teleférico do mundo"
-      ]
-    },
-    {
-      "topic": "deportation",
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "count": 2,
-      "score": 32.5,
-      "sample_titles": [
-        "Supreme Court halts order reinstating deportation protections for some",
-        "Supreme Court Temporarily Halts Order That Could Reinstate Deportation Protections For Venezuelans",
-        "BREAKING: Liberal Supreme Court Justice Elena Kagan Temporarily Blocks Ninth Circuit Ruling That Would Restore Deportation Protections for 600,000 Venezuelans",
-        "deportation"
-      ]
-    },
-    {
-      "topic": "libera",
-      "platforms": [
-        "youtube",
-        "news"
-      ],
-      "count": 2,
-      "score": 30.11,
-      "sample_titles": [
-        "Banda Djavu ft Mc Pedrinho - Me Libera - (O QUE PENSA QUE EU SOU) Musica Nova",
-        "A 'flor do Natal' tem folhas que parecem pétalas e libera substância tóxica; entenda"
+        "Inmet alerta para tempestades em cinco estados e prevê risco máximo no RS",
+        "vida nos Estados Unidos"
       ]
     },
     {
@@ -647,52 +623,38 @@
         "google_trends"
       ],
       "count": 2,
-      "score": 30.0,
+      "score": 32.5,
       "sample_titles": [
+        "Genoa vê Bolsa e dólar sob pressão em 2027 e mantém aposta em juros",
         "Dólar sobe por pressão externa e risco fiscal; alta pode favorecer ajuste no Brasil?",
         "Dólar acompanha alívio externo e cai a R$ 5,74",
         "dólar hoje"
       ]
     },
     {
-      "topic": "scene",
+      "topic": "vídeo",
       "platforms": [
         "youtube",
         "news"
       ],
       "count": 2,
-      "score": 25.82,
+      "score": 30.18,
       "sample_titles": [
-        "Avengers Vs X-Men - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP 4K",
-        "Avengers: Doomsday – Sentry vs Doom Fight Scene | Doomsday Trailer",
-        "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say"
+        "Resenha 075 - 2.0 (Official Vídeo)",
+        "Trump recebe G20 em Miami com Putin por vídeo e jantar com Xi"
       ]
     },
     {
-      "topic": "maior",
+      "topic": "nacional",
       "platforms": [
         "youtube",
         "news"
       ],
       "count": 2,
-      "score": 25.4,
+      "score": 30.08,
       "sample_titles": [
-        "A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 - DG e Batidão Stronda, MC Jvila e Convidados",
-        "O MAIOR ENCONTRO DO ANO AO VIVO - RESENHA 062 | Funk e Sertanejo Juntos",
-        "Maior chuva de meteoros do ano ilumina o céu do Brasil neste domingo; saiba como ver"
-      ]
-    },
-    {
-      "topic": "visto",
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "count": 2,
-      "score": 25.0,
-      "sample_titles": [
-        "Visto EB-5 terá reajuste em 2027: o que o investidor brasileiro precisa saber?",
-        "visto americano"
+        "RAUL SEIXAS 🎸 TOP 20 MELHORES MÚSICAS | CLÁSSICOS IMORTAIS DO ROCK NACIONAL",
+        "Presidente do IBGE defende criação de 'big tech' pública nacional englobando Correios, Telebras, Serpro e Dataprev"
       ]
     },
     {
@@ -709,7 +671,7 @@
       ]
     },
     {
-      "topic": "business",
+      "topic": "visto",
       "platforms": [
         "news",
         "google_trends"
@@ -717,49 +679,60 @@
       "count": 2,
       "score": 25.0,
       "sample_titles": [
-        "Breitbart Business Digest: Stocks Fall Down Warsh's Jackson Hole",
-        "start a business USA"
-      ]
-    },
-    {
-      "topic": "americano",
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "count": 2,
-      "score": 25.0,
-      "sample_titles": [
-        "Estado americano declara situação de emergência após onda de ataques cibernéticos",
+        "Visto EB-5 terá reajuste em 2027: o que o investidor brasileiro precisa saber?",
         "visto americano"
       ]
     },
     {
-      "topic": "melhores",
-      "platforms": [
-        "youtube",
-        "news"
-      ],
-      "count": 2,
-      "score": 23.45,
-      "sample_titles": [
-        "TODAS AS RESENHAS JUNTAS - AS MELHORES RESENHAS FINAL DO ANO",
-        "Ranking das melhores bibliotecas do mundo tem seis brasileiras; veja quais são e o top 10",
-        "Os 26 melhores filmes de 2026"
-      ]
-    },
-    {
-      "topic": "green card",
+      "topic": "saúde",
       "platforms": [
         "news",
         "google_trends"
       ],
       "count": 2,
-      "score": 23.33,
+      "score": 25.0,
       "sample_titles": [
-        "Flávio contrata banca de Miami que obteve green card para atriz da Netflix",
-        "Brasileiros têm menos da metade da taxa mundial de aprovação em green card para profissionais qualificados",
-        "green card"
+        "Síndrome de fim de ano: Por que é preciso ter mais cuidado com a saúde mental em dezembro?",
+        "saúde nos EUA"
+      ]
+    },
+    {
+      "topic": "custo",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Menos clima, mais custo de vida: o que mobiliza a Geração Z",
+        "custo de vida EUA"
+      ]
+    },
+    {
+      "topic": "custo vida",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Menos clima, mais custo de vida: o que mobiliza a Geração Z",
+        "custo de vida EUA"
+      ]
+    },
+    {
+      "topic": "deportation",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Organizers Target Canadian Security Giant Profiting From ICE Deportation Machine",
+        "deportation"
       ]
     },
     {
@@ -769,7 +742,21 @@
         "google_trends"
       ],
       "count": 2,
-      "score": 23.33,
+      "score": 16.67,
+      "sample_titles": [
+        "Flávio contrata banca de Miami que obteve green card para atriz da Netflix",
+        "Brasileiros têm menos da metade da taxa mundial de aprovação em green card para profissionais qualificados",
+        "green card"
+      ]
+    },
+    {
+      "topic": "green card",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 16.67,
       "sample_titles": [
         "Flávio contrata banca de Miami que obteve green card para atriz da Netflix",
         "Brasileiros têm menos da metade da taxa mundial de aprovação em green card para profissionais qualificados",
@@ -779,175 +766,135 @@
   ],
   "niche_ideas": [
     {
-      "main_topic": "Imigração",
-      "subtopic": "Proteções de deportação: o que esperar?",
-      "why_trending": "Recentemente, a Suprema Corte dos EUA suspendeu ordens de proteção contra deportação, afetando milhares de imigrantes.",
-      "niche_angle": "Explore como essa decisão pode impactar os brasileiros nos EUA e o que eles devem saber sobre seus direitos.",
-      "video_format": "long",
-      "urgency": "critical",
-      "ease": 6,
-      "source": "news",
-      "region": "US",
-      "links": [
-        "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman"
-      ],
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "collected_at": "2026-12-13T04:00:43.604845"
-    },
-    {
-      "main_topic": "Visto",
-      "subtopic": "Mudanças no visto EB-5 em 2027",
-      "why_trending": "O visto EB-5 terá um reajuste significativo em 2027, que pode afetar investidores brasileiros.",
-      "niche_angle": "Discutir as implicações dessa mudança para brasileiros que desejam investir e imigrar para os EUA.",
+      "main_topic": "visto",
+      "subtopic": "Visto EB-5: o que mudou e como isso afeta brasileiros",
+      "why_trending": "O Visto EB-5 terá reajuste em 2027, o que pode impactar muitos investidores brasileiros que desejam morar nos EUA.",
+      "niche_angle": "Explorar as implicações financeiras e legais do reajuste do visto EB-5 para brasileiros que sonham em imigrar para os EUA.",
       "video_format": "long",
       "urgency": "high",
       "ease": 5,
       "source": "news",
       "region": "US",
       "links": [
-        "https://g1.globo.com/mundo/noticia/2026/12/12/promotores-pedem-prisao-perpetua-para-luigi-mangione-por-morte-de-ceo-nos-eua.ghtml"
+        "https://g1.globo.com/mundo/noticia/2026/12/14/visto-eb-5-tera-reajuste-em-2027-o-que-o-investidor-brasileiro-precisa-saber.ghtml"
       ],
       "platforms": [
         "news",
         "google_trends"
       ],
-      "collected_at": "2026-12-13T04:00:43.604854"
+      "collected_at": "2026-12-14T03:26:02.171185"
     },
     {
-      "main_topic": "Negócios & Dinheiro",
-      "subtopic": "Como abrir uma empresa nos EUA em 2026",
-      "why_trending": "Com a queda da taxa de desemprego e um ambiente econômico favorável, muitos brasileiros estão considerando empreender nos EUA.",
-      "niche_angle": "Fornecer um guia prático sobre como abrir uma empresa, incluindo custos e requisitos legais.",
-      "video_format": "long",
-      "urgency": "medium",
-      "ease": 7,
-      "source": "news",
-      "region": "US",
-      "links": [
-        "https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/"
-      ],
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "collected_at": "2026-12-13T04:00:43.604859"
-    },
-    {
-      "main_topic": "Dólar",
-      "subtopic": "Variação do dólar e seu impacto nos brasileiros",
-      "why_trending": "O dólar teve oscilações significativas recentemente, o que pode impactar brasileiros que enviam dinheiro para o Brasil.",
-      "niche_angle": "Analisar como a variação do dólar afeta a vida financeira dos brasileiros nos EUA e estratégias para lidar com isso.",
-      "video_format": "short",
-      "urgency": "medium",
+      "main_topic": "economia",
+      "subtopic": "Custo de vida nos EUA: o que esperar em 2027",
+      "why_trending": "O custo de vida está em constante mudança, e com as novas políticas econômicas, a Geração Z está preocupada com o futuro.",
+      "niche_angle": "Analisar como as mudanças econômicas nos EUA afetam o dia a dia dos brasileiros que vivem aqui e dicas para se preparar financeiramente.",
+      "video_format": "both",
+      "urgency": "high",
       "ease": 6,
       "source": "news",
       "region": "US",
       "links": [
-        "https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml"
+        "https://g1.globo.com/economia/noticia/2026/12/13/custo-de-vida-eua.ghtml"
       ],
       "platforms": [
         "news",
         "google_trends"
       ],
-      "collected_at": "2026-12-13T04:00:43.604863"
+      "collected_at": "2026-12-14T03:26:02.171193"
     },
     {
-      "main_topic": "Direito & Legal",
-      "subtopic": "Direitos dos imigrantes em tempos de crise",
-      "why_trending": "Com debates sobre imigração em alta, é crucial entender os direitos dos imigrantes na atual legislação.",
-      "niche_angle": "Explorar os direitos que os imigrantes brasileiros têm nos EUA e como se proteger legalmente.",
+      "main_topic": "direito & legal",
+      "subtopic": "Ameaças do ICE: o que os imigrantes precisam saber",
+      "why_trending": "Recentemente, o ICE usou uma mensagem de 'Papai Noel' para ameaçar imigrantes ilegais, gerando preocupação na comunidade.",
+      "niche_angle": "Discutir as implicações legais e os direitos dos imigrantes nos EUA em relação a essas ameaças, além de dicas de como se proteger.",
       "video_format": "long",
-      "urgency": "medium",
-      "ease": 5,
-      "source": "news",
-      "region": "US",
-      "links": [
-        "https://thehill.com/homenews/administration/6277003-vance-declares-end-globalism/"
-      ],
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "collected_at": "2026-12-13T04:00:43.604867"
-    },
-    {
-      "main_topic": "Economia & Mercado",
-      "subtopic": "Como a inflação nos EUA afeta brasileiros",
-      "why_trending": "A inflação nos EUA está gerando preocupação, impactando preços e salários em várias áreas.",
-      "niche_angle": "Discutir como a inflação afeta o custo de vida dos brasileiros e o que podem fazer para se adaptar.",
-      "video_format": "long",
-      "urgency": "medium",
-      "ease": 5,
-      "source": "news",
-      "region": "US",
-      "links": [
-        "https://g1.globo.com/economia/noticia/2026/12/12/ajuste-fiscal-mira-concessoes-de-beneficios-sociais-por-decisao-judicial-entenda.ghtml"
-      ],
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "collected_at": "2026-12-13T04:00:43.604871"
-    },
-    {
-      "main_topic": "Entretenimento",
-      "subtopic": "Humor sobre a vida de imigrantes",
-      "why_trending": "O humor e memes sobre a vida de imigrantes estão em alta nas redes sociais.",
-      "niche_angle": "Criar um vídeo de humor que retrate desafios e situações engraçadas enfrentadas por brasileiros nos EUA.",
-      "video_format": "short",
-      "urgency": "medium",
+      "urgency": "high",
       "ease": 7,
-      "source": "tiktok",
+      "source": "news",
       "region": "US",
       "links": [
-        "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency"
+        "https://www.infomoney.com.br/mundo/ice-usa-papai-noel-para-ameacar-imigrantes-ilegais-nos-eua-autodeportem-se/"
       ],
       "platforms": [
-        "tiktok",
-        "youtube"
+        "news",
+        "google_trends"
       ],
-      "collected_at": "2026-12-13T04:00:43.604874"
+      "collected_at": "2026-12-14T03:26:02.171200"
     },
     {
-      "main_topic": "Lifestyle",
-      "subtopic": "Rotina de brasileiros nos EUA",
-      "why_trending": "Cresce o interesse em compartilhar experiências diárias de brasileiros que vivem nos EUA.",
-      "niche_angle": "Produzir um vídeo mostrando um dia típico na vida de um brasileiro nos EUA, destacando diferenças culturais.",
+      "main_topic": "negócios & dinheiro",
+      "subtopic": "Como abrir uma empresa nos EUA como brasileiro",
+      "why_trending": "Com o aumento do empreendedorismo entre brasileiros, há um crescente interesse em como iniciar negócios nos EUA.",
+      "niche_angle": "Criar um guia prático para brasileiros que desejam abrir uma empresa nos EUA, abordando desde a documentação até a parte fiscal.",
       "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://thehill.com/business/6277758-greer-dismisses-china-retaliation/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-14T03:26:02.171204"
+    },
+    {
+      "main_topic": "educação",
+      "subtopic": "Aprender inglês: como a IA pode te ajudar",
+      "why_trending": "O uso de IA na educação está crescendo, com novas ferramentas que prometem acelerar o aprendizado de idiomas.",
+      "niche_angle": "Explorar as melhores ferramentas de IA para aprender inglês e como brasileiros nos EUA podem se beneficiar delas na prática.",
+      "video_format": "both",
       "urgency": "medium",
       "ease": 4,
-      "source": "youtube",
-      "region": "US",
-      "links": [
-        "https://g1.globo.com/economia/noticia/2026/12/12/turista-do-rio-e-esfaqueado-na-rua-augusta-em-sp-suspeito-e-preso.ghtml"
-      ],
-      "platforms": [
-        "youtube",
-        "reddit"
-      ],
-      "collected_at": "2026-12-13T04:00:43.604882"
-    },
-    {
-      "main_topic": "Tecnologia",
-      "subtopic": "Cibersegurança e proteção de dados",
-      "why_trending": "Ataques cibernéticos estão aumentando, afetando diretamente dados pessoais e financeiros.",
-      "niche_angle": "Discutir como os brasileiros nos EUA podem se proteger contra ataques cibernéticos e como isso afeta suas vidas.",
-      "video_format": "long",
-      "urgency": "medium",
-      "ease": 5,
       "source": "news",
       "region": "US",
       "links": [
-        "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/ataques-hackers-companhias-aereas-europa.ghtml"
+        "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml"
       ],
       "platforms": [
         "news",
         "google_trends"
       ],
-      "collected_at": "2026-12-13T04:00:43.604888"
+      "collected_at": "2026-12-14T03:26:02.171208"
+    },
+    {
+      "main_topic": "estados",
+      "subtopic": "Tempestades nos EUA: como se preparar",
+      "why_trending": "Com alertas de tempestades em vários estados, muitas pessoas estão buscando informações sobre como se proteger.",
+      "niche_angle": "Dar dicas práticas para brasileiros nos EUA sobre como se preparar para tempestades e o que fazer em caso de emergência.",
+      "video_format": "short",
+      "urgency": "medium",
+      "ease": 3,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/mundo/noticia/2026/12/13/inmet-alerta-para-tempestades-em-cinco-estados.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-14T03:26:02.171223"
+    },
+    {
+      "main_topic": "entretenimento",
+      "subtopic": "Humor sobre a vida imigrante nos EUA",
+      "why_trending": "Com a comunidade de imigrantes aumentando, o humor e memes sobre a vida nos EUA estão em alta.",
+      "niche_angle": "Criar conteúdos engraçados e memes que retratem a experiência cotidiana dos brasileiros nos EUA, tornando a vida imigrante mais leve.",
+      "video_format": "short",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "reddit",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "reddit",
+        "tiktok"
+      ],
+      "collected_at": "2026-12-14T03:26:02.171227"
     }
   ]
 }

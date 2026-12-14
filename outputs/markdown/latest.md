@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 13/12/2026 04:00 UTC
+# 📊 Tendências em Alta — 14/12/2026 03:26 UTC
 
-**Run:** `49064319227` | **BR:** 30 trends | **US:** 23 trends | **Nicho:** 9 ideias
+**Run:** `49205198636` | **BR:** 30 trends | **US:** 21 trends | **Nicho:** 7 ideias
 
 
 ---
@@ -11,29 +11,29 @@
 
 #### 📺 YouTube (BR) — Top 10
 
- 1. O MAIOR ENCONTRO DO ANO AO VIVO - RESENHA 062 | Funk e Sertanejo Juntos · [https://youtube.com/watch?v=JBl3zhHpnzo](https://youtube.com/watch?v=JBl3zhHpnzo)
- 2. Avengers: Doomsday – Sentry vs Doom Fight Scene | Doomsday Trailer · [https://youtube.com/watch?v=peU23nKPHG0](https://youtube.com/watch?v=peU23nKPHG0)
- 3. Avengers Vs X-Men - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP 4K · [https://youtube.com/watch?v=myPUgE2tAkg](https://youtube.com/watch?v=myPUgE2tAkg)
- 4. Virei  DENTISTA no Gilla Vr... BRUTAL · [https://youtube.com/watch?v=Q622eOBXGZ0](https://youtube.com/watch?v=Q622eOBXGZ0)
- 5. A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 - DG e Batidão Stronda, MC Jvila e Convidados · [https://youtube.com/watch?v=BP_h600LJ5s](https://youtube.com/watch?v=BP_h600LJ5s)
- 6. INJUSTICE 3 Trailer Dublado Oficial (2027) Batman · [https://youtube.com/watch?v=gtQHtWvQYwQ](https://youtube.com/watch?v=gtQHtWvQYwQ)
- 7. Ferrugem - Você Me Vira A Cabeça (Me Tira Do Sério) (Legado: Ferrugem Canta Alcione) · [https://youtube.com/watch?v=GA0krf5-X-k](https://youtube.com/watch?v=GA0krf5-X-k)
- 8. BANDAI DESTRUIU O PRÓXIMO SOLO LEVELING! · [https://youtube.com/watch?v=urzaMCc2N_8](https://youtube.com/watch?v=urzaMCc2N_8)
- 9. ANÁLISE DO TRAILER DE GODZILLA E KONG: SUPERNOVA (2027) · [https://youtube.com/watch?v=dA2PozdlnYE](https://youtube.com/watch?v=dA2PozdlnYE)
-10. Dance Se Souber 2026 {tiktok} | Músicas Atualizadas 💃✨ · [https://youtube.com/watch?v=HeqL_z029sM](https://youtube.com/watch?v=HeqL_z029sM)
+ 1. AVENGERS: DOOMSDAY "Storming The Castle" Trailer (NEW 2026) · [https://youtube.com/watch?v=qYu2tN97ulQ](https://youtube.com/watch?v=qYu2tN97ulQ)
+ 2. 86 DETALHES que você PERDEU em STREET FIGHTER (Easter Eggs & Referências) · [https://youtube.com/watch?v=0YEgBKBDwsQ](https://youtube.com/watch?v=0YEgBKBDwsQ)
+ 3. Ferrugem - Você Me Vira A Cabeça (Me Tira Do Sério) (Legado: Ferrugem Canta Alcione) · [https://youtube.com/watch?v=GA0krf5-X-k](https://youtube.com/watch?v=GA0krf5-X-k)
+ 4. Clean Bandit - Rockabye feat. Sean Paul & Anne-Marie (Lyrics) · [https://youtube.com/watch?v=bvaMXXmkT0U](https://youtube.com/watch?v=bvaMXXmkT0U)
+ 5. INJUSTICE 3 Trailer Dublado Oficial (2027) Batman · [https://youtube.com/watch?v=gtQHtWvQYwQ](https://youtube.com/watch?v=gtQHtWvQYwQ)
+ 6. Gladiator - Now We Are Free (DJ Vegas Remix) | ELUXA · [https://youtube.com/watch?v=iFz0uZ-omDw](https://youtube.com/watch?v=iFz0uZ-omDw)
+ 7. Virei  DENTISTA no Gilla Vr... BRUTAL · [https://youtube.com/watch?v=Q622eOBXGZ0](https://youtube.com/watch?v=Q622eOBXGZ0)
+ 8. Injustice 3 | Trailer Oficial de Anúncio - DUBLADO · [https://youtube.com/watch?v=_iQu1vdXyUA](https://youtube.com/watch?v=_iQu1vdXyUA)
+ 9. Bruno Mars - Just the Way You Are · [https://youtube.com/watch?v=8xfcsIBNl2U](https://youtube.com/watch?v=8xfcsIBNl2U)
+10. Bailando - Enrique Iglesias ft. Descemer Bueno, Gente De Zona (Letra en español) · [https://youtube.com/watch?v=YEgqGv6k4Ow](https://youtube.com/watch?v=YEgqGv6k4Ow)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. Trump diz que não planeja ação militar contra Cuba 'por enquanto' e vê situação da ilha como 'muito grave' · [https://g1.globo.com/mundo/noticia/2026/12/13/trump-diz-que-nao-planeja-acao-militar-contra-cuba.ghtml](https://g1.globo.com/mundo/noticia/2026/12/13/trump-diz-que-nao-planeja-acao-militar-contra-cuba.ghtml)
- 2. Ajuste fiscal mira concessões de benefícios sociais por decisão judicial; entenda · [https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-mira-concessoes-de-beneficios-sociais-por-decisao-judicial-entenda.ghtml](https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-mira-concessoes-de-beneficios-sociais-por-decisao-judicial-entenda.ghtml)
- 3. Israel registra protestos pró e contra novo governo · [https://g1.globo.com/mundo/noticia/2026/12/12/israel-registra-protestos-pro-e-contra-novo-governo.ghtml](https://g1.globo.com/mundo/noticia/2026/12/12/israel-registra-protestos-pro-e-contra-novo-governo.ghtml)
- 4. Expulsão, desistência ou eliminação? Entenda como cada saída acontece no 'BBB' · [https://exame.com/pop/expulsao-desistencia-ou-eliminacao-entenda-como-cada-saida-acontece-no-bbb/](https://exame.com/pop/expulsao-desistencia-ou-eliminacao-entenda-como-cada-saida-acontece-no-bbb/)
- 5. Canadá e Índia concluem negociações de acordo bilionário de livre comércio · [https://www.infomoney.com.br/mundo/canada-e-india-concluem-negociacoes-de-acordo-bilionario-de-livre-comercio/](https://www.infomoney.com.br/mundo/canada-e-india-concluem-negociacoes-de-acordo-bilionario-de-livre-comercio/)
- 6. Turista do Rio é esfaqueado na rua Augusta, em SP; suspeito é preso · [https://www.infomoney.com.br/brasil/turista-do-rio-e-esfaqueado-na-rua-augusta-em-sp-suspeito-e-preso/](https://www.infomoney.com.br/brasil/turista-do-rio-e-esfaqueado-na-rua-augusta-em-sp-suspeito-e-preso/)
- 7. Houthis reivindicam 5 ataques contra Arábia Saudita a instalações de óleo e gás · [https://www.infomoney.com.br/mundo/houthis-reivindicam-5-ataques-contra-arabia-saudita-a-instalacoes-de-oleo-e-gas/](https://www.infomoney.com.br/mundo/houthis-reivindicam-5-ataques-contra-arabia-saudita-a-instalacoes-de-oleo-e-gas/)
- 8. Gravura ‘A Grande Onda’ é leiloada por R$ 16 mi; entenda o que a torna emblemática · [https://www.infomoney.com.br/mundo/gravura-a-grande-onda-e-leiloada-por-r-16-mi-entenda-o-que-a-torna-emblematica/](https://www.infomoney.com.br/mundo/gravura-a-grande-onda-e-leiloada-por-r-16-mi-entenda-o-que-a-torna-emblematica/)
- 9. Quem era o policial morto a tiros após reagir a assalto na Castello Branco · [https://www.infomoney.com.br/brasil/quem-era-o-policial-morto-a-tiros-apos-reagir-a-assalto-na-castello-branco/](https://www.infomoney.com.br/brasil/quem-era-o-policial-morto-a-tiros-apos-reagir-a-assalto-na-castello-branco/)
-10. Milhares de pessoas protestam contra os preços das moradias em 18 cidades de Portugal · [https://www.infomoney.com.br/mundo/milhares-de-pessoas-protestam-contra-os-precos-das-moradias-em-18-cidades-de-portugal/](https://www.infomoney.com.br/mundo/milhares-de-pessoas-protestam-contra-os-precos-das-moradias-em-18-cidades-de-portugal/)
+ 1. 'Racismo' contra brancos, Israel e sanções: por que Trump barrou a África do Sul do G20 deste ano · [https://g1.globo.com/mundo/noticia/2026/12/14/racismo-contra-brancos-israel-e-sancoes-por-que-trump-barrou-a-africa-do-sul-do-g20-deste-ano.ghtml](https://g1.globo.com/mundo/noticia/2026/12/14/racismo-contra-brancos-israel-e-sancoes-por-que-trump-barrou-a-africa-do-sul-do-g20-deste-ano.ghtml)
+ 2. G20 começa nesta 2ª com Brasil podendo liderar resistência à agenda de Trump · [https://g1.globo.com/mundo/noticia/2026/12/14/g20-comeca-nesta-2a-com-brasil-podendo-liderar-resistencia-a-agenda-de-trump.ghtml](https://g1.globo.com/mundo/noticia/2026/12/14/g20-comeca-nesta-2a-com-brasil-podendo-liderar-resistencia-a-agenda-de-trump.ghtml)
+ 3. Enfraquecido, Trump abre cúpula do G20 em busca de holofotes · [https://g1.globo.com/mundo/noticia/2026/12/13/trump-g20.ghtml](https://g1.globo.com/mundo/noticia/2026/12/13/trump-g20.ghtml)
+ 4. Terremoto deixa 39 mortos na China, diz agência · [https://g1.globo.com/mundo/noticia/2026/12/13/terremoto-china-gansu.ghtml](https://g1.globo.com/mundo/noticia/2026/12/13/terremoto-china-gansu.ghtml)
+ 5. Morre Paul Martin, ex-primeiro-ministro do Canadá, aos 88 anos · [https://g1.globo.com/mundo/noticia/2026/12/13/paul-martin-morre.ghtml](https://g1.globo.com/mundo/noticia/2026/12/13/paul-martin-morre.ghtml)
+ 6. Copersucar adota biometano no transporte de etanol marítimo · [https://www.infomoney.com.br/business/copersucar-adota-biometano-no-transporte-de-etanol-maritimo/](https://www.infomoney.com.br/business/copersucar-adota-biometano-no-transporte-de-etanol-maritimo/)
+ 7. Lula viaja para reunião do G20 e prevê reuniões com líderes da China, Canadá e México · [https://www.infomoney.com.br/politica/lula-viaja-para-reuniao-do-g20-e-preve-reunioes-com-lideres-da-china-canada-e-mexico/](https://www.infomoney.com.br/politica/lula-viaja-para-reuniao-do-g20-e-preve-reunioes-com-lideres-da-china-canada-e-mexico/)
+ 8. ICE usa Papai Noel para ameaçar imigrantes ilegais nos EUA: ‘Autodeportem-se’ · [https://www.infomoney.com.br/mundo/ice-usa-papai-noel-para-ameacar-imigrantes-ilegais-nos-eua-autodeportem-se/](https://www.infomoney.com.br/mundo/ice-usa-papai-noel-para-ameacar-imigrantes-ilegais-nos-eua-autodeportem-se/)
+ 9. Dino antecipa voto para manter início da jornada 5×2 em 16 de dezembro · [https://www.infomoney.com.br/politica/dino-antecipa-voto-para-manter-inicio-da-jornada-5x2-em-16-de-dezembro/](https://www.infomoney.com.br/politica/dino-antecipa-voto-para-manter-inicio-da-jornada-5x2-em-16-de-dezembro/)
+10. Presidente da Microsoft pede que Congresso acelere regras para IA · [https://www.infomoney.com.br/business/presidente-da-microsoft-pede-que-congresso-acelere-regras-para-ia/](https://www.infomoney.com.br/business/presidente-da-microsoft-pede-que-congresso-acelere-regras-para-ia/)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -54,24 +54,22 @@
 ### 🇺🇸 EUA — Tendências Gerais
 
 
-#### 📺 YouTube (US) — Top 3
+#### 📺 YouTube (US) — Top 1
 
- 1. New Gotham Chess Bot (It's Terrifying) · [https://youtube.com/watch?v=R_DbzVz_1bo](https://youtube.com/watch?v=R_DbzVz_1bo)
- 2. Knights of the Old Republic Remake™ | Announcement Trailer · [https://youtube.com/watch?v=NmhPnuzCcqk](https://youtube.com/watch?v=NmhPnuzCcqk)
- 3. AVENGERS DOOMSDAY TRAILER · [https://youtube.com/watch?v=dxKKDWP-MeE](https://youtube.com/watch?v=dxKKDWP-MeE)
+ 1. Knights of the Old Republic Remake™ | Announcement Trailer · [https://youtube.com/watch?v=NmhPnuzCcqk](https://youtube.com/watch?v=NmhPnuzCcqk)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. Milwaukee mosque leaders praise sacrifice of man killed by gunman · [https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman](https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman)
- 2. Trump says Putin will join G20 via Zoom · [https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/](https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/)
- 3. Moskowitz says he'll 'take a look' at 2028 Senate run against Ashley Moody · [https://thehill.com/homenews/campaign/6277077-moskowitz-considers-florida-senate-run/](https://thehill.com/homenews/campaign/6277077-moskowitz-considers-florida-senate-run/)
- 4. How poetry can help you when you have a beauty emergency · [https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency](https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency)
- 5. Why AOC's Senate bid didn't come as a surprise to those who were watching · [https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching](https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching)
- 6. A majority of states will soon be led by Democratic governors · [https://www.npr.org/2026/12/12/nx-s1-6068103/a-majority-of-states-will-soon-be-led-by-democratic-governors](https://www.npr.org/2026/12/12/nx-s1-6068103/a-majority-of-states-will-soon-be-led-by-democratic-governors)
- 7. Republican wins Louisiana runoff for Letlow seat · [https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/](https://thehill.com/homenews/house/6275454-firment-wins-louisiana-runoff/)
- 8. Republican wins Fields's redistricted House seat in Louisiana · [https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/](https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/)
- 9. Louisiana's Fields wins state Senate seat after declining House reelection bid · [https://thehill.com/homenews/campaign/6275713-fields-wins-louisiana-state-senate-election/](https://thehill.com/homenews/campaign/6275713-fields-wins-louisiana-state-senate-election/)
-10. Vance compares tablets in classrooms to cigarettes in WSJ interview · [https://thehill.com/homenews/administration/6277037-vance-criticizes-school-tablets/](https://thehill.com/homenews/administration/6277037-vance-criticizes-school-tablets/)
+ 1. Johnson debating if he'd be a 'bigger influence on things' outside of Congress · [https://thehill.com/homenews/house/6277995-mike-johnson-house-speaker-future/](https://thehill.com/homenews/house/6277995-mike-johnson-house-speaker-future/)
+ 2. After 8 days on the lam in an Indian forest, an escaped tiger has been captured · [https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india](https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india)
+ 3. White House counsel clears Grenell of wrongdoing in pay-for-play Kennedy Center case · [https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case](https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case)
+ 4. Scoop: Saudi defense minister lobbies Trump for deescalation in Iran · [https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran](https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran)
+ 5. Inside Rubio's presidential tease as 2028 looms · [https://www.axios.com/2026/12/13/marco-rubio-president-tease-20289](https://www.axios.com/2026/12/13/marco-rubio-president-tease-20289)
+ 6. Unions warn Dems weighing 2028 campaigns: Don't ban data centers · [https://www.axios.com/2026/12/13/unions-democrats-data-centers](https://www.axios.com/2026/12/13/unions-democrats-data-centers)
+ 7. Scoop: Beshear starts hiring for expected '28 campaign · [https://www.axios.com/2026/12/13/beshear-hiring-staff-2028-campaign](https://www.axios.com/2026/12/13/beshear-hiring-staff-2028-campaign)
+ 8. Senior US officials believe there is 'good chance' of trade deal with India · [https://thehill.com/policy/international/6277958-us-india-trade-deal-likelihood/](https://thehill.com/policy/international/6277958-us-india-trade-deal-likelihood/)
+ 9. Philadelphia chosen to host 2028 Democratic National Convention · [https://thehill.com/policy/6277857-philadelphia-to-host-2028-dnc/](https://thehill.com/policy/6277857-philadelphia-to-host-2028-dnc/)
+10. Raimondo blasts Lutnick over chip export controls: ‘China’s laughing at us’ · [https://thehill.com/homenews/administration/6277837-raimondo-lutnick-nvidia-chips/](https://thehill.com/homenews/administration/6277837-raimondo-lutnick-nvidia-chips/)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -93,12 +91,10 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🔴 🎬 | **Imigração** | Proteções de deportação: o que esperar? | Recentemente, a Suprema Corte dos EUA suspendeu ordens de proteção contra deportação, afetando milhares de imigrantes. |
-| 2 🟠 🎬 | **Visto** | Mudanças no visto EB-5 em 2027 | O visto EB-5 terá um reajuste significativo em 2027, que pode afetar investidores brasileiros. |
-| 3 🟡 🎬 | **Negócios & Dinheiro** | Como abrir uma empresa nos EUA em 2026 | Com a queda da taxa de desemprego e um ambiente econômico favorável, muitos brasileiros estão considerando empreender no |
-| 4 🟡 ⚡ | **Dólar** | Variação do dólar e seu impacto nos brasileiros | O dólar teve oscilações significativas recentemente, o que pode impactar brasileiros que enviam dinheiro para o Brasil. |
-| 5 🟡 🎬 | **Direito & Legal** | Direitos dos imigrantes em tempos de crise | Com debates sobre imigração em alta, é crucial entender os direitos dos imigrantes na atual legislação. |
-| 6 🟡 🎬 | **Economia & Mercado** | Como a inflação nos EUA afeta brasileiros | A inflação nos EUA está gerando preocupação, impactando preços e salários em várias áreas. |
-| 7 🟡 ⚡ | **Entretenimento** | Humor sobre a vida de imigrantes | O humor e memes sobre a vida de imigrantes estão em alta nas redes sociais. |
-| 8 🟡 🎬 | **Lifestyle** | Rotina de brasileiros nos EUA | Cresce o interesse em compartilhar experiências diárias de brasileiros que vivem nos EUA. |
-| 9 🟡 🎬 | **Tecnologia** | Cibersegurança e proteção de dados | Ataques cibernéticos estão aumentando, afetando diretamente dados pessoais e financeiros. |
+| 1 🟠 🎬 | **visto** | Visto EB-5: o que mudou e como isso afeta brasileiros | O Visto EB-5 terá reajuste em 2027, o que pode impactar muitos investidores brasileiros que desejam morar nos EUA. |
+| 2 🟠 🎯 | **economia** | Custo de vida nos EUA: o que esperar em 2027 | O custo de vida está em constante mudança, e com as novas políticas econômicas, a Geração Z está preocupada com o futuro |
+| 3 🟠 🎬 | **direito & legal** | Ameaças do ICE: o que os imigrantes precisam saber | Recentemente, o ICE usou uma mensagem de 'Papai Noel' para ameaçar imigrantes ilegais, gerando preocupação na comunidade |
+| 4 🟡 🎬 | **negócios & dinheiro** | Como abrir uma empresa nos EUA como brasileiro | Com o aumento do empreendedorismo entre brasileiros, há um crescente interesse em como iniciar negócios nos EUA. |
+| 5 🟡 🎯 | **educação** | Aprender inglês: como a IA pode te ajudar | O uso de IA na educação está crescendo, com novas ferramentas que prometem acelerar o aprendizado de idiomas. |
+| 6 🟡 ⚡ | **estados** | Tempestades nos EUA: como se preparar | Com alertas de tempestades em vários estados, muitas pessoas estão buscando informações sobre como se proteger. |
+| 7 🟡 ⚡ | **entretenimento** | Humor sobre a vida imigrante nos EUA | Com a comunidade de imigrantes aumentando, o humor e memes sobre a vida nos EUA estão em alta. |
