@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 14/12/2026 03:26 UTC
+# 📊 Tendências em Alta — 15/12/2026 09:39 UTC
 
-**Run:** `49205198636` | **BR:** 30 trends | **US:** 21 trends | **Nicho:** 7 ideias
+**Run:** `49509863631` | **BR:** 30 trends | **US:** 27 trends | **Nicho:** 9 ideias
 
 
 ---
@@ -11,29 +11,29 @@
 
 #### 📺 YouTube (BR) — Top 10
 
- 1. AVENGERS: DOOMSDAY "Storming The Castle" Trailer (NEW 2026) · [https://youtube.com/watch?v=qYu2tN97ulQ](https://youtube.com/watch?v=qYu2tN97ulQ)
- 2. 86 DETALHES que você PERDEU em STREET FIGHTER (Easter Eggs & Referências) · [https://youtube.com/watch?v=0YEgBKBDwsQ](https://youtube.com/watch?v=0YEgBKBDwsQ)
- 3. Ferrugem - Você Me Vira A Cabeça (Me Tira Do Sério) (Legado: Ferrugem Canta Alcione) · [https://youtube.com/watch?v=GA0krf5-X-k](https://youtube.com/watch?v=GA0krf5-X-k)
- 4. Clean Bandit - Rockabye feat. Sean Paul & Anne-Marie (Lyrics) · [https://youtube.com/watch?v=bvaMXXmkT0U](https://youtube.com/watch?v=bvaMXXmkT0U)
- 5. INJUSTICE 3 Trailer Dublado Oficial (2027) Batman · [https://youtube.com/watch?v=gtQHtWvQYwQ](https://youtube.com/watch?v=gtQHtWvQYwQ)
- 6. Gladiator - Now We Are Free (DJ Vegas Remix) | ELUXA · [https://youtube.com/watch?v=iFz0uZ-omDw](https://youtube.com/watch?v=iFz0uZ-omDw)
- 7. Virei  DENTISTA no Gilla Vr... BRUTAL · [https://youtube.com/watch?v=Q622eOBXGZ0](https://youtube.com/watch?v=Q622eOBXGZ0)
- 8. Injustice 3 | Trailer Oficial de Anúncio - DUBLADO · [https://youtube.com/watch?v=_iQu1vdXyUA](https://youtube.com/watch?v=_iQu1vdXyUA)
- 9. Bruno Mars - Just the Way You Are · [https://youtube.com/watch?v=8xfcsIBNl2U](https://youtube.com/watch?v=8xfcsIBNl2U)
-10. Bailando - Enrique Iglesias ft. Descemer Bueno, Gente De Zona (Letra en español) · [https://youtube.com/watch?v=YEgqGv6k4Ow](https://youtube.com/watch?v=YEgqGv6k4Ow)
+ 1. Marvel Animation's Your Friendly Neighborhood Spider-Man Season 2 | Official Trailer · [https://youtube.com/watch?v=vRq5f75XuyU](https://youtube.com/watch?v=vRq5f75XuyU)
+ 2. Avengers: Doomsday – Thor and Steve vs Doom Fight Scene | Doomsday Trailer · [https://youtube.com/watch?v=V-r3dF9LlhU](https://youtube.com/watch?v=V-r3dF9LlhU)
+ 3. SUPERLIVE: VINGADORES DOOMSDAY · [https://youtube.com/watch?v=iD0CdHeLMz8](https://youtube.com/watch?v=iD0CdHeLMz8)
+ 4. FUJA DA MOMMY LONG LEGS ANTES DE SER PEGO ! *Poppy Playtime 2 · [https://youtube.com/watch?v=nulNfmwzWWk](https://youtube.com/watch?v=nulNfmwzWWk)
+ 5. Bruno Mars - Just the Way You Are (Lyrics) · [https://youtube.com/watch?v=GmHDQBUt_J8](https://youtube.com/watch?v=GmHDQBUt_J8)
+ 6. FIZEMOS UMA GRANDE COMPETIÇÃO DE DESAFIOS 👑 · [https://youtube.com/watch?v=eXiwVxFbTtA](https://youtube.com/watch?v=eXiwVxFbTtA)
+ 7. O Senhor dos Anéis: A Caçada por Gollum l Trailer Teaser Oficial · [https://youtube.com/watch?v=ZBqToo-dz4I](https://youtube.com/watch?v=ZBqToo-dz4I)
+ 8. ♪ Oliver Aiku (Blue Lock) | Quase | AniRap e @AnnyTHN · [https://youtube.com/watch?v=shYSG-bWD_4](https://youtube.com/watch?v=shYSG-bWD_4)
+ 9. Avengers: Doomsday | TV Spot "Fearless" | Get Tickets Now |Only In Theaters December 18 · [https://youtube.com/watch?v=5u15joWXm2U](https://youtube.com/watch?v=5u15joWXm2U)
+10. Bruna Surfistinha 2 | Trailer Oficial | 25 de fevereiro nos cinemas · [https://youtube.com/watch?v=wETWLy3uIbM](https://youtube.com/watch?v=wETWLy3uIbM)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. 'Racismo' contra brancos, Israel e sanções: por que Trump barrou a África do Sul do G20 deste ano · [https://g1.globo.com/mundo/noticia/2026/12/14/racismo-contra-brancos-israel-e-sancoes-por-que-trump-barrou-a-africa-do-sul-do-g20-deste-ano.ghtml](https://g1.globo.com/mundo/noticia/2026/12/14/racismo-contra-brancos-israel-e-sancoes-por-que-trump-barrou-a-africa-do-sul-do-g20-deste-ano.ghtml)
- 2. G20 começa nesta 2ª com Brasil podendo liderar resistência à agenda de Trump · [https://g1.globo.com/mundo/noticia/2026/12/14/g20-comeca-nesta-2a-com-brasil-podendo-liderar-resistencia-a-agenda-de-trump.ghtml](https://g1.globo.com/mundo/noticia/2026/12/14/g20-comeca-nesta-2a-com-brasil-podendo-liderar-resistencia-a-agenda-de-trump.ghtml)
- 3. Enfraquecido, Trump abre cúpula do G20 em busca de holofotes · [https://g1.globo.com/mundo/noticia/2026/12/13/trump-g20.ghtml](https://g1.globo.com/mundo/noticia/2026/12/13/trump-g20.ghtml)
- 4. Terremoto deixa 39 mortos na China, diz agência · [https://g1.globo.com/mundo/noticia/2026/12/13/terremoto-china-gansu.ghtml](https://g1.globo.com/mundo/noticia/2026/12/13/terremoto-china-gansu.ghtml)
- 5. Morre Paul Martin, ex-primeiro-ministro do Canadá, aos 88 anos · [https://g1.globo.com/mundo/noticia/2026/12/13/paul-martin-morre.ghtml](https://g1.globo.com/mundo/noticia/2026/12/13/paul-martin-morre.ghtml)
- 6. Copersucar adota biometano no transporte de etanol marítimo · [https://www.infomoney.com.br/business/copersucar-adota-biometano-no-transporte-de-etanol-maritimo/](https://www.infomoney.com.br/business/copersucar-adota-biometano-no-transporte-de-etanol-maritimo/)
- 7. Lula viaja para reunião do G20 e prevê reuniões com líderes da China, Canadá e México · [https://www.infomoney.com.br/politica/lula-viaja-para-reuniao-do-g20-e-preve-reunioes-com-lideres-da-china-canada-e-mexico/](https://www.infomoney.com.br/politica/lula-viaja-para-reuniao-do-g20-e-preve-reunioes-com-lideres-da-china-canada-e-mexico/)
- 8. ICE usa Papai Noel para ameaçar imigrantes ilegais nos EUA: ‘Autodeportem-se’ · [https://www.infomoney.com.br/mundo/ice-usa-papai-noel-para-ameacar-imigrantes-ilegais-nos-eua-autodeportem-se/](https://www.infomoney.com.br/mundo/ice-usa-papai-noel-para-ameacar-imigrantes-ilegais-nos-eua-autodeportem-se/)
- 9. Dino antecipa voto para manter início da jornada 5×2 em 16 de dezembro · [https://www.infomoney.com.br/politica/dino-antecipa-voto-para-manter-inicio-da-jornada-5x2-em-16-de-dezembro/](https://www.infomoney.com.br/politica/dino-antecipa-voto-para-manter-inicio-da-jornada-5x2-em-16-de-dezembro/)
-10. Presidente da Microsoft pede que Congresso acelere regras para IA · [https://www.infomoney.com.br/business/presidente-da-microsoft-pede-que-congresso-acelere-regras-para-ia/](https://www.infomoney.com.br/business/presidente-da-microsoft-pede-que-congresso-acelere-regras-para-ia/)
+ 1. Nvidia suspende envios para China de vários chips que atendem regras de exportação · [https://www.infomoney.com.br/mundo/nvidia-suspende-envios-para-china-de-varios-chips-que-atendem-regras-de-exportacao/](https://www.infomoney.com.br/mundo/nvidia-suspende-envios-para-china-de-varios-chips-que-atendem-regras-de-exportacao/)
+ 2. Por que as ações da CSN (CSNA3) não param de cair? Papel já perde 70% em 2026 · [https://www.infomoney.com.br/mercados/csn-csna3-por-que-as-acoes-da-csn-nao-param-de-cair/](https://www.infomoney.com.br/mercados/csn-csna3-por-que-as-acoes-da-csn-nao-param-de-cair/)
+ 3. Índia e EUA fecham acordo comercial com meta de US$ 500 bi até 2030 · [https://www.infomoney.com.br/mundo/india-e-eua-fecham-acordo-comercial-com-meta-de-us500-bi-ate-2030/](https://www.infomoney.com.br/mundo/india-e-eua-fecham-acordo-comercial-com-meta-de-us500-bi-ate-2030/)
+ 4. Ata do Copom, inflação nos EUA e outros destaques desta terça-feira · [https://www.infomoney.com.br/mercados/ata-copom-inflacao-eua-agenda-15122026/](https://www.infomoney.com.br/mercados/ata-copom-inflacao-eua-agenda-15122026/)
+ 5. Franciny Ehlke diz ter pago R$ 3 mi pela própria marca na China; veja como evitar · [https://www.infomoney.com.br/business/franciny-ehlke-pagou-r-3-mi-por-sua-marca-na-china-como-nao-cair-na-mesma-armadilha/](https://www.infomoney.com.br/business/franciny-ehlke-pagou-r-3-mi-por-sua-marca-na-china-como-nao-cair-na-mesma-armadilha/)
+ 6. Consumidores de maior renda também buscam descontos no Natal, diz Serasa · [https://www.infomoney.com.br/minhas-financas/consumidores-de-maior-renda-tambem-buscam-descontos-no-natal-diz-serasa/](https://www.infomoney.com.br/minhas-financas/consumidores-de-maior-renda-tambem-buscam-descontos-no-natal-diz-serasa/)
+ 7. Dow Jones futuro sobe após balanço da Oracle aliviar temores com IA; Bitcoin cai 5% · [https://www.infomoney.com.br/mercados/dow-jones-futuro-sobe-apos-balanco-da-oracle-aliviar-temores-com-ia-bitcoin-cai-5/](https://www.infomoney.com.br/mercados/dow-jones-futuro-sobe-apos-balanco-da-oracle-aliviar-temores-com-ia-bitcoin-cai-5/)
+ 8. Festa da firma: sou obrigado a participar? Veja como recusar o convite sem prejudicar a carreira · [https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/festa-da-firma-sou-obrigado-a-participar.ghtml](https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/festa-da-firma-sou-obrigado-a-participar.ghtml)
+ 9. VÍDEO: você usa pouco o carro? Veja quanto paga por cada saída da garagem · [https://g1.globo.com/carros/noticia/2026/12/15/video-voce-usa-pouco-o-carro-veja-quanto-paga-por-cada-saida-da-garagem.ghtml](https://g1.globo.com/carros/noticia/2026/12/15/video-voce-usa-pouco-o-carro-veja-quanto-paga-por-cada-saida-da-garagem.ghtml)
+10. Cidade dos EUA fica sem policiais após agente atacar idosa de 70 anos com spray de pimenta e arma de choque · [https://g1.globo.com/mundo/noticia/2026/12/15/cidade-dos-eua-fica-sem-policiais-apos-agente-atacar-idosa-de-70-anos-com-spray-de-pimenta-e-arma-de-choque.ghtml](https://g1.globo.com/mundo/noticia/2026/12/15/cidade-dos-eua-fica-sem-policiais-apos-agente-atacar-idosa-de-70-anos-com-spray-de-pimenta-e-arma-de-choque.ghtml)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -54,22 +54,28 @@
 ### 🇺🇸 EUA — Tendências Gerais
 
 
-#### 📺 YouTube (US) — Top 1
+#### 📺 YouTube (US) — Top 7
 
- 1. Knights of the Old Republic Remake™ | Announcement Trailer · [https://youtube.com/watch?v=NmhPnuzCcqk](https://youtube.com/watch?v=NmhPnuzCcqk)
+ 1. KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 · [https://youtube.com/watch?v=ICA0FzFn1eE](https://youtube.com/watch?v=ICA0FzFn1eE)
+ 2. WITTYALIEN vs GOTHAM CHESS BATTLE · [https://youtube.com/watch?v=OMRwo4zW4bc](https://youtube.com/watch?v=OMRwo4zW4bc)
+ 3. SOLO QUEUE TO DIAMOND · [https://youtube.com/watch?v=1VzGG4jsQhc](https://youtube.com/watch?v=1VzGG4jsQhc)
+ 4. Doctor Doom Destroys The Marvel Universe | Avengers Doomsday · [https://youtube.com/watch?v=lcEBm74g4Sc](https://youtube.com/watch?v=lcEBm74g4Sc)
+ 5. LOTR: The Hunt For Gollum Teaser BREAKDOWN · [https://youtube.com/watch?v=xI98mi04tFs](https://youtube.com/watch?v=xI98mi04tFs)
+ 6. The Lord Of The Rings: The Hunt For Gollum's First Trailer Has Everyone Saying The Same Thing · [https://youtube.com/watch?v=oqIGXu-Ws4Y](https://youtube.com/watch?v=oqIGXu-Ws4Y)
+ 7. Doomsday And Dune Record Shattering Weekend,  Hunt For Gollum Trailer - The John Campea Show · [https://youtube.com/watch?v=7abrfoXjTK4](https://youtube.com/watch?v=7abrfoXjTK4)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. Johnson debating if he'd be a 'bigger influence on things' outside of Congress · [https://thehill.com/homenews/house/6277995-mike-johnson-house-speaker-future/](https://thehill.com/homenews/house/6277995-mike-johnson-house-speaker-future/)
- 2. After 8 days on the lam in an Indian forest, an escaped tiger has been captured · [https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india](https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india)
- 3. White House counsel clears Grenell of wrongdoing in pay-for-play Kennedy Center case · [https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case](https://www.axios.com/2026/12/14/grenell-habba-kennedy-center-case)
- 4. Scoop: Saudi defense minister lobbies Trump for deescalation in Iran · [https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran](https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran)
- 5. Inside Rubio's presidential tease as 2028 looms · [https://www.axios.com/2026/12/13/marco-rubio-president-tease-20289](https://www.axios.com/2026/12/13/marco-rubio-president-tease-20289)
- 6. Unions warn Dems weighing 2028 campaigns: Don't ban data centers · [https://www.axios.com/2026/12/13/unions-democrats-data-centers](https://www.axios.com/2026/12/13/unions-democrats-data-centers)
- 7. Scoop: Beshear starts hiring for expected '28 campaign · [https://www.axios.com/2026/12/13/beshear-hiring-staff-2028-campaign](https://www.axios.com/2026/12/13/beshear-hiring-staff-2028-campaign)
- 8. Senior US officials believe there is 'good chance' of trade deal with India · [https://thehill.com/policy/international/6277958-us-india-trade-deal-likelihood/](https://thehill.com/policy/international/6277958-us-india-trade-deal-likelihood/)
- 9. Philadelphia chosen to host 2028 Democratic National Convention · [https://thehill.com/policy/6277857-philadelphia-to-host-2028-dnc/](https://thehill.com/policy/6277857-philadelphia-to-host-2028-dnc/)
-10. Raimondo blasts Lutnick over chip export controls: ‘China’s laughing at us’ · [https://thehill.com/homenews/administration/6277837-raimondo-lutnick-nvidia-chips/](https://thehill.com/homenews/administration/6277837-raimondo-lutnick-nvidia-chips/)
+ 1. Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores · [https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store](https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store)
+ 2. NEWSBRIEF: G20, COMEY PROSECUTION FAILS, SCOTUS 10 COMMANDMENTS · [https://www.npr.org/2026/12/15/nx-s1-6075964/newsbrief-g20-comey-prosecution-fails-scotus-10-commandments](https://www.npr.org/2026/12/15/nx-s1-6075964/newsbrief-g20-comey-prosecution-fails-scotus-10-commandments)
+ 3. Analyst discusses importance of court's ruling on ex-FBI director's case · [https://www.npr.org/2026/12/15/nx-s1-6078878/analyst-discusses-importance-of-courts-ruling-on-ex-fbi-directors-case](https://www.npr.org/2026/12/15/nx-s1-6078878/analyst-discusses-importance-of-courts-ruling-on-ex-fbi-directors-case)
+ 4. Judge dismisses case against ex-FBI director James Comey · [https://www.npr.org/2026/12/15/nx-s1-6078889/judge-dismisses-case-against-ex-fbi-director-james-comey](https://www.npr.org/2026/12/15/nx-s1-6078889/judge-dismisses-case-against-ex-fbi-director-james-comey)
+ 5. Ten Commandments in classrooms: Why SCOTUS declined to take up challenges? · [https://www.npr.org/2026/12/15/nx-s1-6078269/ten-commandments-in-classrooms-why-scotus-declined-to-take-up-challenges](https://www.npr.org/2026/12/15/nx-s1-6078269/ten-commandments-in-classrooms-why-scotus-declined-to-take-up-challenges)
+ 6. California's Supreme Court set to reject Gov. Newsom's death penalty commutations · [https://www.npr.org/2026/12/15/nx-s1-6078549/californias-supreme-court-set-to-reject-gov-newsoms-death-penalty-commutations](https://www.npr.org/2026/12/15/nx-s1-6078549/californias-supreme-court-set-to-reject-gov-newsoms-death-penalty-commutations)
+ 7. Judge dismisses classified leak case against ex-FBI director James Comey · [https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey](https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey)
+ 8. A fake job offer led a couple into the world of Southeast Asia's scam compounds · [https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds](https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds)
+ 9. Ocasio-Cortez on Trump’s refusal to sign Epstein bill: ‘This guy’s all over the Epstein files’ · [https://thehill.com/homenews/house/6280551-ocasio-cortez-epstein-files-transparency-act/](https://thehill.com/homenews/house/6280551-ocasio-cortez-epstein-files-transparency-act/)
+10. Supreme Court leaves in place laws requiring Ten Commandments in public schools · [https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments](https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -91,10 +97,12 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🟠 🎬 | **visto** | Visto EB-5: o que mudou e como isso afeta brasileiros | O Visto EB-5 terá reajuste em 2027, o que pode impactar muitos investidores brasileiros que desejam morar nos EUA. |
-| 2 🟠 🎯 | **economia** | Custo de vida nos EUA: o que esperar em 2027 | O custo de vida está em constante mudança, e com as novas políticas econômicas, a Geração Z está preocupada com o futuro |
-| 3 🟠 🎬 | **direito & legal** | Ameaças do ICE: o que os imigrantes precisam saber | Recentemente, o ICE usou uma mensagem de 'Papai Noel' para ameaçar imigrantes ilegais, gerando preocupação na comunidade |
-| 4 🟡 🎬 | **negócios & dinheiro** | Como abrir uma empresa nos EUA como brasileiro | Com o aumento do empreendedorismo entre brasileiros, há um crescente interesse em como iniciar negócios nos EUA. |
-| 5 🟡 🎯 | **educação** | Aprender inglês: como a IA pode te ajudar | O uso de IA na educação está crescendo, com novas ferramentas que prometem acelerar o aprendizado de idiomas. |
-| 6 🟡 ⚡ | **estados** | Tempestades nos EUA: como se preparar | Com alertas de tempestades em vários estados, muitas pessoas estão buscando informações sobre como se proteger. |
-| 7 🟡 ⚡ | **entretenimento** | Humor sobre a vida imigrante nos EUA | Com a comunidade de imigrantes aumentando, o humor e memes sobre a vida nos EUA estão em alta. |
+| 1 🟠 🎬 | **Renda** | Como gerar renda extra nos EUA | A busca por renda extra tem aumentado, especialmente em tempos incertos de inflação e custos de vida elevados. |
+| 2 🟠 🎬 | **Quanto** | Quanto custa viver nos EUA: despesas mensais | A inflação e o aumento dos preços tem levado muitos a questionar quanto realmente custa viver nos EUA. |
+| 3 🟡 🎬 | **Viajar** | Dicas para viajar de forma econômica para os EUA | Com o aumento dos preços, mais pessoas estão buscando maneiras de economizar durante suas viagens. |
+| 4 🟡 🎬 | **Negócios & Dinheiro** | Como abrir um negócio nos EUA | O empreendedorismo tem crescido entre imigrantes, especialmente com a necessidade de diversificar fontes de renda. |
+| 5 🟡 🎬 | **Direito & Legal** | Direitos dos imigrantes nos EUA | Com as recentes mudanças nas políticas de imigração, muitos imigrantes estão inseguros sobre seus direitos. |
+| 6 🟡 🎯 | **Educação** | Aprender inglês de forma prática | O domínio do inglês é crucial para a integração e sucesso nos EUA, especialmente em um mercado de trabalho competitivo. |
+| 7 🟡 🎬 | **Economia & Mercado** | Impacto da inflação nos EUA para imigrantes | A inflação nos EUA está afetando diretamente o custo de vida e as decisões financeiras dos imigrantes. |
+| 8 🟢 🎯 | **Lifestyle** | Rotina de um imigrante brasileiro nos EUA | Muitos brasileiros buscam se conectar com a rotina de outros imigrantes para entender melhor o dia a dia e os desafios. |
+| 9 🟢 ⚡ | **Memes & Viral** | Tendências de memes sobre a vida nos EUA | Os memes sobre a vida de imigrantes estão se tornando populares, refletindo experiências comuns e desafiadoras. |
