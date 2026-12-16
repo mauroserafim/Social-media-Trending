@@ -1,0 +1,1032 @@
+{
+  "generated_at": "2026-12-16T05:40:15.088239",
+  "run_id": "49728191498",
+  "summary": {
+    "total_br": 30,
+    "total_us": 30,
+    "br_us_connections": 10,
+    "cross_platform_topics": 15,
+    "niche_ideas": 10
+  },
+  "sections_br": [
+    {
+      "platform": "youtube",
+      "region": "BR",
+      "label": "YouTube (BR)",
+      "trends": [
+        {
+          "title": "Avengers: Doomsday – Thor and Steve vs Doom Fight Scene | Doomsday Trailer",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=V-r3dF9LlhU",
+          "score": 16.99,
+          "region": "BR",
+          "views": 4248435
+        },
+        {
+          "title": "A MAIOR RESENHA DAS AMÉRICAS AO VIVO | VERÃO AGROPLAY & RESENHA DOS AMIGOS!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=J1IzMlgkjSw",
+          "score": 10.18,
+          "region": "BR",
+          "views": 1300955
+        },
+        {
+          "title": "O Senhor dos Anéis: A Caçada por Gollum l Teaser Trailer Oficial",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=A2Ur4-YP-o4",
+          "score": 3.87,
+          "region": "BR",
+          "views": 1025229
+        },
+        {
+          "title": "SUPERLIVE: VINGADORES DOOMSDAY",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=iD0CdHeLMz8",
+          "score": 2.42,
+          "region": "BR",
+          "views": 535457
+        },
+        {
+          "title": "Racionais MC's, Mano Brown - O Chefe II (Se Eles Dizem) [Clipe Oficial]",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=cQXuZ6RxdU0",
+          "score": 2.39,
+          "region": "BR",
+          "views": 188638
+        },
+        {
+          "title": "Resenha dos Amigos: Verão AgroPlay (feat. DLIMA7, MC Mari, Gaab, Camila Miranda, MC Jvila,...",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=VUt5SscKnfk",
+          "score": 0.84,
+          "region": "BR",
+          "views": 255731
+        },
+        {
+          "title": "100 Louvores Para Encher Sua Alma Com Deus | Top Gospel 2026 🙏 Músicas de Fé, Milagres e Poder",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=rAGFNbpYw7k",
+          "score": 0.82,
+          "region": "BR",
+          "views": 68598
+        },
+        {
+          "title": "Nárnia: O Sobrinho do Mago | Novo trailer oficial | Netflix",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=3nLsQ3cWthU",
+          "score": 0.79,
+          "region": "BR",
+          "views": 113125
+        },
+        {
+          "title": "ANÁLISE COMPLETA DO TRAILER FINAL DA SÉRIE HARRY POTTER.",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=Qn2fJ7wKBlk",
+          "score": 0.64,
+          "region": "BR",
+          "views": 231328
+        },
+        {
+          "title": "Daarui - A Cria Das Trevas | Killua Zoldyck (Hunter x Hunter)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=YLJXziB9TiU",
+          "score": 0.59,
+          "region": "BR",
+          "views": 144997
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "BR",
+      "label": "Notícias (BR)",
+      "trends": [
+        {
+          "title": "EUA demitem controladores que deixaram torre antes de acidente aéreo fatal em NY",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/16/eua-demitem-controladores-que-deixaram-torre-antes-de-acidente-aereo-fatal-em-ny.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Senado aprova projeto que endurece regras para empresas de criptomoedas no Brasil",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-que-endurece-regras-para-empresas-de-criptomoedas-no-brasil.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Escala 5x2: hora extra fica mais cara a partir desta quarta; calculadora do g1 mostra como fica",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/hora-extra-calculadora-5x2.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Fim da escala 6x1 afeta quem trabalha de segunda a sexta; entenda",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-trabalha-de-segunda-a-sexta.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Novas contratações, mais custos e funcionários mais satisfeitos: as experiências de empresas que já adotaram a 5x2",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/16/novas-contratacoes-mais-custos-e-funcionarios-mais-satisfeitos-as-experiencias-de-empresas-que-ja-adotaram-a-5x2.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Fim da escala 6x1: veja como denunciar empresas que descumprem a nova jornada",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-veja-como-denunciar.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Escala 5x2 começa a valer nesta quarta; veja 12 perguntas e respostas sobre as novas regras",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/escala-5x2-duvidas.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Com prorrogação do Gás do Povo, Câmara aprova texto-base de MP que cria o Desenrola Brasil 3.0",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/15/com-prorrogacao-do-gas-do-povo-camara-aprova-mp-que-cria-o-desenrola-brasil-30.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Fotos de Elon Musk, Marco Rubio e vice de Trump em conversa descontraída com ministro de Putin durante G20 viralizam",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/16/fotos-de-elon-musk-marco-rubio-e-vice-de-trump-em-conversa-descontraida-com-ministro-de-putin-durante-g20-viralizam.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Índia confirma 18 mortos após explosão em mina de carvão",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/16/india-explosao-em-mina-de-carvao.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "BR",
+      "label": "Google Trends (BR)",
+      "trends": [
+        {
+          "title": "dólar hoje",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=dólar hoje&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "visto americano",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visto americano&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imigração EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imigração EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "brasileiro nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=brasileiro nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "green card",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=green card&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "abrir empresa nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=abrir empresa nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "quanto custa viajar para os EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=quanto custa viajar para os EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "inteligência artificial 2025",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=inteligência artificial 2025&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imposto nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imposto nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "saúde nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=saúde nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "sections_us": [
+    {
+      "platform": "youtube",
+      "region": "US",
+      "label": "YouTube (US)",
+      "trends": [
+        {
+          "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=ICA0FzFn1eE",
+          "score": 100.0,
+          "region": "US",
+          "views": 68744253
+        },
+        {
+          "title": "GRANDMASTER GOTHAM CHESS.",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=uUoSTJjml7c",
+          "score": 20.86,
+          "region": "US",
+          "views": 2174366
+        },
+        {
+          "title": "SOLO Q TO DIAMOND",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=H4_YoSpIPE4",
+          "score": 15.74,
+          "region": "US",
+          "views": 679553
+        },
+        {
+          "title": "The Hunt For Gollum - Now You Have My Attention!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=aG158cco5Pg",
+          "score": 14.11,
+          "region": "US",
+          "views": 1694869
+        },
+        {
+          "title": "A MILLIONAIRE Moved in With Me..",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=x6dxNSbZuE8",
+          "score": 4.92,
+          "region": "US",
+          "views": 629000
+        },
+        {
+          "title": "Our Team is Falling Apart...",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=fyA6Hdw9D4o",
+          "score": 4.54,
+          "region": "US",
+          "views": 205788
+        },
+        {
+          "title": "King Movie Trailer Review & Analysis | Shah Rukh Khan | Suhana Khan",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=gCzDfV6hNhk",
+          "score": 3.32,
+          "region": "US",
+          "views": 521931
+        },
+        {
+          "title": "Honest Trailers | Clayface",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=6Z8lrD1myeU",
+          "score": 2.84,
+          "region": "US",
+          "views": 296143
+        },
+        {
+          "title": "Meryl Streep's Aslan Is Here. It's Worse Than We Feared.",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=mRwpohTVav8",
+          "score": 1.94,
+          "region": "US",
+          "views": 120977
+        },
+        {
+          "title": "LOTR: The Hunt For Gollum Teaser BREAKDOWN",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=xI98mi04tFs",
+          "score": 1.4,
+          "region": "US",
+          "views": 326718
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "US",
+      "label": "Notícias (US)",
+      "trends": [
+        {
+          "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "\"Gazillion dollar question\": Inside Dems' messy fight over who will write the rules on AI",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/16/ai-house-democrats-select-committee-jeffries",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Trump allies race to shield his Lincoln Memorial project from a Democratic roadblock",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/local/washington-dc/2026/12/16/trump-lincoln-memorial-promenade-democrats-ncpc",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Paul calls Vance a 'sad sack,' accuses him of being 'softer on socialism'",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/senate/6283869-rand-paul-vance-socialism-clash/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Grand jury rejected Comey indictment in classified leak case",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/regulation/court-battles/6283812-grand-jury-rejects-comey-indictment/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Jensen Huang admitted to sex with more foreign women: Report",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/6283730-jensen-huang-other-affairs-foreign-women/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "House passes Protect College Sports Act, sending bill back to Senate",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/house/6283784-house-passes-protect-college-sports-ncaa/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Trump fires back at CNN's Collins: 'You're a corrupt person'",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/administration/6283714-trump-kaitlan-collins-corrupt-g20/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "6-in-10 want Congress to investigate decision to launch Iran war: Poll",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/newsletters/defense-national-security/6283690-poll-iran-war-investigation-60-percent/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Trump OKs smog plans Biden deemed insufficient",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/newsletters/energy-environment/6283659-trump-oks-smog-plans-biden-deemed-insufficient/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "US",
+      "label": "Google Trends (US)",
+      "trends": [
+        {
+          "title": "minimum wage",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=minimum wage&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "cost of living",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=cost of living&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "visa application",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visa application&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "AI automation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=AI automation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "viral trends",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=viral trends&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "moving to USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=moving to USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "start a business USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=start a business USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "passive income ideas",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=passive income ideas&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "immigration USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=immigration USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "deportation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=deportation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "br_us_connections": [
+    {
+      "topic": "trump",
+      "count": 22,
+      "score": 60.0,
+      "sample_titles": [
+        "Fotos de Elon Musk, Marco Rubio e vice de Trump em conversa descontraída com ministro de Putin durante G20 viralizam",
+        "Acabou a química? Os sinais que mostram o distanciamento entre Lula e Trump na cúpula do G20",
+        "Após G20, Lula critica Trump por 'dar guarida a milicianos que perderam eleições no Brasil'",
+        "Vance says the ‘era of globalism is over.’ Trump’s G20 summit, with a slimmed-down agenda, will test what comes next",
+        "An Early Test for Trump and Miller: Immigration"
+      ]
+    },
+    {
+      "topic": "trailer",
+      "count": 11,
+      "score": 21.66,
+      "sample_titles": [
+        "Nárnia: O Sobrinho do Mago | Novo trailer oficial | Netflix",
+        "O Senhor dos Anéis: A Caçada por Gollum l Teaser Trailer Oficial",
+        "O TRAILER FINAL DA SÉRIE HARRY POTTER SAIU E UMA PEQUENA SURPRESA! l SEÇÃO RESERVADA #57",
+        "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
+        "King Movie Trailer Review & Analysis | Shah Rukh Khan | Suhana Khan"
+      ]
+    },
+    {
+      "topic": "gollum",
+      "count": 5,
+      "score": 4.02,
+      "sample_titles": [
+        "O Senhor dos Anéis: A Caçada por Gollum l Teaser Trailer Oficial",
+        "O SENHOR DOS ANÉIS: A CAÇADA POR GOLLUM Trailer Oficial (2027)",
+        "VÃO ESTRAGAR ESSE FILME TAMBÉM?! 💍🤬 REACTION TRAILER SENHOR DOS ANÉIS: A CAÇA POR GOLLUM #gollum",
+        "The Hunt For Gollum - Now You Have My Attention!",
+        "LOTR: The Hunt For Gollum Teaser BREAKDOWN"
+      ]
+    },
+    {
+      "topic": "putin",
+      "count": 3,
+      "score": 66.67,
+      "sample_titles": [
+        "Fotos de Elon Musk, Marco Rubio e vice de Trump em conversa descontraída com ministro de Putin durante G20 viralizam",
+        "Trump diz que amizade com Putin é 'positiva' e sugere que evitou '3ª guerra mundial'",
+        "Putin tells the G20 in a video address that Russia is open to peace with Ukraine"
+      ]
+    },
+    {
+      "topic": "nvidia",
+      "count": 3,
+      "score": 53.33,
+      "sample_titles": [
+        "CEO da Nvidia admite novos casos com mulheres estrangeiras em depoimento, diz NYT",
+        "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+        "Former Commerce Secretary says U.S. is risking its AI lead over Nvidia"
+      ]
+    },
+    {
+      "topic": "china",
+      "count": 2,
+      "score": 60.0,
+      "sample_titles": [
+        "Salvaguardas para IA podem ser um tema-chave nas discussões com Xi, da China",
+        "“China Keeps Disappointing Even the Pessimists”"
+      ]
+    },
+    {
+      "topic": "global",
+      "count": 2,
+      "score": 60.0,
+      "sample_titles": [
+        "Quem é Wesley Batista Filho, sobrinho de Joesley, escolhido da JBS para ser o novo CEO global em 2027",
+        "Exclusive: OpenAI pitches new federal, global AI agencies"
+      ]
+    },
+    {
+      "topic": "agenda",
+      "count": 2,
+      "score": 50.0,
+      "sample_titles": [
+        "Sem o Brasil, G20 encerra cúpula de Miami com agenda de Trump e sem citar o clima",
+        "Vance says the ‘era of globalism is over.’ Trump’s G20 summit, with a slimmed-down agenda, will test what comes next"
+      ]
+    },
+    {
+      "topic": "fight",
+      "count": 2,
+      "score": 48.49,
+      "sample_titles": [
+        "Avengers: Doomsday – Thor and Steve vs Doom Fight Scene | Doomsday Trailer",
+        "\"Gazillion dollar question\": Inside Dems' messy fight over who will write the rules on AI"
+      ]
+    },
+    {
+      "topic": "radical",
+      "count": 2,
+      "score": 30.0,
+      "sample_titles": [
+        "Como o auge da direita radical na Alemanha afeta os imigrantes latinos: 'Eles ficam irritados por respirarem o mesmo ar que eu'",
+        "ASRA NOMANI: Anatomy of an anti-Israel 'student protest' where radical grownups pulled the strings"
+      ]
+    }
+  ],
+  "cross_platform": [
+    {
+      "topic": "fight",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 48.49,
+      "sample_titles": [
+        "Avengers: Doomsday – Thor and Steve vs Doom Fight Scene | Doomsday Trailer",
+        "\"Gazillion dollar question\": Inside Dems' messy fight over who will write the rules on AI"
+      ]
+    },
+    {
+      "topic": "extra",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Escala 5x2: hora extra fica mais cara a partir desta quarta; calculadora do g1 mostra como fica",
+        "renda extra"
+      ]
+    },
+    {
+      "topic": "torre",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 43.52,
+      "sample_titles": [
+        "Eu Sou Da Pavuna 2 - Bebeto | Pedrin | Renanzin | Js da Torre (Prod. Bebeto)",
+        "EUA demitem controladores que deixaram torre antes de acidente aéreo fatal em NY",
+        "Dois controladores são demitidos por deixar torre antes de colisão fatal em NY"
+      ]
+    },
+    {
+      "topic": "dólar",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 32.5,
+      "sample_titles": [
+        "Real deve enfraquecer com menor crescimento em 2027 e dólar rondar R$ 6,00 e R$ 6,50, diz Mirabaud",
+        "Dólar à vista volta a subir em linha com dinâmica externa",
+        "Renda fixa, dólar e Bolsa seletiva: o mapa de 2027 traçado no Onde Investir InfoMoney",
+        "dólar hoje"
+      ]
+    },
+    {
+      "topic": "sobrinho",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 30.39,
+      "sample_titles": [
+        "Nárnia: O Sobrinho do Mago | Novo trailer oficial | Netflix",
+        "Quem é Wesley Batista Filho, sobrinho de Joesley, escolhido da JBS para ser o novo CEO global em 2027"
+      ]
+    },
+    {
+      "topic": "renda",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 30.0,
+      "sample_titles": [
+        "Renda fixa deve continuar dominando em 2027, mas ações de dividendos ganham espaço, diz Santander",
+        "Renda fixa, dólar e Bolsa seletiva: o mapa de 2027 traçado no Onde Investir InfoMoney",
+        "renda extra"
+      ]
+    },
+    {
+      "topic": "brasileiro",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 30.0,
+      "sample_titles": [
+        "Visto EB-5 terá reajuste em 2027: o que o investidor brasileiro precisa saber?",
+        "Cada brasileiro é alvo de 202 tentativas de golpes por ano, diz pesquisa",
+        "brasileiro nos EUA"
+      ]
+    },
+    {
+      "topic": "maior",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 25.09,
+      "sample_titles": [
+        "A MAIOR RESENHA DAS AMÉRICAS AO VIVO | VERÃO AGROPLAY & RESENHA DOS AMIGOS!",
+        "Caracas com maior produção de petróleo desde 2019"
+      ]
+    },
+    {
+      "topic": "dinheiro",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "PCC se sofistica e lava dinheiro em licitações de prefeituras, diz Abin",
+        "como ganhar dinheiro online"
+      ]
+    },
+    {
+      "topic": "custo",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Custo de vida",
+        "custo de vida EUA"
+      ]
+    },
+    {
+      "topic": "custo vida",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Custo de vida",
+        "custo de vida EUA"
+      ]
+    },
+    {
+      "topic": "minimum",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "US Overhauls H-1B Wage Rules to Raise Minimum Foreign Worker Pay",
+        "minimum wage"
+      ]
+    },
+    {
+      "topic": "inflation",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Gold, silver recover after sharp fall; US inflation data in focus",
+        "inflation"
+      ]
+    },
+    {
+      "topic": "immigration",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "An Early Test for Trump and Miller: Immigration",
+        "immigration USA"
+      ]
+    },
+    {
+      "topic": "deportation",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Palestinian Activist Mohsen Mahdawi Appeals Deportation Ruling in Major Free Speech Battle",
+        "deportation"
+      ]
+    }
+  ],
+  "niche_ideas": [
+    {
+      "main_topic": "Custo de vida",
+      "subtopic": "Comparação do custo de vida entre EUA e Brasil",
+      "why_trending": "O custo de vida nos EUA tem se tornado um tópico quente devido ao aumento da inflação e preços elevados em várias cidades.",
+      "niche_angle": "Vamos analisar como o custo de vida nos EUA se compara ao Brasil e o que isso significa para os brasileiros que moram aqui.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 5,
+      "source": "google_trends",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/16/custo-de-vida-eua.ghtml"
+      ],
+      "platforms": [
+        "google_trends",
+        "news"
+      ],
+      "collected_at": "2026-12-16T05:40:15.081733"
+    },
+    {
+      "main_topic": "Renda extra",
+      "subtopic": "Como ganhar dinheiro online nos EUA",
+      "why_trending": "A busca por fontes de renda extra aumentou com a inflação e a necessidade de complementar a renda principal.",
+      "niche_angle": "Explore como brasileiros podem aproveitar oportunidades de renda extra online nos EUA, com dicas práticas e plataformas acessíveis.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 7,
+      "source": "google_trends",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/16/renda-extra.ghtml"
+      ],
+      "platforms": [
+        "google_trends",
+        "news"
+      ],
+      "collected_at": "2026-12-16T05:40:15.081744"
+    },
+    {
+      "main_topic": "Dólar",
+      "subtopic": "Impacto da alta do dólar para brasileiros nos EUA",
+      "why_trending": "O dólar tem se valorizado, afetando diretamente tanto o custo de vida quanto as remessas para o Brasil.",
+      "niche_angle": "Discutir como a alta do dólar impacta os brasileiros que vivem nos EUA, especialmente aqueles que enviam dinheiro de volta para casa.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "google_trends",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/16/dolar-alta.ghtml"
+      ],
+      "platforms": [
+        "google_trends",
+        "news"
+      ],
+      "collected_at": "2026-12-16T05:40:15.081749"
+    },
+    {
+      "main_topic": "Educação",
+      "subtopic": "Como aprender inglês rapidamente",
+      "why_trending": "A fluência em inglês é essencial para se adaptar e prosperar nos EUA, gerando interesse em métodos eficazes de aprendizado.",
+      "niche_angle": "Apresentar métodos e recursos práticos para brasileiros que vivem nos EUA melhorarem seu inglês rapidamente.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 8,
+      "source": "google_trends",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/educacao/noticia/2026/12/16/aprender-ingles.ghtml"
+      ],
+      "platforms": [
+        "google_trends",
+        "news"
+      ],
+      "collected_at": "2026-12-16T05:40:15.081753"
+    },
+    {
+      "main_topic": "Direito & Legal",
+      "subtopic": "Mudanças nas leis de imigração e vistos",
+      "why_trending": "Mudanças nas políticas de imigração e vistos estão sempre em discussão, especialmente com novas regras sendo implementadas.",
+      "niche_angle": "Discutir como as recentes mudanças nas leis de imigração podem afetar brasileiros nos EUA e quais são as opções disponíveis.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/mundo/noticia/2026/12/16/mudancas-vistos.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "reddit"
+      ],
+      "collected_at": "2026-12-16T05:40:15.081758"
+    },
+    {
+      "main_topic": "Tecnologia",
+      "subtopic": "Uso de IA para trabalho e produtividade",
+      "why_trending": "A inteligência artificial está se tornando uma ferramenta essencial em várias indústrias, atraindo o interesse para aprender a usá-la.",
+      "niche_angle": "Explorar como a IA pode ser utilizada por brasileiros nos EUA para aumentar a produtividade e melhorar suas carreiras.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 7,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/tecnologia/noticia/2026/12/16/uso-de-ia.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-16T05:40:15.081761"
+    },
+    {
+      "main_topic": "Empreendedorismo",
+      "subtopic": "Como abrir uma empresa nos EUA",
+      "why_trending": "O número de brasileiros empreendendo nos EUA está crescendo, gerando interesse em como abrir e gerir um negócio aqui.",
+      "niche_angle": "Oferecer um guia prático para brasileiros que desejam abrir um negócio nos EUA, incluindo as etapas e requisitos legais.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/16/abrir-empresa-eua.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "reddit"
+      ],
+      "collected_at": "2026-12-16T05:40:15.081764"
+    },
+    {
+      "main_topic": "Custo de vida",
+      "subtopic": "Como a nova jornada de trabalho afeta os custos",
+      "why_trending": "O recente aumento das horas extras e mudanças nas escalas de trabalho estão impactando o custo de vida dos trabalhadores.",
+      "niche_angle": "Discutir como as novas regras de jornada de trabalho nos EUA podem afetar o custo de vida para brasileiros que trabalham aqui.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/16/jornada-trabalho.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "reddit"
+      ],
+      "collected_at": "2026-12-16T05:40:15.081771"
+    },
+    {
+      "main_topic": "Economia & Mercado",
+      "subtopic": "Impactos da inflação nos salários e empregos",
+      "why_trending": "A inflação nos EUA tem gerado preocupações sobre a perda de poder aquisitivo e a estabilidade do emprego.",
+      "niche_angle": "Analisar como a inflação está afetando os salários e as oportunidades de emprego para brasileiros nos EUA.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/16/inflacao-salarios.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "reddit"
+      ],
+      "collected_at": "2026-12-16T05:40:15.081776"
+    },
+    {
+      "main_topic": "Entretenimento",
+      "subtopic": "Memes sobre a vida nos EUA",
+      "why_trending": "Memes sobre a vida cotidiana nos EUA estão bombando nas redes sociais, trazendo humor às dificuldades diárias.",
+      "niche_angle": "Criar uma compilação de memes que retratam a realidade da vida de brasileiros nos EUA, trazendo risadas e identificação.",
+      "video_format": "short",
+      "urgency": "low",
+      "ease": 4,
+      "source": "tiktok",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "tiktok",
+        "reddit"
+      ],
+      "collected_at": "2026-12-16T05:40:15.081780"
+    }
+  ]
+}
