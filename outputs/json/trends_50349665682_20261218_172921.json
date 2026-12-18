@@ -1,0 +1,994 @@
+{
+  "generated_at": "2026-12-18T17:29:21.823123",
+  "run_id": "50349665682",
+  "summary": {
+    "total_br": 30,
+    "total_us": 26,
+    "br_us_connections": 10,
+    "cross_platform_topics": 15,
+    "niche_ideas": 9
+  },
+  "sections_br": [
+    {
+      "platform": "youtube",
+      "region": "BR",
+      "label": "YouTube (BR)",
+      "trends": [
+        {
+          "title": "TENTAMOS BEBER O MAR INTEIRO COM UM CANUDINHO!!! *missão impossível",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=RvILagOtlk0",
+          "score": 5.55,
+          "region": "BR",
+          "views": 1053095
+        },
+        {
+          "title": "Avengers: Secret Wars Trailer (2027) | Marvel Studios Concept",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=TBM17fwnp3U",
+          "score": 3.7,
+          "region": "BR",
+          "views": 818418
+        },
+        {
+          "title": "RESENHA DAS RESENHAS - Videoclipe Oficial",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=2_k3Z0QY9zY",
+          "score": 2.26,
+          "region": "BR",
+          "views": 473034
+        },
+        {
+          "title": "Simone Mendes - PASSOU DA CONTA part. @brunoemarroneoficial (MINHAS MEMÓRIAS)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=xnuWLmWmkyQ",
+          "score": 1.39,
+          "region": "BR",
+          "views": 290863
+        },
+        {
+          "title": "Me Nega Me Querendo Part. @anacastelaoficial (Muierada Ao Vivo)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=yur-CmL40DY",
+          "score": 1.31,
+          "region": "BR",
+          "views": 194403
+        },
+        {
+          "title": "POV: Seu primeiro dia na escola com ELA...",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=kqInLsGbu84",
+          "score": 1.18,
+          "region": "BR",
+          "views": 218204
+        },
+        {
+          "title": "Jumanji - Mundo Real | Trailer Final Dublado",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=iZAnuawgo6E",
+          "score": 0.57,
+          "region": "BR",
+          "views": 108588
+        },
+        {
+          "title": "LEÃO DO CARNAVAL E MENTIRAS: TRAILER DE NARNIA [NETFLIX, GRETA GERWIG, MERYL STREEP ASLAN]",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=clGMn4uD3nQ",
+          "score": 0.47,
+          "region": "BR",
+          "views": 138740
+        },
+        {
+          "title": "Victor & Leo - Borboletas (Ao Vivo no Morumbis)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=jQNuK5VODuk",
+          "score": 0.43,
+          "region": "BR",
+          "views": 64244
+        },
+        {
+          "title": "Arrocha dos Crias #1 - A Melhor Resenha do RJ | Hits do Funk",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=juWLHjHngO4",
+          "score": 0.42,
+          "region": "BR",
+          "views": 87312
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "BR",
+      "label": "Notícias (BR)",
+      "trends": [
+        {
+          "title": "Exército dos EUA traça plano para operação militar em Cuba, diz TV; Havana diz ter reforçado defesas",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/18/exercito-eua-planeja-operacao-militar-cuba-diz-tv-havana-reforca-defesas.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Luigi Mangione chega a tribunal em NY para ouvir sentença; juíza pode condená-lo à prisão perpétua",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/18/luigi-mangione-sentenca.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Menos IA, mais Europa: por que analistas apostam nas Bolsas da região para 2027?",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/menos-ia-mais-europa-por-que-analistas-apostam-nas-bolsas-da-regiao-para-2027/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "IPVA 2027: em quantas vezes dá para parcelar? Veja o que funciona em seu estado",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/minhas-financas/ipva-2027-em-quantas-vezes-da-para-parcelar/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Tarcísio de Freitas é diplomado em novo mandato como governador de SP",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/tarcisio-de-freitas-e-diplomado-em-novo-mandato-como-governador-de-sp/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Saúde: Aumento dos casos de doenças respiratórias pode impactar resultados do 4º tri?",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/saude-aumento-dos-casos-de-doencas-respiratorias-pode-impactar-resultados-do-4o-tri/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Grandes aportes em VGBL “praticamente acabaram” após IOF, diz Bradesco",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/minhas-financas/vgbl-aportes-acima-isencao-iof-bradesco/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha: ‘Se errar no cálculo, quem paga é o povo brasileiro'",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/18/ao-lado-de-trabuco-lula-diz-que-ninguem-pode-gastar-mais-do-que-ganha-se-errar-no-calculo-quem-paga-e-o-povo-brasileiro.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Lula sanciona lei que amplia incentivos fiscais e beneficia catadores de recicláveis",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/18/lula-sanciona-projeto-de-lei-que-preve-isencao-de-impostos-para-catadores.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Raízen conclui recuperação extrajudicial de R$ 61,4 bilhões e prepara divisão de negócios",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/18/raizen-conclui-recuperacao-extrajudicial-e-abre-caminho-para-separar-negocios-de-energia-e-combustiveis.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "BR",
+      "label": "Google Trends (BR)",
+      "trends": [
+        {
+          "title": "dólar hoje",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=dólar hoje&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "visto americano",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visto americano&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imigração EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imigração EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "brasileiro nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=brasileiro nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "green card",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=green card&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "abrir empresa nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=abrir empresa nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "quanto custa viajar para os EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=quanto custa viajar para os EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "inteligência artificial 2025",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=inteligência artificial 2025&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imposto nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imposto nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "saúde nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=saúde nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "sections_us": [
+    {
+      "platform": "youtube",
+      "region": "US",
+      "label": "YouTube (US)",
+      "trends": [
+        {
+          "title": "Dada Trailer | NBK | Kajal Aggarwal | Manchu Manoj | Gopichandh Malineni | Thaman",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=xxscwO4JyFQ",
+          "score": 38.1,
+          "region": "US",
+          "views": 12969761
+        },
+        {
+          "title": "MAGNUS CARLSEN: 5000 ELO ",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=yrnQaijeZJc",
+          "score": 9.91,
+          "region": "US",
+          "views": 1841261
+        },
+        {
+          "title": "JUMANJI: OPEN WORLD - Final Trailer (4K)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=SLiWA0DIMQw",
+          "score": 4.56,
+          "region": "US",
+          "views": 890908
+        },
+        {
+          "title": "The Scariest Glitches In Video Games",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=w9O1NE2CSKI",
+          "score": 1.41,
+          "region": "US",
+          "views": 189132
+        },
+        {
+          "title": "Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 Best Holiday Songs",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=fOZqppr_dnY",
+          "score": 1.12,
+          "region": "US",
+          "views": 273742
+        },
+        {
+          "title": "O Holy Night 🎄 | Beautiful Irish Celtic Christmas Carol | Gaelic Whispers",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=HsJEpOH20SU",
+          "score": 0.46,
+          "region": "US",
+          "views": 233805
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "US",
+      "label": "Notícias (US)",
+      "trends": [
+        {
+          "title": "Tom Fazio pulls out of Trump's DC golf course renovation project",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/policy/sports-gaming/6290981-fazio-quits-east-potomac-project/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Watch live: Schumer, Senate Dems lay out priorities for next Congress",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/the-120/6290989-watch-live-chuck-schumer-senate-democrats-priorities-120th-congress/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Decoding Trump’s Epstein veto: Executive privilege or self-protection?",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/opinion/white-house/6289375-trump-vetoes-epstein-transparency-act/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Remembering artist, writer and filmmaker Frank Miller",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "The organization Charlie Kirk founded looks to a post-Trump future",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "US",
+      "label": "Google Trends (US)",
+      "trends": [
+        {
+          "title": "minimum wage",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=minimum wage&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "cost of living",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=cost of living&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "visa application",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visa application&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "AI automation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=AI automation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "viral trends",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=viral trends&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "moving to USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=moving to USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "start a business USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=start a business USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "passive income ideas",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=passive income ideas&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "immigration USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=immigration USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "deportation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=deportation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "br_us_connections": [
+    {
+      "topic": "trump",
+      "count": 14,
+      "score": 60.0,
+      "sample_titles": [
+        "Análise: oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
+        "ProPublica: Trump’s Cruel Deportations of Good People",
+        "Trump’s new H-1B wage rule explained: The road to a US job gets steep for Indian techies",
+        "In the fight over the Epstein files, Thomas Massie gets the last word over Trump"
+      ]
+    },
+    {
+      "topic": "epstein",
+      "count": 9,
+      "score": 62.0,
+      "sample_titles": [
+        "Análise: oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
+        "Vítimas de Epstein processam procurador após exposição de nomes",
+        "Accused MacDill AFB Bomber Called 911 To Rant About \"Epstein Pedophiles\" Running The US",
+        "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+        "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing"
+      ]
+    },
+    {
+      "topic": "trailer",
+      "count": 5,
+      "score": 9.48,
+      "sample_titles": [
+        "Jumanji - Mundo Real | Trailer Final Dublado",
+        "Avengers: Secret Wars Trailer (2027) | Marvel Studios Concept",
+        "LEÃO DO CARNAVAL E MENTIRAS: TRAILER DE NARNIA [NETFLIX, GRETA GERWIG, MERYL STREEP ASLAN]",
+        "JUMANJI: OPEN WORLD - Final Trailer (4K)",
+        "Dada Trailer | NBK | Kajal Aggarwal | Manchu Manoj | Gopichandh Malineni | Thaman"
+      ]
+    },
+    {
+      "topic": "passes",
+      "count": 4,
+      "score": 65.0,
+      "sample_titles": [
+        "Passes Navegante sem aumentos em 2027 na área de Lisboa",
+        "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+        "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+        "Senate passes $1.4 trillion farm bill delaying SNAP cuts until 2030"
+      ]
+    },
+    {
+      "topic": "federal",
+      "count": 4,
+      "score": 62.5,
+      "sample_titles": [
+        "Arrecadação federal sobe para R$ 253,9 bilhões em novembro, recorde para este mês",
+        "Ex-policial rodoviário federal é preso suspeito de apoiar o CV em MS",
+        "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+        "Large states say they won't enforce the federal hemp THC ban. How will that work?"
+      ]
+    },
+    {
+      "topic": "central",
+      "count": 4,
+      "score": 35.0,
+      "sample_titles": [
+        "Por que o Ibovespa avança mesmo com as perspectivas desanimadoras do Banco Central?",
+        "Batalha de Rap Macapá terá duelos de rima e venda de comidas típicas no Mercado Central",
+        "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
+        "European Central Bank raises rates again amid crippling inflation from Iran war"
+      ]
+    },
+    {
+      "topic": "mangione",
+      "count": 3,
+      "score": 80.0,
+      "sample_titles": [
+        "Luigi Mangione chega a tribunal em NY para ouvir sentença; juíza pode condená-lo à prisão perpétua",
+        "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+        "Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss"
+      ]
+    },
+    {
+      "topic": "luigi mangione",
+      "count": 3,
+      "score": 80.0,
+      "sample_titles": [
+        "Luigi Mangione chega a tribunal em NY para ouvir sentença; juíza pode condená-lo à prisão perpétua",
+        "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+        "Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss"
+      ]
+    },
+    {
+      "topic": "luigi",
+      "count": 3,
+      "score": 80.0,
+      "sample_titles": [
+        "Luigi Mangione chega a tribunal em NY para ouvir sentença; juíza pode condená-lo à prisão perpétua",
+        "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+        "Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss"
+      ]
+    },
+    {
+      "topic": "artificial",
+      "count": 3,
+      "score": 33.33,
+      "sample_titles": [
+        "inteligência artificial 2025",
+        "como usar inteligência artificial",
+        "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy"
+      ]
+    }
+  ],
+  "cross_platform": [
+    {
+      "topic": "viral",
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "count": 3,
+      "score": 16.7,
+      "sample_titles": [
+        "Som de Faculdade, Fernando Júnior, Pagode Viral - Ela Quer Bagunçar Minha Mente (Catxuco - Ao vivo)",
+        "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
+        "viral trends"
+      ]
+    },
+    {
+      "topic": "saúde",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 55.0,
+      "sample_titles": [
+        "Saúde: Aumento dos casos de doenças respiratórias pode impactar resultados do 4º tri?",
+        "saúde nos EUA"
+      ]
+    },
+    {
+      "topic": "dólar",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Dólar opera em leve alta, com dados do setor externo e quadro fiscal no radar; Ibovespa cai",
+        "dólar hoje"
+      ]
+    },
+    {
+      "topic": "trabalho",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Google lança Gemini Helium para acelerar a programação e o trabalho de agentes de IA",
+        "trabalho home office"
+      ]
+    },
+    {
+      "topic": "inflation",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 42.0,
+      "sample_titles": [
+        "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
+        "European Central Bank raises rates again amid crippling inflation from Iran war",
+        "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+        "Consumer sentiment rises for second consecutive month despite sticky inflation",
+        "inflation"
+      ]
+    },
+    {
+      "topic": "marvel",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 41.85,
+      "sample_titles": [
+        "Avengers: Secret Wars Trailer (2027) | Marvel Studios Concept",
+        "Pior filme da Marvel para a crítica, 'Vingadores: Doutor Destino' conquista o público"
+      ]
+    },
+    {
+      "topic": "passou",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.7,
+      "sample_titles": [
+        "Simone Mendes - PASSOU DA CONTA part. @brunoemarroneoficial (MINHAS MEMÓRIAS)",
+        "Ela passou 40 anos estudando o cérebro em Yale e descobriu por que CEOs erram mais na crise"
+      ]
+    },
+    {
+      "topic": "scariest",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.7,
+      "sample_titles": [
+        "The Scariest Glitches In Video Games",
+        "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy"
+      ]
+    },
+    {
+      "topic": "brasileiro",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 36.67,
+      "sample_titles": [
+        "Visto EB-5 terá reajuste em 2027: o que o investidor brasileiro precisa saber?",
+        "Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha: ‘Se errar no cálculo, quem paga é o povo brasileiro'",
+        "brasileiro nos EUA"
+      ]
+    },
+    {
+      "topic": "minha",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 33.37,
+      "sample_titles": [
+        "Som de Faculdade, Fernando Júnior, Pagode Viral - Ela Quer Bagunçar Minha Mente (Catxuco - Ao vivo)",
+        "Exposição 'Minha Aldeia' reúne fotografias inspiradas no cotidiano amapaense",
+        "Minha Casa, Minha Vida reduz juro e sobe teto de financiamento; veja ações que ganham"
+      ]
+    },
+    {
+      "topic": "artificial",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 33.33,
+      "sample_titles": [
+        "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
+        "inteligência artificial 2025",
+        "como usar inteligência artificial"
+      ]
+    },
+    {
+      "topic": "world",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 32.28,
+      "sample_titles": [
+        "JUMANJI: OPEN WORLD - Final Trailer (4K)",
+        "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'"
+      ]
+    },
+    {
+      "topic": "mundo",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 26.87,
+      "sample_titles": [
+        "Jumanji - Mundo Real | Trailer Final Dublado",
+        "Mundo Paralelo",
+        "Quem é Ryan Augusto, promessa do Bragantino e segundo lateral mais rápido do mundo"
+      ]
+    },
+    {
+      "topic": "viajar",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Vai passar as festas nos EUA? Veja 6 dicas para viajar com tranquilidade",
+        "quanto custa viajar para os EUA"
+      ]
+    },
+    {
+      "topic": "empresa",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Planejamento financeiro para empresários: carteira do sócio e caixa da empresa",
+        "abrir empresa nos EUA"
+      ]
+    }
+  ],
+  "niche_ideas": [
+    {
+      "main_topic": "Dólar",
+      "subtopic": "Como a alta do dólar impacta brasileiros nos EUA",
+      "why_trending": "O dólar está em leve alta devido a dados do setor externo e quadro fiscal. A valorização da moeda pode afetar a vida financeira e as remessas dos imigrantes brasileiros.",
+      "niche_angle": "Explorar como a flutuação do dólar influencia o custo de vida e as remessas para o Brasil, além de dicas para gerenciar finanças em tempos de alta.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 6,
+      "source": "G1 Economia",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/18/dolar-ibovespa.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-18T17:29:21.804195"
+    },
+    {
+      "main_topic": "Saúde",
+      "subtopic": "Aumento de doenças respiratórias nos EUA",
+      "why_trending": "Casos de doenças respiratórias estão aumentando, o que pode impactar a saúde pública e o sistema de saúde no 4º trimestre.",
+      "niche_angle": "Abordar como esse aumento pode afetar a cobertura de saúde dos imigrantes e o que eles precisam saber sobre seus direitos e opções.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 5,
+      "source": "G1 Economia",
+      "region": "US",
+      "links": [
+        "https://g1.infomoney.com.br/mercados/saude-aumento-dos-casos-de-doencas-respiratorias-pode-impactar-resultados-do-4o-tri/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-18T17:29:21.804203"
+    },
+    {
+      "main_topic": "IA",
+      "subtopic": "Como usar IA para acelerar a carreira nos EUA",
+      "why_trending": "Google lançou ferramentas de IA que prometem otimizar o trabalho e a programação, refletindo uma tendência crescente de automação.",
+      "niche_angle": "Mostrar como imigrantes brasileiros podem utilizar essas ferramentas de IA para aumentar a produtividade e se destacar no mercado de trabalho americano.",
+      "video_format": "both",
+      "urgency": "medium",
+      "ease": 7,
+      "source": "Exame",
+      "region": "US",
+      "links": [
+        "https://exame.com/inteligencia-artificial/google-lanca-gemini-helium-para-acelerar-a-programacao-e-o-trabalho-de-agentes-de-ia/"
+      ],
+      "platforms": [
+        "news",
+        "rss"
+      ],
+      "collected_at": "2026-12-18T17:29:21.804208"
+    },
+    {
+      "main_topic": "Trabalho",
+      "subtopic": "O futuro do trabalho home office nos EUA",
+      "why_trending": "O home office continua em alta, e novas ferramentas estão sendo lançadas para melhorar a experiência de trabalho remoto.",
+      "niche_angle": "Discutir como brasileiros imigrantes podem se adaptar e prosperar no cenário de trabalho remoto, incluindo dicas práticas e experiências reais.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "G1 Economia",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/18/google-lanca-gemini-helium-para-acelerar-a-programacao-e-o-trabalho-de-agentes-de-ia/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-18T17:29:21.804213"
+    },
+    {
+      "main_topic": "Economia",
+      "subtopic": "Como a inflação afeta os brasileiros nos EUA",
+      "why_trending": "A inflação está se tornando uma preocupação global, impactando preços e custo de vida, especialmente em momentos de crise internacional.",
+      "niche_angle": "Explorar como a inflação nos EUA pode afetar o custo de vida dos brasileiros imigrantes e o que eles podem fazer para se proteger financeiramente.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "G1 Economia",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/18/inflacao-economica.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-18T17:29:21.804217"
+    },
+    {
+      "main_topic": "Direitos dos imigrantes",
+      "subtopic": "Mudanças nas leis de imigração nos EUA",
+      "why_trending": "Mudanças nas políticas de imigração estão sempre sob debate, especialmente com novas administrações e legislações propostas.",
+      "niche_angle": "Discutir as implicações das reformas de imigração para brasileiros nos EUA, incluindo como se preparar e quais direitos podem estar em risco.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 4,
+      "source": "G1 Mundo",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/mundo/noticia/2026/12/18/mudancas-imigracao-eua.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-18T17:29:21.804223"
+    },
+    {
+      "main_topic": "Negócios",
+      "subtopic": "Como abrir um negócio nos EUA",
+      "why_trending": "O empreendedorismo entre imigrantes está crescendo e há muitas oportunidades, especialmente em tempos de crise.",
+      "niche_angle": "Fornecer um guia prático sobre como brasileiros podem abrir e gerenciar um negócio nos EUA, incluindo erros comuns a evitar.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "G1 Economia",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/18/abrindo-empresa-eua.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-18T17:29:21.804226"
+    },
+    {
+      "main_topic": "Estudos",
+      "subtopic": "Como financiar estudos nos EUA",
+      "why_trending": "O investimento em educação está em alta, e opções de financiamento estão sendo discutidas amplamente.",
+      "niche_angle": "Discutir opções de financiamento para brasileiros que desejam estudar nos EUA, incluindo bolsas e programas específicos para imigrantes.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "G1 Educação",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/educacao/noticia/2026/12/18/financiamento-estudos-eua.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-18T17:29:21.804234"
+    },
+    {
+      "main_topic": "Viagem",
+      "subtopic": "Dicas para viajar nos EUA",
+      "why_trending": "O turismo interno está crescendo à medida que as restrições diminuem e as pessoas buscam explorar mais o país.",
+      "niche_angle": "Fornecer dicas práticas para brasileiros que desejam viajar dentro dos EUA, incluindo custos e melhores épocas para visitar.",
+      "video_format": "both",
+      "urgency": "low",
+      "ease": 4,
+      "source": "G1 Viagem",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/viagem/noticia/2026/12/18/dicas-viagem-eua.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-18T17:29:21.804238"
+    }
+  ]
+}

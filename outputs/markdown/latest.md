@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 17/12/2026 17:45 UTC
+# 📊 Tendências em Alta — 18/12/2026 17:29 UTC
 
-**Run:** `50117330332` | **BR:** 30 trends | **US:** 29 trends | **Nicho:** 9 ideias
+**Run:** `50349665682` | **BR:** 30 trends | **US:** 26 trends | **Nicho:** 9 ideias
 
 
 ---
@@ -11,29 +11,29 @@
 
 #### 📺 YouTube (BR) — Top 10
 
- 1. Stray Kids "Irreplaceable" M/V · [https://youtube.com/watch?v=yiCVIT5q3Uw](https://youtube.com/watch?v=yiCVIT5q3Uw)
- 2. LIVE BENEFICENTE DO MUNDO TORAJO !!! · [https://youtube.com/watch?v=aBbmuPEXcY8](https://youtube.com/watch?v=aBbmuPEXcY8)
- 3. Flatbed Truck Mcqueen | Transportation with Truck - Pothole vs Car # - BeamNG.Drive · [https://youtube.com/watch?v=1N4mObhDMI8](https://youtube.com/watch?v=1N4mObhDMI8)
- 4. A MAIOR RESENHA DAS AMÉRICAS AO VIVO | VERÃO AGROPLAY & RESENHA DOS AMIGOS! · [https://youtube.com/watch?v=J1IzMlgkjSw](https://youtube.com/watch?v=J1IzMlgkjSw)
- 5. TENTAMOS ESCALAR A MONTANHA MAIS DIFÍCIL DO MUNDO! *impossível · [https://youtube.com/watch?v=BLe_35P0EHo](https://youtube.com/watch?v=BLe_35P0EHo)
- 6. O Senhor dos Anéis: A Caçada por Gollum l Teaser Trailer Oficial · [https://youtube.com/watch?v=A2Ur4-YP-o4](https://youtube.com/watch?v=A2Ur4-YP-o4)
- 7. Racionais MC's, Mano Brown - O Chefe II (Se Eles Dizem) [Clipe Oficial] · [https://youtube.com/watch?v=cQXuZ6RxdU0](https://youtube.com/watch?v=cQXuZ6RxdU0)
- 8. Bruno Mars - When I Was Your Man (Lyrics) · [https://youtube.com/watch?v=J1Z-DxQQ9Co](https://youtube.com/watch?v=J1Z-DxQQ9Co)
- 9. Esconde Esconde no Gilla Vr é BRUTAL! · [https://youtube.com/watch?v=u8w5j3kA82s](https://youtube.com/watch?v=u8w5j3kA82s)
-10. Ferrugem - A Loba (Legado: Ferrugem Canta Alcione) · [https://youtube.com/watch?v=TpxDbf0dHl0](https://youtube.com/watch?v=TpxDbf0dHl0)
+ 1. TENTAMOS BEBER O MAR INTEIRO COM UM CANUDINHO!!! *missão impossível · [https://youtube.com/watch?v=RvILagOtlk0](https://youtube.com/watch?v=RvILagOtlk0)
+ 2. Avengers: Secret Wars Trailer (2027) | Marvel Studios Concept · [https://youtube.com/watch?v=TBM17fwnp3U](https://youtube.com/watch?v=TBM17fwnp3U)
+ 3. RESENHA DAS RESENHAS - Videoclipe Oficial · [https://youtube.com/watch?v=2_k3Z0QY9zY](https://youtube.com/watch?v=2_k3Z0QY9zY)
+ 4. Simone Mendes - PASSOU DA CONTA part. @brunoemarroneoficial (MINHAS MEMÓRIAS) · [https://youtube.com/watch?v=xnuWLmWmkyQ](https://youtube.com/watch?v=xnuWLmWmkyQ)
+ 5. Me Nega Me Querendo Part. @anacastelaoficial (Muierada Ao Vivo) · [https://youtube.com/watch?v=yur-CmL40DY](https://youtube.com/watch?v=yur-CmL40DY)
+ 6. POV: Seu primeiro dia na escola com ELA... · [https://youtube.com/watch?v=kqInLsGbu84](https://youtube.com/watch?v=kqInLsGbu84)
+ 7. Jumanji - Mundo Real | Trailer Final Dublado · [https://youtube.com/watch?v=iZAnuawgo6E](https://youtube.com/watch?v=iZAnuawgo6E)
+ 8. LEÃO DO CARNAVAL E MENTIRAS: TRAILER DE NARNIA [NETFLIX, GRETA GERWIG, MERYL STREEP ASLAN] · [https://youtube.com/watch?v=clGMn4uD3nQ](https://youtube.com/watch?v=clGMn4uD3nQ)
+ 9. Victor & Leo - Borboletas (Ao Vivo no Morumbis) · [https://youtube.com/watch?v=jQNuK5VODuk](https://youtube.com/watch?v=jQNuK5VODuk)
+10. Arrocha dos Crias #1 - A Melhor Resenha do RJ | Hits do Funk · [https://youtube.com/watch?v=juWLHjHngO4](https://youtube.com/watch?v=juWLHjHngO4)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. Deputado argentino veterano da guerra das Malvinas rasga bandeira britânica · [https://g1.globo.com/mundo/noticia/2026/12/17/deputado-argentino-rasga-bandeira-britanica-durante-sessao-parlamentar.ghtml](https://g1.globo.com/mundo/noticia/2026/12/17/deputado-argentino-rasga-bandeira-britanica-durante-sessao-parlamentar.ghtml)
- 2. Romênia acusa Rússia de planejar sabotagem contra base aérea da Otan · [https://g1.globo.com/mundo/noticia/2026/12/17/romenia-acusa-russia-recrutar-sabotadores-ataque-hibrido-base-aerea-otan.ghtml](https://g1.globo.com/mundo/noticia/2026/12/17/romenia-acusa-russia-recrutar-sabotadores-ataque-hibrido-base-aerea-otan.ghtml)
- 3. Câmara dos EUA derruba veto de Trump à divulgação de arquivos do caso Epstein · [https://www.infomoney.com.br/mercados/camara-dos-eua-derruba-veto-de-trump-a-divulgacao-de-arquivos-do-caso-epstein/](https://www.infomoney.com.br/mercados/camara-dos-eua-derruba-veto-de-trump-a-divulgacao-de-arquivos-do-caso-epstein/)
- 4. TSE forma maioria para barrar candidatura de Deltan; Mendonça pede vista · [https://www.infomoney.com.br/politica/tse-forma-maioria-para-barrar-candidatura-de-deltan-mendonca-pede-vista/](https://www.infomoney.com.br/politica/tse-forma-maioria-para-barrar-candidatura-de-deltan-mendonca-pede-vista/)
- 5. Quase metade das PMEs substituiu parte da mão de obra por tecnologia, diz pesquisa · [https://www.infomoney.com.br/business/quase-metade-das-pmes-substituiu-parte-da-mao-de-obra-por-tecnologia-diz-pesquisa/](https://www.infomoney.com.br/business/quase-metade-das-pmes-substituiu-parte-da-mao-de-obra-por-tecnologia-diz-pesquisa/)
- 6. População dos EUA tem menor crescimento da história após queda na imigração · [https://www.infomoney.com.br/mundo/populacao-dos-eua-tem-menor-crescimento-da-historia-apos-queda-na-imigracao/](https://www.infomoney.com.br/mundo/populacao-dos-eua-tem-menor-crescimento-da-historia-apos-queda-na-imigracao/)
- 7. José Sarney está internado com pneumonia e Insuficiência cardíaca · [https://www.infomoney.com.br/politica/jose-sarney-esta-internado-com-pneumonia-e-insuficiencia-cardiaca/](https://www.infomoney.com.br/politica/jose-sarney-esta-internado-com-pneumonia-e-insuficiencia-cardiaca/)
- 8. Trabuco irá trazer a Lula outras possibilidades de medidas de ajuste, afirma Durigan · [https://www.infomoney.com.br/politica/trabuco-ira-trazer-a-lula-outras-possibilidades-de-medidas-de-ajuste-afirma-durigan/](https://www.infomoney.com.br/politica/trabuco-ira-trazer-a-lula-outras-possibilidades-de-medidas-de-ajuste-afirma-durigan/)
- 9. Axia (AXIA3) está barata? JPMorgan vê dividendos acima de 12% nos próximos anos · [https://www.infomoney.com.br/mercados/axia-axia3-esta-barata-jpmorgan-ve-dividendos-acima-de-12-nos-proximos-anos/](https://www.infomoney.com.br/mercados/axia-axia3-esta-barata-jpmorgan-ve-dividendos-acima-de-12-nos-proximos-anos/)
-10. Teto Simples Nacional: Durigan estima impacto de até R$ 100 bilhões com ampliação do limite de faturamento · [https://g1.globo.com/politica/noticia/2026/12/17/teto-simples-nacional-durigan-estima-impacto-de-ate-r-100-bilhoes-com-ampliacao-do-limite-de-faturamento.ghtml](https://g1.globo.com/politica/noticia/2026/12/17/teto-simples-nacional-durigan-estima-impacto-de-ate-r-100-bilhoes-com-ampliacao-do-limite-de-faturamento.ghtml)
+ 1. Exército dos EUA traça plano para operação militar em Cuba, diz TV; Havana diz ter reforçado defesas · [https://g1.globo.com/mundo/noticia/2026/12/18/exercito-eua-planeja-operacao-militar-cuba-diz-tv-havana-reforca-defesas.ghtml](https://g1.globo.com/mundo/noticia/2026/12/18/exercito-eua-planeja-operacao-militar-cuba-diz-tv-havana-reforca-defesas.ghtml)
+ 2. Luigi Mangione chega a tribunal em NY para ouvir sentença; juíza pode condená-lo à prisão perpétua · [https://g1.globo.com/mundo/noticia/2026/12/18/luigi-mangione-sentenca.ghtml](https://g1.globo.com/mundo/noticia/2026/12/18/luigi-mangione-sentenca.ghtml)
+ 3. Menos IA, mais Europa: por que analistas apostam nas Bolsas da região para 2027? · [https://www.infomoney.com.br/mercados/menos-ia-mais-europa-por-que-analistas-apostam-nas-bolsas-da-regiao-para-2027/](https://www.infomoney.com.br/mercados/menos-ia-mais-europa-por-que-analistas-apostam-nas-bolsas-da-regiao-para-2027/)
+ 4. IPVA 2027: em quantas vezes dá para parcelar? Veja o que funciona em seu estado · [https://www.infomoney.com.br/minhas-financas/ipva-2027-em-quantas-vezes-da-para-parcelar/](https://www.infomoney.com.br/minhas-financas/ipva-2027-em-quantas-vezes-da-para-parcelar/)
+ 5. Tarcísio de Freitas é diplomado em novo mandato como governador de SP · [https://www.infomoney.com.br/politica/tarcisio-de-freitas-e-diplomado-em-novo-mandato-como-governador-de-sp/](https://www.infomoney.com.br/politica/tarcisio-de-freitas-e-diplomado-em-novo-mandato-como-governador-de-sp/)
+ 6. Saúde: Aumento dos casos de doenças respiratórias pode impactar resultados do 4º tri? · [https://www.infomoney.com.br/mercados/saude-aumento-dos-casos-de-doencas-respiratorias-pode-impactar-resultados-do-4o-tri/](https://www.infomoney.com.br/mercados/saude-aumento-dos-casos-de-doencas-respiratorias-pode-impactar-resultados-do-4o-tri/)
+ 7. Grandes aportes em VGBL “praticamente acabaram” após IOF, diz Bradesco · [https://www.infomoney.com.br/minhas-financas/vgbl-aportes-acima-isencao-iof-bradesco/](https://www.infomoney.com.br/minhas-financas/vgbl-aportes-acima-isencao-iof-bradesco/)
+ 8. Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha: ‘Se errar no cálculo, quem paga é o povo brasileiro' · [https://g1.globo.com/politica/noticia/2026/12/18/ao-lado-de-trabuco-lula-diz-que-ninguem-pode-gastar-mais-do-que-ganha-se-errar-no-calculo-quem-paga-e-o-povo-brasileiro.ghtml](https://g1.globo.com/politica/noticia/2026/12/18/ao-lado-de-trabuco-lula-diz-que-ninguem-pode-gastar-mais-do-que-ganha-se-errar-no-calculo-quem-paga-e-o-povo-brasileiro.ghtml)
+ 9. Lula sanciona lei que amplia incentivos fiscais e beneficia catadores de recicláveis · [https://g1.globo.com/politica/noticia/2026/12/18/lula-sanciona-projeto-de-lei-que-preve-isencao-de-impostos-para-catadores.ghtml](https://g1.globo.com/politica/noticia/2026/12/18/lula-sanciona-projeto-de-lei-que-preve-isencao-de-impostos-para-catadores.ghtml)
+10. Raízen conclui recuperação extrajudicial de R$ 61,4 bilhões e prepara divisão de negócios · [https://g1.globo.com/economia/noticia/2026/12/18/raizen-conclui-recuperacao-extrajudicial-e-abre-caminho-para-separar-negocios-de-energia-e-combustiveis.ghtml](https://g1.globo.com/economia/noticia/2026/12/18/raizen-conclui-recuperacao-extrajudicial-e-abre-caminho-para-separar-negocios-de-energia-e-combustiveis.ghtml)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -54,30 +54,27 @@
 ### 🇺🇸 EUA — Tendências Gerais
 
 
-#### 📺 YouTube (US) — Top 9
+#### 📺 YouTube (US) — Top 6
 
- 1. KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26 · [https://youtube.com/watch?v=ICA0FzFn1eE](https://youtube.com/watch?v=ICA0FzFn1eE)
- 2. JUGAMOS EL PRIMER JUEGO DE ROXY · [https://youtube.com/watch?v=BTKSfwDOd0A](https://youtube.com/watch?v=BTKSfwDOd0A)
- 3. Dada Trailer | NBK | Kajal Aggarwal | Manchu Manoj | Gopichandh Malineni | Thaman · [https://youtube.com/watch?v=xxscwO4JyFQ](https://youtube.com/watch?v=xxscwO4JyFQ)
- 4. JYNXZI ROAD TO 1000 ELO ft. GOTHAMCHESS · [https://youtube.com/watch?v=RLFX7CncawA](https://youtube.com/watch?v=RLFX7CncawA)
- 5. We Are So Back · [https://youtube.com/watch?v=pJnAb7qFNMA](https://youtube.com/watch?v=pJnAb7qFNMA)
- 6. Dimension 20: Heroless Trailer [Dropout Exclusive Series] · [https://youtube.com/watch?v=1-7sHmsfgvk](https://youtube.com/watch?v=1-7sHmsfgvk)
- 7. Honest Trailers | Clayface · [https://youtube.com/watch?v=6Z8lrD1myeU](https://youtube.com/watch?v=6Z8lrD1myeU)
- 8. Geoff Keighley Asked Star Wars: Knights of the Old Republic Makers To Pay After Trailer Leaked · [https://youtube.com/watch?v=7EHxyNogJ5U](https://youtube.com/watch?v=7EHxyNogJ5U)
- 9. Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2027 · [https://youtube.com/watch?v=Ob1jJfb5RDA](https://youtube.com/watch?v=Ob1jJfb5RDA)
+ 1. Dada Trailer | NBK | Kajal Aggarwal | Manchu Manoj | Gopichandh Malineni | Thaman · [https://youtube.com/watch?v=xxscwO4JyFQ](https://youtube.com/watch?v=xxscwO4JyFQ)
+ 2. MAGNUS CARLSEN: 5000 ELO  · [https://youtube.com/watch?v=yrnQaijeZJc](https://youtube.com/watch?v=yrnQaijeZJc)
+ 3. JUMANJI: OPEN WORLD - Final Trailer (4K) · [https://youtube.com/watch?v=SLiWA0DIMQw](https://youtube.com/watch?v=SLiWA0DIMQw)
+ 4. The Scariest Glitches In Video Games · [https://youtube.com/watch?v=w9O1NE2CSKI](https://youtube.com/watch?v=w9O1NE2CSKI)
+ 5. Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 Best Holiday Songs · [https://youtube.com/watch?v=fOZqppr_dnY](https://youtube.com/watch?v=fOZqppr_dnY)
+ 6. O Holy Night 🎄 | Beautiful Irish Celtic Christmas Carol | Gaelic Whispers · [https://youtube.com/watch?v=HsJEpOH20SU](https://youtube.com/watch?v=HsJEpOH20SU)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. AG Blanche says he has no knowledge on Alice Huang indictment · [https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony](https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony)
- 2. Lutnick stands ground, blasts media in heated Nvidia hearing · [https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick](https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick)
- 3. Anthropic reveals trove of biological targets identified by AI · [https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science](https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science)
- 4. What happens if ICE officer in fatal Alex Pretti shooting doesn't turn himself in? · [https://thehill.com/homenews/state-watch/6288177-texas-extradition-icu-nurse/](https://thehill.com/homenews/state-watch/6288177-texas-extradition-icu-nurse/)
- 5. Biographer knocks McConnell: 'Goal was power for power's sake' · [https://thehill.com/homenews/senate/6288215-mcconnell-power-for-powers-sake/](https://thehill.com/homenews/senate/6288215-mcconnell-power-for-powers-sake/)
- 6. Senate won't vote on Trump's controversial government watchdog nominee Eric Ueland · [https://thehill.com/homenews/senate/6288165-senate-omits-ueland-gao-vote/](https://thehill.com/homenews/senate/6288165-senate-omits-ueland-gao-vote/)
- 7. Live updates: House overrides Trump veto on Epstein bill; Lutnick clashes with Senate Republicans, Democrats · [https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/](https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/)
- 8. US population grew at slowest rate in history amid Trump immigration crackdown · [https://thehill.com/homenews/administration/6288110-us-population-growth-census-trump-immigration-crackdown-florida-texas-california/](https://thehill.com/homenews/administration/6288110-us-population-growth-census-trump-immigration-crackdown-florida-texas-california/)
- 9. These are the 5 Republicans who backed Trump’s veto of the Epstein bill · [https://thehill.com/homenews/house/6288144-trump-epstein-bill-veto-override-5-republicans-opposed/](https://thehill.com/homenews/house/6288144-trump-epstein-bill-veto-override-5-republicans-opposed/)
-10. El-Sayed 'waiting to see' how 2028 field evolves · [https://thehill.com/homenews/campaign/6288063-el-sayed-waiting-2028-field/](https://thehill.com/homenews/campaign/6288063-el-sayed-waiting-2028-field/)
+ 1. Tom Fazio pulls out of Trump's DC golf course renovation project · [https://thehill.com/policy/sports-gaming/6290981-fazio-quits-east-potomac-project/](https://thehill.com/policy/sports-gaming/6290981-fazio-quits-east-potomac-project/)
+ 2. Watch live: Schumer, Senate Dems lay out priorities for next Congress · [https://thehill.com/the-120/6290989-watch-live-chuck-schumer-senate-democrats-priorities-120th-congress/](https://thehill.com/the-120/6290989-watch-live-chuck-schumer-senate-democrats-priorities-120th-congress/)
+ 3. Decoding Trump’s Epstein veto: Executive privilege or self-protection? · [https://thehill.com/opinion/white-house/6289375-trump-vetoes-epstein-transparency-act/](https://thehill.com/opinion/white-house/6289375-trump-vetoes-epstein-transparency-act/)
+ 4. Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts · [https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts](https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts)
+ 5. Is cheaper gasoline on the way? Congress votes to make E15 legal year-round · [https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill](https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill)
+ 6. In the fight over the Epstein files, Thomas Massie gets the last word over Trump · [https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override](https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override)
+ 7. Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk · [https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk](https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk)
+ 8. 'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy · [https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt](https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt)
+ 9. Remembering artist, writer and filmmaker Frank Miller · [https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller](https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller)
+10. The organization Charlie Kirk founded looks to a post-Trump future · [https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future](https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -99,12 +96,12 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🟠 🎬 | **Imigração** | Menor crescimento populacional nos EUA e suas consequências | A população dos EUA está crescendo na taxa mais baixa da história devido à queda na imigração, o que afeta políticas e o |
-| 2 🟠 🎬 | **Imigração** | Mais imigrantes deixam os EUA do que entram | Dados recentes mostram que pela primeira vez em quase 100 anos, mais imigrantes estão saindo dos EUA do que entrando, o  |
-| 3 🟡 🎬 | **Economia & Mercado** | Impacto da inflação nos EUA | A inflação continua a ser uma preocupação para a economia americana, com previsões de aumento nos próximos anos, impacta |
-| 4 🟡 🎬 | **Negócios & Dinheiro** | Como abrir uma empresa nos EUA | O interesse em empreendedorismo e abertura de empresas nos EUA tem crescido, especialmente entre imigrantes que buscam n |
-| 5 🟡 🎯 | **Viagem** | Dicas para viajar tranquilamente nos EUA | Com a alta na procura por viagens, especialmente durante feriados, é essencial oferecer dicas para uma experiência segur |
-| 6 🟡 🎬 | **Finanças** | Dólar e seu impacto no custo de vida | A flutuação do dólar está constantemente afetando o custo de vida nos EUA e o envio de remessas para o Brasil. |
-| 7 🟡 🎬 | **Tecnologia** | Uso de IA em negócios | Com o aumento do uso de tecnologia, muitas pequenas e médias empresas estão adotando IA para otimizar operações. |
-| 8 🟡 🎬 | **Direito & Legal** | Entendendo o sistema de imigração dos EUA | As mudanças nas leis de imigração estão gerando incertezas e desinformação entre os imigrantes. |
-| 9 🟢 ⚡ | **Entretenimento** | Memes sobre vida nos EUA | Os memes continuam sendo uma forma popular de expressão e humor, especialmente entre imigrantes. |
+| 1 🟠 🎬 | **Dólar** | Como a alta do dólar impacta brasileiros nos EUA | O dólar está em leve alta devido a dados do setor externo e quadro fiscal. A valorização da moeda pode afetar a vida fin |
+| 2 🟠 🎬 | **Saúde** | Aumento de doenças respiratórias nos EUA | Casos de doenças respiratórias estão aumentando, o que pode impactar a saúde pública e o sistema de saúde no 4º trimestr |
+| 3 🟡 🎯 | **IA** | Como usar IA para acelerar a carreira nos EUA | Google lançou ferramentas de IA que prometem otimizar o trabalho e a programação, refletindo uma tendência crescente de  |
+| 4 🟡 🎬 | **Trabalho** | O futuro do trabalho home office nos EUA | O home office continua em alta, e novas ferramentas estão sendo lançadas para melhorar a experiência de trabalho remoto. |
+| 5 🟡 🎬 | **Economia** | Como a inflação afeta os brasileiros nos EUA | A inflação está se tornando uma preocupação global, impactando preços e custo de vida, especialmente em momentos de cris |
+| 6 🟡 🎬 | **Direitos dos imigrantes** | Mudanças nas leis de imigração nos EUA | Mudanças nas políticas de imigração estão sempre sob debate, especialmente com novas administrações e legislações propos |
+| 7 🟡 🎬 | **Negócios** | Como abrir um negócio nos EUA | O empreendedorismo entre imigrantes está crescendo e há muitas oportunidades, especialmente em tempos de crise. |
+| 8 🟡 🎬 | **Estudos** | Como financiar estudos nos EUA | O investimento em educação está em alta, e opções de financiamento estão sendo discutidas amplamente. |
+| 9 🟢 🎯 | **Viagem** | Dicas para viajar nos EUA | O turismo interno está crescendo à medida que as restrições diminuem e as pessoas buscam explorar mais o país. |
