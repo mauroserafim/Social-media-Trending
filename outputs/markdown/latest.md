@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 18/12/2026 17:29 UTC
+# 📊 Tendências em Alta — 19/12/2026 16:39 UTC
 
-**Run:** `50349665682` | **BR:** 30 trends | **US:** 26 trends | **Nicho:** 9 ideias
+**Run:** `50512191152` | **BR:** 30 trends | **US:** 27 trends | **Nicho:** 9 ideias
 
 
 ---
@@ -11,29 +11,29 @@
 
 #### 📺 YouTube (BR) — Top 10
 
- 1. TENTAMOS BEBER O MAR INTEIRO COM UM CANUDINHO!!! *missão impossível · [https://youtube.com/watch?v=RvILagOtlk0](https://youtube.com/watch?v=RvILagOtlk0)
- 2. Avengers: Secret Wars Trailer (2027) | Marvel Studios Concept · [https://youtube.com/watch?v=TBM17fwnp3U](https://youtube.com/watch?v=TBM17fwnp3U)
- 3. RESENHA DAS RESENHAS - Videoclipe Oficial · [https://youtube.com/watch?v=2_k3Z0QY9zY](https://youtube.com/watch?v=2_k3Z0QY9zY)
- 4. Simone Mendes - PASSOU DA CONTA part. @brunoemarroneoficial (MINHAS MEMÓRIAS) · [https://youtube.com/watch?v=xnuWLmWmkyQ](https://youtube.com/watch?v=xnuWLmWmkyQ)
- 5. Me Nega Me Querendo Part. @anacastelaoficial (Muierada Ao Vivo) · [https://youtube.com/watch?v=yur-CmL40DY](https://youtube.com/watch?v=yur-CmL40DY)
- 6. POV: Seu primeiro dia na escola com ELA... · [https://youtube.com/watch?v=kqInLsGbu84](https://youtube.com/watch?v=kqInLsGbu84)
- 7. Jumanji - Mundo Real | Trailer Final Dublado · [https://youtube.com/watch?v=iZAnuawgo6E](https://youtube.com/watch?v=iZAnuawgo6E)
- 8. LEÃO DO CARNAVAL E MENTIRAS: TRAILER DE NARNIA [NETFLIX, GRETA GERWIG, MERYL STREEP ASLAN] · [https://youtube.com/watch?v=clGMn4uD3nQ](https://youtube.com/watch?v=clGMn4uD3nQ)
- 9. Victor & Leo - Borboletas (Ao Vivo no Morumbis) · [https://youtube.com/watch?v=jQNuK5VODuk](https://youtube.com/watch?v=jQNuK5VODuk)
-10. Arrocha dos Crias #1 - A Melhor Resenha do RJ | Hits do Funk · [https://youtube.com/watch?v=juWLHjHngO4](https://youtube.com/watch?v=juWLHjHngO4)
+ 1. skibidi toilet 83 (full episode) · [https://youtube.com/watch?v=VPlMOXbyJ5c](https://youtube.com/watch?v=VPlMOXbyJ5c)
+ 2. Kagurabachi | Official Trailer | Crunchyroll · [https://youtube.com/watch?v=h3oz5l1aq2I](https://youtube.com/watch?v=h3oz5l1aq2I)
+ 3. FINALMENTE DERROTAMOS A MOMMY LONG LEGS!!! *Poppy Play Time 2 · [https://youtube.com/watch?v=HeIV8Jfev6E](https://youtube.com/watch?v=HeIV8Jfev6E)
+ 4. Grupo Menos é Mais - Cadê a Localização (TRILHA - Ao Vivo) · [https://youtube.com/watch?v=qi9uWKKbFnk](https://youtube.com/watch?v=qi9uWKKbFnk)
+ 5. RESENHA DAS RESENHAS - Videoclipe Oficial · [https://youtube.com/watch?v=2_k3Z0QY9zY](https://youtube.com/watch?v=2_k3Z0QY9zY)
+ 6. Mariana Fagundes, Netto Brito - Cê Tá Por Um Oi - #DVD2026 · [https://youtube.com/watch?v=6fEAm3ltGIc](https://youtube.com/watch?v=6fEAm3ltGIc)
+ 7. Hugo e Guilherme - Não Miava Só Pra Mim | Colecionando Momentos 💠 · [https://youtube.com/watch?v=v1-wnNY0dbI](https://youtube.com/watch?v=v1-wnNY0dbI)
+ 8. SOMOS CAMPEÕES DO MUNDO! | VLOG FURIA NO MAJOR SINGAPURA 2026 · [https://youtube.com/watch?v=C74zNXjbkBI](https://youtube.com/watch?v=C74zNXjbkBI)
+ 9. Simone Mendes - PASSOU DA CONTA part. @brunoemarroneoficial (MINHAS MEMÓRIAS) · [https://youtube.com/watch?v=xnuWLmWmkyQ](https://youtube.com/watch?v=xnuWLmWmkyQ)
+10. 7 Minutoz e Onni - DESTINO | Doutor Destino (Marvel) · [https://youtube.com/watch?v=m_Vv-PFdYBQ](https://youtube.com/watch?v=m_Vv-PFdYBQ)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. Exército dos EUA traça plano para operação militar em Cuba, diz TV; Havana diz ter reforçado defesas · [https://g1.globo.com/mundo/noticia/2026/12/18/exercito-eua-planeja-operacao-militar-cuba-diz-tv-havana-reforca-defesas.ghtml](https://g1.globo.com/mundo/noticia/2026/12/18/exercito-eua-planeja-operacao-militar-cuba-diz-tv-havana-reforca-defesas.ghtml)
- 2. Luigi Mangione chega a tribunal em NY para ouvir sentença; juíza pode condená-lo à prisão perpétua · [https://g1.globo.com/mundo/noticia/2026/12/18/luigi-mangione-sentenca.ghtml](https://g1.globo.com/mundo/noticia/2026/12/18/luigi-mangione-sentenca.ghtml)
- 3. Menos IA, mais Europa: por que analistas apostam nas Bolsas da região para 2027? · [https://www.infomoney.com.br/mercados/menos-ia-mais-europa-por-que-analistas-apostam-nas-bolsas-da-regiao-para-2027/](https://www.infomoney.com.br/mercados/menos-ia-mais-europa-por-que-analistas-apostam-nas-bolsas-da-regiao-para-2027/)
- 4. IPVA 2027: em quantas vezes dá para parcelar? Veja o que funciona em seu estado · [https://www.infomoney.com.br/minhas-financas/ipva-2027-em-quantas-vezes-da-para-parcelar/](https://www.infomoney.com.br/minhas-financas/ipva-2027-em-quantas-vezes-da-para-parcelar/)
- 5. Tarcísio de Freitas é diplomado em novo mandato como governador de SP · [https://www.infomoney.com.br/politica/tarcisio-de-freitas-e-diplomado-em-novo-mandato-como-governador-de-sp/](https://www.infomoney.com.br/politica/tarcisio-de-freitas-e-diplomado-em-novo-mandato-como-governador-de-sp/)
- 6. Saúde: Aumento dos casos de doenças respiratórias pode impactar resultados do 4º tri? · [https://www.infomoney.com.br/mercados/saude-aumento-dos-casos-de-doencas-respiratorias-pode-impactar-resultados-do-4o-tri/](https://www.infomoney.com.br/mercados/saude-aumento-dos-casos-de-doencas-respiratorias-pode-impactar-resultados-do-4o-tri/)
- 7. Grandes aportes em VGBL “praticamente acabaram” após IOF, diz Bradesco · [https://www.infomoney.com.br/minhas-financas/vgbl-aportes-acima-isencao-iof-bradesco/](https://www.infomoney.com.br/minhas-financas/vgbl-aportes-acima-isencao-iof-bradesco/)
- 8. Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha: ‘Se errar no cálculo, quem paga é o povo brasileiro' · [https://g1.globo.com/politica/noticia/2026/12/18/ao-lado-de-trabuco-lula-diz-que-ninguem-pode-gastar-mais-do-que-ganha-se-errar-no-calculo-quem-paga-e-o-povo-brasileiro.ghtml](https://g1.globo.com/politica/noticia/2026/12/18/ao-lado-de-trabuco-lula-diz-que-ninguem-pode-gastar-mais-do-que-ganha-se-errar-no-calculo-quem-paga-e-o-povo-brasileiro.ghtml)
- 9. Lula sanciona lei que amplia incentivos fiscais e beneficia catadores de recicláveis · [https://g1.globo.com/politica/noticia/2026/12/18/lula-sanciona-projeto-de-lei-que-preve-isencao-de-impostos-para-catadores.ghtml](https://g1.globo.com/politica/noticia/2026/12/18/lula-sanciona-projeto-de-lei-que-preve-isencao-de-impostos-para-catadores.ghtml)
-10. Raízen conclui recuperação extrajudicial de R$ 61,4 bilhões e prepara divisão de negócios · [https://g1.globo.com/economia/noticia/2026/12/18/raizen-conclui-recuperacao-extrajudicial-e-abre-caminho-para-separar-negocios-de-energia-e-combustiveis.ghtml](https://g1.globo.com/economia/noticia/2026/12/18/raizen-conclui-recuperacao-extrajudicial-e-abre-caminho-para-separar-negocios-de-energia-e-combustiveis.ghtml)
+ 1. 'Um menino narcisista e mimado': o desabafo da viúva de executivo morto por Luigi Mangione durante julgamento · [https://g1.globo.com/mundo/noticia/2026/12/19/um-menino-narcisista-e-mimado-o-desabafo-da-viuva-de-executivo-morto-por-luigi-mangione-durante-julgamento.ghtml](https://g1.globo.com/mundo/noticia/2026/12/19/um-menino-narcisista-e-mimado-o-desabafo-da-viuva-de-executivo-morto-por-luigi-mangione-durante-julgamento.ghtml)
+ 2. Número de mortos sobe para 50 na explosão em uma mina na Índia · [https://www.infomoney.com.br/mundo/numero-de-mortos-sobe-para-50-na-explosao-em-uma-mina-na-india/](https://www.infomoney.com.br/mundo/numero-de-mortos-sobe-para-50-na-explosao-em-uma-mina-na-india/)
+ 3. Presidente da Romênia condena ataques russos a navios mercantes no Mar Negro · [https://www.infomoney.com.br/mundo/presidente-da-romenia-condena-ataques-russos-a-navios-mercantes-no-mar-negro/](https://www.infomoney.com.br/mundo/presidente-da-romenia-condena-ataques-russos-a-navios-mercantes-no-mar-negro/)
+ 4. Anthropic restringe uso do Claude para pesquisa de modelos de IA para evitar riscos · [https://www.infomoney.com.br/business/anthropic-restringe-uso-do-claude-para-pesquisa-de-modelos-de-ia-para-evitar-riscos/](https://www.infomoney.com.br/business/anthropic-restringe-uso-do-claude-para-pesquisa-de-modelos-de-ia-para-evitar-riscos/)
+ 5. Órgão regulador da Índia propõe restringir redes sociais para crianças · [https://www.infomoney.com.br/mundo/orgao-regulador-da-india-propoe-restringir-redes-sociais-para-criancas/](https://www.infomoney.com.br/mundo/orgao-regulador-da-india-propoe-restringir-redes-sociais-para-criancas/)
+ 6. Moraes reduz penas de mais 40 condenados por atos golpistas, e total chega a 107 · [https://www.infomoney.com.br/mercados/moraes-reduz-penas-de-mais-40-condenados-por-atos-golpistas-e-total-chega-a-107/](https://www.infomoney.com.br/mercados/moraes-reduz-penas-de-mais-40-condenados-por-atos-golpistas-e-total-chega-a-107/)
+ 7. Tesouro dos EUA retira sanções contra seis empresas e nove petroleiras ligadas ao Irã · [https://www.infomoney.com.br/mercados/tesouro-dos-eua-retira-sancoes-contra-seis-empresas-e-nove-petroleiras-ligadas-ao-ira/](https://www.infomoney.com.br/mercados/tesouro-dos-eua-retira-sancoes-contra-seis-empresas-e-nove-petroleiras-ligadas-ao-ira/)
+ 8. Avião de propaganda aérea cai próximo ao Forte de Copacabana · [https://www.infomoney.com.br/brasil/aviao-de-propaganda-aerea-cai-proximo-ao-forte-de-copacabana/](https://www.infomoney.com.br/brasil/aviao-de-propaganda-aerea-cai-proximo-ao-forte-de-copacabana/)
+ 9. Cidades francesas reforçam segurança ante risco de tumultos durante compras de Natal · [https://www.infomoney.com.br/mundo/cidades-francesas-reforcam-seguranca-ante-risco-de-tumultos-durante-compras-de-natal/](https://www.infomoney.com.br/mundo/cidades-francesas-reforcam-seguranca-ante-risco-de-tumultos-durante-compras-de-natal/)
+10. Gastos de turistas estrangeiros no Brasil chegam a US$ 10,1 bilhões entre janeiro e novembro e bate recorde do período · [https://g1.globo.com/economia/noticia/2026/12/19/gastos-de-turistas-estrangeiros-no-brasil-chegam-a-us-101-bilhoes-entre-janeiro-e-novembro-e-bate-recorde-do-periodo.ghtml](https://g1.globo.com/economia/noticia/2026/12/19/gastos-de-turistas-estrangeiros-no-brasil-chegam-a-us-101-bilhoes-entre-janeiro-e-novembro-e-bate-recorde-do-periodo.ghtml)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -54,27 +54,28 @@
 ### 🇺🇸 EUA — Tendências Gerais
 
 
-#### 📺 YouTube (US) — Top 6
+#### 📺 YouTube (US) — Top 7
 
- 1. Dada Trailer | NBK | Kajal Aggarwal | Manchu Manoj | Gopichandh Malineni | Thaman · [https://youtube.com/watch?v=xxscwO4JyFQ](https://youtube.com/watch?v=xxscwO4JyFQ)
- 2. MAGNUS CARLSEN: 5000 ELO  · [https://youtube.com/watch?v=yrnQaijeZJc](https://youtube.com/watch?v=yrnQaijeZJc)
- 3. JUMANJI: OPEN WORLD - Final Trailer (4K) · [https://youtube.com/watch?v=SLiWA0DIMQw](https://youtube.com/watch?v=SLiWA0DIMQw)
- 4. The Scariest Glitches In Video Games · [https://youtube.com/watch?v=w9O1NE2CSKI](https://youtube.com/watch?v=w9O1NE2CSKI)
+ 1. I Secretly Made a Viral Game · [https://youtube.com/watch?v=-sGBeJfB8MU](https://youtube.com/watch?v=-sGBeJfB8MU)
+ 2. FIRST CHESS UPDATE IN 2000 YEARS · [https://youtube.com/watch?v=hO22ksNdfmg](https://youtube.com/watch?v=hO22ksNdfmg)
+ 3. I Have Big News · [https://youtube.com/watch?v=a3lXvIakqsQ](https://youtube.com/watch?v=a3lXvIakqsQ)
+ 4. GOLMAAL 5 Trailer Review: WTF Is This CRAP?! · [https://youtube.com/watch?v=EOlsbrUDExY](https://youtube.com/watch?v=EOlsbrUDExY)
  5. Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 Best Holiday Songs · [https://youtube.com/watch?v=fOZqppr_dnY](https://youtube.com/watch?v=fOZqppr_dnY)
- 6. O Holy Night 🎄 | Beautiful Irish Celtic Christmas Carol | Gaelic Whispers · [https://youtube.com/watch?v=HsJEpOH20SU](https://youtube.com/watch?v=HsJEpOH20SU)
+ 6. New DELETED SCENE In Avengers Doomsday Revealed - Doctor Doom Footage · [https://youtube.com/watch?v=9Nb3hEiIxv4](https://youtube.com/watch?v=9Nb3hEiIxv4)
+ 7. Spaceballs: The New One - Official 'The Format Awakens' Trailer (2027) Rick Moranis · [https://youtube.com/watch?v=y_B0hPFloM0](https://youtube.com/watch?v=y_B0hPFloM0)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. Tom Fazio pulls out of Trump's DC golf course renovation project · [https://thehill.com/policy/sports-gaming/6290981-fazio-quits-east-potomac-project/](https://thehill.com/policy/sports-gaming/6290981-fazio-quits-east-potomac-project/)
- 2. Watch live: Schumer, Senate Dems lay out priorities for next Congress · [https://thehill.com/the-120/6290989-watch-live-chuck-schumer-senate-democrats-priorities-120th-congress/](https://thehill.com/the-120/6290989-watch-live-chuck-schumer-senate-democrats-priorities-120th-congress/)
- 3. Decoding Trump’s Epstein veto: Executive privilege or self-protection? · [https://thehill.com/opinion/white-house/6289375-trump-vetoes-epstein-transparency-act/](https://thehill.com/opinion/white-house/6289375-trump-vetoes-epstein-transparency-act/)
- 4. Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts · [https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts](https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts)
- 5. Is cheaper gasoline on the way? Congress votes to make E15 legal year-round · [https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill](https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill)
- 6. In the fight over the Epstein files, Thomas Massie gets the last word over Trump · [https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override](https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override)
- 7. Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk · [https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk](https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk)
- 8. 'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy · [https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt](https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt)
- 9. Remembering artist, writer and filmmaker Frank Miller · [https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller](https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller)
-10. The organization Charlie Kirk founded looks to a post-Trump future · [https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future](https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future)
+ 1. After Nvidia, Washington must close the next China AI loophole · [https://thehill.com/opinion/technology/6288741-microsoft-china-ai-risk/](https://thehill.com/opinion/technology/6288741-microsoft-china-ai-risk/)
+ 2. Shaheen condemns State Department’s over $6 billion weapons sale to Israel · [https://thehill.com/homenews/senate/6292644-shaheen-criticizes-israel-weapons-sales/](https://thehill.com/homenews/senate/6292644-shaheen-criticizes-israel-weapons-sales/)
+ 3. As in-laws take their property, these widows have no time to mourn · [https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya](https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya)
+ 4. High fuel costs are eating into city budgets, which has a domino effect · [https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities](https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities)
+ 5. Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing · [https://www.npr.org/2026/12/19/nx-s1-6083869/where-did-nike-go-wrong-retail-analyst-matt-powell-on-how-it-lost-its-footing](https://www.npr.org/2026/12/19/nx-s1-6083869/where-did-nike-go-wrong-retail-analyst-matt-powell-on-how-it-lost-its-footing)
+ 6. Consumer expert Katie Thomas on what holiday spending says about the economy · [https://www.npr.org/2026/12/19/nx-s1-6081459/consumer-expert-katie-thomas-on-what-holiday-spending-says-about-the-economy](https://www.npr.org/2026/12/19/nx-s1-6081459/consumer-expert-katie-thomas-on-what-holiday-spending-says-about-the-economy)
+ 7. Howard Lutnick had a rough week before Congress. What did his testimony reveal? · [https://www.npr.org/2026/12/19/nx-s1-6085202/howard-lutnick-had-a-rough-week-before-congress-what-did-his-testimony-reveal](https://www.npr.org/2026/12/19/nx-s1-6085202/howard-lutnick-had-a-rough-week-before-congress-what-did-his-testimony-reveal)
+ 8. Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia · [https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia](https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia)
+ 9. The security nightmare hiding inside OpenAI's Skydive · [https://www.axios.com/2026/12/19/openai-skydive-security-nightmare](https://www.axios.com/2026/12/19/openai-skydive-security-nightmare)
+10. "AI Chernobyl": Inside the safety brain drain hitting OpenAI, Anthropic and Google · [https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain](https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -96,12 +97,12 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🟠 🎬 | **Dólar** | Como a alta do dólar impacta brasileiros nos EUA | O dólar está em leve alta devido a dados do setor externo e quadro fiscal. A valorização da moeda pode afetar a vida fin |
-| 2 🟠 🎬 | **Saúde** | Aumento de doenças respiratórias nos EUA | Casos de doenças respiratórias estão aumentando, o que pode impactar a saúde pública e o sistema de saúde no 4º trimestr |
-| 3 🟡 🎯 | **IA** | Como usar IA para acelerar a carreira nos EUA | Google lançou ferramentas de IA que prometem otimizar o trabalho e a programação, refletindo uma tendência crescente de  |
-| 4 🟡 🎬 | **Trabalho** | O futuro do trabalho home office nos EUA | O home office continua em alta, e novas ferramentas estão sendo lançadas para melhorar a experiência de trabalho remoto. |
-| 5 🟡 🎬 | **Economia** | Como a inflação afeta os brasileiros nos EUA | A inflação está se tornando uma preocupação global, impactando preços e custo de vida, especialmente em momentos de cris |
-| 6 🟡 🎬 | **Direitos dos imigrantes** | Mudanças nas leis de imigração nos EUA | Mudanças nas políticas de imigração estão sempre sob debate, especialmente com novas administrações e legislações propos |
-| 7 🟡 🎬 | **Negócios** | Como abrir um negócio nos EUA | O empreendedorismo entre imigrantes está crescendo e há muitas oportunidades, especialmente em tempos de crise. |
-| 8 🟡 🎬 | **Estudos** | Como financiar estudos nos EUA | O investimento em educação está em alta, e opções de financiamento estão sendo discutidas amplamente. |
-| 9 🟢 🎯 | **Viagem** | Dicas para viajar nos EUA | O turismo interno está crescendo à medida que as restrições diminuem e as pessoas buscam explorar mais o país. |
+| 1 🟠 🎬 | **Custo de Vida** | Como o aumento do custo de vida nos EUA afeta os imigrantes brasileiros | O custo de vida nos EUA está em alta devido à inflação, com aumentos significativos nos preços de moradia e alimentação. |
+| 2 🟠 🎬 | **Imigração** | Como as políticas de imigração de Trump estão impactando a vida nos EUA | A recente onda de políticas de imigração sob Trump está resultando em uma diminuição da população em certos estados, afe |
+| 3 🟡 🎬 | **Negócios & Dinheiro** | Como empreender com baixa de dólar e altas taxas de juros | Com o dólar em queda e taxas de juros elevadas, muitos brasileiros estão buscando oportunidades de empreender nos EUA, c |
+| 4 🟡 🎬 | **Educação** | A importância de aprender inglês para o sucesso nos EUA | Em um ambiente competitivo, o domínio do inglês se torna crucial, especialmente com novas demandas no mercado de trabalh |
+| 5 🟡 🎬 | **Direito & Legal** | Como funciona o processo de visto americano atualmente | Com a mudança nas políticas de imigração, muitos brasileiros estão confusos sobre como obter ou renovar seus vistos nos  |
+| 6 🟡 🎬 | **Economia & Mercado** | Como o aumento do combustível afeta o custo de vida nas cidades americanas | Os custos elevados de combustível estão impactando os orçamentos das cidades, levando a cortes em serviços públicos e im |
+| 7 🟡 🎬 | **Lifestyle** | Como as festas de fim de ano impactam o orçamento familiar nos EUA | O gasto durante as festas de fim de ano está em alta e muitos estão se perguntando como gerenciar suas finanças durante  |
+| 8 🟢 ⚡ | **Entretenimento** | As tendências de memes e desafios que estão bombando nos EUA | Memes e desafios virais estão dominando as redes sociais, refletindo a cultura atual e as preocupações sociais. |
+| 9 🟢 🎬 | **Tecnologia** | As implicações do uso de IA na vida cotidiana | O uso de IA está crescendo rapidamente em várias áreas, influenciando o trabalho e a vida pessoal. |
