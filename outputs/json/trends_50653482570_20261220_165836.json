@@ -1,0 +1,929 @@
+{
+  "generated_at": "2026-12-20T16:58:36.508474",
+  "run_id": "50653482570",
+  "summary": {
+    "total_br": 30,
+    "total_us": 22,
+    "br_us_connections": 8,
+    "cross_platform_topics": 15,
+    "niche_ideas": 9
+  },
+  "sections_br": [
+    {
+      "platform": "youtube",
+      "region": "BR",
+      "label": "YouTube (BR)",
+      "trends": [
+        {
+          "title": "『チェンソーマン 刺客篇』ティザーPV③／Chainsaw Man –  Assassins Arc Official Trailer 3",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=FN42T38Ok4k",
+          "score": 34.74,
+          "region": "BR",
+          "views": 4125321
+        },
+        {
+          "title": "Kagurabachi | Official Trailer | Crunchyroll",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=h3oz5l1aq2I",
+          "score": 10.32,
+          "region": "BR",
+          "views": 2745489
+        },
+        {
+          "title": "ONE PIECE FILM GOD VALLEY Teaser Trailer",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=civowa4OAF8",
+          "score": 8.61,
+          "region": "BR",
+          "views": 653555
+        },
+        {
+          "title": "RESENHA 011 (feat. DLIMA7, Davi Motta, Iguzin, MC Davi, Mc Don Juan, Gaab, MC Dricka e Mari)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=m9r6zW9vvnE",
+          "score": 2.13,
+          "region": "BR",
+          "views": 639068
+        },
+        {
+          "title": "Resenha 085 (feat. Sofia Reis, Iguzin, Zé Vaqueiro, Mc Dricka, felipe amorim, Davi Motta, Rian...",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=WHPdQb07hKc",
+          "score": 1.36,
+          "region": "BR",
+          "views": 448412
+        },
+        {
+          "title": "Gênio ENCANTA COBRAS 🐍 - Oliver Aiku (Blue Lock) | Kaji",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=kEFHjaS88OU",
+          "score": 0.74,
+          "region": "BR",
+          "views": 131894
+        },
+        {
+          "title": "Melhores Musicas 2026 🎼 Sertanejo 2026 Mais Tocadas 🎼 As Melhores Do Sertanejo Universitário",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=vmnq4fTHQss",
+          "score": 0.69,
+          "region": "BR",
+          "views": 161916
+        },
+        {
+          "title": "Valéria Barros, Leonardo - Faz Ela Feliz - #CantandoComADiva",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=iLNObp8P8oY",
+          "score": 0.59,
+          "region": "BR",
+          "views": 198046
+        },
+        {
+          "title": "LÁ ELE (Bem-Vindo à Bahia) - Xand Avião, Psirico e Escandurras | Conexão",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=lGuNbCypRIE",
+          "score": 0.52,
+          "region": "BR",
+          "views": 102632
+        },
+        {
+          "title": "A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 - DG e Batidão Stronda, MC Jvila e Convidados",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=ZA2j3wdyBCE",
+          "score": 0.51,
+          "region": "BR",
+          "views": 106729
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "BR",
+      "label": "Notícias (BR)",
+      "trends": [
+        {
+          "title": "Quem ganha mais com a 'diplomacia dos pandas', a China ou os animais?",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/20/quem-ganha-mais-com-a-diplomacia-dos-pandas-a-china-ou-os-animais.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Dez anos após tragédia, polícia prende suspeito de planejar novo ataque a feira de Natal em Berlim",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/20/dez-anos-apos-tragedia-policia-prende-suspeito-de-planejar-novo-ataque-a-feira-de-natal-em-berlim.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Brasil sobe seis posições em ranking de passaportes voltado a investidores",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/brasil/brasil-sobe-seis-posicoes-em-ranking-de-passaportes-voltado-a-investidores/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Famílias na se preparam para o pior em operação de resgate em mina de carvão na Índia",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/familias-na-se-preparam-para-o-pior-em-operacao-de-resgate-em-mina-de-carvao-na-india/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Lula diz que não quis se misturar com donos de big techs em jantar de Trump",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/lula-diz-que-nao-quis-se-misturar-com-donos-de-big-techs-em-jantar-de-trump/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Estrategistas veem caminho acidentado para ganhos em ações americanas em 2027",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/onde-investir/estrategistas-veem-caminho-acidentado-para-ganhos-em-acoes-americanas-em-2027/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Janja anuncia que posse de Lula terá shows de Ney, Pablo Vittar e Alceu Valença",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/janja-anuncia-que-posse-de-lula-tera-shows-de-ney-pablo-vittar-e-alceu-valenca/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "'Não gosto de lambeção', diz Lula ao explicar por que não se levantou para Trump",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/20/lula-diz-que-nao-tem-nada-contra-trump-mas-critica-lambecao-entre-presidentes.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Poodles vencem adversários e dominam palco em show natalino de talentos em Hong Kong",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/20/poodles-vencem-adversarios-e-dominam-palco-em-show-natalino-de-talentos-em-hong-kong.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Ucrânia ataca ponte da Crimeia de novo, diz autoridade russa",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/20/ucrania-ataca-ponte-da-crimeia-de-novo-diz-autoridade-russa.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "BR",
+      "label": "Google Trends (BR)",
+      "trends": [
+        {
+          "title": "dólar hoje",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=dólar hoje&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "visto americano",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visto americano&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imigração EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imigração EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "brasileiro nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=brasileiro nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "green card",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=green card&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "abrir empresa nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=abrir empresa nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "quanto custa viajar para os EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=quanto custa viajar para os EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "inteligência artificial 2025",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=inteligência artificial 2025&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imposto nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imposto nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "saúde nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=saúde nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "sections_us": [
+    {
+      "platform": "youtube",
+      "region": "US",
+      "label": "YouTube (US)",
+      "trends": [
+        {
+          "title": "I Secretly Made a Viral Game",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=-sGBeJfB8MU",
+          "score": 26.92,
+          "region": "US",
+          "views": 8968276
+        },
+        {
+          "title": "Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 Best Holiday Songs",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=fOZqppr_dnY",
+          "score": 2.16,
+          "region": "US",
+          "views": 959146
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "US",
+      "label": "Notícias (US)",
+      "trends": [
+        {
+          "title": "Axios interview: Sen. Elissa Slotkin warns of cyber 9/11, prods Congress to act",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/20/elissa-slotkin-ai-911-congress-regulation",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Johnson says Trump family financials 'hasn't been my lane'",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/house/6293322-johnson-dodges-trump-corruption-claims/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Lawmakers must urgently protect healthcare data in the AI sandbox",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/opinion/healthcare/6291047-health-care-ai-regulatory-sandboxes/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "New York City Council passes rules restricting Amazon's use of third-party drivers",
+          "source": "news:NPR Economy",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6085179/new-york-city-council-passes-rules-restricting-amazons-use-of-third-party-drivers",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Politics chat: Republicans break with Trump on the Epstein files",
+          "source": "news:NPR Politics",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6085578/politics-chat-republicans-break-with-trump-on-the-epstein-files",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "America's competing visions of Jesus enter the AI age",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/20/americas-competing-visions-jesus-ai-age-hollywood",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "US",
+      "label": "Google Trends (US)",
+      "trends": [
+        {
+          "title": "minimum wage",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=minimum wage&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "cost of living",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=cost of living&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "visa application",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visa application&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "AI automation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=AI automation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "viral trends",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=viral trends&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "moving to USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=moving to USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "start a business USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=start a business USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "passive income ideas",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=passive income ideas&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "immigration USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=immigration USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "deportation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=deportation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "br_us_connections": [
+    {
+      "topic": "trump",
+      "count": 16,
+      "score": 53.33,
+      "sample_titles": [
+        "Democrata vai investigar doação de subsidiária da JBS à posse de Trump e mira reuniões de Joesley",
+        "Diplomatas aconselham Zelensky a moderar críticas a Trump",
+        "'Não gosto de lambeção', diz Lula ao explicar por que não se levantou para Trump",
+        "Trump Wants to Prosecute Children as Adults. Here’s Why States Must Refuse.",
+        "What to know about Trump Accounts — and its $1,000 gift"
+      ]
+    },
+    {
+      "topic": "eisenkot",
+      "count": 3,
+      "score": 60.0,
+      "sample_titles": [
+        "“Não vamos nos render à violência”, diz Eisenkot após protesto pró-Netanyahu",
+        "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+        "Trump looks to chart post-Bibi course in first meeting with Eisenkot"
+      ]
+    },
+    {
+      "topic": "online",
+      "count": 3,
+      "score": 26.67,
+      "sample_titles": [
+        "O que fazer se seus dados vazaram em ataque hacker a empresas online",
+        "como ganhar dinheiro online",
+        "how to learn online"
+      ]
+    },
+    {
+      "topic": "amazon",
+      "count": 2,
+      "score": 60.0,
+      "sample_titles": [
+        "Hora de turbinar o armazenamento: SSDs NVMe Gen4 em oferta na Amazon",
+        "New York City Council passes rules restricting Amazon's use of third-party drivers"
+      ]
+    },
+    {
+      "topic": "legal",
+      "count": 2,
+      "score": 50.0,
+      "sample_titles": [
+        "'Você aluga por R$ 5 mil por mês': g1 visita imóveis sociais em SP anunciados acima do teto legal",
+        "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round"
+      ]
+    },
+    {
+      "topic": "rubio",
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Rubio chama Cuba de 'Estado falido' e diz que EUA vão acelerar mudanças",
+        "Rubio says Somali refugees are a 'threat,' moves to deport thousands"
+      ]
+    },
+    {
+      "topic": "vance",
+      "count": 2,
+      "score": 40.0,
+      "sample_titles": [
+        "Vance testa discurso para 2028 com jovens conservadores após derrotas republicanas",
+        "Demoralized young conservatives are divided on their future — and Vance | CNN Politics"
+      ]
+    },
+    {
+      "topic": "office",
+      "count": 2,
+      "score": 35.0,
+      "sample_titles": [
+        "trabalho home office",
+        "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office"
+      ]
+    }
+  ],
+  "cross_platform": [
+    {
+      "topic": "caminho",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 50.05,
+      "sample_titles": [
+        "Marcos Paulo & Marcelo - A Caminho Do Além / Águas Da Saudade (Ao Vivo) DVD 20 ANOS",
+        "Estrategistas veem caminho acidentado para ganhos em ações americanas em 2027"
+      ]
+    },
+    {
+      "topic": "christmas",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 45.54,
+      "sample_titles": [
+        "Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 Best Holiday Songs",
+        "10 Christmas Foods That Make You Sophisticated During the Holidays!",
+        "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+        "The not-so-merry math behind Christmas tree farming"
+      ]
+    },
+    {
+      "topic": "trabalho",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Lula mantém Luiz Marinho no Ministério do Trabalho e Emprego",
+        "trabalho home office"
+      ]
+    },
+    {
+      "topic": "healthcare",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 43.33,
+      "sample_titles": [
+        "SafetyWing Nomad Insurance Complete vs. AXA Global Healthcare: Which is Better?",
+        "Lawmakers must urgently protect healthcare data in the AI sandbox",
+        "healthcare cost"
+      ]
+    },
+    {
+      "topic": "papai",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.13,
+      "sample_titles": [
+        "VAI MATAR PAPAI - Diovane Severo",
+        "Corrida solidária reúne 11 mil pessoas vestidas de Papai Noel em Madri"
+      ]
+    },
+    {
+      "topic": "holiday",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 35.54,
+      "sample_titles": [
+        "Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 Best Holiday Songs",
+        "NYC stores swamped by tourists chasing holiday cheer: ‘This is not normal’",
+        "'Pack your patience,' DOT says, as storms threaten holiday travel",
+        "Consumer expert Katie Thomas on what holiday spending says about the economy"
+      ]
+    },
+    {
+      "topic": "imposto",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 35.0,
+      "sample_titles": [
+        "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
+        "imposto nos EUA"
+      ]
+    },
+    {
+      "topic": "renda",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 35.0,
+      "sample_titles": [
+        "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
+        "renda extra"
+      ]
+    },
+    {
+      "topic": "office",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 35.0,
+      "sample_titles": [
+        "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+        "trabalho home office"
+      ]
+    },
+    {
+      "topic": "preto",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 30.04,
+      "sample_titles": [
+        "CHAPÉU PRETO - @FidumaeJeca e @LeoeRaphael",
+        "Produtores rurais da região de Rio Preto apostam em inovações para aumentar os lucros"
+      ]
+    },
+    {
+      "topic": "dólar",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 30.0,
+      "sample_titles": [
+        "Dólar a R$ 5,50 ou R$ 6 em 2027? Fiscal e juros dos EUA devem definir câmbio",
+        "O que esperar do dólar em 2027? Projeções vão de R$ 5,30 a R$ 5,70",
+        "dólar hoje"
+      ]
+    },
+    {
+      "topic": "online",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 26.67,
+      "sample_titles": [
+        "O que fazer se seus dados vazaram em ataque hacker a empresas online",
+        "como ganhar dinheiro online",
+        "how to learn online"
+      ]
+    },
+    {
+      "topic": "imigração",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Brasileiros relatam o cotidiano cercado de medo e a rotina em prisões da polícia de imigração dos EUA",
+        "imigração EUA"
+      ]
+    },
+    {
+      "topic": "inflation",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+        "inflation"
+      ]
+    },
+    {
+      "topic": "carta",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 20.02,
+      "sample_titles": [
+        "A Carta (Ao Vivo)",
+        "Carta ao Leitor: Jornalismo completo"
+      ]
+    }
+  ],
+  "niche_ideas": [
+    {
+      "main_topic": "impostos",
+      "subtopic": "mudanças nas isenções de Imposto de Renda em 2027",
+      "why_trending": "As mudanças nas isenções de Imposto de Renda em 2027 impactarão muitos investidores e brasileiros que vivem nos EUA e no Brasil.",
+      "niche_angle": "Explorar como essas mudanças afetarão os brasileiros que investem nos EUA e as opções para minimizar os impactos.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 7,
+      "source": "news",
+      "region": "BR",
+      "links": [
+        "https://www.infomoney.com.br/brasil/lula-sobe-seis-posicoes-em-ranking-de-passaportes-voltado-a-investidores/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-20T16:58:36.505544"
+    },
+    {
+      "main_topic": "trabalho",
+      "subtopic": "home office e novas dinâmicas de trabalho nos EUA",
+      "why_trending": "O trabalho remoto continua em alta, e as políticas de home office estão mudando a forma como as empresas operam nos EUA.",
+      "niche_angle": "Discutir como essas mudanças impactam a vida dos brasileiros nos EUA que precisam se adaptar a esse novo cenário de trabalho.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 6,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://www.infomoney.com.br/saude/mae-segue-conselho-de-influenciadora-e-quase-perde-recem-nascido-nos-eua-entenda/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-20T16:58:36.505552"
+    },
+    {
+      "main_topic": "renda",
+      "subtopic": "como gerar renda extra nos EUA",
+      "why_trending": "A busca por fontes de renda extra aumentou, especialmente com a inflação e o custo de vida altos nos EUA.",
+      "niche_angle": "Fornecer dicas práticas para brasileiros nos EUA sobre como encontrar e lucrar com oportunidades de renda extra.",
+      "video_format": "both",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://www.infomoney.com.br/saude/mae-segue-conselho-de-influenciadora-e-quase-perde-recem-nascido-nos-eua-entenda/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-20T16:58:36.505556"
+    },
+    {
+      "main_topic": "healthcare",
+      "subtopic": "custos de saúde nos EUA",
+      "why_trending": "Os custos de saúde nos EUA continuam a aumentar, gerando preocupações entre imigrantes e nativos.",
+      "niche_angle": "Analisar como brasileiros nos EUA podem lidar com os altos custos de saúde e quais opções de seguro são viáveis.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://thehill.com/opinion/healthcare/6291047-health-care-ai-regulatory-sandboxes/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-20T16:58:36.505560"
+    },
+    {
+      "main_topic": "economia",
+      "subtopic": "projeções do dólar e seu impacto",
+      "why_trending": "As flutuações do dólar afetam diretamente os brasileiros que vivem nos EUA e seus investimentos.",
+      "niche_angle": "Discutir como as mudanças no câmbio impactam a vida e as finanças de brasileiros no exterior.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://www.infomoney.com.br/saude/mae-segue-conselho-de-influenciadora-e-quase-perde-recem-nascido-nos-eua-entenda/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-20T16:58:36.505566"
+    },
+    {
+      "main_topic": "tecnologia",
+      "subtopic": "como as novas tecnologias estão mudando o mercado de trabalho",
+      "why_trending": "A automação e a inteligência artificial estão mudando a natureza do trabalho e as expectativas de emprego.",
+      "niche_angle": "Explorar como brasileiros nos EUA podem se adaptar e se preparar para essas mudanças no mercado de trabalho.",
+      "video_format": "both",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-20T16:58:36.505569"
+    },
+    {
+      "main_topic": "viagem",
+      "subtopic": "dicas para viajar durante as festas de fim de ano nos EUA",
+      "why_trending": "Com o aumento do turismo durante as festas, muitos brasileiros estão planejando viagens nos EUA.",
+      "niche_angle": "Oferecer dicas práticas sobre como viajar com orçamento limitado e aproveitar as festividades sem estourar o orçamento.",
+      "video_format": "short",
+      "urgency": "medium",
+      "ease": 4,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-20T16:58:36.505572"
+    },
+    {
+      "main_topic": "entretenimento",
+      "subtopic": "trends de Natal e como os brasileiros podem participar",
+      "why_trending": "As festividades de Natal estão em alta, com diversas trends e desafios nas redes sociais.",
+      "niche_angle": "Explorar como os brasileiros nos EUA podem se envolver nas celebrações e nas trends de Natal de maneira autêntica.",
+      "video_format": "short",
+      "urgency": "medium",
+      "ease": 4,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-20T16:58:36.505579"
+    },
+    {
+      "main_topic": "educação",
+      "subtopic": "aprendizado online e suas oportunidades",
+      "why_trending": "A educação online se popularizou, criando novas possibilidades para brasileiros que buscam aprimoramento.",
+      "niche_angle": "Discutir plataformas e cursos online acessíveis para brasileiros que desejam aprender enquanto trabalham nos EUA.",
+      "video_format": "long",
+      "urgency": "low",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://www.infomoney.com.br/saude/mae-segue-conselho-de-influenciadora-e-quase-perde-recem-nascido-nos-eua-entenda/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-20T16:58:36.505582"
+    }
+  ]
+}
