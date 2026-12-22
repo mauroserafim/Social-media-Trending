@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 21/12/2026 20:53 UTC
+# 📊 Tendências em Alta — 22/12/2026 18:53 UTC
 
-**Run:** `50896430111` | **BR:** 30 trends | **US:** 23 trends | **Nicho:** 10 ideias
+**Run:** `51141411368` | **BR:** 30 trends | **US:** 23 trends | **Nicho:** 9 ideias
 
 
 ---
@@ -11,29 +11,29 @@
 
 #### 📺 YouTube (BR) — Top 10
 
- 1. 『チェンソーマン 刺客篇』ティザーPV③／Chainsaw Man –  Assassins Arc Official Trailer 3 · [https://youtube.com/watch?v=FN42T38Ok4k](https://youtube.com/watch?v=FN42T38Ok4k)
- 2. ONE PIECE FILM GOD VALLEY Teaser Trailer · [https://youtube.com/watch?v=civowa4OAF8](https://youtube.com/watch?v=civowa4OAF8)
- 3. The Pitt Season 3 | Official Trailer | HBO Max · [https://youtube.com/watch?v=uGHNo4WRhe8](https://youtube.com/watch?v=uGHNo4WRhe8)
- 4. 댕 · [https://youtube.com/watch?v=hE2Ai33nHSI](https://youtube.com/watch?v=hE2Ai33nHSI)
- 5. A MORGANA AD NÃO PERMITE QUE VOCÊ SE MEXA · [https://youtube.com/watch?v=eoHrPIdxtkg](https://youtube.com/watch?v=eoHrPIdxtkg)
- 6. POV: Sua amiga tem CIÚMES de você na ESCOLA... | FINAL · [https://youtube.com/watch?v=NKNcu0cCaVU](https://youtube.com/watch?v=NKNcu0cCaVU)
+ 1. ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film · [https://youtube.com/watch?v=9kWvsMCzyCU](https://youtube.com/watch?v=9kWvsMCzyCU)
+ 2. Lee Know "KNOW" Trailer · [https://youtube.com/watch?v=m9c_FyYgxcQ](https://youtube.com/watch?v=m9c_FyYgxcQ)
+ 3. DE PERNAMBUCO A MADRID: A RESENHA QUE ATRAVESSOU O ATLÂNTICO | RESENHA DOS AMIGOS 081 AO VIVO · [https://youtube.com/watch?v=5A7XP6tBM2k](https://youtube.com/watch?v=5A7XP6tBM2k)
+ 4. Baguncinha Original - Ana Castela, Japa NK e J.Eskine (Clipe Oficial) · [https://youtube.com/watch?v=eqWNm9zOAHM](https://youtube.com/watch?v=eqWNm9zOAHM)
+ 5. HOMEM-ARANHA: ALÉM DO ARANHAVERSO Trailer Dublado Oficial (2027) Miles Morales · [https://youtube.com/watch?v=VClXvondte8](https://youtube.com/watch?v=VClXvondte8)
+ 6. 7 Minutoz e Kaito - VEM NA MÃO | Rock Lee, Toji e Saitama · [https://youtube.com/watch?v=uKXSSsYXti0](https://youtube.com/watch?v=uKXSSsYXti0)
  7. Zé Neto e Cristiano - CADEIRA CATIVA (15 Anos - Ao Vivo em Brasília) · [https://youtube.com/watch?v=UQ91I_fr480](https://youtube.com/watch?v=UQ91I_fr480)
- 8. Dan - Cypher Hokages (Ft. 7 minutoz, MHRap, Anny & Tauz) · [https://youtube.com/watch?v=fax5_vkMxTY](https://youtube.com/watch?v=fax5_vkMxTY)
- 9. Na Hora de Amar / Lábios Divididos · [https://youtube.com/watch?v=YwLz_tMh_Ew](https://youtube.com/watch?v=YwLz_tMh_Ew)
-10. SEJA O CENTRO | Get Worship com Wesley Iportti e Pryslla Iportti (Ao Vivo) · [https://youtube.com/watch?v=Rn9Y6f-gguo](https://youtube.com/watch?v=Rn9Y6f-gguo)
+ 8. O Exorcista: Mártires | Trailer 2 Oficial (Universal Pictures) - HD · [https://youtube.com/watch?v=oAXCHkJZInI](https://youtube.com/watch?v=oAXCHkJZInI)
+ 9. A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 - DG e Batidão Stronda, MC Jvila e Convidados · [https://youtube.com/watch?v=Qj3vBAwiuX0](https://youtube.com/watch?v=Qj3vBAwiuX0)
+10. Basara - Disso Eles Não Falam | Peter Parker (Homem-Aranha) · [https://youtube.com/watch?v=ocE6qu1jdK4](https://youtube.com/watch?v=ocE6qu1jdK4)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. Dólar hoje fecha estável com atenção ao Focus e em dia de baixa liquidez · [https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/](https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/)
- 2. Novas regras para precatórios podem afetar bancos? JPMorgan aponta os mais expostos · [https://www.infomoney.com.br/mercados/novas-regras-para-precatorios-podem-afetar-bancos-jpmorgan-aponta-os-mais-expostos/](https://www.infomoney.com.br/mercados/novas-regras-para-precatorios-podem-afetar-bancos-jpmorgan-aponta-os-mais-expostos/)
- 3. Balança comercial: 3ª semana de dezembro registrou superávit de US$ 1,872 bilhão · [https://www.infomoney.com.br/economia/balanca-comercial-3a-semana-de-dezembro-registrou-superavit-de-us-1872-bilhao/](https://www.infomoney.com.br/economia/balanca-comercial-3a-semana-de-dezembro-registrou-superavit-de-us-1872-bilhao/)
- 4. Taxas longas dos DIs caem de olho em pesquisa Focus · [https://www.infomoney.com.br/mercados/taxas-longas-dos-dis-caem-de-olho-em-pesquisa-focus/](https://www.infomoney.com.br/mercados/taxas-longas-dos-dis-caem-de-olho-em-pesquisa-focus/)
- 5. Qual a origem da fortuna das famílias mais ricas do mundo? · [https://www.infomoney.com.br/mundo/origem-fortuna-familias-mais-ricas-mundo/](https://www.infomoney.com.br/mundo/origem-fortuna-familias-mais-ricas-mundo/)
- 6. Novo presidente do conselho do Bradesco prevê 2027 desafiador e diz que Trabuco 'não terá vida fácil' na Fazenda · [https://g1.globo.com/economia/noticia/2026/12/21/bradesco-gluher-2027-desafiador.ghtml](https://g1.globo.com/economia/noticia/2026/12/21/bradesco-gluher-2027-desafiador.ghtml)
- 7. Após falha com agentes de IA, OpenAI anuncia acesso restrito a modelos avançados · [https://g1.globo.com/tecnologia/noticia/2026/12/21/openai-acesso-modelos-avancados.ghtml](https://g1.globo.com/tecnologia/noticia/2026/12/21/openai-acesso-modelos-avancados.ghtml)
- 8. Toffoli homologa adiamento da reforma tributária para 1º de março de 2027; decisão vai ao plenário do STF · [https://g1.globo.com/economia/noticia/2026/12/21/ministro-dias-toffoli-homologa-adiamento-da-reforma-tributaria.ghtml](https://g1.globo.com/economia/noticia/2026/12/21/ministro-dias-toffoli-homologa-adiamento-da-reforma-tributaria.ghtml)
- 9. Regulamentação da IA: votação na Câmara é adiada para fevereiro de 2027 · [https://g1.globo.com/politica/noticia/2026/12/21/regulamentacao-da-ia-votacao-na-camara-e-adiada-para-fevereiro-de-2027.ghtml](https://g1.globo.com/politica/noticia/2026/12/21/regulamentacao-da-ia-votacao-na-camara-e-adiada-para-fevereiro-de-2027.ghtml)
-10. Groenlândia diz ter feito plano em caso de EUA capturarem premiê do território · [https://g1.globo.com/mundo/noticia/2026/12/21/groenlandia-diz-ter-feito-plano-em-caso-de-eua-capturarem-premie-do-territorio.ghtml](https://g1.globo.com/mundo/noticia/2026/12/21/groenlandia-diz-ter-feito-plano-em-caso-de-eua-capturarem-premie-do-territorio.ghtml)
+ 1. Itália intensifica cobrança de impostos sobre gigantes de tecnologia e inclui Spotify, TikTok e Google na mira · [https://g1.globo.com/tecnologia/noticia/2026/12/22/italia-impostos-bigtechs.ghtml](https://g1.globo.com/tecnologia/noticia/2026/12/22/italia-impostos-bigtechs.ghtml)
+ 2. Deslizamento de terra no sul do Peru deixa ao menos 23 mortos · [https://g1.globo.com/mundo/noticia/2026/12/22/deslizamento-de-terra-no-sul-do-peru-deixa-mais-de-20-mortos.ghtml](https://g1.globo.com/mundo/noticia/2026/12/22/deslizamento-de-terra-no-sul-do-peru-deixa-mais-de-20-mortos.ghtml)
+ 3. “Vingadores” dá gás para provável melhor ano na bilheteria do Brasil pós-pandemia · [https://www.infomoney.com.br/business/vingadores-da-gas-para-provavel-melhor-ano-na-bilheteria-do-brasil-pos-pandemia/](https://www.infomoney.com.br/business/vingadores-da-gas-para-provavel-melhor-ano-na-bilheteria-do-brasil-pos-pandemia/)
+ 4. Obra de Shakespeare pode ‘rebatizar’ aeroporto na Itália; entenda · [https://www.infomoney.com.br/mundo/obra-de-shakespeare-pode-rebatizar-aeroporto-na-italia-entenda/](https://www.infomoney.com.br/mundo/obra-de-shakespeare-pode-rebatizar-aeroporto-na-italia-entenda/)
+ 5. Trump sugere fim da guerra com Irã e reivindica vitórias na Venezuela e Groenlândia · [https://www.infomoney.com.br/mundo/trump-sugere-fim-da-guerra-com-ira-e-reivindica-vitorias-na-venezuela-e-groenlandia/](https://www.infomoney.com.br/mundo/trump-sugere-fim-da-guerra-com-ira-e-reivindica-vitorias-na-venezuela-e-groenlandia/)
+ 6. Fundo imobiliário eleva aluguel em 18,5% e renova contrato com a Azul até 2031 · [https://www.infomoney.com.br/onde-investir/fundo-imobiliario-eleva-aluguel-em-185-e-renova-contrato-com-a-azul-ate-2031/](https://www.infomoney.com.br/onde-investir/fundo-imobiliario-eleva-aluguel-em-185-e-renova-contrato-com-a-azul-ate-2031/)
+ 7. Presidente do México pede que EUA descartem intervenção militar em Cuba · [https://www.infomoney.com.br/mundo/presidente-do-mexico-pede-que-eua-descartem-intervencao-militar-em-cuba/](https://www.infomoney.com.br/mundo/presidente-do-mexico-pede-que-eua-descartem-intervencao-militar-em-cuba/)
+ 8. Casas Bahia apresenta plano de recuperação judicial para renegociar R$ 17,3 bilhões em dívidas · [https://g1.globo.com/economia/noticia/2026/12/22/casas-bahia-apresenta-plano-de-recuperacao-judicial-para-renegociar-r-173-bilhoes-em-dividas.ghtml](https://g1.globo.com/economia/noticia/2026/12/22/casas-bahia-apresenta-plano-de-recuperacao-judicial-para-renegociar-r-173-bilhoes-em-dividas.ghtml)
+ 9. Os rejeitados da Berghain: por que é tão difícil entrar na boate mais famosa da Alemanha? · [https://g1.globo.com/mundo/noticia/2026/12/22/os-rejeitados-da-berghain-por-que-e-tao-dificil-entrar-na-boate-mais-famosa-da-alemanha.ghtml](https://g1.globo.com/mundo/noticia/2026/12/22/os-rejeitados-da-berghain-por-que-e-tao-dificil-entrar-na-boate-mais-famosa-da-alemanha.ghtml)
+10. EUA anunciam mais exercícios militares perto de Cuba · [https://g1.globo.com/mundo/noticia/2026/12/22/eua-anunciam-exercicios-militares-perto-de-cuba-apos-manobras-em-guantanamo.ghtml](https://g1.globo.com/mundo/noticia/2026/12/22/eua-anunciam-exercicios-militares-perto-de-cuba-apos-manobras-em-guantanamo.ghtml)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -56,22 +56,22 @@
 
 #### 📺 YouTube (US) — Top 3
 
- 1. G2 THUNDER | Adivi Sesh | Emraan Hashmi | Wamiqa Gabbi | Vinay Sirigineedi | PMF, AAA & AK · [https://youtube.com/watch?v=zE9yQVobnp4](https://youtube.com/watch?v=zE9yQVobnp4)
- 2. BITE BY NIGHT - Official Return Trailer · [https://youtube.com/watch?v=ZUpEb-dWciY](https://youtube.com/watch?v=ZUpEb-dWciY)
+ 1. MITTENS vs GOTHAM CHESS INSANE BATTLE · [https://youtube.com/watch?v=5_4WS58JiGI](https://youtube.com/watch?v=5_4WS58JiGI)
+ 2. Are We Actually Good? · [https://youtube.com/watch?v=-R7QIjT-Rls](https://youtube.com/watch?v=-R7QIjT-Rls)
  3. Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist · [https://youtube.com/watch?v=BgRCCoRifpc](https://youtube.com/watch?v=BgRCCoRifpc)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. 2026: The images that stayed with us · [https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us](https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us)
- 2. The lawsuits are starting. When could we see more Epstein files? · [https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files](https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files)
- 3. Meeks accuses Trump admin of plotting ‘illegal and unnecessary’ military operation in Cuba · [https://thehill.com/homenews/house/6295505-meeks-accuses-trump-cuba-plot/](https://thehill.com/homenews/house/6295505-meeks-accuses-trump-cuba-plot/)
- 4. Sam Altman builds $30M compound with possible doomsday bunker · [https://thehill.com/policy/technology/6295500-openai-sam-altman-doomsday-bunker/](https://thehill.com/policy/technology/6295500-openai-sam-altman-doomsday-bunker/)
- 5. House passes bill banning prediction market wagers on death, military operations · [https://thehill.com/policy/technology/6295274-house-passes-death-bets-act/](https://thehill.com/policy/technology/6295274-house-passes-death-bets-act/)
- 6. Greenland leader says he feared Maduro-style capture by US · [https://thehill.com/policy/international/6295363-greenland-prime-minister-jens-frederik-nielsen-trump-push-worry/](https://thehill.com/policy/international/6295363-greenland-prime-minister-jens-frederik-nielsen-trump-push-worry/)
- 7. Facing heat over Nvidia, Lutnick releases video denying human-caused climate change · [https://thehill.com/policy/energy-environment/6295456-nvidia-lutnick-climate-change-united-nations/](https://thehill.com/policy/energy-environment/6295456-nvidia-lutnick-climate-change-united-nations/)
- 8. Live updates: House returns to polish off 119th business; Trump touts bipartisan accounts for kids · [https://thehill.com/homenews/administration/6293811-live-updates-trump-house-votes-ai/](https://thehill.com/homenews/administration/6293811-live-updates-trump-house-votes-ai/)
- 9. Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in · [https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot](https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot)
-10. Scoop: Trump "attaboy" call for former aide Johnny McEntee amid 2028 buzz · [https://www.axios.com/2026/12/21/trump-mcentee-2028-buzz](https://www.axios.com/2026/12/21/trump-mcentee-2028-buzz)
+ 1. Exclusive: Trump names Jarrod Agen as White House communications director · [https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director](https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director)
+ 2. Red Cross blindsided by Trump's plan to buy its headquarters · [https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation](https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation)
+ 3. Trump to size up Eisenkot and his staying power at their first meeting · [https://www.axios.com/2026/12/22/trump-eisenkot-meeting-netanyahu](https://www.axios.com/2026/12/22/trump-eisenkot-meeting-netanyahu)
+ 4. Xbox resolves outage that left players locked out of GTA 6, other games · [https://thehill.com/policy/technology/6296863-xbox-service-outage-grand-theft-auto/](https://thehill.com/policy/technology/6296863-xbox-service-outage-grand-theft-auto/)
+ 5. Marco Rubio threatens to remove Somali refugees who came to US legally · [https://thehill.com/opinion/lindseys-lens/6297272-marco-rubio-threatens-to-remove-somali-refugees-who-came-to-us-legally/](https://thehill.com/opinion/lindseys-lens/6297272-marco-rubio-threatens-to-remove-somali-refugees-who-came-to-us-legally/)
+ 6. Huang says he's '100 percent' back as Nvidia CEO · [https://thehill.com/policy/technology/6297669-huang-discusses-ai-chip-scandal/](https://thehill.com/policy/technology/6297669-huang-discusses-ai-chip-scandal/)
+ 7. Trump task force says tools already in place to protect against AI threats · [https://thehill.com/policy/technology/6297227-trump-si-force-ai-memo/](https://thehill.com/policy/technology/6297227-trump-si-force-ai-memo/)
+ 8. JD Vance booed at AmFest, dares hecklers to face him: 'Get your a‑‑ up here!' · [https://thehill.com/opinion/robbys-radar/6296959-jd-vance-booed-at-amfest-dares-hecklers-to-face-him-get-your-a-up-here/](https://thehill.com/opinion/robbys-radar/6296959-jd-vance-booed-at-amfest-dares-hecklers-to-face-him-get-your-a-up-here/)
+ 9. Live updates: Administration's Red Cross building sale sparks protest; Trump, Eisenkot to meet · [https://thehill.com/homenews/administration/6296224-live-updates-trump-eisenkot-dc-red-cross/](https://thehill.com/homenews/administration/6296224-live-updates-trump-eisenkot-dc-red-cross/)
+10. CDC releases a measles-response plan, but it's short on specifics · [https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics](https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -93,13 +93,12 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🟠 🎬 | **Dólar** | Como a alta do dólar impacta os brasileiros nos EUA? | O dólar está em um momento de estabilidade, mas as previsões indicam possíveis flutuações que afetam o custo de vida e c |
-| 2 🟠 🎬 | **Custo de vida** | Custo de vida nos EUA: O que você precisa saber? | Com o aumento do custo de vida nos EUA, muitos imigrantes estão se preocupando com suas finanças. |
-| 3 🟡 🎬 | **Inteligência Artificial** | Como usar IA para potencializar sua carreira nos EUA? | A IA está se tornando uma ferramenta essencial no ambiente de trabalho, e muitos profissionais estão buscando maneiras d |
-| 4 🟡 🎬 | **Negócios** | Como abrir um negócio nos EUA: Passo a passo? | O ambiente empreendedor nos EUA está em alta, com muitos brasileiros buscando maneiras de abrir seus próprios negócios. |
-| 5 🟡 🎬 | **Emprego** | Home office: Como se adaptar ao trabalho remoto nos EUA? | O trabalho remoto continua a ser uma tendência crescente, e muitos brasileiros estão ajustando suas rotinas para se adap |
-| 6 🟡 🎯 | **Viagem** | Quanto custa viajar para os EUA: Dicas e custos? | Com a retomada das viagens, muitos brasileiros estão planejando suas férias nos EUA e buscam informações sobre os custos |
-| 7 🟡 🎬 | **Economia** | Impacto da inflação nos salários dos imigrantes nos EUA | A inflação está afetando os salários e o poder de compra em todo o país, tornando-se um assunto relevante para quem vive |
-| 8 🟡 🎯 | **Educação** | Como aprender inglês de forma eficaz nos EUA? | Muitos imigrantes brasileiros estão buscando maneiras de aprender inglês rapidamente para se integrarem melhor. |
-| 9 🟠 🎬 | **Direito & Legal** | Mudanças nas leis de imigração e como isso afeta brasileiros | Recentes mudanças nas leis de imigração estão gerando incertezas entre os imigrantes brasileiros nos EUA. |
-| 10 🟢 ⚡ | **Memes & Viral** | Memes sobre a vida nos EUA: O que está em alta? | Memes e tendências virais estão sempre em alta, especialmente entre os imigrantes brasileiros. |
+| 1 🟠 🎬 | **Custo de Vida** | Comparação de Custo de Vida em 2027 | O custo de vida nos EUA está aumentando, especialmente em áreas metropolitanas, e brasileiros estão buscando entender co |
+| 2 🟠 🎬 | **Saúde** | Acesso à Saúde nos EUA | A discussão sobre barreiras de acesso ao atendimento médico nos EUA está em alta, especialmente com o aumento dos custos |
+| 3 🟡 🎯 | **Educação** | Ferramentas de IA para Aprendizagem | Ferramentas de IA estão sendo cada vez mais utilizadas para aprendizado e trabalho, e há muitas discussões sobre suas ap |
+| 4 🟡 🎬 | **Negócios** | Empreendendo nos EUA | O número de brasileiros empreendendo nos EUA está crescendo e há uma demanda por informações sobre como começar um negóc |
+| 5 🟡 🎬 | **Direito & Legal** | Deportação e Direitos dos Imigrantes | Aumentos nas discussões sobre deportação nos EUA geram preocupação entre imigrantes, especialmente brasileiros. |
+| 6 🟡 🎬 | **Economia & Mercado** | Impacto do Dólar na Economia Brasileira | O valor do dólar está impactando as finanças e a economia brasileira, e muitos brasileiros nos EUA estão acompanhando de |
+| 7 🟡 ⚡ | **Entretenimento** | Tendências de Natal nos EUA | O Natal nos EUA está se aproximando e há muitas discussões sobre como as pessoas estão gastando e celebrando. |
+| 8 🟡 🎬 | **Lifestyle** | Rotina de Trabalho Home Office | Com o aumento do trabalho remoto, muitos estão buscando dicas sobre como se adaptar a essa nova realidade. |
+| 9 🟢 🎬 | **Viagem** | Dicas para Viajar nos EUA | O turismo interno nos EUA está aumentando e brasileiros buscam informações sobre como aproveitar as viagens. |
