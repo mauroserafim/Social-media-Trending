@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 22/12/2026 18:53 UTC
+# 📊 Tendências em Alta — 23/12/2026 18:47 UTC
 
-**Run:** `51141411368` | **BR:** 30 trends | **US:** 23 trends | **Nicho:** 9 ideias
+**Run:** `51410409039` | **BR:** 30 trends | **US:** 24 trends | **Nicho:** 9 ideias
 
 
 ---
@@ -11,29 +11,29 @@
 
 #### 📺 YouTube (BR) — Top 10
 
- 1. ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film · [https://youtube.com/watch?v=9kWvsMCzyCU](https://youtube.com/watch?v=9kWvsMCzyCU)
- 2. Lee Know "KNOW" Trailer · [https://youtube.com/watch?v=m9c_FyYgxcQ](https://youtube.com/watch?v=m9c_FyYgxcQ)
+ 1. ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7 · [https://youtube.com/watch?v=4uzj1c_PFMM](https://youtube.com/watch?v=4uzj1c_PFMM)
+ 2. ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film · [https://youtube.com/watch?v=9kWvsMCzyCU](https://youtube.com/watch?v=9kWvsMCzyCU)
  3. DE PERNAMBUCO A MADRID: A RESENHA QUE ATRAVESSOU O ATLÂNTICO | RESENHA DOS AMIGOS 081 AO VIVO · [https://youtube.com/watch?v=5A7XP6tBM2k](https://youtube.com/watch?v=5A7XP6tBM2k)
- 4. Baguncinha Original - Ana Castela, Japa NK e J.Eskine (Clipe Oficial) · [https://youtube.com/watch?v=eqWNm9zOAHM](https://youtube.com/watch?v=eqWNm9zOAHM)
- 5. HOMEM-ARANHA: ALÉM DO ARANHAVERSO Trailer Dublado Oficial (2027) Miles Morales · [https://youtube.com/watch?v=VClXvondte8](https://youtube.com/watch?v=VClXvondte8)
- 6. 7 Minutoz e Kaito - VEM NA MÃO | Rock Lee, Toji e Saitama · [https://youtube.com/watch?v=uKXSSsYXti0](https://youtube.com/watch?v=uKXSSsYXti0)
- 7. Zé Neto e Cristiano - CADEIRA CATIVA (15 Anos - Ao Vivo em Brasília) · [https://youtube.com/watch?v=UQ91I_fr480](https://youtube.com/watch?v=UQ91I_fr480)
- 8. O Exorcista: Mártires | Trailer 2 Oficial (Universal Pictures) - HD · [https://youtube.com/watch?v=oAXCHkJZInI](https://youtube.com/watch?v=oAXCHkJZInI)
- 9. A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 - DG e Batidão Stronda, MC Jvila e Convidados · [https://youtube.com/watch?v=Qj3vBAwiuX0](https://youtube.com/watch?v=Qj3vBAwiuX0)
-10. Basara - Disso Eles Não Falam | Peter Parker (Homem-Aranha) · [https://youtube.com/watch?v=ocE6qu1jdK4](https://youtube.com/watch?v=ocE6qu1jdK4)
+ 4. Lee Know "KNOW" Trailer · [https://youtube.com/watch?v=m9c_FyYgxcQ](https://youtube.com/watch?v=m9c_FyYgxcQ)
+ 5. Happier · [https://youtube.com/watch?v=xwPgWT-bgLE](https://youtube.com/watch?v=xwPgWT-bgLE)
+ 6. A INTERAÇÃO QUE BUGA O DANO DO PANTHEON · [https://youtube.com/watch?v=C0CpZGHuvXg](https://youtube.com/watch?v=C0CpZGHuvXg)
+ 7. A Estrela que TROCOU a GENTE | O FILME · [https://youtube.com/watch?v=Bz58i7OdhnE](https://youtube.com/watch?v=Bz58i7OdhnE)
+ 8. Set do Rincon 4 RyanSP McJacaré MenoK Brenno&Matheus CountryBoy EdyLemond Lucca&Mateus Cácio&Marcos · [https://youtube.com/watch?v=yNxurvmt0Vw](https://youtube.com/watch?v=yNxurvmt0Vw)
+ 9. TUDO MENOS FANTASMAS | Trailer Oficial Dublado (Universal Pictures) - HD · [https://youtube.com/watch?v=k00rQR-uvRw](https://youtube.com/watch?v=k00rQR-uvRw)
+10. O Problema dos 3 Corpos: Temporada 2 | Trailer oficial | Netflix · [https://youtube.com/watch?v=dXfoUTGi9Ow](https://youtube.com/watch?v=dXfoUTGi9Ow)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. Itália intensifica cobrança de impostos sobre gigantes de tecnologia e inclui Spotify, TikTok e Google na mira · [https://g1.globo.com/tecnologia/noticia/2026/12/22/italia-impostos-bigtechs.ghtml](https://g1.globo.com/tecnologia/noticia/2026/12/22/italia-impostos-bigtechs.ghtml)
- 2. Deslizamento de terra no sul do Peru deixa ao menos 23 mortos · [https://g1.globo.com/mundo/noticia/2026/12/22/deslizamento-de-terra-no-sul-do-peru-deixa-mais-de-20-mortos.ghtml](https://g1.globo.com/mundo/noticia/2026/12/22/deslizamento-de-terra-no-sul-do-peru-deixa-mais-de-20-mortos.ghtml)
- 3. “Vingadores” dá gás para provável melhor ano na bilheteria do Brasil pós-pandemia · [https://www.infomoney.com.br/business/vingadores-da-gas-para-provavel-melhor-ano-na-bilheteria-do-brasil-pos-pandemia/](https://www.infomoney.com.br/business/vingadores-da-gas-para-provavel-melhor-ano-na-bilheteria-do-brasil-pos-pandemia/)
- 4. Obra de Shakespeare pode ‘rebatizar’ aeroporto na Itália; entenda · [https://www.infomoney.com.br/mundo/obra-de-shakespeare-pode-rebatizar-aeroporto-na-italia-entenda/](https://www.infomoney.com.br/mundo/obra-de-shakespeare-pode-rebatizar-aeroporto-na-italia-entenda/)
- 5. Trump sugere fim da guerra com Irã e reivindica vitórias na Venezuela e Groenlândia · [https://www.infomoney.com.br/mundo/trump-sugere-fim-da-guerra-com-ira-e-reivindica-vitorias-na-venezuela-e-groenlandia/](https://www.infomoney.com.br/mundo/trump-sugere-fim-da-guerra-com-ira-e-reivindica-vitorias-na-venezuela-e-groenlandia/)
- 6. Fundo imobiliário eleva aluguel em 18,5% e renova contrato com a Azul até 2031 · [https://www.infomoney.com.br/onde-investir/fundo-imobiliario-eleva-aluguel-em-185-e-renova-contrato-com-a-azul-ate-2031/](https://www.infomoney.com.br/onde-investir/fundo-imobiliario-eleva-aluguel-em-185-e-renova-contrato-com-a-azul-ate-2031/)
- 7. Presidente do México pede que EUA descartem intervenção militar em Cuba · [https://www.infomoney.com.br/mundo/presidente-do-mexico-pede-que-eua-descartem-intervencao-militar-em-cuba/](https://www.infomoney.com.br/mundo/presidente-do-mexico-pede-que-eua-descartem-intervencao-militar-em-cuba/)
- 8. Casas Bahia apresenta plano de recuperação judicial para renegociar R$ 17,3 bilhões em dívidas · [https://g1.globo.com/economia/noticia/2026/12/22/casas-bahia-apresenta-plano-de-recuperacao-judicial-para-renegociar-r-173-bilhoes-em-dividas.ghtml](https://g1.globo.com/economia/noticia/2026/12/22/casas-bahia-apresenta-plano-de-recuperacao-judicial-para-renegociar-r-173-bilhoes-em-dividas.ghtml)
- 9. Os rejeitados da Berghain: por que é tão difícil entrar na boate mais famosa da Alemanha? · [https://g1.globo.com/mundo/noticia/2026/12/22/os-rejeitados-da-berghain-por-que-e-tao-dificil-entrar-na-boate-mais-famosa-da-alemanha.ghtml](https://g1.globo.com/mundo/noticia/2026/12/22/os-rejeitados-da-berghain-por-que-e-tao-dificil-entrar-na-boate-mais-famosa-da-alemanha.ghtml)
-10. EUA anunciam mais exercícios militares perto de Cuba · [https://g1.globo.com/mundo/noticia/2026/12/22/eua-anunciam-exercicios-militares-perto-de-cuba-apos-manobras-em-guantanamo.ghtml](https://g1.globo.com/mundo/noticia/2026/12/22/eua-anunciam-exercicios-militares-perto-de-cuba-apos-manobras-em-guantanamo.ghtml)
+ 1. Projeto de lei quer proibir carros chineses na Argentina · [https://g1.globo.com/carros/noticia/2026/12/23/carros-chineses-argentina.ghtml](https://g1.globo.com/carros/noticia/2026/12/23/carros-chineses-argentina.ghtml)
+ 2. Deslizamento de terra no Peru: número de mortos sobe para 54; 60 seguem desaparecidos · [https://g1.globo.com/mundo/noticia/2026/12/23/deslizamento-de-terra-peru-mortos-sobe-desaparecidos.ghtml](https://g1.globo.com/mundo/noticia/2026/12/23/deslizamento-de-terra-peru-mortos-sobe-desaparecidos.ghtml)
+ 3. Brasil tem fluxo cambial negativo de US$2,634 bi em dezembro até dia 18, diz BC · [https://www.infomoney.com.br/economia/brasil-tem-fluxo-cambial-negativo-de-us2634-bi-em-dezembro-ate-dia-18-diz-bc/](https://www.infomoney.com.br/economia/brasil-tem-fluxo-cambial-negativo-de-us2634-bi-em-dezembro-ate-dia-18-diz-bc/)
+ 4. Bolsas da Europa fecham em alta pela 5ª sessão consecutiva com alívio do petróleo · [https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-em-alta-pela-5a-sessao-consecutiva-com-alivio-do-petroleo/](https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-em-alta-pela-5a-sessao-consecutiva-com-alivio-do-petroleo/)
+ 5. Itaú, BTG, Kinea e XP lideram indicações ao Prêmio Outliers; vote agora · [https://www.infomoney.com.br/onde-investir/premio-outliers-infomoney-2027-gestoras-indicadas-votacao/](https://www.infomoney.com.br/onde-investir/premio-outliers-infomoney-2027-gestoras-indicadas-votacao/)
+ 6. Startups: Rank muda estratégia e mira R$ 100M em receita até 2029 · [https://www.infomoney.com.br/business/startups-rank-muda-estrategia-e-mira-r-100m-em-receita-ate-2029/](https://www.infomoney.com.br/business/startups-rank-muda-estrategia-e-mira-r-100m-em-receita-ate-2029/)
+ 7. Receita média de clubes do bloco FFU na Série A sobe 58,4% em dois anos · [https://www.infomoney.com.br/business/receita-media-de-clubes-do-bloco-ffu-na-serie-a-sobe-584-em-dois-anos/](https://www.infomoney.com.br/business/receita-media-de-clubes-do-bloco-ffu-na-serie-a-sobe-584-em-dois-anos/)
+ 8. Quanto renderam R$ 10 mil investidos na Petrobras em janeiro de 2026? · [https://www.infomoney.com.br/mercados/petr3-petr4-quanto-renderam-r-10-mil-investidos-na-petrobras-em-janeiro-de-2026/](https://www.infomoney.com.br/mercados/petr3-petr4-quanto-renderam-r-10-mil-investidos-na-petrobras-em-janeiro-de-2026/)
+ 9. O que acontece com o FGTS quando o trabalhador morre? O dinheiro não desaparece · [https://www.infomoney.com.br/minhas-financas/o-que-acontece-fgts-quando-trabalhador-morre/](https://www.infomoney.com.br/minhas-financas/o-que-acontece-fgts-quando-trabalhador-morre/)
+10. Tem empréstimo sendo descontado da sua aposentadoria? Veja como conferir · [https://www.infomoney.com.br/minhas-financas/emprestimo-consignado-descontado-aposentadoria-como-conferir/](https://www.infomoney.com.br/minhas-financas/emprestimo-consignado-descontado-aposentadoria-como-conferir/)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -54,24 +54,25 @@
 ### 🇺🇸 EUA — Tendências Gerais
 
 
-#### 📺 YouTube (US) — Top 3
+#### 📺 YouTube (US) — Top 4
 
- 1. MITTENS vs GOTHAM CHESS INSANE BATTLE · [https://youtube.com/watch?v=5_4WS58JiGI](https://youtube.com/watch?v=5_4WS58JiGI)
- 2. Are We Actually Good? · [https://youtube.com/watch?v=-R7QIjT-Rls](https://youtube.com/watch?v=-R7QIjT-Rls)
- 3. Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist · [https://youtube.com/watch?v=BgRCCoRifpc](https://youtube.com/watch?v=BgRCCoRifpc)
+ 1. The Masks took me in CHINA! (The Movie) · [https://youtube.com/watch?v=Fs-sQUAFI5g](https://youtube.com/watch?v=Fs-sQUAFI5g)
+ 2. TUESDAY NIGHT STREAM · [https://youtube.com/watch?v=vNQD-M6joOc](https://youtube.com/watch?v=vNQD-M6joOc)
+ 3. AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown · [https://youtube.com/watch?v=7nvgbJi1cqE](https://youtube.com/watch?v=7nvgbJi1cqE)
+ 4. We Are A VERY Serious Team · [https://youtube.com/watch?v=sSIvq14cqTE](https://youtube.com/watch?v=sSIvq14cqTE)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. Exclusive: Trump names Jarrod Agen as White House communications director · [https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director](https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director)
- 2. Red Cross blindsided by Trump's plan to buy its headquarters · [https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation](https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation)
- 3. Trump to size up Eisenkot and his staying power at their first meeting · [https://www.axios.com/2026/12/22/trump-eisenkot-meeting-netanyahu](https://www.axios.com/2026/12/22/trump-eisenkot-meeting-netanyahu)
- 4. Xbox resolves outage that left players locked out of GTA 6, other games · [https://thehill.com/policy/technology/6296863-xbox-service-outage-grand-theft-auto/](https://thehill.com/policy/technology/6296863-xbox-service-outage-grand-theft-auto/)
- 5. Marco Rubio threatens to remove Somali refugees who came to US legally · [https://thehill.com/opinion/lindseys-lens/6297272-marco-rubio-threatens-to-remove-somali-refugees-who-came-to-us-legally/](https://thehill.com/opinion/lindseys-lens/6297272-marco-rubio-threatens-to-remove-somali-refugees-who-came-to-us-legally/)
- 6. Huang says he's '100 percent' back as Nvidia CEO · [https://thehill.com/policy/technology/6297669-huang-discusses-ai-chip-scandal/](https://thehill.com/policy/technology/6297669-huang-discusses-ai-chip-scandal/)
- 7. Trump task force says tools already in place to protect against AI threats · [https://thehill.com/policy/technology/6297227-trump-si-force-ai-memo/](https://thehill.com/policy/technology/6297227-trump-si-force-ai-memo/)
- 8. JD Vance booed at AmFest, dares hecklers to face him: 'Get your a‑‑ up here!' · [https://thehill.com/opinion/robbys-radar/6296959-jd-vance-booed-at-amfest-dares-hecklers-to-face-him-get-your-a-up-here/](https://thehill.com/opinion/robbys-radar/6296959-jd-vance-booed-at-amfest-dares-hecklers-to-face-him-get-your-a-up-here/)
- 9. Live updates: Administration's Red Cross building sale sparks protest; Trump, Eisenkot to meet · [https://thehill.com/homenews/administration/6296224-live-updates-trump-eisenkot-dc-red-cross/](https://thehill.com/homenews/administration/6296224-live-updates-trump-eisenkot-dc-red-cross/)
-10. CDC releases a measles-response plan, but it's short on specifics · [https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics](https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics)
+ 1. Federal judge pauses Trump admin's plan to deport Somali refugees · [https://thehill.com/regulation/court-battles/6299843-judge-blocks-somali-deportation-policy/](https://thehill.com/regulation/court-battles/6299843-judge-blocks-somali-deportation-policy/)
+ 2. Lawmakers urge Trump to approve federal backing for investment in Syria · [https://thehill.com/policy/international/6299830-shaheen-wilson-seek-syria-investment-support/](https://thehill.com/policy/international/6299830-shaheen-wilson-seek-syria-investment-support/)
+ 3. '60 Minutes' exposes Trump's ties to Big Tobacco · [https://thehill.com/opinion/lindseys-lens/6298176-trump-big-tobacco-donations/](https://thehill.com/opinion/lindseys-lens/6298176-trump-big-tobacco-donations/)
+ 4. Joe Rogan slams GOP stance on marijuana legalization · [https://thehill.com/homenews/media/6299803-rogan-blasts-gop-marijuana/](https://thehill.com/homenews/media/6299803-rogan-blasts-gop-marijuana/)
+ 5. AmFest speaker Curtis Yarvin brutally mocked for idiotic take · [https://thehill.com/opinion/robbys-radar/6298148-curtis-yarvin-amfest-mocked/](https://thehill.com/opinion/robbys-radar/6298148-curtis-yarvin-amfest-mocked/)
+ 6. Snow and heavy rains are making a mess of Christmas holiday travel · [https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel](https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel)
+ 7. Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II · [https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation](https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation)
+ 8. Novelist William Kennedy, who made Albany his muse, dies at 98 · [https://www.npr.org/2026/12/23/511471769/william-kennedy-dead](https://www.npr.org/2026/12/23/511471769/william-kennedy-dead)
+ 9. Former Oakland mayor found guilty in corruption case · [https://thehill.com/regulation/court-battles/6299730-former-oakland-mayor-corruption-verdict/](https://thehill.com/regulation/court-battles/6299730-former-oakland-mayor-corruption-verdict/)
+10. Trump sours on chip export controls · [https://thehill.com/newsletters/1230-report/6299732-trump-sours-on-chip-export-controls/](https://thehill.com/newsletters/1230-report/6299732-trump-sours-on-chip-export-controls/)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -93,12 +94,12 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🟠 🎬 | **Custo de Vida** | Comparação de Custo de Vida em 2027 | O custo de vida nos EUA está aumentando, especialmente em áreas metropolitanas, e brasileiros estão buscando entender co |
-| 2 🟠 🎬 | **Saúde** | Acesso à Saúde nos EUA | A discussão sobre barreiras de acesso ao atendimento médico nos EUA está em alta, especialmente com o aumento dos custos |
-| 3 🟡 🎯 | **Educação** | Ferramentas de IA para Aprendizagem | Ferramentas de IA estão sendo cada vez mais utilizadas para aprendizado e trabalho, e há muitas discussões sobre suas ap |
-| 4 🟡 🎬 | **Negócios** | Empreendendo nos EUA | O número de brasileiros empreendendo nos EUA está crescendo e há uma demanda por informações sobre como começar um negóc |
-| 5 🟡 🎬 | **Direito & Legal** | Deportação e Direitos dos Imigrantes | Aumentos nas discussões sobre deportação nos EUA geram preocupação entre imigrantes, especialmente brasileiros. |
-| 6 🟡 🎬 | **Economia & Mercado** | Impacto do Dólar na Economia Brasileira | O valor do dólar está impactando as finanças e a economia brasileira, e muitos brasileiros nos EUA estão acompanhando de |
-| 7 🟡 ⚡ | **Entretenimento** | Tendências de Natal nos EUA | O Natal nos EUA está se aproximando e há muitas discussões sobre como as pessoas estão gastando e celebrando. |
-| 8 🟡 🎬 | **Lifestyle** | Rotina de Trabalho Home Office | Com o aumento do trabalho remoto, muitos estão buscando dicas sobre como se adaptar a essa nova realidade. |
-| 9 🟢 🎬 | **Viagem** | Dicas para Viajar nos EUA | O turismo interno nos EUA está aumentando e brasileiros buscam informações sobre como aproveitar as viagens. |
+| 1 🟠 🎬 | **Quanto custa viajar para os EUA** | Preços e dicas de viagem durante as festas | As festas de fim de ano estão se aproximando, e muitos brasileiros estão planejando suas viagens para os EUA, o que gera |
+| 2 🟠 🎬 | **Abrir empresa nos EUA** | Dicas práticas e erros comuns | O empreendedorismo está em alta nos EUA, com muitos brasileiros buscando abrir seus próprios negócios no exterior. |
+| 3 🟡 🎯 | **Dólar e câmbio** | Como o câmbio afeta a vida do imigrante | O dólar está em constante flutuação, afetando diretamente os brasileiros que vivem nos EUA e enviam dinheiro ao Brasil. |
+| 4 🟡 🎯 | **Trabalho home office** | Ferramentas e dicas para aumentar a produtividade | Com a popularização do home office, muitos brasileiros estão buscando maneiras de otimizar seu trabalho remoto. |
+| 5 🟡 🎬 | **Seguro residencial nos EUA** | O que você precisa saber para se proteger | Com as recentes tempestades e eventos climáticos, a preocupação com seguros residenciais aumentou. |
+| 6 🟡 ⚡ | **Como usar IA no dia a dia** | Ferramentas úteis para brasileiros | A IA está revolucionando diversas áreas, e muitos brasileiros estão interessados em como utilizá-la para facilitar suas  |
+| 7 🟡 🎬 | **Impactos da inflação** | Como a inflação afeta os brasileiros nos EUA | A inflação nos EUA tem se mostrado um tema relevante, afetando o custo de vida de muitos brasileiros. |
+| 8 🟡 🎬 | **Empreendedorismo no exterior** | Desafios e oportunidades para brasileiros | O movimento de brasileiros empreendendo nos EUA tem crescido, e muitos buscam saber mais sobre o mercado. |
+| 9 🟡 🎬 | **Custos de vida nos EUA** | Comparação com o Brasil | Com o aumento do custo de vida nos EUA, muitos brasileiros estão curiosos sobre como isso se compara ao Brasil. |
