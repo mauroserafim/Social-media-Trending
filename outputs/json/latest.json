@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T18:47:00.179835",
-  "run_id": "51410409039",
+  "generated_at": "2026-12-24T18:25:16.725978",
+  "run_id": "51643270690",
   "summary": {
     "total_br": 30,
-    "total_us": 24,
-    "br_us_connections": 9,
+    "total_us": 27,
+    "br_us_connections": 8,
     "cross_platform_topics": 15,
     "niche_ideas": 9
   },
@@ -15,84 +15,84 @@
       "label": "YouTube (BR)",
       "trends": [
         {
-          "title": "ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7",
+          "title": "DEAD HOUSE EXE 🆚 THOMAS TRAIN EXE 🆚️ SIREN HEAD EXE 🆚 CHOO CHOO CHARLES EXE 🎶 TILES HOP EDM RUSH #18",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=4uzj1c_PFMM",
-          "score": 39.13,
+          "url": "https://youtube.com/watch?v=EAbA1gkjFns",
+          "score": 7.22,
           "region": "BR",
-          "views": 1994856
+          "views": 445475
         },
         {
-          "title": "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film",
+          "title": "Simone | Então É Natal (Video Oficial - 2026)",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=9kWvsMCzyCU",
-          "score": 18.92,
+          "url": "https://youtube.com/watch?v=tJnId5TssCw",
+          "score": 2.4,
           "region": "BR",
-          "views": 4339850
+          "views": 1165475
         },
         {
-          "title": "DE PERNAMBUCO A MADRID: A RESENHA QUE ATRAVESSOU O ATLÂNTICO | RESENHA DOS AMIGOS 081 AO VIVO",
+          "title": "BREGA ARROCHA 081 - A MAIOR RESENHA DO MUNDO - JOHN JOHNIS E CONVIDADOS",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=5A7XP6tBM2k",
-          "score": 9.52,
+          "url": "https://youtube.com/watch?v=nn1PH6ZPuYQ",
+          "score": 2.23,
           "region": "BR",
-          "views": 2068661
+          "views": 393219
         },
         {
-          "title": "Lee Know \"KNOW\" Trailer",
+          "title": "MC Dricka - Meu Amor (feat. DG e Batidão Stronda e Dlima7) | GR6 Explode",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=m9c_FyYgxcQ",
-          "score": 7.89,
+          "url": "https://youtube.com/watch?v=X4JwtHsBQcA",
+          "score": 2.0,
           "region": "BR",
-          "views": 1714990
+          "views": 429936
         },
         {
-          "title": "Happier",
+          "title": "Zé Neto e Cristiano - SEU POLÍCIA (15 Anos - Ao Vivo em Brasília)",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=xwPgWT-bgLE",
-          "score": 1.92,
+          "url": "https://youtube.com/watch?v=WCYoLqKSk9E",
+          "score": 1.83,
           "region": "BR",
-          "views": 484114
+          "views": 323882
         },
         {
-          "title": "A INTERAÇÃO QUE BUGA O DANO DO PANTHEON",
+          "title": "7 Minutoz, AniRap e ÉoDan - BATEU! | Deadpool, Kaleb e Rick",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=C0CpZGHuvXg",
-          "score": 1.9,
+          "url": "https://youtube.com/watch?v=V14rbo05m5M",
+          "score": 1.67,
           "region": "BR",
-          "views": 69056
+          "views": 283267
         },
         {
-          "title": "A Estrela que TROCOU a GENTE | O FILME",
+          "title": "Felipe Amorim, @Tiliaoficial - Buggy (Clipe Oficial)",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=Bz58i7OdhnE",
-          "score": 0.94,
+          "url": "https://youtube.com/watch?v=pdEqOf2tttk",
+          "score": 0.97,
           "region": "BR",
-          "views": 25186
-        },
-        {
-          "title": "Set do Rincon 4 RyanSP McJacaré MenoK Brenno&Matheus CountryBoy EdyLemond Lucca&Mateus Cácio&Marcos",
-          "source": "youtube",
-          "url": "https://youtube.com/watch?v=yNxurvmt0Vw",
-          "score": 0.91,
-          "region": "BR",
-          "views": 143332
-        },
-        {
-          "title": "TUDO MENOS FANTASMAS | Trailer Oficial Dublado (Universal Pictures) - HD",
-          "source": "youtube",
-          "url": "https://youtube.com/watch?v=k00rQR-uvRw",
-          "score": 0.62,
-          "region": "BR",
-          "views": 30878
+          "views": 206166
         },
         {
           "title": "O Problema dos 3 Corpos: Temporada 2 | Trailer oficial | Netflix",
           "source": "youtube",
           "url": "https://youtube.com/watch?v=dXfoUTGi9Ow",
-          "score": 0.52,
+          "score": 0.81,
           "region": "BR",
-          "views": 19030
+          "views": 173701
+        },
+        {
+          "title": "TUDO MENOS FANTASMAS | Trailer Oficial Dublado (Universal Pictures) - HD",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=k00rQR-uvRw",
+          "score": 0.55,
+          "region": "BR",
+          "views": 122263
+        },
+        {
+          "title": "Tô Nem Aí (Ao Vivo)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=VO0pr5-UEnU",
+          "score": 0.51,
+          "region": "BR",
+          "views": 89437
         }
       ]
     },
@@ -102,81 +102,81 @@
       "label": "Notícias (BR)",
       "trends": [
         {
-          "title": "Projeto de lei quer proibir carros chineses na Argentina",
+          "title": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões",
           "source": "news:G1 Economia",
-          "url": "https://g1.globo.com/carros/noticia/2026/12/23/carros-chineses-argentina.ghtml",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/24/divorcio-do-seculo-na-coreia-do-sul-chega-ao-fim-com-acordo-de-us-700-milhoes.ghtml",
           "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Deslizamento de terra no Peru: número de mortos sobe para 54; 60 seguem desaparecidos",
+          "title": "Adolescente viaja 150 km agarrado a trem-bala na Alemanha",
           "source": "news:G1 Mundo",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/23/deslizamento-de-terra-peru-mortos-sobe-desaparecidos.ghtml",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/24/adolescente-viaja-150-km-agarrado-a-trem-bala-na-alemanha.ghtml",
           "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Brasil tem fluxo cambial negativo de US$2,634 bi em dezembro até dia 18, diz BC",
+          "title": "Bolsas dos EUA fecham em alta após extensão da trégua comercial entre EUA e China",
           "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/economia/brasil-tem-fluxo-cambial-negativo-de-us2634-bi-em-dezembro-ate-dia-18-diz-bc/",
+          "url": "https://www.infomoney.com.br/mercados/bolsas-norte-americanas-sobem-apos-extensao-da-tregua-comercial-entre-eua-e-china/",
           "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Bolsas da Europa fecham em alta pela 5ª sessão consecutiva com alívio do petróleo",
+          "title": "Índice de ADRs do Brasil fecha em alta de 0,21%, seguindo Wall Street; veja destaques",
           "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-em-alta-pela-5a-sessao-consecutiva-com-alivio-do-petroleo/",
+          "url": "https://www.infomoney.com.br/mercados/indice-de-adrs-brasileiros-vespera-natal-24122026/",
           "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Itaú, BTG, Kinea e XP lideram indicações ao Prêmio Outliers; vote agora",
+          "title": "Bolsa Família terá pagamentos em apenas quatro dias úteis por mês a partir de março",
           "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/onde-investir/premio-outliers-infomoney-2027-gestoras-indicadas-votacao/",
+          "url": "https://www.infomoney.com.br/minhas-financas/bolsa-familia-tera-pagamentos-em-apenas-quatro-dias-uteis-por-mes-a-partir-de-marco/",
           "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Startups: Rank muda estratégia e mira R$ 100M em receita até 2029",
+          "title": "Ações da CSN sobem forte em Nova York após anúncio de acordo para vender ativo",
           "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/business/startups-rank-muda-estrategia-e-mira-r-100m-em-receita-ate-2029/",
+          "url": "https://www.infomoney.com.br/mercados/csna3-acoes-da-csn-sobem-forte-em-nova-york-apos-anunciar-acordo-para-vender-ativo/",
           "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Receita média de clubes do bloco FFU na Série A sobe 58,4% em dois anos",
+          "title": "Milei admite queda do PIB, mas descarta recessão na Argentina",
           "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/business/receita-media-de-clubes-do-bloco-ffu-na-serie-a-sobe-584-em-dois-anos/",
+          "url": "https://www.infomoney.com.br/economia/milei-admite-queda-do-pib-mas-descarta-recessao-na-argentina/",
           "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Quanto renderam R$ 10 mil investidos na Petrobras em janeiro de 2026?",
+          "title": "Em conversa com presidente do Irã, Macron condena ações hostis do país contra França",
           "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/mercados/petr3-petr4-quanto-renderam-r-10-mil-investidos-na-petrobras-em-janeiro-de-2026/",
+          "url": "https://www.infomoney.com.br/mundo/em-conversa-com-presidente-do-ira-macron-condena-acoes-hostis-do-pais-contra-franca/",
           "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "O que acontece com o FGTS quando o trabalhador morre? O dinheiro não desaparece",
+          "title": "Gonet pede que Fachin reassuma relatoria de todos os processos do caso Master no STF",
           "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/minhas-financas/o-que-acontece-fgts-quando-trabalhador-morre/",
+          "url": "https://www.infomoney.com.br/politica/gonet-pede-que-fachin-reassuma-relatoria-de-todos-os-processos-do-caso-master-no-stf/",
           "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Tem empréstimo sendo descontado da sua aposentadoria? Veja como conferir",
+          "title": "Número de mortos após enchentes no Nepal em agosto sobe para 4.568",
           "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/minhas-financas/emprestimo-consignado-descontado-aposentadoria-como-conferir/",
+          "url": "https://www.infomoney.com.br/mundo/numero-de-mortos-apos-enchentes-no-nepal-em-agosto-sobe-para-4-568/",
           "score": 100.0,
           "region": "BR",
           "views": null
@@ -278,36 +278,60 @@
       "label": "YouTube (US)",
       "trends": [
         {
-          "title": "The Masks took me in CHINA! (The Movie)",
+          "title": "VISA Trailer | Vintara Saradaga | Ashok Galla, Sri Gouri Priya, Rahul Vijay, Shivathmika | Udbhav",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=Fs-sQUAFI5g",
-          "score": 10.86,
+          "url": "https://youtube.com/watch?v=Bj-s4G1bgDw",
+          "score": 19.45,
           "region": "US",
-          "views": 696968
+          "views": 4660289
         },
         {
-          "title": "TUESDAY NIGHT STREAM",
+          "title": "Stockfish Has Fallen. Chess is Finished.",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=vNQD-M6joOc",
-          "score": 5.2,
+          "url": "https://youtube.com/watch?v=4pew7ex0GGE",
+          "score": 14.39,
           "region": "US",
-          "views": 750883
+          "views": 2571667
+        },
+        {
+          "title": "WILD WEDNESDAY STREAM",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=RkYh0U5r1zM",
+          "score": 7.53,
+          "region": "US",
+          "views": 912623
         },
         {
           "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown",
           "source": "youtube",
           "url": "https://youtube.com/watch?v=7nvgbJi1cqE",
-          "score": 5.18,
+          "score": 3.58,
           "region": "US",
-          "views": 912913
+          "views": 1111467
         },
         {
-          "title": "We Are A VERY Serious Team",
+          "title": "It All Comes Down to This (Grand Finals)",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=sSIvq14cqTE",
-          "score": 2.7,
+          "url": "https://youtube.com/watch?v=sSWvyQt4qSk",
+          "score": 2.36,
           "region": "US",
-          "views": 369696
+          "views": 247561
+        },
+        {
+          "title": "O Holy Night – A Powerful & Heavenly Christmas Worship Song",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=14QdQHHc7B0",
+          "score": 0.99,
+          "region": "US",
+          "views": 855421
+        },
+        {
+          "title": "Top 50 Christmas Songs of All Time 🎅🏼 Classic Christmas Music with Fireplace 🎅🏼 Merry Christmas 2027",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=9Q5tS7c3-F4",
+          "score": 0.36,
+          "region": "US",
+          "views": 255635
         }
       ]
     },
@@ -317,81 +341,81 @@
       "label": "Notícias (US)",
       "trends": [
         {
-          "title": "Federal judge pauses Trump admin's plan to deport Somali refugees",
+          "title": "America is investing in newborns. Why are mothers still left without paid leave?",
           "source": "news:The Hill",
-          "url": "https://thehill.com/regulation/court-battles/6299843-judge-blocks-somali-deportation-policy/",
+          "url": "https://thehill.com/opinion/finance/6299823-national-paid-family-medical-leave/",
           "score": 100.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Lawmakers urge Trump to approve federal backing for investment in Syria",
+          "title": "Hillary Clinton: Motorcade 'forgot Chelsea' at Kremlin like Christmas favorite 'Home Alone'",
           "source": "news:The Hill",
-          "url": "https://thehill.com/policy/international/6299830-shaheen-wilson-seek-syria-investment-support/",
+          "url": "https://thehill.com/blogs/in-the-know/6301476-clinton-chelsea-kremlin-home-alone/",
           "score": 100.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "'60 Minutes' exposes Trump's ties to Big Tobacco",
+          "title": "Hegseth approves Pentagon assistance to ICE for deportation flights",
           "source": "news:The Hill",
-          "url": "https://thehill.com/opinion/lindseys-lens/6298176-trump-big-tobacco-donations/",
+          "url": "https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support/",
           "score": 100.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Joe Rogan slams GOP stance on marijuana legalization",
-          "source": "news:The Hill",
-          "url": "https://thehill.com/homenews/media/6299803-rogan-blasts-gop-marijuana/",
-          "score": 100.0,
-          "region": "US",
-          "views": null
-        },
-        {
-          "title": "AmFest speaker Curtis Yarvin brutally mocked for idiotic take",
-          "source": "news:The Hill",
-          "url": "https://thehill.com/opinion/robbys-radar/6298148-curtis-yarvin-amfest-mocked/",
-          "score": 100.0,
-          "region": "US",
-          "views": null
-        },
-        {
-          "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
           "source": "news:NPR News",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
-          "source": "news:NPR News",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
-          "score": 80.0,
-          "region": "US",
-          "views": null
-        },
-        {
-          "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
-          "source": "news:NPR News",
-          "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
-          "score": 80.0,
-          "region": "US",
-          "views": null
-        },
-        {
-          "title": "Former Oakland mayor found guilty in corruption case",
+          "title": "America pressured Ukraine to become nonnuclear. It cannot now walk away",
           "source": "news:The Hill",
-          "url": "https://thehill.com/regulation/court-battles/6299730-former-oakland-mayor-corruption-verdict/",
+          "url": "https://thehill.com/opinion/international/6299661-congress-russia-ukraine-policy/",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Trump sours on chip export controls",
+          "title": "El-Sayed accuses Wall Street Journal of libel, demands retraction over opinion column",
           "source": "news:The Hill",
-          "url": "https://thehill.com/newsletters/1230-report/6299732-trump-sours-on-chip-export-controls/",
+          "url": "https://thehill.com/media/6301428-el-sayed-wsj-retraction-libel/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Zelensky says Russia violated Christmas ceasefire, but most parts are 'calm'",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/policy/international/6301394-zelensky-reports-christmas-ceasefire-violations/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "New rule must not be allowed to strip patients' control of their healthcare data",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/opinion/healthcare/6286635-care-coordination-rule-patient-privacy/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "UAE official ditches stake in Trump family crypto company: Report",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/policy/international/6301314-uae-exits-world-liberty-financial/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Ramaswamy loaned himself $65.4 million in Ohio governor's race",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/state-watch/6301209-ramaswamy-acton-ohio-governor-race/",
           "score": 80.0,
           "region": "US",
           "views": null
@@ -489,153 +513,136 @@
   "br_us_connections": [
     {
       "topic": "trump",
-      "count": 25,
-      "score": 43.33,
+      "count": 19,
+      "score": 50.0,
       "sample_titles": [
-        "Democrata vai investigar doação de subsidiária da JBS à posse de Trump e mira reuniões de Joesley",
-        "Zelensky espera receber defesa aérea depois de conversar com Trump",
-        "Trump diz 'vamos ver' sobre lei que restringe chips de IA à China",
-        "Trump Administration Pushes Toward Deporting Somalis Without Permanent Residency",
-        "The Mixed-Status Families Torn Apart by Trump’s Mass Deportation Campaign"
-      ]
-    },
-    {
-      "topic": "holiday",
-      "count": 5,
-      "score": 44.73,
-      "sample_titles": [
-        "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film",
-        "Snow and heavy rains are making a mess of Christmas holiday travel",
-        "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-        "Consumer expert Katie Thomas on what holiday spending says about the economy"
+        "Trump diz que legislação sobre chips poderá levar a uma guerra comercial com a China",
+        "Com campo pressionado pela guerra no Irã e por disputa com a China, Trump sanciona pacote de US$ 1,4 trilhão",
+        "Simone Mendes barrada nos EUA: governo Trump cita 'indícios de informações falsas' ao comentar o caso",
+        "DISGUSTING! US Catholic Bishops’ Migration Chairman Blasts Trump Administration’s Plan to Deport Thousands of Somali Refugees as “Discriminatory and Morally Unacceptable” — Ignores Terror Threats, Vetting Failures, and Rampant Fraud",
+        "Why Agents and GMs Are Already Ripping the Protect College Sports Act Before It Hits President Trump’s Desk"
       ]
     },
     {
       "topic": "china",
-      "count": 5,
-      "score": 40.17,
+      "count": 6,
+      "score": 56.0,
       "sample_titles": [
-        "China já tem mais poder sobre o preço do petróleo que a Opep, diz Bremmer",
-        "Trump diz 'vamos ver' sobre lei que restringe chips de IA à China",
-        "Explosão em fábrica de produtos químicos na China deixa ao menos 2 mortos, segundo a mídia estatal",
-        "The Masks took me in CHINA! (The Movie)",
+        "Trump diz que legislação sobre chips poderá levar a uma guerra comercial com a China",
+        "Com campo pressionado pela guerra no Irã e por disputa com a China, Trump sanciona pacote de US$ 1,4 trilhão",
+        "China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor",
+        "U.S. and China agree to extend their trade truce for 6 months",
         "Trump warns China chip curbs could force trade war, hinting at veto"
       ]
     },
     {
-      "topic": "artificial",
-      "count": 3,
-      "score": 20.0,
+      "topic": "trailer",
+      "count": 4,
+      "score": 5.27,
       "sample_titles": [
-        "inteligência artificial 2025",
-        "como usar inteligência artificial",
-        "‘Godfather of AI’ Geoffrey Hinton on ‘Artificial,’ Sam Altman, Elon Musk and Why AI Must Stop Being a ‘Competition Between Sociopaths’"
-      ]
-    },
-    {
-      "topic": "official",
-      "count": 2,
-      "score": 59.56,
-      "sample_titles": [
-        "ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7",
-        "Trumps pose for official White House Christmas portrait"
-      ]
-    },
-    {
-      "topic": "black",
-      "count": 2,
-      "score": 40.0,
-      "sample_titles": [
-        "Não perde! GoPro HERO13 Black com kit de acessórios está com 16% de desconto",
-        "Merger of two banks creates largest Black-owned bank in the U.S."
-      ]
-    },
-    {
-      "topic": "office",
-      "count": 2,
-      "score": 35.0,
-      "sample_titles": [
-        "trabalho home office",
-        "Exclusive: Taylor Van Kirk leaves V.P. office for private sector"
-      ]
-    },
-    {
-      "topic": "amazon",
-      "count": 2,
-      "score": 30.0,
-      "sample_titles": [
-        "Hora de dar um upgrade no armazenamento: SSDs NVMe Gen4 em promoção na Amazon",
-        "New York City Council passes rules restricting Amazon's use of third-party drivers"
+        "O Problema dos 3 Corpos: Temporada 2 | Trailer oficial | Netflix",
+        "SONIC 4: O FILME Trailer Oficial Estendido Dublado (2027)",
+        "TUDO MENOS FANTASMAS | Trailer Oficial Dublado (Universal Pictures) - HD",
+        "VISA Trailer | Vintara Saradaga | Ashok Galla, Sri Gouri Priya, Rahul Vijay, Shivathmika | Udbhav"
       ]
     },
     {
       "topic": "online",
-      "count": 2,
-      "score": 10.0,
+      "count": 3,
+      "score": 26.67,
       "sample_titles": [
         "como ganhar dinheiro online",
+        "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
         "how to learn online"
+      ]
+    },
+    {
+      "topic": "street",
+      "count": 2,
+      "score": 90.0,
+      "sample_titles": [
+        "Índice de ADRs do Brasil fecha em alta de 0,21%, seguindo Wall Street; veja destaques",
+        "El-Sayed accuses Wall Street Journal of libel, demands retraction over opinion column"
+      ]
+    },
+    {
+      "topic": "wall street",
+      "count": 2,
+      "score": 90.0,
+      "sample_titles": [
+        "Índice de ADRs do Brasil fecha em alta de 0,21%, seguindo Wall Street; veja destaques",
+        "El-Sayed accuses Wall Street Journal of libel, demands retraction over opinion column"
+      ]
+    },
+    {
+      "topic": "argentina",
+      "count": 2,
+      "score": 70.0,
+      "sample_titles": [
+        "Milei admite queda do PIB, mas descarta recessão na Argentina",
+        "Argentina approves tax breaks to attract AI data centre investment"
+      ]
+    },
+    {
+      "topic": "central",
+      "count": 2,
+      "score": 30.0,
+      "sample_titles": [
+        "Batalha de Rap Macapá terá duelos de rima e venda de comidas típicas no Mercado Central",
+        "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target"
       ]
     }
   ],
   "cross_platform": [
     {
-      "topic": "official",
+      "topic": "christmas",
       "platforms": [
         "youtube",
         "news"
       ],
       "count": 2,
-      "score": 59.56,
+      "score": 50.23,
       "sample_titles": [
-        "ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7",
-        "Trumps pose for official White House Christmas portrait"
+        "Top 50 Christmas Songs of All Time 🎅🏼 Classic Christmas Music with Fireplace 🎅🏼 Merry Christmas 2027",
+        "O Holy Night – A Powerful & Heavenly Christmas Worship Song",
+        "ICE Spouts Straight-Up Nazi Rhetoric Ahead of Christmas",
+        "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+        "Hillary Clinton: Motorcade 'forgot Chelsea' at Kremlin like Christmas favorite 'Home Alone'"
       ]
     },
     {
-      "topic": "quanto",
+      "topic": "deportation",
       "platforms": [
         "news",
         "google_trends"
       ],
       "count": 2,
-      "score": 55.0,
+      "score": 47.5,
       "sample_titles": [
-        "Quanto renderam R$ 10 mil investidos na Petrobras em janeiro de 2026?",
-        "quanto custa viajar para os EUA"
+        "Lawsuit Over Somali Deportation Quotes Lesson From Japanese Internment",
+        "BREAKING: Judge Blocks Trump Admin’s Somali Deportation Plan",
+        "Hegseth approves Pentagon assistance to ICE for deportation flights",
+        "deportation"
       ]
     },
     {
-      "topic": "dinheiro",
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "count": 2,
-      "score": 55.0,
-      "sample_titles": [
-        "O que acontece com o FGTS quando o trabalhador morre? O dinheiro não desaparece",
-        "como ganhar dinheiro online"
-      ]
-    },
-    {
-      "topic": "holiday",
+      "topic": "natal",
       "platforms": [
         "youtube",
         "news"
       ],
       "count": 2,
-      "score": 51.78,
+      "score": 46.36,
       "sample_titles": [
-        "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film",
-        "Snow and heavy rains are making a mess of Christmas holiday travel",
-        "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-        "Consumer expert Katie Thomas on what holiday spending says about the economy",
-        "Watch live: Hegseth serves holiday meals to troops at Fort Bliss"
+        "Simone | Então É Natal (Video Oficial - 2026)",
+        "Músicas Natalinas Em Português 2027🎄 Melhores Canções Natalinas 2027 🎅 Top 100 Músicas De Natal 2027",
+        "Marcos & Belutti - Natal Todo Dia (Isso É Natal In Concert)",
+        "Compras de Natal: como fechar a lista de última hora sem estourar o orçamento",
+        "Chester, o superfrango de origem misteriosa que conquistou o Natal no Brasil"
       ]
     },
     {
-      "topic": "empresa",
+      "topic": "healthcare",
       "platforms": [
         "news",
         "google_trends"
@@ -643,78 +650,63 @@
       "count": 2,
       "score": 45.0,
       "sample_titles": [
-        "Ele gastou R$ 1.500 com IA e criou em 2 meses o sistema que procurou por anos para sua empresa",
-        "abrir empresa nos EUA"
+        "New rule must not be allowed to strip patients' control of their healthcare data",
+        "healthcare cost"
       ]
     },
     {
-      "topic": "trabalho",
+      "topic": "simone",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.8,
+      "sample_titles": [
+        "Simone | Então É Natal (Video Oficial - 2026)",
+        "Simone Mendes barrada na imigração dos EUA; entenda o caso",
+        "Simone Mendes barrada nos EUA: governo Trump cita 'indícios de informações falsas' ao comentar o caso"
+      ]
+    },
+    {
+      "topic": "gente",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.05,
+      "sample_titles": [
+        "Ta Claro Que A Gente Não Da Certo (Resenha 011)",
+        "Videochamada com a família no Natal: qual app aguenta mais gente sem travar?"
+      ]
+    },
+    {
+      "topic": "inflation",
       "platforms": [
         "news",
         "google_trends"
       ],
       "count": 2,
-      "score": 45.0,
+      "score": 32.5,
       "sample_titles": [
-        "Cinco ferramentas de IA para testar no recesso e voltar ao trabalho com novas ideias em 2027",
-        "trabalho home office"
+        "US consumer spending picks up as key inflation gauge slows",
+        "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+        "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+        "inflation"
       ]
     },
     {
-      "topic": "felipe",
+      "topic": "night",
       "platforms": [
         "youtube",
         "news"
       ],
       "count": 2,
-      "score": 40.17,
+      "score": 30.5,
       "sample_titles": [
-        "Felipe Amorim, @Tiliaoficial - Buggy (Clipe Oficial)",
-        "RESENHA 085 - Zé Vaqueiro, Don Juan, Xand Avião,Dricka, Gaab, Felipe Amorim, ROGERINHO, Léo Foguete",
-        "Quem é Felipe Salto, especialista em contas públicas anunciado para a equipe de Trabuco",
-        "Trabuco anuncia Felipe Salto no Tesouro Nacional; veja as propostas para meta de inflação e ajuste das contas públicas"
-      ]
-    },
-    {
-      "topic": "china",
-      "platforms": [
-        "youtube",
-        "news"
-      ],
-      "count": 2,
-      "score": 40.17,
-      "sample_titles": [
-        "The Masks took me in CHINA! (The Movie)",
-        "China já tem mais poder sobre o preço do petróleo que a Opep, diz Bremmer",
-        "Trump diz 'vamos ver' sobre lei que restringe chips de IA à China",
-        "Explosão em fábrica de produtos químicos na China deixa ao menos 2 mortos, segundo a mídia estatal",
-        "Trump warns China chip curbs could force trade war, hinting at veto"
-      ]
-    },
-    {
-      "topic": "melhor",
-      "platforms": [
-        "youtube",
-        "news"
-      ],
-      "count": 2,
-      "score": 40.04,
-      "sample_titles": [
-        "LUCAS E ORELHA-MANDA ÁUDIO/ FULMINANTE/ MELHOR EU IR/ LIGANDO OS FATOS/ SONHO DE AMOR (Pagode cover)",
-        "A armadilha da decisão perfeita: por que quem busca sempre a melhor opção sofre mais"
-      ]
-    },
-    {
-      "topic": "office",
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "count": 2,
-      "score": 35.0,
-      "sample_titles": [
-        "Exclusive: Taylor Van Kirk leaves V.P. office for private sector",
-        "trabalho home office"
+        "O Holy Night – A Powerful & Heavenly Christmas Worship Song",
+        "The night sky will change dramatically if SpaceX launches 1 million AI data centers"
       ]
     },
     {
@@ -726,13 +718,42 @@
       "count": 2,
       "score": 30.0,
       "sample_titles": [
+        "Dólar alto ajudou mercado de reciclagem de papel no fim do ano",
         "Dólar à vista inicia sessão em leve alta, perto da estabilidade",
-        "13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar",
         "dólar hoje"
       ]
     },
     {
-      "topic": "brasileiro",
+      "topic": "imigração",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 27.5,
+      "sample_titles": [
+        "Do “inverno demográfico” à imigração de porta aberta …",
+        "Simone Mendes barrada na imigração dos EUA; entenda o caso",
+        "Brasileiros relatam o cotidiano cercado de medo e a rotina em prisões da polícia de imigração dos EUA",
+        "imigração EUA"
+      ]
+    },
+    {
+      "topic": "menos",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 26.91,
+      "sample_titles": [
+        "TUDO MENOS FANTASMAS | Trailer Oficial Dublado (Universal Pictures) - HD",
+        "Grupo Menos é Mais - Pela Última Vez (TRILHA - Ao Vivo)",
+        "Menos álcool, mais sabor: as bebidas que prometem refrescar o verão"
+      ]
+    },
+    {
+      "topic": "online",
       "platforms": [
         "news",
         "google_trends"
@@ -740,229 +761,223 @@
       "count": 2,
       "score": 26.67,
       "sample_titles": [
-        "Custo de vida pressiona consumo na A. Latina, mas brasileiro prioriza saúde ao preço",
-        "Brasileiro recebe prótese de mama feminina por erro em cirurgia na Turquia; veja o vídeo",
-        "brasileiro nos EUA"
+        "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+        "como ganhar dinheiro online",
+        "how to learn online"
       ]
     },
     {
-      "topic": "custo vida",
+      "topic": "maior",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 21.11,
+      "sample_titles": [
+        "BREGA ARROCHA 081 - A MAIOR RESENHA DO MUNDO - JOHN JOHNIS E CONVIDADOS",
+        "Sob ameaça de série de choques, 2027 deve ter inflação maior"
+      ]
+    },
+    {
+      "topic": "última",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 20.09,
+      "sample_titles": [
+        "Grupo Menos é Mais - Pela Última Vez (TRILHA - Ao Vivo)",
+        "Compras de Natal: como fechar a lista de última hora sem estourar o orçamento"
+      ]
+    },
+    {
+      "topic": "artificial",
       "platforms": [
         "news",
         "google_trends"
       ],
       "count": 2,
-      "score": 25.0,
+      "score": 20.0,
       "sample_titles": [
-        "Custo de vida pressiona consumo na A. Latina, mas brasileiro prioriza saúde ao preço",
-        "custo de vida EUA"
-      ]
-    },
-    {
-      "topic": "custo",
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "count": 2,
-      "score": 25.0,
-      "sample_titles": [
-        "Custo de vida pressiona consumo na A. Latina, mas brasileiro prioriza saúde ao preço",
-        "custo de vida EUA"
-      ]
-    },
-    {
-      "topic": "saúde",
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "count": 2,
-      "score": 25.0,
-      "sample_titles": [
-        "Custo de vida pressiona consumo na A. Latina, mas brasileiro prioriza saúde ao preço",
-        "saúde nos EUA"
+        "De Ormuz à inteligência artificial: os choques que marcaram a economia em 2026",
+        "inteligência artificial 2025",
+        "como usar inteligência artificial"
       ]
     }
   ],
   "niche_ideas": [
     {
-      "main_topic": "Quanto custa viajar para os EUA",
-      "subtopic": "Preços e dicas de viagem durante as festas",
-      "why_trending": "As festas de fim de ano estão se aproximando, e muitos brasileiros estão planejando suas viagens para os EUA, o que gera uma alta demanda por informações sobre custos.",
-      "niche_angle": "Explorar os custos reais de viajar para os EUA durante a alta temporada, comparando preços de passagens, hospedagem e alimentação.",
+      "main_topic": "imigração",
+      "subtopic": "impactos das deportações nos EUA",
+      "why_trending": "Recentes notícias sobre políticas de deportação estão gerando discussões acaloradas, com uma crescente preocupação entre imigrantes, especialmente brasileiros.",
+      "niche_angle": "Explorar como as novas regras de deportação afetam brasileiros nos EUA, trazendo histórias reais e dicas de como se proteger legalmente.",
       "video_format": "long",
       "urgency": "high",
       "ease": 7,
-      "source": "google_trends",
-      "region": "GLOBAL",
-      "links": [
-        "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel"
-      ],
-      "platforms": [
-        "google_trends",
-        "news",
-        "youtube"
-      ],
-      "collected_at": "2026-12-23T18:47:00.174769"
-    },
-    {
-      "main_topic": "Abrir empresa nos EUA",
-      "subtopic": "Dicas práticas e erros comuns",
-      "why_trending": "O empreendedorismo está em alta nos EUA, com muitos brasileiros buscando abrir seus próprios negócios no exterior.",
-      "niche_angle": "Apresentar um guia prático sobre como abrir uma empresa nos EUA, incluindo erros comuns que imigrantes cometem e dicas para evitar problemas.",
-      "video_format": "long",
-      "urgency": "high",
-      "ease": 8,
-      "source": "google_trends",
+      "source": "news:The Hill",
       "region": "US",
       "links": [
-        "https://exame.com/carreira/ele-gastou-r-1-500-com-ia-e-criou-em-2-meses-o-sistema-que-procurou-por-anos-para-sua-empresa/"
+        "https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support/"
       ],
       "platforms": [
         "news",
-        "google_trends",
-        "youtube"
+        "google_trends"
       ],
-      "collected_at": "2026-12-23T18:47:00.174777"
+      "collected_at": "2026-12-24T18:25:16.720390"
     },
     {
-      "main_topic": "Dólar e câmbio",
-      "subtopic": "Como o câmbio afeta a vida do imigrante",
-      "why_trending": "O dólar está em constante flutuação, afetando diretamente os brasileiros que vivem nos EUA e enviam dinheiro ao Brasil.",
-      "niche_angle": "Discutir como as variações do câmbio impactam a vida financeira dos brasileiros nos EUA e dar dicas sobre como lidar com essas mudanças.",
-      "video_format": "both",
-      "urgency": "medium",
+      "main_topic": "economia",
+      "subtopic": "impacto da inflação nos salários nos EUA",
+      "why_trending": "A inflação continua em alta, afetando o poder de compra e os salários dos trabalhadores, gerando preocupação entre a população.",
+      "niche_angle": "Analisar como a inflação está afetando os salários dos brasileiros que trabalham nos EUA e quais medidas podem ser tomadas para amenizar os impactos.",
+      "video_format": "long",
+      "urgency": "high",
       "ease": 6,
-      "source": "news",
-      "region": "BR|US",
+      "source": "news:Exame",
+      "region": "US",
       "links": [
-        "https://www.infomoney.com.br/economia/brasil-tem-fluxo-cambial-negativo-de-us2634-bi-em-dezembro-ate-dia-18-diz-bc/"
+        "https://exame.com/invest/mercados/inflacao-de-servicos-pressiona-o-fed-e-chile-deve-subir-juros-de-novo-em-janeiro/"
       ],
       "platforms": [
         "news",
-        "google_trends",
-        "youtube"
+        "google_trends"
       ],
-      "collected_at": "2026-12-23T18:47:00.174781"
+      "collected_at": "2026-12-24T18:25:16.720398"
     },
     {
-      "main_topic": "Trabalho home office",
-      "subtopic": "Ferramentas e dicas para aumentar a produtividade",
-      "why_trending": "Com a popularização do home office, muitos brasileiros estão buscando maneiras de otimizar seu trabalho remoto.",
-      "niche_angle": "Apresentar ferramentas de IA que ajudam na produtividade e dicas práticas para quem trabalha remotamente, focando nas necessidades específicas dos imigrantes.",
+      "main_topic": "saúde",
+      "subtopic": "custos de saúde nos EUA",
+      "why_trending": "A discussão sobre os altos custos de saúde nos EUA está em evidência, com novas regras impactando os direitos dos pacientes.",
+      "niche_angle": "Informar brasileiros sobre como se planejar financeiramente para custos de saúde nos EUA e quais opções de seguro são mais vantajosas.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 8,
+      "source": "news:The Hill",
+      "region": "US",
+      "links": [
+        "https://thehill.com/opinion/healthcare/6286635-care-coordination-rule-patient-privacy/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-24T18:25:16.720402"
+    },
+    {
+      "main_topic": "negócios",
+      "subtopic": "oportunidades de renda extra na crise",
+      "why_trending": "Com a crise econômica, muitos estão buscando novas formas de aumentar sua renda, incluindo o marketing digital e o empreendedorismo.",
+      "niche_angle": "Oferecer dicas práticas para brasileiros nos EUA sobre como iniciar um negócio online e gerar uma renda extra durante a crise.",
       "video_format": "both",
       "urgency": "medium",
       "ease": 5,
-      "source": "google_trends",
+      "source": "news:Exame",
       "region": "US",
       "links": [
-        "https://exame.com/inteligencia-artificial/cinco-ferramentas-de-ia-para-testar-no-recesso-e-voltar-ao-trabalho-com-novas-ideias-em-2027/"
+        "https://exame.com/future-of-money/ripple-ve-bancos-impulsionarem-mercado-de-stablecoins-no-brasil-apos-regulacao/"
       ],
       "platforms": [
         "news",
-        "google_trends",
-        "youtube"
+        "google_trends"
       ],
-      "collected_at": "2026-12-23T18:47:00.174785"
+      "collected_at": "2026-12-24T18:25:16.720406"
     },
     {
-      "main_topic": "Seguro residencial nos EUA",
-      "subtopic": "O que você precisa saber para se proteger",
-      "why_trending": "Com as recentes tempestades e eventos climáticos, a preocupação com seguros residenciais aumentou.",
-      "niche_angle": "Explicar como funciona o seguro residencial nos EUA, o que cobre e dicas para escolher a melhor apólice, especialmente para imigrantes.",
+      "main_topic": "educação",
+      "subtopic": "importância do networking na faculdade",
+      "why_trending": "Recentes estudos mostram que o networking durante a faculdade é crucial para o sucesso profissional futuro.",
+      "niche_angle": "Discutir como brasileiros nos EUA podem construir redes de contato eficazes enquanto estudam e como isso pode impactar suas carreiras.",
       "video_format": "long",
       "urgency": "medium",
       "ease": 6,
-      "source": "news",
+      "source": "news:Exame",
       "region": "US",
       "links": [
-        "https://g1.globo.com/mundo/noticia/2026/12/23/deslizamento-de-terra-peru-mortos-sobe-desaparecidos.ghtml"
+        "https://exame.com/carreira/networking-na-faculdade-por-que-a-rede-construida-aos-18-anos-pesa-na-carreira-2/"
       ],
       "platforms": [
         "news",
-        "youtube"
+        "google_trends"
       ],
-      "collected_at": "2026-12-23T18:47:00.174790"
+      "collected_at": "2026-12-24T18:25:16.720412"
     },
     {
-      "main_topic": "Como usar IA no dia a dia",
-      "subtopic": "Ferramentas úteis para brasileiros",
-      "why_trending": "A IA está revolucionando diversas áreas, e muitos brasileiros estão interessados em como utilizá-la para facilitar suas vidas.",
-      "niche_angle": "Mostrar como utilizar ferramentas de IA para tarefas cotidianas, focando em aplicações que podem ajudar brasileiros imigrantes a se adaptarem melhor nos EUA.",
+      "main_topic": "viagem",
+      "subtopic": "impactos das tempestades de inverno nas viagens",
+      "why_trending": "Tempestades de inverno estão afetando as viagens durante a época de férias, com cancelamentos e atrasos em voos.",
+      "niche_angle": "Fornecer dicas sobre como os brasileiros podem se preparar para viajar durante tempestades de inverno nos EUA e o que fazer em caso de cancelamentos.",
+      "video_format": "short",
+      "urgency": "medium",
+      "ease": 7,
+      "source": "news:Exame",
+      "region": "US",
+      "links": [
+        "https://exame.com/mundo/tempestade-de-inverno-atinge-os-eua-e-ameaca-viagens-durante-o-natal/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-24T18:25:16.720416"
+    },
+    {
+      "main_topic": "entretenimento",
+      "subtopic": "como se conectar com a família no Natal",
+      "why_trending": "Durante o Natal, muitos brasileiros que vivem nos EUA buscam maneiras de se conectar com suas famílias à distância.",
+      "niche_angle": "Discutir quais aplicativos são mais eficientes para videochamadas e como manter a conexão com a família durante as festas.",
       "video_format": "short",
       "urgency": "medium",
       "ease": 5,
-      "source": "news",
+      "source": "news:Exame",
       "region": "US",
       "links": [
-        "https://exame.com/inteligencia-artificial/a-ia-vem-para-substituir-tarefa-nao-o-julgamento-diz-executiva-da-decolar/"
+        "https://exame.com/tecnologia/examelab/videochamada-com-a-familia-no-natal-qual-app-aguenta-mais-gente-sem-travar/"
       ],
       "platforms": [
         "news",
-        "google_trends",
-        "tiktok"
+        "google_trends"
       ],
-      "collected_at": "2026-12-23T18:47:00.174794"
+      "collected_at": "2026-12-24T18:25:16.720419"
     },
     {
-      "main_topic": "Impactos da inflação",
-      "subtopic": "Como a inflação afeta os brasileiros nos EUA",
-      "why_trending": "A inflação nos EUA tem se mostrado um tema relevante, afetando o custo de vida de muitos brasileiros.",
-      "niche_angle": "Analisar como a inflação afeta o dia a dia dos brasileiros nos EUA, com dicas para economizar e se adaptar às mudanças.",
+      "main_topic": "economia",
+      "subtopic": "dólar e seu impacto no custo de vida",
+      "why_trending": "Com a alta do dólar, muitos brasileiros estão sentindo o impacto no custo de vida nos EUA.",
+      "niche_angle": "Analisar como a flutuação do dólar afeta o bolso dos brasileiros nos EUA e quais estratégias podem ser adotadas para minimizar esses efeitos.",
       "video_format": "long",
       "urgency": "medium",
       "ease": 6,
-      "source": "news",
-      "region": "US",
+      "source": "news:Exame",
+      "region": "BR",
       "links": [
-        "https://g1.globo.com/economia/noticia/2026/12/23/preco-dos-alimentos-o-que-ficou-mais-caro-e-o-que-barateou-em-2026.ghtml"
+        "https://exame.com/invest/mercados/inflacao-deve-acelerar-para-58-em-2027-mas-btg-ja-ve-chance-de-alivio/"
       ],
       "platforms": [
         "news",
-        "youtube"
+        "google_trends"
       ],
-      "collected_at": "2026-12-23T18:47:00.174797"
+      "collected_at": "2026-12-24T18:25:16.720428"
     },
     {
-      "main_topic": "Empreendedorismo no exterior",
-      "subtopic": "Desafios e oportunidades para brasileiros",
-      "why_trending": "O movimento de brasileiros empreendendo nos EUA tem crescido, e muitos buscam saber mais sobre o mercado.",
-      "niche_angle": "Discutir os desafios e as oportunidades de empreender nos EUA, trazendo histórias inspiradoras e dicas práticas para novos imigrantes.",
+      "main_topic": "direito",
+      "subtopic": "mudanças nas leis de imigração",
+      "why_trending": "As recentes mudanças nas leis de imigração estão gerando incertezas e preocupações entre os imigrantes.",
+      "niche_angle": "Explicar as implicações das novas leis para brasileiros que vivem nos EUA e quais recursos estão disponíveis para ajuda legal.",
       "video_format": "long",
       "urgency": "medium",
-      "ease": 7,
-      "source": "news",
+      "ease": 5,
+      "source": "news:G1 Mundo",
       "region": "US",
       "links": [
-        "https://exame.com/carreira/ele-gastou-r-1-500-com-ia-e-criou-em-2-meses-o-sistema-que-procurou-por-anos-para-sua-empresa/"
+        "https://g1.globo.com/mundo/noticia/2026/12/24/simone-mendes-barrada-nos-eua-governo-trump-cita-indicios-de-informacoes-falsas-ao-comentar-o-caso.ghtml"
       ],
       "platforms": [
         "news",
-        "google_trends",
-        "youtube"
+        "google_trends"
       ],
-      "collected_at": "2026-12-23T18:47:00.174803"
-    },
-    {
-      "main_topic": "Custos de vida nos EUA",
-      "subtopic": "Comparação com o Brasil",
-      "why_trending": "Com o aumento do custo de vida nos EUA, muitos brasileiros estão curiosos sobre como isso se compara ao Brasil.",
-      "niche_angle": "Fazer uma comparação detalhada entre o custo de vida nos EUA e no Brasil, ajudando brasileiros a planejar melhor sua vida financeira.",
-      "video_format": "long",
-      "urgency": "medium",
-      "ease": 6,
-      "source": "news",
-      "region": "BR|US",
-      "links": [
-        "https://www.infomoney.com.br/economia/brasil-tem-fluxo-cambial-negativo-de-us2634-bi-em-dezembro-ate-dia-18-diz-bc/"
-      ],
-      "platforms": [
-        "news",
-        "google_trends",
-        "youtube"
-      ],
-      "collected_at": "2026-12-23T18:47:00.174807"
+      "collected_at": "2026-12-24T18:25:16.720433"
     }
   ]
 }
