@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 24/12/2026 18:25 UTC
+# 📊 Tendências em Alta — 25/12/2026 18:26 UTC
 
-**Run:** `51643270690` | **BR:** 30 trends | **US:** 27 trends | **Nicho:** 9 ideias
+**Run:** `51828954923` | **BR:** 30 trends | **US:** 27 trends | **Nicho:** 9 ideias
 
 
 ---
@@ -11,29 +11,29 @@
 
 #### 📺 YouTube (BR) — Top 10
 
- 1. DEAD HOUSE EXE 🆚 THOMAS TRAIN EXE 🆚️ SIREN HEAD EXE 🆚 CHOO CHOO CHARLES EXE 🎶 TILES HOP EDM RUSH #18 · [https://youtube.com/watch?v=EAbA1gkjFns](https://youtube.com/watch?v=EAbA1gkjFns)
+ 1. Oswald | Official Trailer | Streaming on Disney+ February 17 · [https://youtube.com/watch?v=RUEoBAXjhls](https://youtube.com/watch?v=RUEoBAXjhls)
  2. Simone | Então É Natal (Video Oficial - 2026) · [https://youtube.com/watch?v=tJnId5TssCw](https://youtube.com/watch?v=tJnId5TssCw)
  3. BREGA ARROCHA 081 - A MAIOR RESENHA DO MUNDO - JOHN JOHNIS E CONVIDADOS · [https://youtube.com/watch?v=nn1PH6ZPuYQ](https://youtube.com/watch?v=nn1PH6ZPuYQ)
- 4. MC Dricka - Meu Amor (feat. DG e Batidão Stronda e Dlima7) | GR6 Explode · [https://youtube.com/watch?v=X4JwtHsBQcA](https://youtube.com/watch?v=X4JwtHsBQcA)
- 5. Zé Neto e Cristiano - SEU POLÍCIA (15 Anos - Ao Vivo em Brasília) · [https://youtube.com/watch?v=WCYoLqKSk9E](https://youtube.com/watch?v=WCYoLqKSk9E)
- 6. 7 Minutoz, AniRap e ÉoDan - BATEU! | Deadpool, Kaleb e Rick · [https://youtube.com/watch?v=V14rbo05m5M](https://youtube.com/watch?v=V14rbo05m5M)
- 7. Felipe Amorim, @Tiliaoficial - Buggy (Clipe Oficial) · [https://youtube.com/watch?v=pdEqOf2tttk](https://youtube.com/watch?v=pdEqOf2tttk)
- 8. O Problema dos 3 Corpos: Temporada 2 | Trailer oficial | Netflix · [https://youtube.com/watch?v=dXfoUTGi9Ow](https://youtube.com/watch?v=dXfoUTGi9Ow)
- 9. TUDO MENOS FANTASMAS | Trailer Oficial Dublado (Universal Pictures) - HD · [https://youtube.com/watch?v=k00rQR-uvRw](https://youtube.com/watch?v=k00rQR-uvRw)
-10. Tô Nem Aí (Ao Vivo) · [https://youtube.com/watch?v=VO0pr5-UEnU](https://youtube.com/watch?v=VO0pr5-UEnU)
+ 4. Kakumei: Sang Azur | Trailer · [https://youtube.com/watch?v=sjFHWdlbO-s](https://youtube.com/watch?v=sjFHWdlbO-s)
+ 5. Tão Distante / Cidade Vizinha - Natanzinho Lima - NA LIGA DO BREGA · [https://youtube.com/watch?v=4OwSGRvgLJg](https://youtube.com/watch?v=4OwSGRvgLJg)
+ 6. RESENHA 011 (feat. DLIMA7, Davi Motta, Iguzin, MC Davi, Mc Don Juan, Gaab, MC Dricka e Mari) · [https://youtube.com/watch?v=53BNz94SJTQ](https://youtube.com/watch?v=53BNz94SJTQ)
+ 7. SONIC 4: O FILME Trailer Oficial Estendido Dublado (2027) · [https://youtube.com/watch?v=01Rmdxj8nWg](https://youtube.com/watch?v=01Rmdxj8nWg)
+ 8. O MAIOR ENCONTRO DO ANO AO VIVO - RESENHA 062 | Funk e Sertanejo Juntos · [https://youtube.com/watch?v=Dtk8EKJX9gA](https://youtube.com/watch?v=Dtk8EKJX9gA)
+ 9. RESENHA 083 - PRA PAREDÃO · [https://youtube.com/watch?v=4IOWwerbrIw](https://youtube.com/watch?v=4IOWwerbrIw)
+10. RESENHA DOS AMIGOS 4.0 - J.Eskine, Zé Vaqueiro, Davi Motta, Iguzin, Ana Liz, Sofia Reis, Camila · [https://youtube.com/watch?v=A00f7NQgMm0](https://youtube.com/watch?v=A00f7NQgMm0)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. 'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões · [https://g1.globo.com/economia/noticia/2026/12/24/divorcio-do-seculo-na-coreia-do-sul-chega-ao-fim-com-acordo-de-us-700-milhoes.ghtml](https://g1.globo.com/economia/noticia/2026/12/24/divorcio-do-seculo-na-coreia-do-sul-chega-ao-fim-com-acordo-de-us-700-milhoes.ghtml)
- 2. Adolescente viaja 150 km agarrado a trem-bala na Alemanha · [https://g1.globo.com/mundo/noticia/2026/12/24/adolescente-viaja-150-km-agarrado-a-trem-bala-na-alemanha.ghtml](https://g1.globo.com/mundo/noticia/2026/12/24/adolescente-viaja-150-km-agarrado-a-trem-bala-na-alemanha.ghtml)
- 3. Bolsas dos EUA fecham em alta após extensão da trégua comercial entre EUA e China · [https://www.infomoney.com.br/mercados/bolsas-norte-americanas-sobem-apos-extensao-da-tregua-comercial-entre-eua-e-china/](https://www.infomoney.com.br/mercados/bolsas-norte-americanas-sobem-apos-extensao-da-tregua-comercial-entre-eua-e-china/)
- 4. Índice de ADRs do Brasil fecha em alta de 0,21%, seguindo Wall Street; veja destaques · [https://www.infomoney.com.br/mercados/indice-de-adrs-brasileiros-vespera-natal-24122026/](https://www.infomoney.com.br/mercados/indice-de-adrs-brasileiros-vespera-natal-24122026/)
- 5. Bolsa Família terá pagamentos em apenas quatro dias úteis por mês a partir de março · [https://www.infomoney.com.br/minhas-financas/bolsa-familia-tera-pagamentos-em-apenas-quatro-dias-uteis-por-mes-a-partir-de-marco/](https://www.infomoney.com.br/minhas-financas/bolsa-familia-tera-pagamentos-em-apenas-quatro-dias-uteis-por-mes-a-partir-de-marco/)
- 6. Ações da CSN sobem forte em Nova York após anúncio de acordo para vender ativo · [https://www.infomoney.com.br/mercados/csna3-acoes-da-csn-sobem-forte-em-nova-york-apos-anunciar-acordo-para-vender-ativo/](https://www.infomoney.com.br/mercados/csna3-acoes-da-csn-sobem-forte-em-nova-york-apos-anunciar-acordo-para-vender-ativo/)
- 7. Milei admite queda do PIB, mas descarta recessão na Argentina · [https://www.infomoney.com.br/economia/milei-admite-queda-do-pib-mas-descarta-recessao-na-argentina/](https://www.infomoney.com.br/economia/milei-admite-queda-do-pib-mas-descarta-recessao-na-argentina/)
- 8. Em conversa com presidente do Irã, Macron condena ações hostis do país contra França · [https://www.infomoney.com.br/mundo/em-conversa-com-presidente-do-ira-macron-condena-acoes-hostis-do-pais-contra-franca/](https://www.infomoney.com.br/mundo/em-conversa-com-presidente-do-ira-macron-condena-acoes-hostis-do-pais-contra-franca/)
- 9. Gonet pede que Fachin reassuma relatoria de todos os processos do caso Master no STF · [https://www.infomoney.com.br/politica/gonet-pede-que-fachin-reassuma-relatoria-de-todos-os-processos-do-caso-master-no-stf/](https://www.infomoney.com.br/politica/gonet-pede-que-fachin-reassuma-relatoria-de-todos-os-processos-do-caso-master-no-stf/)
-10. Número de mortos após enchentes no Nepal em agosto sobe para 4.568 · [https://www.infomoney.com.br/mundo/numero-de-mortos-apos-enchentes-no-nepal-em-agosto-sobe-para-4-568/](https://www.infomoney.com.br/mundo/numero-de-mortos-apos-enchentes-no-nepal-em-agosto-sobe-para-4-568/)
+ 1. Homem é preso após vítima de abuso fazer sinal para desconhecida · [https://g1.globo.com/mundo/noticia/2026/12/25/homem-e-preso-apos-vitima-de-abuso-fazer-sinal-para-desconhecida.ghtml](https://g1.globo.com/mundo/noticia/2026/12/25/homem-e-preso-apos-vitima-de-abuso-fazer-sinal-para-desconhecida.ghtml)
+ 2. Nos EUA, tempestades prejudicam viagens, e inverno não dá trégua durante as festas de fim de ano · [https://g1.globo.com/mundo/noticia/2026/12/25/tempestades-eua.ghtml](https://g1.globo.com/mundo/noticia/2026/12/25/tempestades-eua.ghtml)
+ 3. Novo tarifaço de Trump mira a cadeia produtiva do aço; entenda a medida · [https://www.infomoney.com.br/mundo/trump-tarifa-100-carvao-antracito-importacao-eua/](https://www.infomoney.com.br/mundo/trump-tarifa-100-carvao-antracito-importacao-eua/)
+ 4. Na era da IA, rei Charles faz alerta de Natal: tecnologia não deve ofuscar humanidade · [https://www.infomoney.com.br/mundo/rei-charles-mensagem-natal-inteligencia-artificial-humanidade/](https://www.infomoney.com.br/mundo/rei-charles-mensagem-natal-inteligencia-artificial-humanidade/)
+ 5. Congresso chega ao fim da legislatura com 32% de avaliação negativa, diz Datafolha · [https://www.infomoney.com.br/politica/avaliacao-negativa-congresso-datafolha-dezembro-2026/](https://www.infomoney.com.br/politica/avaliacao-negativa-congresso-datafolha-dezembro-2026/)
+ 6. Rei Charles III faz apelo para que IA não 'ofusque' qualidades humanas · [https://g1.globo.com/mundo/noticia/2026/12/25/charles-ia.ghtml](https://g1.globo.com/mundo/noticia/2026/12/25/charles-ia.ghtml)
+ 7. Tumulto mata 19 pessoas na Nigéria após notícia falsa sobre distribuição de arroz no Natal · [https://g1.globo.com/mundo/noticia/2026/12/25/tumulto-mortes-nigeria.ghtml](https://g1.globo.com/mundo/noticia/2026/12/25/tumulto-mortes-nigeria.ghtml)
+ 8. Europeus encaram banho gelado em mergulho tradicional de Natal; veja FOTOS e VÍDEO · [https://g1.globo.com/mundo/noticia/2026/12/25/europeus-encaram-banho-gelado-em-mergulho-tradicional-de-natal-veja.ghtml](https://g1.globo.com/mundo/noticia/2026/12/25/europeus-encaram-banho-gelado-em-mergulho-tradicional-de-natal-veja.ghtml)
+ 9. Só 20% dos brasileiros aprovam atuação do Congresso, aponta Datafolha · [https://exame.com/brasil/so-20-dos-brasileiros-aprovam-atuacao-do-congresso-aponta-datafolha/](https://exame.com/brasil/so-20-dos-brasileiros-aprovam-atuacao-do-congresso-aponta-datafolha/)
+10. Astrologia e tarô ganham espaço entre executivos do Vale do Silício · [https://exame.com/tecnologia/astrologia-e-taro-ganham-espaco-entre-executivos-do-vale-do-silicio/](https://exame.com/tecnologia/astrologia-e-taro-ganham-espaco-entre-executivos-do-vale-do-silicio/)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -56,26 +56,26 @@
 
 #### 📺 YouTube (US) — Top 7
 
- 1. VISA Trailer | Vintara Saradaga | Ashok Galla, Sri Gouri Priya, Rahul Vijay, Shivathmika | Udbhav · [https://youtube.com/watch?v=Bj-s4G1bgDw](https://youtube.com/watch?v=Bj-s4G1bgDw)
- 2. Stockfish Has Fallen. Chess is Finished. · [https://youtube.com/watch?v=4pew7ex0GGE](https://youtube.com/watch?v=4pew7ex0GGE)
- 3. WILD WEDNESDAY STREAM · [https://youtube.com/watch?v=RkYh0U5r1zM](https://youtube.com/watch?v=RkYh0U5r1zM)
+ 1. FUNNIEST GUESS THE ELO OF ALL TIME · [https://youtube.com/watch?v=MjadgkqoWzs](https://youtube.com/watch?v=MjadgkqoWzs)
+ 2. Top 50 Christmas Songs of All Time 🎄 2 Hours of Christmas Music with Fireplace 🎅 · [https://youtube.com/watch?v=7-RuG9Lu3sY](https://youtube.com/watch?v=7-RuG9Lu3sY)
+ 3. JINGLE BELLS CHRISTMAS SONG · [https://youtube.com/watch?v=-u5rvIy4paQ](https://youtube.com/watch?v=-u5rvIy4paQ)
  4. AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown · [https://youtube.com/watch?v=7nvgbJi1cqE](https://youtube.com/watch?v=7nvgbJi1cqE)
- 5. It All Comes Down to This (Grand Finals) · [https://youtube.com/watch?v=sSWvyQt4qSk](https://youtube.com/watch?v=sSWvyQt4qSk)
+ 5. Did we just spot Godzilla Junior in the GxK Supernova Trailer? · [https://youtube.com/watch?v=_gCiby6eXCs](https://youtube.com/watch?v=_gCiby6eXCs)
  6. O Holy Night – A Powerful & Heavenly Christmas Worship Song · [https://youtube.com/watch?v=14QdQHHc7B0](https://youtube.com/watch?v=14QdQHHc7B0)
- 7. Top 50 Christmas Songs of All Time 🎅🏼 Classic Christmas Music with Fireplace 🎅🏼 Merry Christmas 2027 · [https://youtube.com/watch?v=9Q5tS7c3-F4](https://youtube.com/watch?v=9Q5tS7c3-F4)
+ 7. En Vogue - "Have Yourself A Merry Little Christmas" (Live) · [https://youtube.com/watch?v=-2mqMI25FjU](https://youtube.com/watch?v=-2mqMI25FjU)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. America is investing in newborns. Why are mothers still left without paid leave? · [https://thehill.com/opinion/finance/6299823-national-paid-family-medical-leave/](https://thehill.com/opinion/finance/6299823-national-paid-family-medical-leave/)
- 2. Hillary Clinton: Motorcade 'forgot Chelsea' at Kremlin like Christmas favorite 'Home Alone' · [https://thehill.com/blogs/in-the-know/6301476-clinton-chelsea-kremlin-home-alone/](https://thehill.com/blogs/in-the-know/6301476-clinton-chelsea-kremlin-home-alone/)
- 3. Hegseth approves Pentagon assistance to ICE for deportation flights · [https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support/](https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support/)
- 4. Russia and Ukraine accuse each other of violating Christmas ceasefire · [https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire](https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire)
- 5. America pressured Ukraine to become nonnuclear. It cannot now walk away · [https://thehill.com/opinion/international/6299661-congress-russia-ukraine-policy/](https://thehill.com/opinion/international/6299661-congress-russia-ukraine-policy/)
- 6. El-Sayed accuses Wall Street Journal of libel, demands retraction over opinion column · [https://thehill.com/media/6301428-el-sayed-wsj-retraction-libel/](https://thehill.com/media/6301428-el-sayed-wsj-retraction-libel/)
- 7. Zelensky says Russia violated Christmas ceasefire, but most parts are 'calm' · [https://thehill.com/policy/international/6301394-zelensky-reports-christmas-ceasefire-violations/](https://thehill.com/policy/international/6301394-zelensky-reports-christmas-ceasefire-violations/)
- 8. New rule must not be allowed to strip patients' control of their healthcare data · [https://thehill.com/opinion/healthcare/6286635-care-coordination-rule-patient-privacy/](https://thehill.com/opinion/healthcare/6286635-care-coordination-rule-patient-privacy/)
- 9. UAE official ditches stake in Trump family crypto company: Report · [https://thehill.com/policy/international/6301314-uae-exits-world-liberty-financial/](https://thehill.com/policy/international/6301314-uae-exits-world-liberty-financial/)
-10. Ramaswamy loaned himself $65.4 million in Ohio governor's race · [https://thehill.com/homenews/state-watch/6301209-ramaswamy-acton-ohio-governor-race/](https://thehill.com/homenews/state-watch/6301209-ramaswamy-acton-ohio-governor-race/)
+ 1. Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult · [https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult](https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult)
+ 2. The 3 Trump projects at the center of a legal fight with DC · [https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/](https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/)
+ 3. This Christmas, remember children in Ukraine and in detention centers · [https://thehill.com/opinion/international/6301431-trump-ukraine-detention-children/](https://thehill.com/opinion/international/6301431-trump-ukraine-detention-children/)
+ 4. Winter storms disrupt Christmas travel · [https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/](https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/)
+ 5. Washington needs a simple rule: Pay for your policy priorities · [https://thehill.com/opinion/finance/6299625-congress-needs-paygo-rule/](https://thehill.com/opinion/finance/6299625-congress-needs-paygo-rule/)
+ 6. Gen Z's love affair with AI is hitting a wall · [https://thehill.com/policy/technology/6301876-ai-alienating-gen-z-workers/](https://thehill.com/policy/technology/6301876-ai-alienating-gen-z-workers/)
+ 7. GLP-1s could lower risk of obstructive sleep apnea: Study · [https://thehill.com/policy/healthcare/6302132-semaglutide-tirzepatide-sleep-apnea-study/](https://thehill.com/policy/healthcare/6302132-semaglutide-tirzepatide-sleep-apnea-study/)
+ 8. Holiday spending to cross $1 trillion this season · [https://thehill.com/business/personal-finance/6302206-holiday-spending-increase-2026/](https://thehill.com/business/personal-finance/6302206-holiday-spending-increase-2026/)
+ 9. Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address · [https://thehill.com/policy/international/6302231-pope-leo-christmas-address/](https://thehill.com/policy/international/6302231-pope-leo-christmas-address/)
+10. Washington eased its arms rules and left out the engine Germany wants to replace · [https://thehill.com/opinion/international/6300660-germany-taurus-missile-engine-study/](https://thehill.com/opinion/international/6300660-germany-taurus-missile-engine-study/)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -97,12 +97,12 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🟠 🎬 | **imigração** | impactos das deportações nos EUA | Recentes notícias sobre políticas de deportação estão gerando discussões acaloradas, com uma crescente preocupação entre |
-| 2 🟠 🎬 | **economia** | impacto da inflação nos salários nos EUA | A inflação continua em alta, afetando o poder de compra e os salários dos trabalhadores, gerando preocupação entre a pop |
-| 3 🟡 🎬 | **saúde** | custos de saúde nos EUA | A discussão sobre os altos custos de saúde nos EUA está em evidência, com novas regras impactando os direitos dos pacien |
-| 4 🟡 🎯 | **negócios** | oportunidades de renda extra na crise | Com a crise econômica, muitos estão buscando novas formas de aumentar sua renda, incluindo o marketing digital e o empre |
-| 5 🟡 🎬 | **educação** | importância do networking na faculdade | Recentes estudos mostram que o networking durante a faculdade é crucial para o sucesso profissional futuro. |
-| 6 🟡 ⚡ | **viagem** | impactos das tempestades de inverno nas viagens | Tempestades de inverno estão afetando as viagens durante a época de férias, com cancelamentos e atrasos em voos. |
-| 7 🟡 ⚡ | **entretenimento** | como se conectar com a família no Natal | Durante o Natal, muitos brasileiros que vivem nos EUA buscam maneiras de se conectar com suas famílias à distância. |
-| 8 🟡 🎬 | **economia** | dólar e seu impacto no custo de vida | Com a alta do dólar, muitos brasileiros estão sentindo o impacto no custo de vida nos EUA. |
-| 9 🟡 🎬 | **direito** | mudanças nas leis de imigração | As recentes mudanças nas leis de imigração estão gerando incertezas e preocupações entre os imigrantes. |
+| 1 🟠 🎬 | **quanto custa viajar para os EUA** | Dicas práticas para economizar na viagem | O aumento do turismo nos EUA após a pandemia e a alta do dólar estão levando brasileiros a buscar informações sobre cust |
+| 2 🟠 🎬 | **inflation** | Como a inflação afeta o custo de vida nos EUA | Com a inflação crescente nos EUA, os consumidores estão mais atentos aos preços e seu impacto no dia a dia. |
+| 3 🟠 🎯 | **tempestades nos EUA** | Impacto das tempestades nas viagens de Natal | As tempestades de inverno estão causando grandes interrupções nas viagens durante a temporada de festas, afetando milhar |
+| 4 🟡 🎬 | **como ganhar dinheiro online** | Oportunidades de renda extra nos EUA | A busca por renda extra continua em alta, especialmente entre brasileiros que estão se adaptando ao mercado americano. |
+| 5 🟡 🎬 | **dólar** | Impacto do dólar alto no cotidiano | Com o dólar em alta, muitos brasileiros estão atentos às suas finanças e despesas diárias. |
+| 6 🟡 🎬 | **trump tarifaço** | Como isso afeta brasileiros no mercado americano | As novas tarifas de Trump estão gerando discussões sobre seu impacto na economia e no comércio exterior. |
+| 7 🟡 🎯 | **feriados de fim de ano** | Como os brasileiros celebram o Natal nos EUA | As celebrações de Natal estão em alta, e muitos brasileiros residindo nos EUA estão buscando formas de manter suas tradi |
+| 8 🟡 🎬 | **IA** | O impacto da IA na vida profissional | A crescente discussão sobre IA e suas implicações no trabalho está dominando as conversas em várias plataformas. |
+| 9 🟢 🎬 | **Natal** | Custo das festas de fim de ano nos EUA | O aumento dos preços durante as festas de fim de ano está preocupando muitos consumidores. |

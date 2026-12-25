@@ -1,0 +1,990 @@
+{
+  "generated_at": "2026-12-25T18:26:54.024954",
+  "run_id": "51828954923",
+  "summary": {
+    "total_br": 30,
+    "total_us": 27,
+    "br_us_connections": 10,
+    "cross_platform_topics": 15,
+    "niche_ideas": 9
+  },
+  "sections_br": [
+    {
+      "platform": "youtube",
+      "region": "BR",
+      "label": "YouTube (BR)",
+      "trends": [
+        {
+          "title": "Oswald | Official Trailer | Streaming on Disney+ February 17",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=RUEoBAXjhls",
+          "score": 5.2,
+          "region": "BR",
+          "views": 169101
+        },
+        {
+          "title": "Simone | Então É Natal (Video Oficial - 2026)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=tJnId5TssCw",
+          "score": 2.87,
+          "region": "BR",
+          "views": 1554543
+        },
+        {
+          "title": "BREGA ARROCHA 081 - A MAIOR RESENHA DO MUNDO - JOHN JOHNIS E CONVIDADOS",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=nn1PH6ZPuYQ",
+          "score": 2.65,
+          "region": "BR",
+          "views": 828420
+        },
+        {
+          "title": "Kakumei: Sang Azur | Trailer",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=sjFHWdlbO-s",
+          "score": 1.55,
+          "region": "BR",
+          "views": 241671
+        },
+        {
+          "title": "Tão Distante / Cidade Vizinha - Natanzinho Lima - NA LIGA DO BREGA",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=4OwSGRvgLJg",
+          "score": 1.51,
+          "region": "BR",
+          "views": 441615
+        },
+        {
+          "title": "RESENHA 011 (feat. DLIMA7, Davi Motta, Iguzin, MC Davi, Mc Don Juan, Gaab, MC Dricka e Mari)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=53BNz94SJTQ",
+          "score": 1.24,
+          "region": "BR",
+          "views": 261763
+        },
+        {
+          "title": "SONIC 4: O FILME Trailer Oficial Estendido Dublado (2027)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=01Rmdxj8nWg",
+          "score": 1.06,
+          "region": "BR",
+          "views": 222460
+        },
+        {
+          "title": "O MAIOR ENCONTRO DO ANO AO VIVO - RESENHA 062 | Funk e Sertanejo Juntos",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=Dtk8EKJX9gA",
+          "score": 0.79,
+          "region": "BR",
+          "views": 168724
+        },
+        {
+          "title": "RESENHA 083 - PRA PAREDÃO",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=4IOWwerbrIw",
+          "score": 0.69,
+          "region": "BR",
+          "views": 148741
+        },
+        {
+          "title": "RESENHA DOS AMIGOS 4.0 - J.Eskine, Zé Vaqueiro, Davi Motta, Iguzin, Ana Liz, Sofia Reis, Camila",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=A00f7NQgMm0",
+          "score": 0.66,
+          "region": "BR",
+          "views": 140882
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "BR",
+      "label": "Notícias (BR)",
+      "trends": [
+        {
+          "title": "Homem é preso após vítima de abuso fazer sinal para desconhecida",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/25/homem-e-preso-apos-vitima-de-abuso-fazer-sinal-para-desconhecida.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Nos EUA, tempestades prejudicam viagens, e inverno não dá trégua durante as festas de fim de ano",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/25/tempestades-eua.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Novo tarifaço de Trump mira a cadeia produtiva do aço; entenda a medida",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/trump-tarifa-100-carvao-antracito-importacao-eua/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Na era da IA, rei Charles faz alerta de Natal: tecnologia não deve ofuscar humanidade",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/rei-charles-mensagem-natal-inteligencia-artificial-humanidade/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Congresso chega ao fim da legislatura com 32% de avaliação negativa, diz Datafolha",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/avaliacao-negativa-congresso-datafolha-dezembro-2026/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Rei Charles III faz apelo para que IA não 'ofusque' qualidades humanas",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/25/charles-ia.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Tumulto mata 19 pessoas na Nigéria após notícia falsa sobre distribuição de arroz no Natal",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/25/tumulto-mortes-nigeria.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Europeus encaram banho gelado em mergulho tradicional de Natal; veja FOTOS e VÍDEO",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/25/europeus-encaram-banho-gelado-em-mergulho-tradicional-de-natal-veja.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Só 20% dos brasileiros aprovam atuação do Congresso, aponta Datafolha",
+          "source": "news:Exame",
+          "url": "https://exame.com/brasil/so-20-dos-brasileiros-aprovam-atuacao-do-congresso-aponta-datafolha/",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Astrologia e tarô ganham espaço entre executivos do Vale do Silício",
+          "source": "news:Exame",
+          "url": "https://exame.com/tecnologia/astrologia-e-taro-ganham-espaco-entre-executivos-do-vale-do-silicio/",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "BR",
+      "label": "Google Trends (BR)",
+      "trends": [
+        {
+          "title": "dólar hoje",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=dólar hoje&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "visto americano",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visto americano&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imigração EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imigração EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "brasileiro nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=brasileiro nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "green card",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=green card&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "abrir empresa nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=abrir empresa nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "quanto custa viajar para os EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=quanto custa viajar para os EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "inteligência artificial 2025",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=inteligência artificial 2025&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imposto nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imposto nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "saúde nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=saúde nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "sections_us": [
+    {
+      "platform": "youtube",
+      "region": "US",
+      "label": "YouTube (US)",
+      "trends": [
+        {
+          "title": "FUNNIEST GUESS THE ELO OF ALL TIME",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=MjadgkqoWzs",
+          "score": 10.96,
+          "region": "US",
+          "views": 2103794
+        },
+        {
+          "title": "Top 50 Christmas Songs of All Time 🎄 2 Hours of Christmas Music with Fireplace 🎅",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=7-RuG9Lu3sY",
+          "score": 4.54,
+          "region": "US",
+          "views": 754579
+        },
+        {
+          "title": "JINGLE BELLS CHRISTMAS SONG",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=-u5rvIy4paQ",
+          "score": 3.99,
+          "region": "US",
+          "views": 624106
+        },
+        {
+          "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=7nvgbJi1cqE",
+          "score": 2.92,
+          "region": "US",
+          "views": 1194540
+        },
+        {
+          "title": "Did we just spot Godzilla Junior in the GxK Supernova Trailer?",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=_gCiby6eXCs",
+          "score": 1.58,
+          "region": "US",
+          "views": 52536
+        },
+        {
+          "title": "O Holy Night – A Powerful & Heavenly Christmas Worship Song",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=14QdQHHc7B0",
+          "score": 1.43,
+          "region": "US",
+          "views": 1243509
+        },
+        {
+          "title": "En Vogue - \"Have Yourself A Merry Little Christmas\" (Live)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=-2mqMI25FjU",
+          "score": 0.09,
+          "region": "US",
+          "views": 44459
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "US",
+      "label": "Notícias (US)",
+      "trends": [
+        {
+          "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "The 3 Trump projects at the center of a legal fight with DC",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "This Christmas, remember children in Ukraine and in detention centers",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/opinion/international/6301431-trump-ukraine-detention-children/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Winter storms disrupt Christmas travel",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Washington needs a simple rule: Pay for your policy priorities",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/opinion/finance/6299625-congress-needs-paygo-rule/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Gen Z's love affair with AI is hitting a wall",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/policy/technology/6301876-ai-alienating-gen-z-workers/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "GLP-1s could lower risk of obstructive sleep apnea: Study",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/policy/healthcare/6302132-semaglutide-tirzepatide-sleep-apnea-study/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Holiday spending to cross $1 trillion this season",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/business/personal-finance/6302206-holiday-spending-increase-2026/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Washington eased its arms rules and left out the engine Germany wants to replace",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/opinion/international/6300660-germany-taurus-missile-engine-study/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "US",
+      "label": "Google Trends (US)",
+      "trends": [
+        {
+          "title": "minimum wage",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=minimum wage&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "cost of living",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=cost of living&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "visa application",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visa application&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "AI automation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=AI automation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "viral trends",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=viral trends&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "moving to USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=moving to USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "start a business USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=start a business USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "passive income ideas",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=passive income ideas&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "immigration USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=immigration USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "deportation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=deportation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "br_us_connections": [
+    {
+      "topic": "trump",
+      "count": 17,
+      "score": 60.0,
+      "sample_titles": [
+        "Trump vai sancionar projeto que restringe acesso da China a chips de IA dos EUA",
+        "Novo tarifaço de Trump mira a cadeia produtiva do aço; entenda a medida",
+        "Das finanças à tecnologia: Trump quer conter a transferência de empregos ao exterior",
+        "EXCLUSIVE: Trump’s DOJ Mocks Federal Judge With ‘How the Grinch Stole Christmas’ Reference in Fiery Court Filing",
+        "'Living in fear!': Judge temporarily blocks Trump's plan to deport thousands of Somali refugees"
+      ]
+    },
+    {
+      "topic": "trailer",
+      "count": 5,
+      "score": 1.1,
+      "sample_titles": [
+        "Carminha está de volta para o primeiro trailer oficial de | Avenida Brasil2 | TV Globo",
+        "Kakumei: Sang Azur | Trailer",
+        "SONIC 4: O FILME Trailer Oficial Estendido Dublado (2027)",
+        "Did we just spot Godzilla Junior in the GxK Supernova Trailer?"
+      ]
+    },
+    {
+      "topic": "china",
+      "count": 4,
+      "score": 55.0,
+      "sample_titles": [
+        "China diz que EUA devem 'cessar ameaças de uso da força' contra Cuba",
+        "Trump vai sancionar projeto que restringe acesso da China a chips de IA dos EUA",
+        "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+        "U.S. and China agree to extend their trade truce for 6 months"
+      ]
+    },
+    {
+      "topic": "eisenkot",
+      "count": 3,
+      "score": 36.67,
+      "sample_titles": [
+        "Eisenkot se reúne com opositor Netanyahu, que intensifica ataques ao novo governo de Israel",
+        "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+        "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\""
+      ]
+    },
+    {
+      "topic": "online",
+      "count": 3,
+      "score": 20.0,
+      "sample_titles": [
+        "como ganhar dinheiro online",
+        "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+        "how to learn online"
+      ]
+    },
+    {
+      "topic": "chips",
+      "count": 2,
+      "score": 60.0,
+      "sample_titles": [
+        "Trump vai sancionar projeto que restringe acesso da China a chips de IA dos EUA",
+        "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips"
+      ]
+    },
+    {
+      "topic": "netanyahu",
+      "count": 2,
+      "score": 55.0,
+      "sample_titles": [
+        "Eisenkot se reúne com opositor Netanyahu, que intensifica ataques ao novo governo de Israel",
+        "Netanyahu's outrageous behavior continues to incite riots"
+      ]
+    },
+    {
+      "topic": "office",
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "trabalho home office",
+        "I Was Tasked With Bringing a Dessert to the Office Potluck. Then I Discovered That It Was Just a Code for Something Else."
+      ]
+    },
+    {
+      "topic": "original",
+      "count": 2,
+      "score": 1.61,
+      "sample_titles": [
+        "CAFAJESTE CHUCRO - MC's Lele JP, Ryan SP, Meno K,Negão Original, Tuto (DJ Oreia)",
+        "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown"
+      ]
+    },
+    {
+      "topic": "godzilla",
+      "count": 2,
+      "score": 1.04,
+      "sample_titles": [
+        "Sonic 4, Aranha-Verso 3, Godzilla Supernova, Gollum e \"Nárnia\" kkkkkk",
+        "Did we just spot Godzilla Junior in the GxK Supernova Trailer?"
+      ]
+    }
+  ],
+  "cross_platform": [
+    {
+      "topic": "natal",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 48.61,
+      "sample_titles": [
+        "Simone | Então É Natal (Video Oficial - 2026)",
+        "Marcos & Belutti - Um Feliz Natal (Isso É Natal In Concert)",
+        "O que pode ter sido a 'estrela de Natal' e o que a ciência diz a respeito",
+        "Chester, o superfrango de origem misteriosa que conquistou o Natal no Brasil",
+        "Tumulto mata 19 pessoas na Nigéria após notícia falsa sobre distribuição de arroz no Natal"
+      ]
+    },
+    {
+      "topic": "christmas",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 45.39,
+      "sample_titles": [
+        "Top 50 Christmas Songs of All Time 🎄 2 Hours of Christmas Music with Fireplace 🎅",
+        "En Vogue - \"Have Yourself A Merry Little Christmas\" (Live)",
+        "JINGLE BELLS CHRISTMAS SONG",
+        "O Holy Night – A Powerful & Heavenly Christmas Worship Song",
+        "EXCLUSIVE: Trump’s DOJ Mocks Federal Judge With ‘How the Grinch Stole Christmas’ Reference in Fiery Court Filing"
+      ]
+    },
+    {
+      "topic": "quanto",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 43.33,
+      "sample_titles": [
+        "Onix Plus, Kwid, HB20 e Argo: quanto custam hoje os carros 1.0 mais econômicos de 2022",
+        "BBAS3: quanto renderam R$ 10 mil investidos no Banco do Brasil em janeiro de 2026?",
+        "quanto custa viajar para os EUA"
+      ]
+    },
+    {
+      "topic": "mundo",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.88,
+      "sample_titles": [
+        "BREGA ARROCHA 081 - A MAIOR RESENHA DO MUNDO - JOHN JOHNIS E CONVIDADOS",
+        "Em mensagem de Natal, papa Leão XIV pede que mundo 'desperte' para riscos da IA",
+        "Você anda mais rápido que todo mundo na rua? Esse hábito virou tendência no TikTok"
+      ]
+    },
+    {
+      "topic": "christmas songs",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 32.27,
+      "sample_titles": [
+        "Top 50 Christmas Songs of All Time 🎄 2 Hours of Christmas Music with Fireplace 🎅",
+        "Why sad Christmas songs make us feel good"
+      ]
+    },
+    {
+      "topic": "songs",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 32.27,
+      "sample_titles": [
+        "Top 50 Christmas Songs of All Time 🎄 2 Hours of Christmas Music with Fireplace 🎅",
+        "Why sad Christmas songs make us feel good"
+      ]
+    },
+    {
+      "topic": "menos",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 30.1,
+      "sample_titles": [
+        "Grupo Menos é Mais - Brinda Aê (TRILHA - Ao Vivo)",
+        "Karl-Anthony Towns aceita US$ 56 milhões a menos para renovar com o Knicks",
+        "A decadência dos izakayas no Japão: menos bebida e menos festas"
+      ]
+    },
+    {
+      "topic": "verão",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 30.05,
+      "sample_titles": [
+        "Willy Vaqueiro - MEDLEY PAPUDINHO - Brega de Verão 1.0 (Clipe Oficial)",
+        "Da proteção solar ao visual retrô: o que levar na mala de verão"
+      ]
+    },
+    {
+      "topic": "custa",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Por que um jogo de lançamento custa R$ 450 no Brasil?",
+        "quanto custa viajar para os EUA"
+      ]
+    },
+    {
+      "topic": "dólar",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Dólar alto ajudou mercado de reciclagem de papel no fim do ano",
+        "dólar hoje"
+      ]
+    },
+    {
+      "topic": "dinheiro",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "GTA 6: Não se preocupe em economizar dinheiro muito cedo, espere pelo final do Capítulo 4 para o melhor assalto",
+        "como ganhar dinheiro online"
+      ]
+    },
+    {
+      "topic": "inflation",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
+        "inflation"
+      ]
+    },
+    {
+      "topic": "office",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "I Was Tasked With Bringing a Dessert to the Office Potluck. Then I Discovered That It Was Just a Code for Something Else.",
+        "trabalho home office"
+      ]
+    },
+    {
+      "topic": "living",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "'Living in fear!': Judge temporarily blocks Trump's plan to deport thousands of Somali refugees",
+        "cost of living"
+      ]
+    },
+    {
+      "topic": "imigração",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 22.5,
+      "sample_titles": [
+        "Do “inverno demográfico” à imigração de porta aberta …",
+        "Simone Mendes barrada na imigração dos EUA; entenda o caso",
+        "Brasileiros relatam o cotidiano cercado de medo e a rotina em prisões da polícia de imigração dos EUA",
+        "imigração EUA"
+      ]
+    }
+  ],
+  "niche_ideas": [
+    {
+      "main_topic": "quanto custa viajar para os EUA",
+      "subtopic": "Dicas práticas para economizar na viagem",
+      "why_trending": "O aumento do turismo nos EUA após a pandemia e a alta do dólar estão levando brasileiros a buscar informações sobre custos.",
+      "niche_angle": "Explorar os custos reais de viajar para os EUA, incluindo transporte, hospedagem e alimentação, pode ajudar brasileiros imigrantes a planejar melhor suas férias ou visitas ao Brasil.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 7,
+      "source": "google_trends",
+      "region": "GLOBAL",
+      "links": [
+        "https://g1.globo.com/mundo/noticia/2026/12/25/quanto-custa-viajar-para-os-eua.ghtml"
+      ],
+      "platforms": [
+        "google_trends",
+        "news"
+      ],
+      "collected_at": "2026-12-25T18:26:54.020100"
+    },
+    {
+      "main_topic": "inflation",
+      "subtopic": "Como a inflação afeta o custo de vida nos EUA",
+      "why_trending": "Com a inflação crescente nos EUA, os consumidores estão mais atentos aos preços e seu impacto no dia a dia.",
+      "niche_angle": "Discutir como a inflação nos EUA está impactando o custo de vida de brasileiros imigrantes, incluindo habitação e alimentação.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 8,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://thehill.com/business/personal-finance/6302206-holiday-spending-increase-2026/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-25T18:26:54.020110"
+    },
+    {
+      "main_topic": "tempestades nos EUA",
+      "subtopic": "Impacto das tempestades nas viagens de Natal",
+      "why_trending": "As tempestades de inverno estão causando grandes interrupções nas viagens durante a temporada de festas, afetando milhares de pessoas.",
+      "niche_angle": "Analisar como as condições climáticas nos EUA afetam os planos de viagem de brasileiros imigrantes durante as festas, além de dar dicas sobre como se preparar.",
+      "video_format": "both",
+      "urgency": "high",
+      "ease": 6,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/"
+      ],
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-25T18:26:54.020116"
+    },
+    {
+      "main_topic": "como ganhar dinheiro online",
+      "subtopic": "Oportunidades de renda extra nos EUA",
+      "why_trending": "A busca por renda extra continua em alta, especialmente entre brasileiros que estão se adaptando ao mercado americano.",
+      "niche_angle": "Explorar as melhores maneiras de brasileiros nos EUA ganharem dinheiro online, incluindo freelancing e vendas digitais, com dicas práticas.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 7,
+      "source": "google_trends",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/25/como-ganhar-dinheiro-online.ghtml"
+      ],
+      "platforms": [
+        "google_trends",
+        "news"
+      ],
+      "collected_at": "2026-12-25T18:26:54.020126"
+    },
+    {
+      "main_topic": "dólar",
+      "subtopic": "Impacto do dólar alto no cotidiano",
+      "why_trending": "Com o dólar em alta, muitos brasileiros estão atentos às suas finanças e despesas diárias.",
+      "niche_angle": "Discutir como a alta do dólar afeta os gastos de brasileiros nos EUA e quais estratégias podem ser adotadas para minimizar impactos.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/mundo/noticia/2026/12/25/dolar-alto.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-25T18:26:54.020131"
+    },
+    {
+      "main_topic": "trump tarifaço",
+      "subtopic": "Como isso afeta brasileiros no mercado americano",
+      "why_trending": "As novas tarifas de Trump estão gerando discussões sobre seu impacto na economia e no comércio exterior.",
+      "niche_angle": "Analisar como as tarifas de Trump podem afetar brasileiros que trabalham em setores impactados ou que importam produtos para o Brasil.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://www.infomoney.com.br/mundo/trump-tarifa-100-carvao-antracito-importacao-eua/"
+      ],
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-25T18:26:54.020135"
+    },
+    {
+      "main_topic": "feriados de fim de ano",
+      "subtopic": "Como os brasileiros celebram o Natal nos EUA",
+      "why_trending": "As celebrações de Natal estão em alta, e muitos brasileiros residindo nos EUA estão buscando formas de manter suas tradições.",
+      "niche_angle": "Explorar como os brasileiros se adaptam e celebram o Natal nos EUA, incluindo receitas, tradições e dicas para não sentir saudade do Brasil.",
+      "video_format": "both",
+      "urgency": "medium",
+      "ease": 4,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/mundo/noticia/2026/12/25/natal-nos-eua.ghtml"
+      ],
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-25T18:26:54.020140"
+    },
+    {
+      "main_topic": "IA",
+      "subtopic": "O impacto da IA na vida profissional",
+      "why_trending": "A crescente discussão sobre IA e suas implicações no trabalho está dominando as conversas em várias plataformas.",
+      "niche_angle": "Debater como a IA está mudando o mercado de trabalho nos EUA e o que isso significa para brasileiros que buscam emprego.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://thehill.com/policy/technology/6301876-ai-alienating-gen-z-workers/"
+      ],
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-25T18:26:54.020151"
+    },
+    {
+      "main_topic": "Natal",
+      "subtopic": "Custo das festas de fim de ano nos EUA",
+      "why_trending": "O aumento dos preços durante as festas de fim de ano está preocupando muitos consumidores.",
+      "niche_angle": "Mostrar como os brasileiros nos EUA podem planejar um Natal mais econômico, sem perder a essência das celebrações.",
+      "video_format": "long",
+      "urgency": "low",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://thehill.com/business/personal-finance/6302206-holiday-spending-increase-2026/"
+      ],
+      "platforms": [
+        "news"
+      ],
+      "collected_at": "2026-12-25T18:26:54.020156"
+    }
+  ]
+}
