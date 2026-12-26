@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 25/12/2026 18:26 UTC
+# 📊 Tendências em Alta — 26/12/2026 17:27 UTC
 
-**Run:** `51828954923` | **BR:** 30 trends | **US:** 27 trends | **Nicho:** 9 ideias
+**Run:** `51982396983` | **BR:** 30 trends | **US:** 26 trends | **Nicho:** 9 ideias
 
 
 ---
@@ -11,29 +11,29 @@
 
 #### 📺 YouTube (BR) — Top 10
 
- 1. Oswald | Official Trailer | Streaming on Disney+ February 17 · [https://youtube.com/watch?v=RUEoBAXjhls](https://youtube.com/watch?v=RUEoBAXjhls)
- 2. Simone | Então É Natal (Video Oficial - 2026) · [https://youtube.com/watch?v=tJnId5TssCw](https://youtube.com/watch?v=tJnId5TssCw)
- 3. BREGA ARROCHA 081 - A MAIOR RESENHA DO MUNDO - JOHN JOHNIS E CONVIDADOS · [https://youtube.com/watch?v=nn1PH6ZPuYQ](https://youtube.com/watch?v=nn1PH6ZPuYQ)
- 4. Kakumei: Sang Azur | Trailer · [https://youtube.com/watch?v=sjFHWdlbO-s](https://youtube.com/watch?v=sjFHWdlbO-s)
- 5. Tão Distante / Cidade Vizinha - Natanzinho Lima - NA LIGA DO BREGA · [https://youtube.com/watch?v=4OwSGRvgLJg](https://youtube.com/watch?v=4OwSGRvgLJg)
- 6. RESENHA 011 (feat. DLIMA7, Davi Motta, Iguzin, MC Davi, Mc Don Juan, Gaab, MC Dricka e Mari) · [https://youtube.com/watch?v=53BNz94SJTQ](https://youtube.com/watch?v=53BNz94SJTQ)
- 7. SONIC 4: O FILME Trailer Oficial Estendido Dublado (2027) · [https://youtube.com/watch?v=01Rmdxj8nWg](https://youtube.com/watch?v=01Rmdxj8nWg)
- 8. O MAIOR ENCONTRO DO ANO AO VIVO - RESENHA 062 | Funk e Sertanejo Juntos · [https://youtube.com/watch?v=Dtk8EKJX9gA](https://youtube.com/watch?v=Dtk8EKJX9gA)
- 9. RESENHA 083 - PRA PAREDÃO · [https://youtube.com/watch?v=4IOWwerbrIw](https://youtube.com/watch?v=4IOWwerbrIw)
-10. RESENHA DOS AMIGOS 4.0 - J.Eskine, Zé Vaqueiro, Davi Motta, Iguzin, Ana Liz, Sofia Reis, Camila · [https://youtube.com/watch?v=A00f7NQgMm0](https://youtube.com/watch?v=A00f7NQgMm0)
+ 1. O CATNAP VEIO PEGAR A GENTE!!  | Poppy Playtime 3 - Parte 1 · [https://youtube.com/watch?v=iJGttRQ_Zng](https://youtube.com/watch?v=iJGttRQ_Zng)
+ 2. Kakumei: Sang Azur | Trailer · [https://youtube.com/watch?v=sjFHWdlbO-s](https://youtube.com/watch?v=sjFHWdlbO-s)
+ 3. 7 Minutoz, Henrique Mendonça e Blxck - VILÃO | Itachi, Omni-Man e Darth Vader · [https://youtube.com/watch?v=WYerqvIhSFs](https://youtube.com/watch?v=WYerqvIhSFs)
+ 4. Tão Distante / Cidade Vizinha - Natanzinho Lima - NA LIGA DO BREGA · [https://youtube.com/watch?v=4OwSGRvgLJg](https://youtube.com/watch?v=4OwSGRvgLJg)
+ 5. Oswald | Trailer Oficial | Disney+ · [https://youtube.com/watch?v=pGandB1okTM](https://youtube.com/watch?v=pGandB1okTM)
+ 6. SONIC 4: O FILME Trailer Oficial Estendido Dublado (2027) · [https://youtube.com/watch?v=01Rmdxj8nWg](https://youtube.com/watch?v=01Rmdxj8nWg)
+ 7. O primeiro trailer oficial #AvenidaBrasil2 está servido, vad#$&! 😈 Estreia 25/1 #AvenidaBrasil2 · [https://youtube.com/watch?v=vLTCnS_oD4U](https://youtube.com/watch?v=vLTCnS_oD4U)
+ 8. CASIMIRO VOLTOU PARA O MERCADINHO! (COM UM NOVO NOME) - SUPERMARKET SIMULATOR | Cortes do Casimito · [https://youtube.com/watch?v=vcX1TvuBSTc](https://youtube.com/watch?v=vcX1TvuBSTc)
+ 9. O MAIOR ENCONTRO DO ANO AO VIVO - RESENHA 062 | Funk e Sertanejo Juntos · [https://youtube.com/watch?v=Dtk8EKJX9gA](https://youtube.com/watch?v=Dtk8EKJX9gA)
+10. RESENHA 083 - PRA PAREDÃO · [https://youtube.com/watch?v=4IOWwerbrIw](https://youtube.com/watch?v=4IOWwerbrIw)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. Homem é preso após vítima de abuso fazer sinal para desconhecida · [https://g1.globo.com/mundo/noticia/2026/12/25/homem-e-preso-apos-vitima-de-abuso-fazer-sinal-para-desconhecida.ghtml](https://g1.globo.com/mundo/noticia/2026/12/25/homem-e-preso-apos-vitima-de-abuso-fazer-sinal-para-desconhecida.ghtml)
- 2. Nos EUA, tempestades prejudicam viagens, e inverno não dá trégua durante as festas de fim de ano · [https://g1.globo.com/mundo/noticia/2026/12/25/tempestades-eua.ghtml](https://g1.globo.com/mundo/noticia/2026/12/25/tempestades-eua.ghtml)
- 3. Novo tarifaço de Trump mira a cadeia produtiva do aço; entenda a medida · [https://www.infomoney.com.br/mundo/trump-tarifa-100-carvao-antracito-importacao-eua/](https://www.infomoney.com.br/mundo/trump-tarifa-100-carvao-antracito-importacao-eua/)
- 4. Na era da IA, rei Charles faz alerta de Natal: tecnologia não deve ofuscar humanidade · [https://www.infomoney.com.br/mundo/rei-charles-mensagem-natal-inteligencia-artificial-humanidade/](https://www.infomoney.com.br/mundo/rei-charles-mensagem-natal-inteligencia-artificial-humanidade/)
- 5. Congresso chega ao fim da legislatura com 32% de avaliação negativa, diz Datafolha · [https://www.infomoney.com.br/politica/avaliacao-negativa-congresso-datafolha-dezembro-2026/](https://www.infomoney.com.br/politica/avaliacao-negativa-congresso-datafolha-dezembro-2026/)
- 6. Rei Charles III faz apelo para que IA não 'ofusque' qualidades humanas · [https://g1.globo.com/mundo/noticia/2026/12/25/charles-ia.ghtml](https://g1.globo.com/mundo/noticia/2026/12/25/charles-ia.ghtml)
- 7. Tumulto mata 19 pessoas na Nigéria após notícia falsa sobre distribuição de arroz no Natal · [https://g1.globo.com/mundo/noticia/2026/12/25/tumulto-mortes-nigeria.ghtml](https://g1.globo.com/mundo/noticia/2026/12/25/tumulto-mortes-nigeria.ghtml)
- 8. Europeus encaram banho gelado em mergulho tradicional de Natal; veja FOTOS e VÍDEO · [https://g1.globo.com/mundo/noticia/2026/12/25/europeus-encaram-banho-gelado-em-mergulho-tradicional-de-natal-veja.ghtml](https://g1.globo.com/mundo/noticia/2026/12/25/europeus-encaram-banho-gelado-em-mergulho-tradicional-de-natal-veja.ghtml)
- 9. Só 20% dos brasileiros aprovam atuação do Congresso, aponta Datafolha · [https://exame.com/brasil/so-20-dos-brasileiros-aprovam-atuacao-do-congresso-aponta-datafolha/](https://exame.com/brasil/so-20-dos-brasileiros-aprovam-atuacao-do-congresso-aponta-datafolha/)
-10. Astrologia e tarô ganham espaço entre executivos do Vale do Silício · [https://exame.com/tecnologia/astrologia-e-taro-ganham-espaco-entre-executivos-do-vale-do-silicio/](https://exame.com/tecnologia/astrologia-e-taro-ganham-espaco-entre-executivos-do-vale-do-silicio/)
+ 1. Fachin dá prazo para Mendonça se manifestar sobre pedido da PGR para tirá-lo do caso Master · [https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml](https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml)
+ 2. Israel bombardeia Gaza após o Natal, e ataques matam 8, incluindo uma criança · [https://g1.globo.com/mundo/noticia/2026/12/26/israel-volta-a-bombardear-gaza-e-ataques-matam-8-incluindo-uma-crianca.ghtml](https://g1.globo.com/mundo/noticia/2026/12/26/israel-volta-a-bombardear-gaza-e-ataques-matam-8-incluindo-uma-crianca.ghtml)
+ 3. Kim Jong-un inaugura estação de esqui turística na Coreia do Norte ao lado da filha · [https://g1.globo.com/mundo/noticia/2026/12/26/kim-jong-un-inaugura-estacao-de-esqui-turistica-na-coreia-do-norte-ao-lado-da-filha.ghtml](https://g1.globo.com/mundo/noticia/2026/12/26/kim-jong-un-inaugura-estacao-de-esqui-turistica-na-coreia-do-norte-ao-lado-da-filha.ghtml)
+ 4. 20 mulheres morrem em segundo tumulto durante distribuição de alimentos de Natal na Nigéria · [https://g1.globo.com/mundo/noticia/2026/12/26/tumulto-nigeria-mortes.ghtml](https://g1.globo.com/mundo/noticia/2026/12/26/tumulto-nigeria-mortes.ghtml)
+ 5. Ataque de drone deixa 7 mortos e 60 feridos em escola do Iêmen que abrigava refugiados · [https://g1.globo.com/mundo/noticia/2026/12/26/ataque-de-drone-deixa-mortos-e-feridos-escola-iemen-refugiados.ghtml](https://g1.globo.com/mundo/noticia/2026/12/26/ataque-de-drone-deixa-mortos-e-feridos-escola-iemen-refugiados.ghtml)
+ 6. Influenciadora sul-africana Sbahle Mpisane, de 33 anos, é encontrada morta em Joanesburgo · [https://g1.globo.com/mundo/noticia/2026/12/26/influenciadora-sul-africana-sbahle-mpisane-de-33-anos-e-encontrada-morta-em-joanesburgo.ghtml](https://g1.globo.com/mundo/noticia/2026/12/26/influenciadora-sul-africana-sbahle-mpisane-de-33-anos-e-encontrada-morta-em-joanesburgo.ghtml)
+ 7. El Niño na América do Sul: deslizamentos e chuvas no Equador deixam 17 mortos · [https://g1.globo.com/mundo/noticia/2026/12/26/el-nino-na-america-do-sul-deslizamentos-e-chuvas-no-equador-deixam-17-mortos.ghtml](https://g1.globo.com/mundo/noticia/2026/12/26/el-nino-na-america-do-sul-deslizamentos-e-chuvas-no-equador-deixam-17-mortos.ghtml)
+ 8. Grupo extremista aliado ao Irã faz alerta de risco a vizinhos da embaixada dos EUA no Iraque · [https://g1.globo.com/mundo/noticia/2026/12/26/grupo-extremista-aliado-ira-embaixada-eua-iraque.ghtml](https://g1.globo.com/mundo/noticia/2026/12/26/grupo-extremista-aliado-ira-embaixada-eua-iraque.ghtml)
+ 9. Sua máquina de vendas ficou cara demais · [https://exame.com/negocios/sua-maquina-de-vendas-ficou-cara-demais/](https://exame.com/negocios/sua-maquina-de-vendas-ficou-cara-demais/)
+10. TV anuncia reprise de 'A Escrava Isaura' em comemoração aos 50 anos da novela · [https://exame.com/pop/tv-anuncia-reprise-de-a-escrava-isaura-em-comemoracao-aos-50-anos-da-novela/](https://exame.com/pop/tv-anuncia-reprise-de-a-escrava-isaura-em-comemoracao-aos-50-anos-da-novela/)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -54,28 +54,27 @@
 ### 🇺🇸 EUA — Tendências Gerais
 
 
-#### 📺 YouTube (US) — Top 7
+#### 📺 YouTube (US) — Top 6
 
- 1. FUNNIEST GUESS THE ELO OF ALL TIME · [https://youtube.com/watch?v=MjadgkqoWzs](https://youtube.com/watch?v=MjadgkqoWzs)
+ 1. I Can't Stop Playing This · [https://youtube.com/watch?v=EOEVYQpW7Ko](https://youtube.com/watch?v=EOEVYQpW7Ko)
  2. Top 50 Christmas Songs of All Time 🎄 2 Hours of Christmas Music with Fireplace 🎅 · [https://youtube.com/watch?v=7-RuG9Lu3sY](https://youtube.com/watch?v=7-RuG9Lu3sY)
  3. JINGLE BELLS CHRISTMAS SONG · [https://youtube.com/watch?v=-u5rvIy4paQ](https://youtube.com/watch?v=-u5rvIy4paQ)
- 4. AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown · [https://youtube.com/watch?v=7nvgbJi1cqE](https://youtube.com/watch?v=7nvgbJi1cqE)
- 5. Did we just spot Godzilla Junior in the GxK Supernova Trailer? · [https://youtube.com/watch?v=_gCiby6eXCs](https://youtube.com/watch?v=_gCiby6eXCs)
- 6. O Holy Night – A Powerful & Heavenly Christmas Worship Song · [https://youtube.com/watch?v=14QdQHHc7B0](https://youtube.com/watch?v=14QdQHHc7B0)
- 7. En Vogue - "Have Yourself A Merry Little Christmas" (Live) · [https://youtube.com/watch?v=-2mqMI25FjU](https://youtube.com/watch?v=-2mqMI25FjU)
+ 4. Did we just spot Godzilla Junior in the GxK Supernova Trailer? · [https://youtube.com/watch?v=_gCiby6eXCs](https://youtube.com/watch?v=_gCiby6eXCs)
+ 5. Che - MILLION DOLLAR MANSION · [https://youtube.com/watch?v=9zBtKbbUeuU](https://youtube.com/watch?v=9zBtKbbUeuU)
+ 6. En Vogue - "Have Yourself A Merry Little Christmas" (Live) · [https://youtube.com/watch?v=-2mqMI25FjU](https://youtube.com/watch?v=-2mqMI25FjU)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult · [https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult](https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult)
- 2. The 3 Trump projects at the center of a legal fight with DC · [https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/](https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/)
- 3. This Christmas, remember children in Ukraine and in detention centers · [https://thehill.com/opinion/international/6301431-trump-ukraine-detention-children/](https://thehill.com/opinion/international/6301431-trump-ukraine-detention-children/)
- 4. Winter storms disrupt Christmas travel · [https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/](https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/)
- 5. Washington needs a simple rule: Pay for your policy priorities · [https://thehill.com/opinion/finance/6299625-congress-needs-paygo-rule/](https://thehill.com/opinion/finance/6299625-congress-needs-paygo-rule/)
- 6. Gen Z's love affair with AI is hitting a wall · [https://thehill.com/policy/technology/6301876-ai-alienating-gen-z-workers/](https://thehill.com/policy/technology/6301876-ai-alienating-gen-z-workers/)
- 7. GLP-1s could lower risk of obstructive sleep apnea: Study · [https://thehill.com/policy/healthcare/6302132-semaglutide-tirzepatide-sleep-apnea-study/](https://thehill.com/policy/healthcare/6302132-semaglutide-tirzepatide-sleep-apnea-study/)
- 8. Holiday spending to cross $1 trillion this season · [https://thehill.com/business/personal-finance/6302206-holiday-spending-increase-2026/](https://thehill.com/business/personal-finance/6302206-holiday-spending-increase-2026/)
- 9. Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address · [https://thehill.com/policy/international/6302231-pope-leo-christmas-address/](https://thehill.com/policy/international/6302231-pope-leo-christmas-address/)
-10. Washington eased its arms rules and left out the engine Germany wants to replace · [https://thehill.com/opinion/international/6300660-germany-taurus-missile-engine-study/](https://thehill.com/opinion/international/6300660-germany-taurus-missile-engine-study/)
+ 1. Israeli fire kills at least 4 people in Gaza, and other Mideast news · [https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news](https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news)
+ 2. Right and left should unite to defend Melania Trump against Massie's smear · [https://thehill.com/opinion/white-house/6297878-massie-unsubstantiated-first-lady-claims/](https://thehill.com/opinion/white-house/6297878-massie-unsubstantiated-first-lady-claims/)
+ 3. Trump enters lame-duck era with depleted ambassador corps · [https://thehill.com/policy/international/6298353-trump-embassy-vacancies-diplomacy/](https://thehill.com/policy/international/6298353-trump-embassy-vacancies-diplomacy/)
+ 4. From flying docs to studious shepherds: 12 of our favorite Global South photos · [https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns](https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns)
+ 5. Perspective: Another year, another chat with the man in the big red suit · [https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit](https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit)
+ 6. Boko Haram attack kills dozens of Chadian soldiers · [https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers](https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers)
+ 7. Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028 · [https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028](https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028)
+ 8. Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire · [https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire](https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire)
+ 9. Congress "literally can't keep up" with all the AI bills · [https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt](https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt)
+10. Americans are arming up for an uncertain 2027 · [https://www.axios.com/2026/12/26/gun-sales-midterms-ai-2027](https://www.axios.com/2026/12/26/gun-sales-midterms-ai-2027)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -97,12 +96,12 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🟠 🎬 | **quanto custa viajar para os EUA** | Dicas práticas para economizar na viagem | O aumento do turismo nos EUA após a pandemia e a alta do dólar estão levando brasileiros a buscar informações sobre cust |
-| 2 🟠 🎬 | **inflation** | Como a inflação afeta o custo de vida nos EUA | Com a inflação crescente nos EUA, os consumidores estão mais atentos aos preços e seu impacto no dia a dia. |
-| 3 🟠 🎯 | **tempestades nos EUA** | Impacto das tempestades nas viagens de Natal | As tempestades de inverno estão causando grandes interrupções nas viagens durante a temporada de festas, afetando milhar |
-| 4 🟡 🎬 | **como ganhar dinheiro online** | Oportunidades de renda extra nos EUA | A busca por renda extra continua em alta, especialmente entre brasileiros que estão se adaptando ao mercado americano. |
-| 5 🟡 🎬 | **dólar** | Impacto do dólar alto no cotidiano | Com o dólar em alta, muitos brasileiros estão atentos às suas finanças e despesas diárias. |
-| 6 🟡 🎬 | **trump tarifaço** | Como isso afeta brasileiros no mercado americano | As novas tarifas de Trump estão gerando discussões sobre seu impacto na economia e no comércio exterior. |
-| 7 🟡 🎯 | **feriados de fim de ano** | Como os brasileiros celebram o Natal nos EUA | As celebrações de Natal estão em alta, e muitos brasileiros residindo nos EUA estão buscando formas de manter suas tradi |
-| 8 🟡 🎬 | **IA** | O impacto da IA na vida profissional | A crescente discussão sobre IA e suas implicações no trabalho está dominando as conversas em várias plataformas. |
-| 9 🟢 🎬 | **Natal** | Custo das festas de fim de ano nos EUA | O aumento dos preços durante as festas de fim de ano está preocupando muitos consumidores. |
+| 1 🟠 🎬 | **trabalho** | como o QI da geração Z está desafiando o mercado de trabalho | A nova geração está se posicionando de forma diferente no mercado, criando novas dinâmicas e exigências. Isso impacta co |
+| 2 🟠 🎬 | **deportação** | impacto das políticas atuais de deportação nos imigrantes | Com novas decisões judiciais e mudanças nas políticas de imigração, muitos imigrantes estão preocupados com sua situação |
+| 3 🟡 🎯 | **custo de vida** | quanto custa viver nos EUA comparado ao Brasil | Com a inflação e mudanças nos custos de vida, muitos brasileiros estão reavaliando a viabilidade de viver nos EUA. |
+| 4 🟡 🎬 | **educação** | novos arranjos no mercado de trabalho e suas implicações educacionais | As mudanças nas estruturas de trabalho estão exigindo novas habilidades e formas de aprendizado, principalmente com a ch |
+| 5 🟡 🎬 | **saúde** | como o calor extremo afeta a saúde dos trabalhadores nos EUA | Com a mudança climática, o calor extremo está se tornando uma preocupação crescente, afetando a saúde e a produtividade  |
+| 6 🟡 🎯 | **online** | como ganhar dinheiro online | Com a digitalização crescente, mais pessoas estão buscando formas de renda extra através da internet, especialmente após |
+| 7 🟡 🎬 | **economia** | impacto da inflação nos preços e salários nos EUA | A inflação continua a ser um tema quente, impactando diretamente a vida de todos os cidadãos, incluindo imigrantes. |
+| 8 🟢 🎯 | **natal** | preços de Natal nos EUA | As compras de Natal estão se intensificando, e muitos consumidores estão preocupados com os preços. |
+| 9 🟢 🎬 | **tecnologia** | novidades em IA e seu impacto no trabalho | A IA está rapidamente mudando a forma como trabalhamos e interagimos, levantando questões sobre o futuro do emprego. |
