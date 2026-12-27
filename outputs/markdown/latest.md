@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 26/12/2026 17:27 UTC
+# 📊 Tendências em Alta — 27/12/2026 17:51 UTC
 
-**Run:** `51982396983` | **BR:** 30 trends | **US:** 26 trends | **Nicho:** 9 ideias
+**Run:** `52147857338` | **BR:** 30 trends | **US:** 28 trends | **Nicho:** 10 ideias
 
 
 ---
@@ -11,29 +11,29 @@
 
 #### 📺 YouTube (BR) — Top 10
 
- 1. O CATNAP VEIO PEGAR A GENTE!!  | Poppy Playtime 3 - Parte 1 · [https://youtube.com/watch?v=iJGttRQ_Zng](https://youtube.com/watch?v=iJGttRQ_Zng)
- 2. Kakumei: Sang Azur | Trailer · [https://youtube.com/watch?v=sjFHWdlbO-s](https://youtube.com/watch?v=sjFHWdlbO-s)
- 3. 7 Minutoz, Henrique Mendonça e Blxck - VILÃO | Itachi, Omni-Man e Darth Vader · [https://youtube.com/watch?v=WYerqvIhSFs](https://youtube.com/watch?v=WYerqvIhSFs)
- 4. Tão Distante / Cidade Vizinha - Natanzinho Lima - NA LIGA DO BREGA · [https://youtube.com/watch?v=4OwSGRvgLJg](https://youtube.com/watch?v=4OwSGRvgLJg)
+ 1. Don Omar - Danza Kuduro Remix · [https://youtube.com/watch?v=Vf-WdBjPmnw](https://youtube.com/watch?v=Vf-WdBjPmnw)
+ 2. O SENHOR DOS ANÉIS: A CAÇADA POR GOLLUM - ANÁLISE COMPLETA DO TRAILER · [https://youtube.com/watch?v=tMicKniaSMI](https://youtube.com/watch?v=tMicKniaSMI)
+ 3. A Heart That Doesn't Freeze | Mystic Folk Trance & Surreal Winter Visual Poem · [https://youtube.com/watch?v=KHDwVaNP6AM](https://youtube.com/watch?v=KHDwVaNP6AM)
+ 4. 7 Minutoz, Henrique Mendonça e Blxck - VILÃO | Itachi, Omni-Man e Darth Vader · [https://youtube.com/watch?v=WYerqvIhSFs](https://youtube.com/watch?v=WYerqvIhSFs)
  5. Oswald | Trailer Oficial | Disney+ · [https://youtube.com/watch?v=pGandB1okTM](https://youtube.com/watch?v=pGandB1okTM)
- 6. SONIC 4: O FILME Trailer Oficial Estendido Dublado (2027) · [https://youtube.com/watch?v=01Rmdxj8nWg](https://youtube.com/watch?v=01Rmdxj8nWg)
+ 6. PRIME · [https://youtube.com/watch?v=VYwZzZsRMwA](https://youtube.com/watch?v=VYwZzZsRMwA)
  7. O primeiro trailer oficial #AvenidaBrasil2 está servido, vad#$&! 😈 Estreia 25/1 #AvenidaBrasil2 · [https://youtube.com/watch?v=vLTCnS_oD4U](https://youtube.com/watch?v=vLTCnS_oD4U)
- 8. CASIMIRO VOLTOU PARA O MERCADINHO! (COM UM NOVO NOME) - SUPERMARKET SIMULATOR | Cortes do Casimito · [https://youtube.com/watch?v=vcX1TvuBSTc](https://youtube.com/watch?v=vcX1TvuBSTc)
- 9. O MAIOR ENCONTRO DO ANO AO VIVO - RESENHA 062 | Funk e Sertanejo Juntos · [https://youtube.com/watch?v=Dtk8EKJX9gA](https://youtube.com/watch?v=Dtk8EKJX9gA)
-10. RESENHA 083 - PRA PAREDÃO · [https://youtube.com/watch?v=4IOWwerbrIw](https://youtube.com/watch?v=4IOWwerbrIw)
+ 8. MELHOREI A CONTA DE UM INSCRITO COM AS NOVAS FRUTAS DA ATUALIZAÇÃO! · [https://youtube.com/watch?v=Wj1Yhhyb-lQ](https://youtube.com/watch?v=Wj1Yhhyb-lQ)
+ 9. Este MOD DE TERROR do Bonelab me deixou louco... · [https://youtube.com/watch?v=YaPdxmoQgwY](https://youtube.com/watch?v=YaPdxmoQgwY)
+10. AS MAIS TOCADAS 2026 - PLAYLIST SERTANEJO - Top Sertanejo 2026 || Top Sertanejo 2026 Mais Tocadas · [https://youtube.com/watch?v=CqvWW6ULm6I](https://youtube.com/watch?v=CqvWW6ULm6I)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. Fachin dá prazo para Mendonça se manifestar sobre pedido da PGR para tirá-lo do caso Master · [https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml](https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml)
- 2. Israel bombardeia Gaza após o Natal, e ataques matam 8, incluindo uma criança · [https://g1.globo.com/mundo/noticia/2026/12/26/israel-volta-a-bombardear-gaza-e-ataques-matam-8-incluindo-uma-crianca.ghtml](https://g1.globo.com/mundo/noticia/2026/12/26/israel-volta-a-bombardear-gaza-e-ataques-matam-8-incluindo-uma-crianca.ghtml)
- 3. Kim Jong-un inaugura estação de esqui turística na Coreia do Norte ao lado da filha · [https://g1.globo.com/mundo/noticia/2026/12/26/kim-jong-un-inaugura-estacao-de-esqui-turistica-na-coreia-do-norte-ao-lado-da-filha.ghtml](https://g1.globo.com/mundo/noticia/2026/12/26/kim-jong-un-inaugura-estacao-de-esqui-turistica-na-coreia-do-norte-ao-lado-da-filha.ghtml)
- 4. 20 mulheres morrem em segundo tumulto durante distribuição de alimentos de Natal na Nigéria · [https://g1.globo.com/mundo/noticia/2026/12/26/tumulto-nigeria-mortes.ghtml](https://g1.globo.com/mundo/noticia/2026/12/26/tumulto-nigeria-mortes.ghtml)
- 5. Ataque de drone deixa 7 mortos e 60 feridos em escola do Iêmen que abrigava refugiados · [https://g1.globo.com/mundo/noticia/2026/12/26/ataque-de-drone-deixa-mortos-e-feridos-escola-iemen-refugiados.ghtml](https://g1.globo.com/mundo/noticia/2026/12/26/ataque-de-drone-deixa-mortos-e-feridos-escola-iemen-refugiados.ghtml)
- 6. Influenciadora sul-africana Sbahle Mpisane, de 33 anos, é encontrada morta em Joanesburgo · [https://g1.globo.com/mundo/noticia/2026/12/26/influenciadora-sul-africana-sbahle-mpisane-de-33-anos-e-encontrada-morta-em-joanesburgo.ghtml](https://g1.globo.com/mundo/noticia/2026/12/26/influenciadora-sul-africana-sbahle-mpisane-de-33-anos-e-encontrada-morta-em-joanesburgo.ghtml)
- 7. El Niño na América do Sul: deslizamentos e chuvas no Equador deixam 17 mortos · [https://g1.globo.com/mundo/noticia/2026/12/26/el-nino-na-america-do-sul-deslizamentos-e-chuvas-no-equador-deixam-17-mortos.ghtml](https://g1.globo.com/mundo/noticia/2026/12/26/el-nino-na-america-do-sul-deslizamentos-e-chuvas-no-equador-deixam-17-mortos.ghtml)
- 8. Grupo extremista aliado ao Irã faz alerta de risco a vizinhos da embaixada dos EUA no Iraque · [https://g1.globo.com/mundo/noticia/2026/12/26/grupo-extremista-aliado-ira-embaixada-eua-iraque.ghtml](https://g1.globo.com/mundo/noticia/2026/12/26/grupo-extremista-aliado-ira-embaixada-eua-iraque.ghtml)
- 9. Sua máquina de vendas ficou cara demais · [https://exame.com/negocios/sua-maquina-de-vendas-ficou-cara-demais/](https://exame.com/negocios/sua-maquina-de-vendas-ficou-cara-demais/)
-10. TV anuncia reprise de 'A Escrava Isaura' em comemoração aos 50 anos da novela · [https://exame.com/pop/tv-anuncia-reprise-de-a-escrava-isaura-em-comemoracao-aos-50-anos-da-novela/](https://exame.com/pop/tv-anuncia-reprise-de-a-escrava-isaura-em-comemoracao-aos-50-anos-da-novela/)
+ 1. Presidente do Banco Central de Israel renuncia após oito anos no cargo · [https://g1.globo.com/economia/noticia/2026/12/27/presidente-do-banco-central-de-israel-renuncia-apos-oito-anos-no-cargo.ghtml](https://g1.globo.com/economia/noticia/2026/12/27/presidente-do-banco-central-de-israel-renuncia-apos-oito-anos-no-cargo.ghtml)
+ 2. Psiquiatra condenada pela morte de Maradona classifica decisão como 'totalmente injusta' · [https://g1.globo.com/mundo/noticia/2026/12/27/psiquiatra-condenada-pela-morte-de-maradona-classifica-decisao-como-totalmente-injusta.ghtml](https://g1.globo.com/mundo/noticia/2026/12/27/psiquiatra-condenada-pela-morte-de-maradona-classifica-decisao-como-totalmente-injusta.ghtml)
+ 3. Ucrânia anuncia ataque inédito à Rússia usando apenas mísseis próprios · [https://g1.globo.com/mundo/noticia/2026/12/27/ucrania-anuncia-ataque-inedito-a-russia-usando-apenas-misseis-proprios.ghtml](https://g1.globo.com/mundo/noticia/2026/12/27/ucrania-anuncia-ataque-inedito-a-russia-usando-apenas-misseis-proprios.ghtml)
+ 4. Sobe para 21 o nº de pessoas que morreram esmagadas antes de show em Camarões · [https://g1.globo.com/mundo/noticia/2026/12/27/mortos-antes-de-show-em-camaroes.ghtml](https://g1.globo.com/mundo/noticia/2026/12/27/mortos-antes-de-show-em-camaroes.ghtml)
+ 5. Réveillon: veja quais praias do litoral de SP estão impróprias para banho · [https://www.infomoney.com.br/brasil/reveillon-veja-quais-praias-do-litoral-de-sp-estao-improprias-para-banho/](https://www.infomoney.com.br/brasil/reveillon-veja-quais-praias-do-litoral-de-sp-estao-improprias-para-banho/)
+ 6. Ninguém leva prêmio principal da +Milionária, que acumula e vai a R$ 131 milhões · [https://www.infomoney.com.br/consumo/ninguem-leva-premio-principal-da-milionaria-que-acumula-e-vai-a-r-131-milhoes/](https://www.infomoney.com.br/consumo/ninguem-leva-premio-principal-da-milionaria-que-acumula-e-vai-a-r-131-milhoes/)
+ 7. Quina hoje: ninguém acerta números do concurso 7196  e prêmio acumula · [https://www.infomoney.com.br/consumo/quina-hoje-ninguem-acerta-numeros-do-concurso-7196-e-premio-acumula/](https://www.infomoney.com.br/consumo/quina-hoje-ninguem-acerta-numeros-do-concurso-7196-e-premio-acumula/)
+ 8. Lotofácil hoje: três apostas acertam as dezenas do concurso 3864; veja prêmios · [https://www.infomoney.com.br/consumo/lotofacil-hoje-tres-apostas-acertam-as-dezenas-do-concurso-3864-veja-premios/](https://www.infomoney.com.br/consumo/lotofacil-hoje-tres-apostas-acertam-as-dezenas-do-concurso-3864-veja-premios/)
+ 9. Malafaia e Carlos Bolsonaro trocam farpas por pedido de visita ao ex-presidente · [https://www.infomoney.com.br/politica/malafaia-e-carlos-bolsonaro-trocam-farpas-por-pedido-de-visita-ao-ex-presidente/](https://www.infomoney.com.br/politica/malafaia-e-carlos-bolsonaro-trocam-farpas-por-pedido-de-visita-ao-ex-presidente/)
+10. MGLU3: Quanto você teria hoje se tivesse investido R$ 10 mil em Magalu em 2026? · [https://www.infomoney.com.br/mercados/mglu3-quanto-voce-teria-hoje-se-tivesse-investido-r-10-mil-em-magalu-em-2026/](https://www.infomoney.com.br/mercados/mglu3-quanto-voce-teria-hoje-se-tivesse-investido-r-10-mil-em-magalu-em-2026/)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -54,27 +54,29 @@
 ### 🇺🇸 EUA — Tendências Gerais
 
 
-#### 📺 YouTube (US) — Top 6
+#### 📺 YouTube (US) — Top 8
 
- 1. I Can't Stop Playing This · [https://youtube.com/watch?v=EOEVYQpW7Ko](https://youtube.com/watch?v=EOEVYQpW7Ko)
- 2. Top 50 Christmas Songs of All Time 🎄 2 Hours of Christmas Music with Fireplace 🎅 · [https://youtube.com/watch?v=7-RuG9Lu3sY](https://youtube.com/watch?v=7-RuG9Lu3sY)
- 3. JINGLE BELLS CHRISTMAS SONG · [https://youtube.com/watch?v=-u5rvIy4paQ](https://youtube.com/watch?v=-u5rvIy4paQ)
- 4. Did we just spot Godzilla Junior in the GxK Supernova Trailer? · [https://youtube.com/watch?v=_gCiby6eXCs](https://youtube.com/watch?v=_gCiby6eXCs)
- 5. Che - MILLION DOLLAR MANSION · [https://youtube.com/watch?v=9zBtKbbUeuU](https://youtube.com/watch?v=9zBtKbbUeuU)
- 6. En Vogue - "Have Yourself A Merry Little Christmas" (Live) · [https://youtube.com/watch?v=-2mqMI25FjU](https://youtube.com/watch?v=-2mqMI25FjU)
+ 1. Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju · [https://youtube.com/watch?v=GYgYqnsIUnU](https://youtube.com/watch?v=GYgYqnsIUnU)
+ 2. WORLD CHESS CHAMPIONSHIP DRAMA · [https://youtube.com/watch?v=hwQcpNVA9fY](https://youtube.com/watch?v=hwQcpNVA9fY)
+ 3. SATURDAY STREAM · [https://youtube.com/watch?v=lZ21SCcUy_k](https://youtube.com/watch?v=lZ21SCcUy_k)
+ 4. AVENGERS SECRET WARS TEASER 2027 Every New Confirmed Character! · [https://youtube.com/watch?v=3Z2501J8lYY](https://youtube.com/watch?v=3Z2501J8lYY)
+ 5. Top 50 Christmas Songs of All Time 🎄 2 Hours of Christmas Music with Fireplace 🎅 · [https://youtube.com/watch?v=7-RuG9Lu3sY](https://youtube.com/watch?v=7-RuG9Lu3sY)
+ 6. ONE NINJA Trapped On A GIRLS ONLY Island! · [https://youtube.com/watch?v=NEKqK3rkTqQ](https://youtube.com/watch?v=NEKqK3rkTqQ)
+ 7. Gundam RG XARX-ZERO - Official Characters and Mobile Suits Trailer (2027) · [https://youtube.com/watch?v=6tNOmtd6e0M](https://youtube.com/watch?v=6tNOmtd6e0M)
+ 8. JOY TO THE WORLD (Isaac Watts) Female Cover Classic Country Cha-Cha Dance | AWINmusic · [https://youtube.com/watch?v=uSMa6fEdwfE](https://youtube.com/watch?v=uSMa6fEdwfE)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. Israeli fire kills at least 4 people in Gaza, and other Mideast news · [https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news](https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news)
- 2. Right and left should unite to defend Melania Trump against Massie's smear · [https://thehill.com/opinion/white-house/6297878-massie-unsubstantiated-first-lady-claims/](https://thehill.com/opinion/white-house/6297878-massie-unsubstantiated-first-lady-claims/)
- 3. Trump enters lame-duck era with depleted ambassador corps · [https://thehill.com/policy/international/6298353-trump-embassy-vacancies-diplomacy/](https://thehill.com/policy/international/6298353-trump-embassy-vacancies-diplomacy/)
- 4. From flying docs to studious shepherds: 12 of our favorite Global South photos · [https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns](https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns)
- 5. Perspective: Another year, another chat with the man in the big red suit · [https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit](https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit)
- 6. Boko Haram attack kills dozens of Chadian soldiers · [https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers](https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers)
- 7. Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028 · [https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028](https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028)
- 8. Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire · [https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire](https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire)
- 9. Congress "literally can't keep up" with all the AI bills · [https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt](https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt)
-10. Americans are arming up for an uncertain 2027 · [https://www.axios.com/2026/12/26/gun-sales-midterms-ai-2027](https://www.axios.com/2026/12/26/gun-sales-midterms-ai-2027)
+ 1. Klobuchar on working with Trump while defending Minnesota: ‘You’ve got to do both things’ · [https://thehill.com/homenews/state-watch/6303002-klobuchar-to-pushback-trump/](https://thehill.com/homenews/state-watch/6303002-klobuchar-to-pushback-trump/)
+ 2. Future of US military assistance to Israel in doubt with Trump threats · [https://thehill.com/homenews/administration/6300675-trump-challenges-israel-mou-funding/](https://thehill.com/homenews/administration/6300675-trump-challenges-israel-mou-funding/)
+ 3. America needs help: Now’s the time to modernize our immigration system, bolster caregivers · [https://thehill.com/opinion/healthcare/6302098-aging-services-labor-shortage/](https://thehill.com/opinion/healthcare/6302098-aging-services-labor-shortage/)
+ 4. Israel kills Hezbollah military chief in major attack in Lebanon · [https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon](https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon)
+ 5. Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared · [https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana](https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana)
+ 6. Post-Trump, we could see the most wide open presidential race in more than a generation · [https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation](https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation)
+ 7. Rep. Jim Himes discusses the possibility of a U.S. invasion of Cuba · [https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba](https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba)
+ 8. Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba · [https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba](https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba)
+ 9. Cancer treatments leapt forward in 2026 · [https://www.axios.com/2026/12/27/cancer-vaccines-2026](https://www.axios.com/2026/12/27/cancer-vaccines-2026)
+10. GOP women call out "boys' club" after midterm losses · [https://www.axios.com/2026/12/27/women-congress-republicans-democrats-record-number](https://www.axios.com/2026/12/27/women-congress-republicans-democrats-record-number)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -96,12 +98,13 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🟠 🎬 | **trabalho** | como o QI da geração Z está desafiando o mercado de trabalho | A nova geração está se posicionando de forma diferente no mercado, criando novas dinâmicas e exigências. Isso impacta co |
-| 2 🟠 🎬 | **deportação** | impacto das políticas atuais de deportação nos imigrantes | Com novas decisões judiciais e mudanças nas políticas de imigração, muitos imigrantes estão preocupados com sua situação |
-| 3 🟡 🎯 | **custo de vida** | quanto custa viver nos EUA comparado ao Brasil | Com a inflação e mudanças nos custos de vida, muitos brasileiros estão reavaliando a viabilidade de viver nos EUA. |
-| 4 🟡 🎬 | **educação** | novos arranjos no mercado de trabalho e suas implicações educacionais | As mudanças nas estruturas de trabalho estão exigindo novas habilidades e formas de aprendizado, principalmente com a ch |
-| 5 🟡 🎬 | **saúde** | como o calor extremo afeta a saúde dos trabalhadores nos EUA | Com a mudança climática, o calor extremo está se tornando uma preocupação crescente, afetando a saúde e a produtividade  |
-| 6 🟡 🎯 | **online** | como ganhar dinheiro online | Com a digitalização crescente, mais pessoas estão buscando formas de renda extra através da internet, especialmente após |
-| 7 🟡 🎬 | **economia** | impacto da inflação nos preços e salários nos EUA | A inflação continua a ser um tema quente, impactando diretamente a vida de todos os cidadãos, incluindo imigrantes. |
-| 8 🟢 🎯 | **natal** | preços de Natal nos EUA | As compras de Natal estão se intensificando, e muitos consumidores estão preocupados com os preços. |
-| 9 🟢 🎬 | **tecnologia** | novidades em IA e seu impacto no trabalho | A IA está rapidamente mudando a forma como trabalhamos e interagimos, levantando questões sobre o futuro do emprego. |
+| 1 🟠 🎬 | **imigração** | atualizações sobre o sistema de imigração dos EUA | Os EUA estão discutindo a modernização do sistema de imigração, tornando o assunto relevante para milhões de imigrantes. |
+| 2 🟠 🎬 | **finanças** | como viver de renda nos EUA | A busca por renda extra e investimentos está em alta, especialmente em tempos de incerteza econômica. |
+| 3 🟡 🎬 | **custo de vida** | quanto custa viver nos EUA em comparação ao Brasil | Com a inflação e o aumento dos custos, as comparações entre os dois países estão em evidência. |
+| 4 🟡 🎬 | **saúde** | custos do sistema de saúde nos EUA | Debates sobre a preparação dos sistemas de saúde para crises e os altos custos estão crescendo. |
+| 5 🟡 🎬 | **renda extra** | ideias de negócios para brasileiros nos EUA | A busca por novas fontes de renda e empreendedorismo está em alta, especialmente entre imigrantes. |
+| 6 🟡 🎬 | **viagem** | quanto custa viajar para os EUA | Com a aproximação das férias, muitas pessoas estão interessadas em saber os custos de uma viagem aos EUA. |
+| 7 🟡 ⚡ | **cultura** | costumes de Ano-Novo pelo mundo | As tradições de Ano-Novo estão em alta devido às festividades e ao interesse cultural. |
+| 8 🟡 🎬 | **trabalho** | home office nos EUA | A pandemia alterou para sempre a dinâmica de trabalho, e o home office é uma realidade para muitos. |
+| 9 🟢 ⚡ | **entretenimento** | trends do TikTok nos EUA | As trends do TikTok estão sempre em movimento, e entender o que está bombando pode ajudar a se conectar melhor com o púb |
+| 10 🟢 🎬 | **economia** | impacto da inflação no custo de vida | Com a inflação afetando as economias globalmente, o assunto está em alta. |

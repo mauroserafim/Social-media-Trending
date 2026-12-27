@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T17:27:35.365880",
-  "run_id": "51982396983",
+  "generated_at": "2026-12-27T17:51:44.000842",
+  "run_id": "52147857338",
   "summary": {
     "total_br": 30,
-    "total_us": 26,
-    "br_us_connections": 10,
+    "total_us": 28,
+    "br_us_connections": 9,
     "cross_platform_topics": 15,
-    "niche_ideas": 9
+    "niche_ideas": 10
   },
   "sections_br": [
     {
@@ -15,84 +15,84 @@
       "label": "YouTube (BR)",
       "trends": [
         {
-          "title": "O CATNAP VEIO PEGAR A GENTE!!  | Poppy Playtime 3 - Parte 1",
+          "title": "Don Omar - Danza Kuduro Remix",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=iJGttRQ_Zng",
-          "score": 2.17,
+          "url": "https://youtube.com/watch?v=Vf-WdBjPmnw",
+          "score": 2.59,
           "region": "BR",
-          "views": 412585
+          "views": 2163619
         },
         {
-          "title": "Kakumei: Sang Azur | Trailer",
+          "title": "O SENHOR DOS ANÉIS: A CAÇADA POR GOLLUM - ANÁLISE COMPLETA DO TRAILER",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=sjFHWdlbO-s",
-          "score": 2.1,
+          "url": "https://youtube.com/watch?v=tMicKniaSMI",
+          "score": 1.36,
           "region": "BR",
-          "views": 616216
+          "views": 280452
+        },
+        {
+          "title": "A Heart That Doesn't Freeze | Mystic Folk Trance & Surreal Winter Visual Poem",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=KHDwVaNP6AM",
+          "score": 1.25,
+          "region": "BR",
+          "views": 995776
         },
         {
           "title": "7 Minutoz, Henrique Mendonça e Blxck - VILÃO | Itachi, Omni-Man e Darth Vader",
           "source": "youtube",
           "url": "https://youtube.com/watch?v=WYerqvIhSFs",
-          "score": 1.6,
+          "score": 1.24,
           "region": "BR",
-          "views": 259816
-        },
-        {
-          "title": "Tão Distante / Cidade Vizinha - Natanzinho Lima - NA LIGA DO BREGA",
-          "source": "youtube",
-          "url": "https://youtube.com/watch?v=4OwSGRvgLJg",
-          "score": 1.44,
-          "region": "BR",
-          "views": 563769
+          "views": 378011
         },
         {
           "title": "Oswald | Trailer Oficial | Disney+",
           "source": "youtube",
           "url": "https://youtube.com/watch?v=pGandB1okTM",
-          "score": 0.96,
+          "score": 0.99,
           "region": "BR",
-          "views": 189963
+          "views": 324611
         },
         {
-          "title": "SONIC 4: O FILME Trailer Oficial Estendido Dublado (2027)",
+          "title": "PRIME",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=01Rmdxj8nWg",
-          "score": 0.9,
+          "url": "https://youtube.com/watch?v=VYwZzZsRMwA",
+          "score": 0.83,
           "region": "BR",
-          "views": 296346
+          "views": 590039
         },
         {
           "title": "O primeiro trailer oficial #AvenidaBrasil2 está servido, vad#$&! 😈 Estreia 25/1 #AvenidaBrasil2",
           "source": "youtube",
           "url": "https://youtube.com/watch?v=vLTCnS_oD4U",
-          "score": 0.86,
+          "score": 0.71,
           "region": "BR",
-          "views": 123507
+          "views": 206688
         },
         {
-          "title": "CASIMIRO VOLTOU PARA O MERCADINHO! (COM UM NOVO NOME) - SUPERMARKET SIMULATOR | Cortes do Casimito",
+          "title": "MELHOREI A CONTA DE UM INSCRITO COM AS NOVAS FRUTAS DA ATUALIZAÇÃO!",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=vcX1TvuBSTc",
-          "score": 0.83,
+          "url": "https://youtube.com/watch?v=Wj1Yhhyb-lQ",
+          "score": 0.66,
           "region": "BR",
-          "views": 137676
+          "views": 100556
         },
         {
-          "title": "O MAIOR ENCONTRO DO ANO AO VIVO - RESENHA 062 | Funk e Sertanejo Juntos",
+          "title": "Este MOD DE TERROR do Bonelab me deixou louco...",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=Dtk8EKJX9gA",
-          "score": 0.74,
+          "url": "https://youtube.com/watch?v=YaPdxmoQgwY",
+          "score": 0.6,
           "region": "BR",
-          "views": 248729
+          "views": 99935
         },
         {
-          "title": "RESENHA 083 - PRA PAREDÃO",
+          "title": "AS MAIS TOCADAS 2026 - PLAYLIST SERTANEJO - Top Sertanejo 2026 || Top Sertanejo 2026 Mais Tocadas",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=4IOWwerbrIw",
-          "score": 0.74,
+          "url": "https://youtube.com/watch?v=CqvWW6ULm6I",
+          "score": 0.57,
           "region": "BR",
-          "views": 247271
+          "views": 137085
         }
       ]
     },
@@ -102,82 +102,82 @@
       "label": "Notícias (BR)",
       "trends": [
         {
-          "title": "Fachin dá prazo para Mendonça se manifestar sobre pedido da PGR para tirá-lo do caso Master",
+          "title": "Presidente do Banco Central de Israel renuncia após oito anos no cargo",
           "source": "news:G1 Economia",
-          "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml",
-          "score": 80.0,
+          "url": "https://g1.globo.com/economia/noticia/2026/12/27/presidente-do-banco-central-de-israel-renuncia-apos-oito-anos-no-cargo.ghtml",
+          "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Israel bombardeia Gaza após o Natal, e ataques matam 8, incluindo uma criança",
+          "title": "Psiquiatra condenada pela morte de Maradona classifica decisão como 'totalmente injusta'",
           "source": "news:G1 Mundo",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/26/israel-volta-a-bombardear-gaza-e-ataques-matam-8-incluindo-uma-crianca.ghtml",
-          "score": 80.0,
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/27/psiquiatra-condenada-pela-morte-de-maradona-classifica-decisao-como-totalmente-injusta.ghtml",
+          "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Kim Jong-un inaugura estação de esqui turística na Coreia do Norte ao lado da filha",
+          "title": "Ucrânia anuncia ataque inédito à Rússia usando apenas mísseis próprios",
           "source": "news:G1 Mundo",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/26/kim-jong-un-inaugura-estacao-de-esqui-turistica-na-coreia-do-norte-ao-lado-da-filha.ghtml",
-          "score": 80.0,
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/27/ucrania-anuncia-ataque-inedito-a-russia-usando-apenas-misseis-proprios.ghtml",
+          "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "20 mulheres morrem em segundo tumulto durante distribuição de alimentos de Natal na Nigéria",
+          "title": "Sobe para 21 o nº de pessoas que morreram esmagadas antes de show em Camarões",
           "source": "news:G1 Mundo",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/26/tumulto-nigeria-mortes.ghtml",
-          "score": 80.0,
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/27/mortos-antes-de-show-em-camaroes.ghtml",
+          "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Ataque de drone deixa 7 mortos e 60 feridos em escola do Iêmen que abrigava refugiados",
-          "source": "news:G1 Mundo",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/26/ataque-de-drone-deixa-mortos-e-feridos-escola-iemen-refugiados.ghtml",
-          "score": 80.0,
+          "title": "Réveillon: veja quais praias do litoral de SP estão impróprias para banho",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/brasil/reveillon-veja-quais-praias-do-litoral-de-sp-estao-improprias-para-banho/",
+          "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Influenciadora sul-africana Sbahle Mpisane, de 33 anos, é encontrada morta em Joanesburgo",
-          "source": "news:G1 Mundo",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/26/influenciadora-sul-africana-sbahle-mpisane-de-33-anos-e-encontrada-morta-em-joanesburgo.ghtml",
-          "score": 80.0,
+          "title": "Ninguém leva prêmio principal da +Milionária, que acumula e vai a R$ 131 milhões",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/consumo/ninguem-leva-premio-principal-da-milionaria-que-acumula-e-vai-a-r-131-milhoes/",
+          "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "El Niño na América do Sul: deslizamentos e chuvas no Equador deixam 17 mortos",
-          "source": "news:G1 Mundo",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/26/el-nino-na-america-do-sul-deslizamentos-e-chuvas-no-equador-deixam-17-mortos.ghtml",
-          "score": 80.0,
+          "title": "Quina hoje: ninguém acerta números do concurso 7196  e prêmio acumula",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/consumo/quina-hoje-ninguem-acerta-numeros-do-concurso-7196-e-premio-acumula/",
+          "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Grupo extremista aliado ao Irã faz alerta de risco a vizinhos da embaixada dos EUA no Iraque",
-          "source": "news:G1 Mundo",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/26/grupo-extremista-aliado-ira-embaixada-eua-iraque.ghtml",
-          "score": 80.0,
+          "title": "Lotofácil hoje: três apostas acertam as dezenas do concurso 3864; veja prêmios",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/consumo/lotofacil-hoje-tres-apostas-acertam-as-dezenas-do-concurso-3864-veja-premios/",
+          "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Sua máquina de vendas ficou cara demais",
-          "source": "news:Exame",
-          "url": "https://exame.com/negocios/sua-maquina-de-vendas-ficou-cara-demais/",
-          "score": 80.0,
+          "title": "Malafaia e Carlos Bolsonaro trocam farpas por pedido de visita ao ex-presidente",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/malafaia-e-carlos-bolsonaro-trocam-farpas-por-pedido-de-visita-ao-ex-presidente/",
+          "score": 100.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "TV anuncia reprise de 'A Escrava Isaura' em comemoração aos 50 anos da novela",
-          "source": "news:Exame",
-          "url": "https://exame.com/pop/tv-anuncia-reprise-de-a-escrava-isaura-em-comemoracao-aos-50-anos-da-novela/",
-          "score": 80.0,
+          "title": "MGLU3: Quanto você teria hoje se tivesse investido R$ 10 mil em Magalu em 2026?",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/mglu3-quanto-voce-teria-hoje-se-tivesse-investido-r-10-mil-em-magalu-em-2026/",
+          "score": 100.0,
           "region": "BR",
           "views": null
         }
@@ -278,52 +278,68 @@
       "label": "YouTube (US)",
       "trends": [
         {
-          "title": "I Can't Stop Playing This",
+          "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=EOEVYQpW7Ko",
-          "score": 11.85,
+          "url": "https://youtube.com/watch?v=GYgYqnsIUnU",
+          "score": 57.27,
           "region": "US",
-          "views": 2288136
+          "views": 7273681
+        },
+        {
+          "title": "WORLD CHESS CHAMPIONSHIP DRAMA",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=hwQcpNVA9fY",
+          "score": 6.9,
+          "region": "US",
+          "views": 1277508
+        },
+        {
+          "title": "SATURDAY STREAM",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=lZ21SCcUy_k",
+          "score": 5.23,
+          "region": "US",
+          "views": 754643
+        },
+        {
+          "title": "AVENGERS SECRET WARS TEASER 2027 Every New Confirmed Character!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=3Z2501J8lYY",
+          "score": 4.93,
+          "region": "US",
+          "views": 725478
         },
         {
           "title": "Top 50 Christmas Songs of All Time 🎄 2 Hours of Christmas Music with Fireplace 🎅",
           "source": "youtube",
           "url": "https://youtube.com/watch?v=7-RuG9Lu3sY",
-          "score": 4.74,
+          "score": 3.82,
           "region": "US",
-          "views": 1424709
+          "views": 1537608
         },
         {
-          "title": "JINGLE BELLS CHRISTMAS SONG",
+          "title": "ONE NINJA Trapped On A GIRLS ONLY Island!",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=-u5rvIy4paQ",
-          "score": 3.15,
+          "url": "https://youtube.com/watch?v=NEKqK3rkTqQ",
+          "score": 3.21,
           "region": "US",
-          "views": 925354
+          "views": 679238
         },
         {
-          "title": "Did we just spot Godzilla Junior in the GxK Supernova Trailer?",
+          "title": "Gundam RG XARX-ZERO - Official Characters and Mobile Suits Trailer (2027)",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=_gCiby6eXCs",
-          "score": 1.51,
+          "url": "https://youtube.com/watch?v=6tNOmtd6e0M",
+          "score": 1.71,
           "region": "US",
-          "views": 316540
+          "views": 378745
         },
         {
-          "title": "Che - MILLION DOLLAR MANSION",
+          "title": "JOY TO THE WORLD (Isaac Watts) Female Cover Classic Country Cha-Cha Dance | AWINmusic",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=9zBtKbbUeuU",
-          "score": 1.47,
+          "url": "https://youtube.com/watch?v=uSMa6fEdwfE",
+          "score": 1.36,
           "region": "US",
-          "views": 248794
-        },
-        {
-          "title": "En Vogue - \"Have Yourself A Merry Little Christmas\" (Live)",
-          "source": "youtube",
-          "url": "https://youtube.com/watch?v=-2mqMI25FjU",
-          "score": 0.16,
-          "region": "US",
-          "views": 89173
+          "views": 1165778
         }
       ]
     },
@@ -333,81 +349,81 @@
       "label": "Notícias (US)",
       "trends": [
         {
-          "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-          "source": "news:NPR News",
-          "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-          "score": 100.0,
-          "region": "US",
-          "views": null
-        },
-        {
-          "title": "Right and left should unite to defend Melania Trump against Massie's smear",
+          "title": "Klobuchar on working with Trump while defending Minnesota: ‘You’ve got to do both things’",
           "source": "news:The Hill",
-          "url": "https://thehill.com/opinion/white-house/6297878-massie-unsubstantiated-first-lady-claims/",
+          "url": "https://thehill.com/homenews/state-watch/6303002-klobuchar-to-pushback-trump/",
           "score": 100.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Trump enters lame-duck era with depleted ambassador corps",
+          "title": "Future of US military assistance to Israel in doubt with Trump threats",
           "source": "news:The Hill",
-          "url": "https://thehill.com/policy/international/6298353-trump-embassy-vacancies-diplomacy/",
+          "url": "https://thehill.com/homenews/administration/6300675-trump-challenges-israel-mou-funding/",
           "score": 100.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
+          "title": "America needs help: Now’s the time to modernize our immigration system, bolster caregivers",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/opinion/healthcare/6302098-aging-services-labor-shortage/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
           "source": "news:NPR News",
-          "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+          "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Perspective: Another year, another chat with the man in the big red suit",
+          "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
           "source": "news:NPR News",
-          "url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Boko Haram attack kills dozens of Chadian soldiers",
-          "source": "news:NPR News",
-          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-          "score": 80.0,
-          "region": "US",
-          "views": null
-        },
-        {
-          "title": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
+          "title": "Post-Trump, we could see the most wide open presidential race in more than a generation",
           "source": "news:NPR Politics",
-          "url": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
+          "title": "Rep. Jim Himes discusses the possibility of a U.S. invasion of Cuba",
           "source": "news:NPR Politics",
-          "url": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Congress \"literally can't keep up\" with all the AI bills",
-          "source": "news:Axios",
-          "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
+          "title": "Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba",
+          "source": "news:NPR Politics",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Americans are arming up for an uncertain 2027",
+          "title": "Cancer treatments leapt forward in 2026",
           "source": "news:Axios",
-          "url": "https://www.axios.com/2026/12/26/gun-sales-midterms-ai-2027",
+          "url": "https://www.axios.com/2026/12/27/cancer-vaccines-2026",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "GOP women call out \"boys' club\" after midterm losses",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/27/women-congress-republicans-democrats-record-number",
           "score": 80.0,
           "region": "US",
           "views": null
@@ -505,186 +521,190 @@
   "br_us_connections": [
     {
       "topic": "trump",
-      "count": 9,
-      "score": 45.0,
+      "count": 12,
+      "score": 34.0,
       "sample_titles": [
         "Governo Trump se manifesta após barrar Simone Mendes e família nos EUA",
-        "EXCLUSIVE: Trump Administration Hit With Christmas Eve Court Defeat as Federal Judge Blocks ICE Policy That Left Thousands of Detainees Untraceable Online",
-        "2 SpaceX shares arrive in millions of Trump Accounts for children",
-        "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028"
+        "Trump pretende proibir que somalis enviem dinheiro dos EUA para Somália",
+        "Obama-Appointed Federal Judge Calls ICE a “Rogue Unit of the Federal Government” — Forces Trump Administration to Bring Deported Woman Back from Ghana Just in Time for Christmas",
+        "A Special \"Bonus\" Awaits Up to 35 Million Social Security Retirees in the New Year, Courtesy of President Donald Trump",
+        "2 SpaceX shares arrive in millions of Trump Accounts for children"
       ]
     },
     {
-      "topic": "trailer",
-      "count": 5,
-      "score": 1.36,
+      "topic": "israel",
+      "count": 6,
+      "score": 80.0,
       "sample_titles": [
-        "O primeiro trailer oficial #AvenidaBrasil2 está servido, vad#$&! 😈 Estreia 25/1 #AvenidaBrasil2",
-        "Oswald | Trailer Oficial | Disney+",
-        "Kakumei: Sang Azur | Trailer",
-        "Did we just spot Godzilla Junior in the GxK Supernova Trailer?"
-      ]
-    },
-    {
-      "topic": "online",
-      "count": 4,
-      "score": 25.0,
-      "sample_titles": [
-        "como ganhar dinheiro online",
-        "EXCLUSIVE: Trump Administration Hit With Christmas Eve Court Defeat as Federal Judge Blocks ICE Policy That Left Thousands of Detainees Untraceable Online",
-        "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-        "how to learn online"
+        "Presidente do Banco Central de Israel renuncia após oito anos no cargo",
+        "Israel lança onda de ataques no Líbano após matar comandante do Hezbollah",
+        "Presidente do Banco Central de Israel diz que deixará cargo no início de março",
+        "Israel kills Hezbollah military chief in major attack in Lebanon",
+        "Hezbollah confirms its top military commander was assassinated by Israel"
       ]
     },
     {
       "topic": "china",
-      "count": 3,
-      "score": 46.67,
+      "count": 5,
+      "score": 52.0,
       "sample_titles": [
         "EUA e China conseguirão manter sua frágil trégua em 2027?",
+        "Hackers usam IA para invadir mais de 50 instituições de pagamento na China",
         "U.S. and China agree to extend their trade truce for 6 months",
-        "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips"
+        "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+        "China can now attack the US from space"
       ]
     },
     {
-      "topic": "haram",
-      "count": 2,
-      "score": 70.0,
+      "topic": "hezbollah",
+      "count": 4,
+      "score": 57.5,
       "sample_titles": [
-        "Ataque do Boko Haram mata 56 soldados no Chade; cerca de 200 integrantes do grupo também morrem",
-        "Boko Haram attack kills dozens of Chadian soldiers"
+        "Israel lança onda de ataques no Líbano após matar comandante do Hezbollah",
+        "Líderes do Hamas e do Hezbollah morrem após ataques israelenses no Líbano",
+        "Israel kills Hezbollah military chief in major attack in Lebanon",
+        "Hezbollah confirms its top military commander was assassinated by Israel"
       ]
     },
     {
-      "topic": "boko haram",
-      "count": 2,
-      "score": 70.0,
+      "topic": "trailer",
+      "count": 4,
+      "score": 1.19,
       "sample_titles": [
-        "Ataque do Boko Haram mata 56 soldados no Chade; cerca de 200 integrantes do grupo também morrem",
-        "Boko Haram attack kills dozens of Chadian soldiers"
+        "O SENHOR DOS ANÉIS: A CAÇADA POR GOLLUM - ANÁLISE COMPLETA DO TRAILER",
+        "O primeiro trailer oficial #AvenidaBrasil2 está servido, vad#$&! 😈 Estreia 25/1 #AvenidaBrasil2",
+        "Oswald | Trailer Oficial | Disney+",
+        "Gundam RG XARX-ZERO - Official Characters and Mobile Suits Trailer (2027)"
       ]
     },
     {
-      "topic": "final",
+      "topic": "drone",
       "count": 2,
-      "score": 60.0,
+      "score": 55.0,
       "sample_titles": [
-        "'Vou anunciar novos ministros só no final do ano', diz Lula em live",
-        "Obama-Appointed Judge in Massachusetts Forces DHS to Restore Illegal Aliens With Final Deportation Orders Back on Public Tracker"
+        "Drone com explosivos atinge acampamento de grupo de oposição curdo iraniano no Iraque, dizem fontes",
+        "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions"
       ]
     },
     {
-      "topic": "federal",
+      "topic": "santa",
       "count": 2,
-      "score": 40.0,
+      "score": 50.0,
       "sample_titles": [
-        "Governo do Distrito Federal cria estatal para administrar reestruturação do BRB",
-        "EXCLUSIVE: Trump Administration Hit With Christmas Eve Court Defeat as Federal Judge Blocks ICE Policy That Left Thousands of Detainees Untraceable Online"
+        "Polícia identifica as 14 vítimas de incêndio em casa de repouso em Porto Belo, em Santa Catarina",
+        "The Santa Rally Reclaims The 200-Day"
       ]
     },
     {
-      "topic": "supernova",
+      "topic": "office",
       "count": 2,
-      "score": 0.92,
+      "score": 35.0,
       "sample_titles": [
-        "Sonic 4, Aranha-Verso 3, Godzilla Supernova, Gollum e \"Nárnia\" kkkkkk",
-        "Did we just spot Godzilla Junior in the GxK Supernova Trailer?"
+        "trabalho home office",
+        "The president is now in charge of picking the head of the Copyright Office"
       ]
     },
     {
-      "topic": "godzilla",
+      "topic": "online",
       "count": 2,
-      "score": 0.92,
+      "score": 10.0,
       "sample_titles": [
-        "Sonic 4, Aranha-Verso 3, Godzilla Supernova, Gollum e \"Nárnia\" kkkkkk",
-        "Did we just spot Godzilla Junior in the GxK Supernova Trailer?"
+        "como ganhar dinheiro online",
+        "how to learn online"
       ]
     }
   ],
   "cross_platform": [
     {
-      "topic": "mendonça",
-      "platforms": [
-        "youtube",
-        "news"
-      ],
-      "count": 2,
-      "score": 53.87,
-      "sample_titles": [
-        "7 Minutoz, Henrique Mendonça e Blxck - VILÃO | Itachi, Omni-Man e Darth Vader",
-        "Fachin dá prazo para Mendonça se manifestar sobre pedido da PGR para tirá-lo do caso Master",
-        "Master: Fachin não decide sobre afastamento de Mendonça e dá prazo para manifestação"
-      ]
-    },
-    {
-      "topic": "natal",
-      "platforms": [
-        "youtube",
-        "news"
-      ],
-      "count": 2,
-      "score": 48.91,
-      "sample_titles": [
-        "Thiago Aquino - Resenha do Aquino de Natal",
-        "88% dos portugueses consideram que os alimentos de Natal estão mais caros",
-        "Portugueses preveem gastar 504 euros no Natal e Ano Novo, mas famílias continuam preocupadas com o orçamento",
-        "A véspera de Natal em que três astronautas viram a Terra nascer no horizonte da Lua",
-        "O que pode ter sido a 'estrela de Natal' e o que a ciência diz a respeito"
-      ]
-    },
-    {
-      "topic": "trabalho",
+      "topic": "quanto",
       "platforms": [
         "news",
         "google_trends"
       ],
       "count": 2,
-      "score": 43.33,
+      "score": 55.0,
       "sample_titles": [
-        "Novos arranjos redesenham o mercado de trabalho",
-        "Como o QI da geração Z está desafiando o mercado de trabalho",
-        "trabalho home office"
+        "MGLU3: Quanto você teria hoje se tivesse investido R$ 10 mil em Magalu em 2026?",
+        "quanto custa viajar para os EUA"
       ]
     },
     {
-      "topic": "israel",
-      "platforms": [
-        "youtube",
-        "news"
-      ],
-      "count": 2,
-      "score": 40.23,
-      "sample_titles": [
-        "JESUS FILHO DE DEUS (Ao Vivo em Israel) | Get Worship com Vinícius Cruz feat. Paulo Neto",
-        "Israel bombardeia Gaza após o Natal, e ataques matam 8, incluindo uma criança"
-      ]
-    },
-    {
-      "topic": "grupo",
-      "platforms": [
-        "youtube",
-        "news"
-      ],
-      "count": 2,
-      "score": 40.08,
-      "sample_titles": [
-        "Grupo Menos é Mais - Brinda Aê (TRILHA - Ao Vivo)",
-        "Grupo empresarial deve pagar quase R$ 21 milhões por desvio de recursos da Cidade das Águas em Frutal",
-        "Grupo extremista aliado ao Irã faz alerta de risco a vizinhos da embaixada dos EUA no Iraque",
-        "Ataque do Boko Haram mata 56 soldados no Chade; cerca de 200 integrantes do grupo também morrem"
-      ]
-    },
-    {
-      "topic": "saúde",
+      "topic": "immigration",
       "platforms": [
         "news",
         "google_trends"
       ],
       "count": 2,
-      "score": 35.0,
+      "score": 55.0,
       "sample_titles": [
-        "Como o calor extremo afeta a saúde dos trabalhadores e a economia",
-        "saúde nos EUA"
+        "America needs help: Now’s the time to modernize our immigration system, bolster caregivers",
+        "immigration USA"
+      ]
+    },
+    {
+      "topic": "verão",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 46.75,
+      "sample_titles": [
+        "Heitor Santos - Pergunta Boba (Heitor Santos no Verão)",
+        "Verão em São Paulo: 13 bares e restaurantes para comer e beber ao ar livre",
+        "Livros para o verão: Bookster indica clássicos e lançamentos"
+      ]
+    },
+    {
+      "topic": "renda",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "3 estratégias usadas por investidores para viver de renda",
+        "renda extra"
+      ]
+    },
+    {
+      "topic": "healthcare",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+        "healthcare cost"
+      ]
+    },
+    {
+      "topic": "volta",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.22,
+      "sample_titles": [
+        "Bruno & Marrone - De Volta Aos Bares (Ao Vivo) DVD Completo",
+        "Após 90 anos, aeroporto de SP volta a receber voos comerciais; veja os destinos"
+      ]
+    },
+    {
+      "topic": "bares",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.22,
+      "sample_titles": [
+        "Bruno & Marrone - De Volta Aos Bares (Ao Vivo) DVD Completo",
+        "Verão em São Paulo: 13 bares e restaurantes para comer e beber ao ar livre"
       ]
     },
     {
@@ -694,13 +714,55 @@
         "news"
       ],
       "count": 2,
-      "score": 33.46,
+      "score": 37.3,
       "sample_titles": [
         "Top 50 Christmas Songs of All Time 🎄 2 Hours of Christmas Music with Fireplace 🎅",
-        "En Vogue - \"Have Yourself A Merry Little Christmas\" (Live)",
-        "JINGLE BELLS CHRISTMAS SONG",
-        "Another hellish Christmas on LA's harrowing Skid Row where the homeless are burning garbage to stay warm and warn 'nobody is safe or sane'",
-        "Maldives bans public Christmas celebrations"
+        "Obama-Appointed Federal Judge Calls ICE a “Rogue Unit of the Federal Government” — Forces Trump Administration to Bring Deported Woman Back from Ghana Just in Time for Christmas",
+        "Maldives Ordered Police to Stop Christmas, Bars Non-Muslims from Citizenship, and Deported a Teacher Over a Bible",
+        "Nor'easter could disrupt travel as millions head home after Christmas",
+        "America's Christmas table is changing as families grow smaller, older and estranged"
+      ]
+    },
+    {
+      "topic": "office",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 35.0,
+      "sample_titles": [
+        "The president is now in charge of picking the head of the Copyright Office",
+        "trabalho home office"
+      ]
+    },
+    {
+      "topic": "natal",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 30.05,
+      "sample_titles": [
+        "Thiago Aquino - Resenha do Aquino de Natal",
+        "Chega, PS e esquerda criticam discurso de Natal \"vazio\" e de \"autoajuda\" de Montenegro",
+        "A véspera de Natal em que três astronautas viram a Terra nascer no horizonte da Lua",
+        "Não gostou do presente de Natal? Veja quando a loja é obrigada a trocar e quais são seus direitos"
+      ]
+    },
+    {
+      "topic": "business",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 30.0,
+      "sample_titles": [
+        "Ilhan Omar’s brother’s business was booted in Minnesota Medicaid fraud crackdown — then reinstated amid lies: source",
+        "2026 in Review: Costs of doing business",
+        "start a business USA"
       ]
     },
     {
@@ -710,16 +772,43 @@
         "google_trends"
       ],
       "count": 2,
-      "score": 32.5,
+      "score": 30.0,
       "sample_titles": [
-        "‘Somali refugees can seek other relief options against deportation,’ says U",
-        "Obama-Appointed Judge in Massachusetts Forces DHS to Restore Illegal Aliens With Final Deportation Orders Back on Public Tracker",
-        "Biden Judge Blocks Deportation of 4,400 Somali Refugees",
+        "Hegseth Expands Military Support for ICE Deportation Flights",
+        "Katie Miller Fumes As Judge Freezes Her Husband's Somali Deportation Effort",
         "deportation"
       ]
     },
     {
-      "topic": "custa",
+      "topic": "marketing",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 30.0,
+      "sample_titles": [
+        "Chandler, AZ Sales & Marketing Jobs With Multiple Openings - NewsBreak",
+        "Assistant Professor of Teaching in Applied Economics and Marketing at University of California Davis",
+        "digital marketing tips"
+      ]
+    },
+    {
+      "topic": "dinheiro",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 26.67,
+      "sample_titles": [
+        "Sem dinheiro para o aluguel, mas perto de herdar fortunas: o paradoxo da Geração Z",
+        "Trump pretende proibir que somalis enviem dinheiro dos EUA para Somália",
+        "como ganhar dinheiro online"
+      ]
+    },
+    {
+      "topic": "saúde",
       "platforms": [
         "news",
         "google_trends"
@@ -727,264 +816,188 @@
       "count": 2,
       "score": 25.0,
       "sample_titles": [
-        "Por que um jogo de lançamento custa R$ 450 no Brasil?",
-        "quanto custa viajar para os EUA"
-      ]
-    },
-    {
-      "topic": "online",
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "count": 2,
-      "score": 25.0,
-      "sample_titles": [
-        "EXCLUSIVE: Trump Administration Hit With Christmas Eve Court Defeat as Federal Judge Blocks ICE Policy That Left Thousands of Detainees Untraceable Online",
-        "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-        "como ganhar dinheiro online",
-        "how to learn online"
-      ]
-    },
-    {
-      "topic": "christmas songs",
-      "platforms": [
-        "youtube",
-        "news"
-      ],
-      "count": 2,
-      "score": 22.37,
-      "sample_titles": [
-        "Top 50 Christmas Songs of All Time 🎄 2 Hours of Christmas Music with Fireplace 🎅",
-        "Why sad Christmas songs make us feel good"
-      ]
-    },
-    {
-      "topic": "songs",
-      "platforms": [
-        "youtube",
-        "news"
-      ],
-      "count": 2,
-      "score": 22.37,
-      "sample_titles": [
-        "Top 50 Christmas Songs of All Time 🎄 2 Hours of Christmas Music with Fireplace 🎅",
-        "Why sad Christmas songs make us feel good"
-      ]
-    },
-    {
-      "topic": "primeiro",
-      "platforms": [
-        "youtube",
-        "news"
-      ],
-      "count": 2,
-      "score": 20.43,
-      "sample_titles": [
-        "O primeiro trailer oficial #AvenidaBrasil2 está servido, vad#$&! 😈 Estreia 25/1 #AvenidaBrasil2",
-        "Brasil registra primeiro herbicida biológico para combater plantas daninhas"
-      ]
-    },
-    {
-      "topic": "menos",
-      "platforms": [
-        "youtube",
-        "news"
-      ],
-      "count": 2,
-      "score": 20.1,
-      "sample_titles": [
-        "Grupo Menos é Mais - Brinda Aê (TRILHA - Ao Vivo)",
-        "El Niño já deixou ao menos 200 mortos e milhares de deslocados na América Latina",
-        "Vizinho ajudou a salvar ao menos cinco em incêndio em Santa Catarina"
-      ]
-    },
-    {
-      "topic": "inteligência artificial",
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "count": 2,
-      "score": 20.0,
-      "sample_titles": [
-        "Inteligência artificial e processo penal: riscos da falsa neutralidade algorítmica",
-        "inteligência artificial 2025",
-        "como usar inteligência artificial"
+        "Como o calor extremo afeta a saúde dos trabalhadores e a economia",
+        "saúde nos EUA"
       ]
     }
   ],
   "niche_ideas": [
     {
-      "main_topic": "trabalho",
-      "subtopic": "como o QI da geração Z está desafiando o mercado de trabalho",
-      "why_trending": "A nova geração está se posicionando de forma diferente no mercado, criando novas dinâmicas e exigências. Isso impacta contratações e carreiras em várias áreas.",
-      "niche_angle": "Explorar como brasileiros nos EUA estão enfrentando esses novos desafios no mercado de trabalho e como se adaptar a essa nova realidade pode ser crucial para o sucesso profissional.",
+      "main_topic": "imigração",
+      "subtopic": "atualizações sobre o sistema de imigração dos EUA",
+      "why_trending": "Os EUA estão discutindo a modernização do sistema de imigração, tornando o assunto relevante para milhões de imigrantes.",
+      "niche_angle": "Explorar como essas mudanças podem afetar brasileiros que desejam imigrar ou já estão nos EUA, e quais oportunidades podem surgir.",
       "video_format": "long",
       "urgency": "high",
-      "ease": 7,
+      "ease": 6,
+      "source": "The Hill",
+      "region": "US",
+      "links": [
+        "https://thehill.com/opinion/healthcare/6302098-aging-services-labor-shortage/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-27T17:51:43.985681"
+    },
+    {
+      "main_topic": "finanças",
+      "subtopic": "como viver de renda nos EUA",
+      "why_trending": "A busca por renda extra e investimentos está em alta, especialmente em tempos de incerteza econômica.",
+      "niche_angle": "Apresentar estratégias práticas e adaptáveis para brasileiros que querem gerar renda passiva nos EUA, incluindo insights sobre o mercado local.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 5,
       "source": "Exame",
       "region": "BR",
       "links": [
-        "https://exame.com/bussola/como-a-geracao-z-esta-desafiando-os-testes-de-qi-e-o-mercado-de-trabalho/"
+        "https://exame.com/bussola/3-estrategias-usadas-por-investidores-para-viver-de-renda/"
       ],
       "platforms": [
         "news",
         "google_trends"
       ],
-      "collected_at": "2026-12-26T17:27:35.363719"
-    },
-    {
-      "main_topic": "deportação",
-      "subtopic": "impacto das políticas atuais de deportação nos imigrantes",
-      "why_trending": "Com novas decisões judiciais e mudanças nas políticas de imigração, muitos imigrantes estão preocupados com sua situação legal nos EUA.",
-      "niche_angle": "Discutir como as mudanças nas políticas de deportação podem afetar brasileiros vivendo nos EUA e quais medidas eles podem tomar para se proteger.",
-      "video_format": "long",
-      "urgency": "high",
-      "ease": 6,
-      "source": "news",
-      "region": "US",
-      "links": [
-        "https://www.npr.org/2026/12/26/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news"
-      ],
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "collected_at": "2026-12-26T17:27:35.363728"
+      "collected_at": "2026-12-27T17:51:43.985691"
     },
     {
       "main_topic": "custo de vida",
-      "subtopic": "quanto custa viver nos EUA comparado ao Brasil",
-      "why_trending": "Com a inflação e mudanças nos custos de vida, muitos brasileiros estão reavaliando a viabilidade de viver nos EUA.",
-      "niche_angle": "Fazer uma comparação prática de custos, incluindo alimentação, moradia e transporte, para ajudar brasileiros a entenderem melhor as realidades financeiras nos EUA.",
-      "video_format": "both",
-      "urgency": "medium",
-      "ease": 5,
-      "source": "news",
-      "region": "GLOBAL",
-      "links": [
-        "https://g1.globo.com/mundo/noticia/2026/12/26/quanto-custa-viver-nos-eua.ghtml"
-      ],
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "collected_at": "2026-12-26T17:27:35.363734"
-    },
-    {
-      "main_topic": "educação",
-      "subtopic": "novos arranjos no mercado de trabalho e suas implicações educacionais",
-      "why_trending": "As mudanças nas estruturas de trabalho estão exigindo novas habilidades e formas de aprendizado, principalmente com a chegada da IA.",
-      "niche_angle": "Explorar como brasileiros nos EUA podem se preparar para esse novo mercado por meio de cursos e educação continuada, incluindo o uso de tecnologias como IA.",
-      "video_format": "long",
-      "urgency": "medium",
-      "ease": 4,
-      "source": "news",
-      "region": "US",
-      "links": [
-        "https://exame.com/negocios/novos-arranjos-redesenham-o-mercado-de-trabalho/"
-      ],
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "collected_at": "2026-12-26T17:27:35.363742"
-    },
-    {
-      "main_topic": "saúde",
-      "subtopic": "como o calor extremo afeta a saúde dos trabalhadores nos EUA",
-      "why_trending": "Com a mudança climática, o calor extremo está se tornando uma preocupação crescente, afetando a saúde e a produtividade dos trabalhadores.",
-      "niche_angle": "Discutir como brasileiros trabalhando em condições extremas nos EUA podem se proteger e quais direitos eles têm em relação a isso.",
-      "video_format": "long",
-      "urgency": "medium",
-      "ease": 5,
-      "source": "news",
-      "region": "US",
-      "links": [
-        "https://g1.globo.com/saude/noticia/2026/12/26/como-o-calor-extremo-afeta-a-saude.ghtml"
-      ],
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "collected_at": "2026-12-26T17:27:35.363749"
-    },
-    {
-      "main_topic": "online",
-      "subtopic": "como ganhar dinheiro online",
-      "why_trending": "Com a digitalização crescente, mais pessoas estão buscando formas de renda extra através da internet, especialmente após a pandemia.",
-      "niche_angle": "Oferecer dicas práticas para brasileiros nos EUA que desejam começar a ganhar dinheiro online, incluindo marketing digital e freelancing.",
-      "video_format": "both",
-      "urgency": "medium",
-      "ease": 6,
-      "source": "news",
-      "region": "US",
-      "links": [
-        "https://g1.globo.com/economia/noticia/2026/12/26/como-ganhar-dinheiro-online.ghtml"
-      ],
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "collected_at": "2026-12-26T17:27:35.363754"
-    },
-    {
-      "main_topic": "economia",
-      "subtopic": "impacto da inflação nos preços e salários nos EUA",
-      "why_trending": "A inflação continua a ser um tema quente, impactando diretamente a vida de todos os cidadãos, incluindo imigrantes.",
-      "niche_angle": "Analisar como a inflação está afetando os salários e o custo de vida para brasileiros nos EUA, e o que isso significa para suas finanças pessoais.",
+      "subtopic": "quanto custa viver nos EUA em comparação ao Brasil",
+      "why_trending": "Com a inflação e o aumento dos custos, as comparações entre os dois países estão em evidência.",
+      "niche_angle": "Analisar e comparar os custos de vida em diferentes cidades dos EUA e como isso impacta brasileiros que estão considerando se mudar.",
       "video_format": "long",
       "urgency": "medium",
       "ease": 7,
-      "source": "news",
+      "source": "Exame",
+      "region": "GLOBAL",
+      "links": [],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-27T17:51:43.985698"
+    },
+    {
+      "main_topic": "saúde",
+      "subtopic": "custos do sistema de saúde nos EUA",
+      "why_trending": "Debates sobre a preparação dos sistemas de saúde para crises e os altos custos estão crescendo.",
+      "niche_angle": "Discutir como os brasileiros imigrantes podem se preparar para os custos do sistema de saúde e opções de seguro disponíveis nos EUA.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "NPR News",
       "region": "US",
       "links": [
-        "https://g1.globo.com/economia/noticia/2026/12/26/inflacao-nos-eua.ghtml"
+        "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana"
       ],
       "platforms": [
         "news",
         "google_trends"
       ],
-      "collected_at": "2026-12-26T17:27:35.363758"
+      "collected_at": "2026-12-27T17:51:43.985702"
     },
     {
-      "main_topic": "natal",
-      "subtopic": "preços de Natal nos EUA",
-      "why_trending": "As compras de Natal estão se intensificando, e muitos consumidores estão preocupados com os preços.",
-      "niche_angle": "Fazer uma comparação de quanto os brasileiros gastam para celebrar o Natal nos EUA em comparação ao Brasil, incluindo dicas para economizar.",
-      "video_format": "both",
-      "urgency": "low",
+      "main_topic": "renda extra",
+      "subtopic": "ideias de negócios para brasileiros nos EUA",
+      "why_trending": "A busca por novas fontes de renda e empreendedorismo está em alta, especialmente entre imigrantes.",
+      "niche_angle": "Propor ideias de negócios que brasileiros podem iniciar nos EUA, considerando o mercado local e a cultura.",
+      "video_format": "long",
+      "urgency": "medium",
       "ease": 5,
-      "source": "news",
+      "source": "The Hill",
       "region": "US",
+      "links": [],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-27T17:51:43.985707"
+    },
+    {
+      "main_topic": "viagem",
+      "subtopic": "quanto custa viajar para os EUA",
+      "why_trending": "Com a aproximação das férias, muitas pessoas estão interessadas em saber os custos de uma viagem aos EUA.",
+      "niche_angle": "Criar um guia prático para brasileiros sobre os custos envolvidos em uma viagem aos EUA, incluindo transporte, acomodação e alimentação.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 7,
+      "source": "Google Trends",
+      "region": "BR",
+      "links": [],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-27T17:51:43.985711"
+    },
+    {
+      "main_topic": "cultura",
+      "subtopic": "costumes de Ano-Novo pelo mundo",
+      "why_trending": "As tradições de Ano-Novo estão em alta devido às festividades e ao interesse cultural.",
+      "niche_angle": "Explorar como os brasileiros que vivem nos EUA celebram o Ano-Novo e quais tradições eles mantêm ou adaptam.",
+      "video_format": "short",
+      "urgency": "medium",
+      "ease": 4,
+      "source": "Exame",
+      "region": "GLOBAL",
       "links": [
-        "https://g1.globo.com/economia/noticia/2026/12/26/precos-natal-nos-eua.ghtml"
+        "https://exame.com/pop/de-uvas-a-malas-vazias-8-costumes-de-ano-novo-pelo-mundo-para-receber-2027/"
       ],
       "platforms": [
         "news",
         "google_trends"
       ],
-      "collected_at": "2026-12-26T17:27:35.363767"
+      "collected_at": "2026-12-27T17:51:43.985714"
     },
     {
-      "main_topic": "tecnologia",
-      "subtopic": "novidades em IA e seu impacto no trabalho",
-      "why_trending": "A IA está rapidamente mudando a forma como trabalhamos e interagimos, levantando questões sobre o futuro do emprego.",
-      "niche_angle": "Discutir como brasileiros nos EUA podem se preparar para as mudanças trazidas pela IA em suas carreiras e quais habilidades devem desenvolver.",
+      "main_topic": "trabalho",
+      "subtopic": "home office nos EUA",
+      "why_trending": "A pandemia alterou para sempre a dinâmica de trabalho, e o home office é uma realidade para muitos.",
+      "niche_angle": "Discutir como os brasileiros que trabalham remotamente nos EUA podem otimizar sua rotina e lidar com desafios específicos.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "Google Trends",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-27T17:51:43.985722"
+    },
+    {
+      "main_topic": "entretenimento",
+      "subtopic": "trends do TikTok nos EUA",
+      "why_trending": "As trends do TikTok estão sempre em movimento, e entender o que está bombando pode ajudar a se conectar melhor com o público.",
+      "niche_angle": "Analisar e comentar sobre as trends atuais do TikTok que estão atraindo brasileiros nos EUA e como eles podem se engajar.",
+      "video_format": "short",
+      "urgency": "low",
+      "ease": 4,
+      "source": "TikTok",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "tiktok"
+      ],
+      "collected_at": "2026-12-27T17:51:43.985726"
+    },
+    {
+      "main_topic": "economia",
+      "subtopic": "impacto da inflação no custo de vida",
+      "why_trending": "Com a inflação afetando as economias globalmente, o assunto está em alta.",
+      "niche_angle": "Discutir como a inflação nos EUA está afetando os brasileiros imigrantes, especialmente em relação a salários e preços.",
       "video_format": "long",
       "urgency": "low",
       "ease": 6,
-      "source": "news",
+      "source": "Exame",
       "region": "US",
-      "links": [
-        "https://g1.globo.com/tecnologia/noticia/2026/12/26/novidades-em-ia.ghtml"
-      ],
+      "links": [],
       "platforms": [
         "news",
         "google_trends"
       ],
-      "collected_at": "2026-12-26T17:27:35.363771"
+      "collected_at": "2026-12-27T17:51:43.985730"
     }
   ]
 }
