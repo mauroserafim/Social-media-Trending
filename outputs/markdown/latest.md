@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 27/12/2026 17:51 UTC
+# 📊 Tendências em Alta — 28/12/2026 22:04 UTC
 
-**Run:** `52147857338` | **BR:** 30 trends | **US:** 28 trends | **Nicho:** 10 ideias
+**Run:** `52395207657` | **BR:** 30 trends | **US:** 27 trends | **Nicho:** 9 ideias
 
 
 ---
@@ -11,29 +11,29 @@
 
 #### 📺 YouTube (BR) — Top 10
 
- 1. Don Omar - Danza Kuduro Remix · [https://youtube.com/watch?v=Vf-WdBjPmnw](https://youtube.com/watch?v=Vf-WdBjPmnw)
- 2. O SENHOR DOS ANÉIS: A CAÇADA POR GOLLUM - ANÁLISE COMPLETA DO TRAILER · [https://youtube.com/watch?v=tMicKniaSMI](https://youtube.com/watch?v=tMicKniaSMI)
- 3. A Heart That Doesn't Freeze | Mystic Folk Trance & Surreal Winter Visual Poem · [https://youtube.com/watch?v=KHDwVaNP6AM](https://youtube.com/watch?v=KHDwVaNP6AM)
- 4. 7 Minutoz, Henrique Mendonça e Blxck - VILÃO | Itachi, Omni-Man e Darth Vader · [https://youtube.com/watch?v=WYerqvIhSFs](https://youtube.com/watch?v=WYerqvIhSFs)
- 5. Oswald | Trailer Oficial | Disney+ · [https://youtube.com/watch?v=pGandB1okTM](https://youtube.com/watch?v=pGandB1okTM)
- 6. PRIME · [https://youtube.com/watch?v=VYwZzZsRMwA](https://youtube.com/watch?v=VYwZzZsRMwA)
- 7. O primeiro trailer oficial #AvenidaBrasil2 está servido, vad#$&! 😈 Estreia 25/1 #AvenidaBrasil2 · [https://youtube.com/watch?v=vLTCnS_oD4U](https://youtube.com/watch?v=vLTCnS_oD4U)
- 8. MELHOREI A CONTA DE UM INSCRITO COM AS NOVAS FRUTAS DA ATUALIZAÇÃO! · [https://youtube.com/watch?v=Wj1Yhhyb-lQ](https://youtube.com/watch?v=Wj1Yhhyb-lQ)
- 9. Este MOD DE TERROR do Bonelab me deixou louco... · [https://youtube.com/watch?v=YaPdxmoQgwY](https://youtube.com/watch?v=YaPdxmoQgwY)
-10. AS MAIS TOCADAS 2026 - PLAYLIST SERTANEJO - Top Sertanejo 2026 || Top Sertanejo 2026 Mais Tocadas · [https://youtube.com/watch?v=CqvWW6ULm6I](https://youtube.com/watch?v=CqvWW6ULm6I)
+ 1. ILLIT (아일릿) '체포하겠어 (You’re Under Arrest)' | PRESS START♥︎ ENCORE in JAPAN · [https://youtube.com/watch?v=BACYGuQjvNQ](https://youtube.com/watch?v=BACYGuQjvNQ)
+ 2. 100 Louvores Que Trazem Bênçãos e Milagres 🙏 Top Gospel 2027, Músicas Gospel e Louvores de Adoração · [https://youtube.com/watch?v=3jRzYg67b7w](https://youtube.com/watch?v=3jRzYg67b7w)
+ 3. CONSEGUIMOS DERROTAR O CATNAP?! | Poppy Playtime 3 - Parte 2 · [https://youtube.com/watch?v=n2FmV5olvbg](https://youtube.com/watch?v=n2FmV5olvbg)
+ 4. Don Omar - Danza Kuduro Remix · [https://youtube.com/watch?v=Vf-WdBjPmnw](https://youtube.com/watch?v=Vf-WdBjPmnw)
+ 5. MEU MALPHITE NÃO ANDA, ELE ULTA! · [https://youtube.com/watch?v=sa_RYNCo7KE](https://youtube.com/watch?v=sa_RYNCo7KE)
+ 6. Bruno Mars - Just The Way You Are (Lyrics) · [https://youtube.com/watch?v=xUszlZ4y-r0](https://youtube.com/watch?v=xUszlZ4y-r0)
+ 7. Zé Neto e Cristiano - PLANO C (15 Anos - Ao Vivo em Brasília) · [https://youtube.com/watch?v=cBHeKO1aglk](https://youtube.com/watch?v=cBHeKO1aglk)
+ 8. PRIME · [https://youtube.com/watch?v=VYwZzZsRMwA](https://youtube.com/watch?v=VYwZzZsRMwA)
+ 9. A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 - DG e Batidão Stronda, MC Jvila e Convidados · [https://youtube.com/watch?v=_61h8Cm7zfg](https://youtube.com/watch?v=_61h8Cm7zfg)
+10. O SENHOR DOS ANÉIS: A CAÇADA POR GOLLUM - ANÁLISE COMPLETA DO TRAILER · [https://youtube.com/watch?v=tMicKniaSMI](https://youtube.com/watch?v=tMicKniaSMI)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. Presidente do Banco Central de Israel renuncia após oito anos no cargo · [https://g1.globo.com/economia/noticia/2026/12/27/presidente-do-banco-central-de-israel-renuncia-apos-oito-anos-no-cargo.ghtml](https://g1.globo.com/economia/noticia/2026/12/27/presidente-do-banco-central-de-israel-renuncia-apos-oito-anos-no-cargo.ghtml)
- 2. Psiquiatra condenada pela morte de Maradona classifica decisão como 'totalmente injusta' · [https://g1.globo.com/mundo/noticia/2026/12/27/psiquiatra-condenada-pela-morte-de-maradona-classifica-decisao-como-totalmente-injusta.ghtml](https://g1.globo.com/mundo/noticia/2026/12/27/psiquiatra-condenada-pela-morte-de-maradona-classifica-decisao-como-totalmente-injusta.ghtml)
- 3. Ucrânia anuncia ataque inédito à Rússia usando apenas mísseis próprios · [https://g1.globo.com/mundo/noticia/2026/12/27/ucrania-anuncia-ataque-inedito-a-russia-usando-apenas-misseis-proprios.ghtml](https://g1.globo.com/mundo/noticia/2026/12/27/ucrania-anuncia-ataque-inedito-a-russia-usando-apenas-misseis-proprios.ghtml)
- 4. Sobe para 21 o nº de pessoas que morreram esmagadas antes de show em Camarões · [https://g1.globo.com/mundo/noticia/2026/12/27/mortos-antes-de-show-em-camaroes.ghtml](https://g1.globo.com/mundo/noticia/2026/12/27/mortos-antes-de-show-em-camaroes.ghtml)
- 5. Réveillon: veja quais praias do litoral de SP estão impróprias para banho · [https://www.infomoney.com.br/brasil/reveillon-veja-quais-praias-do-litoral-de-sp-estao-improprias-para-banho/](https://www.infomoney.com.br/brasil/reveillon-veja-quais-praias-do-litoral-de-sp-estao-improprias-para-banho/)
- 6. Ninguém leva prêmio principal da +Milionária, que acumula e vai a R$ 131 milhões · [https://www.infomoney.com.br/consumo/ninguem-leva-premio-principal-da-milionaria-que-acumula-e-vai-a-r-131-milhoes/](https://www.infomoney.com.br/consumo/ninguem-leva-premio-principal-da-milionaria-que-acumula-e-vai-a-r-131-milhoes/)
- 7. Quina hoje: ninguém acerta números do concurso 7196  e prêmio acumula · [https://www.infomoney.com.br/consumo/quina-hoje-ninguem-acerta-numeros-do-concurso-7196-e-premio-acumula/](https://www.infomoney.com.br/consumo/quina-hoje-ninguem-acerta-numeros-do-concurso-7196-e-premio-acumula/)
- 8. Lotofácil hoje: três apostas acertam as dezenas do concurso 3864; veja prêmios · [https://www.infomoney.com.br/consumo/lotofacil-hoje-tres-apostas-acertam-as-dezenas-do-concurso-3864-veja-premios/](https://www.infomoney.com.br/consumo/lotofacil-hoje-tres-apostas-acertam-as-dezenas-do-concurso-3864-veja-premios/)
- 9. Malafaia e Carlos Bolsonaro trocam farpas por pedido de visita ao ex-presidente · [https://www.infomoney.com.br/politica/malafaia-e-carlos-bolsonaro-trocam-farpas-por-pedido-de-visita-ao-ex-presidente/](https://www.infomoney.com.br/politica/malafaia-e-carlos-bolsonaro-trocam-farpas-por-pedido-de-visita-ao-ex-presidente/)
-10. MGLU3: Quanto você teria hoje se tivesse investido R$ 10 mil em Magalu em 2026? · [https://www.infomoney.com.br/mercados/mglu3-quanto-voce-teria-hoje-se-tivesse-investido-r-10-mil-em-magalu-em-2026/](https://www.infomoney.com.br/mercados/mglu3-quanto-voce-teria-hoje-se-tivesse-investido-r-10-mil-em-magalu-em-2026/)
+ 1. Embaixador de Cuba no Brasil diz que ataque dos EUA foi 'violação injustificada' e fala em 'tentativa de assassinato de uma nação' · [https://g1.globo.com/politica/noticia/2026/12/28/embaixador-de-cuba-no-brasil-diz-que-ataque-dos-eua-foi-violacao-injustificada-e-fala-em-tentativa-de-assassinato-de-uma-nacao.ghtml](https://g1.globo.com/politica/noticia/2026/12/28/embaixador-de-cuba-no-brasil-diz-que-ataque-dos-eua-foi-violacao-injustificada-e-fala-em-tentativa-de-assassinato-de-uma-nacao.ghtml)
+ 2. Papa Leão XIV quebra protocolo no Vaticano ao adotar um cão · [https://g1.globo.com/mundo/noticia/2026/12/28/papa-leao-xiv-quebra-protocolo-no-vaticano-ao-adotar-um-cao.ghtml](https://g1.globo.com/mundo/noticia/2026/12/28/papa-leao-xiv-quebra-protocolo-no-vaticano-ao-adotar-um-cao.ghtml)
+ 3. Wall Street fecha em baixa com tensão entre EUA e Cuba e incerteza sobre chips · [https://www.infomoney.com.br/mercados/wall-street-fecha-em-baixa-com-tensao-entre-eua-e-cuba-e-incerteza-sobre-chips/](https://www.infomoney.com.br/mercados/wall-street-fecha-em-baixa-com-tensao-entre-eua-e-cuba-e-incerteza-sobre-chips/)
+ 4. Trump sugere mudança histórica na posição dos EUA sobre Taiwan · [https://www.infomoney.com.br/business/global/declaracoes-de-trump-sobre-taiwan-sugerem-mudanca-na-politica-dos-eua/](https://www.infomoney.com.br/business/global/declaracoes-de-trump-sobre-taiwan-sugerem-mudanca-na-politica-dos-eua/)
+ 5. Petrobras serve de contrapeso positivo e Ibovespa fecha sessão estável · [https://www.infomoney.com.br/mercados/ibovespa-recua-nos-primeiros-negocios-com-aumento-de-tensao-geopolitica/](https://www.infomoney.com.br/mercados/ibovespa-recua-nos-primeiros-negocios-com-aumento-de-tensao-geopolitica/)
+ 6. Kassab diz que convite a Trabuco e  PSD mostra que novo governo Lula será mais amplo · [https://www.infomoney.com.br/politica/kassab-diz-que-convite-a-trabuco-e-psd-mostra-que-novo-governo-lula-sera-mais-amplo/](https://www.infomoney.com.br/politica/kassab-diz-que-convite-a-trabuco-e-psd-mostra-que-novo-governo-lula-sera-mais-amplo/)
+ 7. Filipinas prorrogam proibição de importação de carne suína, mas permitem isenções limitadas · [https://g1.globo.com/economia/agronegocios/noticia/2026/12/28/filipinas-prorrogam-proibicao-de-importacao-de-carne-suina-mas-permitem-isencoes-limitadas.ghtml](https://g1.globo.com/economia/agronegocios/noticia/2026/12/28/filipinas-prorrogam-proibicao-de-importacao-de-carne-suina-mas-permitem-isencoes-limitadas.ghtml)
+ 8. Brasileiros em Cuba tentam antecipar volta ao país após ataque dos EUA, diz agência de turismo · [https://g1.globo.com/sp/sao-paulo/noticia/2026/12/28/brasileiros-em-cuba-tentam-antecipar-volta-ao-pais-apos-ataque-dos-eua-diz-agencia-de-turismo.ghtml](https://g1.globo.com/sp/sao-paulo/noticia/2026/12/28/brasileiros-em-cuba-tentam-antecipar-volta-ao-pais-apos-ataque-dos-eua-diz-agencia-de-turismo.ghtml)
+ 9. Putin admite invasão do espaço aéreo da Finlândia por míssil russo; artefato foi abatido · [https://g1.globo.com/mundo/noticia/2026/12/28/putin-admite-invasao-do-espaco-aereo-da-finlandia-por-missil-russo-artefato-foi-abatido.ghtml](https://g1.globo.com/mundo/noticia/2026/12/28/putin-admite-invasao-do-espaco-aereo-da-finlandia-por-missil-russo-artefato-foi-abatido.ghtml)
+10. Bombeiros brasileiros resgatam 10 pessoas da mesma família que ficaram ilhadas após inundações no Paraguai · [https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/28/bombeiros-brasileiros-resgatam-familia-paraguai.ghtml](https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/28/bombeiros-brasileiros-resgatam-familia-paraguai.ghtml)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -54,29 +54,28 @@
 ### 🇺🇸 EUA — Tendências Gerais
 
 
-#### 📺 YouTube (US) — Top 8
+#### 📺 YouTube (US) — Top 7
 
  1. Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju · [https://youtube.com/watch?v=GYgYqnsIUnU](https://youtube.com/watch?v=GYgYqnsIUnU)
- 2. WORLD CHESS CHAMPIONSHIP DRAMA · [https://youtube.com/watch?v=hwQcpNVA9fY](https://youtube.com/watch?v=hwQcpNVA9fY)
- 3. SATURDAY STREAM · [https://youtube.com/watch?v=lZ21SCcUy_k](https://youtube.com/watch?v=lZ21SCcUy_k)
- 4. AVENGERS SECRET WARS TEASER 2027 Every New Confirmed Character! · [https://youtube.com/watch?v=3Z2501J8lYY](https://youtube.com/watch?v=3Z2501J8lYY)
- 5. Top 50 Christmas Songs of All Time 🎄 2 Hours of Christmas Music with Fireplace 🎅 · [https://youtube.com/watch?v=7-RuG9Lu3sY](https://youtube.com/watch?v=7-RuG9Lu3sY)
- 6. ONE NINJA Trapped On A GIRLS ONLY Island! · [https://youtube.com/watch?v=NEKqK3rkTqQ](https://youtube.com/watch?v=NEKqK3rkTqQ)
- 7. Gundam RG XARX-ZERO - Official Characters and Mobile Suits Trailer (2027) · [https://youtube.com/watch?v=6tNOmtd6e0M](https://youtube.com/watch?v=6tNOmtd6e0M)
- 8. JOY TO THE WORLD (Isaac Watts) Female Cover Classic Country Cha-Cha Dance | AWINmusic · [https://youtube.com/watch?v=uSMa6fEdwfE](https://youtube.com/watch?v=uSMa6fEdwfE)
+ 2. MAGNUS CARLSEN LOSES THE WORLD CHESS CHAMPIONSHIP · [https://youtube.com/watch?v=vi3Kq_F83WQ](https://youtube.com/watch?v=vi3Kq_F83WQ)
+ 3. I Like This Cat · [https://youtube.com/watch?v=Z5RvnCn1vKo](https://youtube.com/watch?v=Z5RvnCn1vKo)
+ 4. Ubisoft's Best Game You Can't Play · [https://youtube.com/watch?v=-3W8I9st_qA](https://youtube.com/watch?v=-3W8I9st_qA)
+ 5. AVENGERS SECRET WARS TEASER 2027 Every New Confirmed Character! · [https://youtube.com/watch?v=3Z2501J8lYY](https://youtube.com/watch?v=3Z2501J8lYY)
+ 6. JOY TO THE WORLD (Isaac Watts) Female Cover Classic Country Cha-Cha Dance | AWINmusic · [https://youtube.com/watch?v=uSMa6fEdwfE](https://youtube.com/watch?v=uSMa6fEdwfE)
+ 7. 𝗡𝗼 𝗠𝗲 𝗔𝗯𝗿𝗮𝗰𝗲𝗻 𝗲𝗹 𝟯𝟭 💔 | 𝗙𝗿𝗲𝗰𝘂𝗲𝗻𝗰𝗶𝗮 𝗱𝗲 𝗙𝗲 𝟳𝟳𝟳 (𝗩𝗶𝗱𝗲𝗼 𝗢𝗳𝗶𝗰𝗶𝗮𝗹) | 𝗖𝗼𝗿𝗿𝗶𝗱𝗼 𝗧𝘂𝗺𝗯𝗮𝗱𝗼 𝗖𝗿𝗶𝘀𝘁𝗶𝗮𝗻𝗼 · [https://youtube.com/watch?v=MJlAkXFydnU](https://youtube.com/watch?v=MJlAkXFydnU)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. Klobuchar on working with Trump while defending Minnesota: ‘You’ve got to do both things’ · [https://thehill.com/homenews/state-watch/6303002-klobuchar-to-pushback-trump/](https://thehill.com/homenews/state-watch/6303002-klobuchar-to-pushback-trump/)
- 2. Future of US military assistance to Israel in doubt with Trump threats · [https://thehill.com/homenews/administration/6300675-trump-challenges-israel-mou-funding/](https://thehill.com/homenews/administration/6300675-trump-challenges-israel-mou-funding/)
- 3. America needs help: Now’s the time to modernize our immigration system, bolster caregivers · [https://thehill.com/opinion/healthcare/6302098-aging-services-labor-shortage/](https://thehill.com/opinion/healthcare/6302098-aging-services-labor-shortage/)
- 4. Israel kills Hezbollah military chief in major attack in Lebanon · [https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon](https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon)
- 5. Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared · [https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana](https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana)
- 6. Post-Trump, we could see the most wide open presidential race in more than a generation · [https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation](https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation)
- 7. Rep. Jim Himes discusses the possibility of a U.S. invasion of Cuba · [https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba](https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba)
- 8. Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba · [https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba](https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba)
- 9. Cancer treatments leapt forward in 2026 · [https://www.axios.com/2026/12/27/cancer-vaccines-2026](https://www.axios.com/2026/12/27/cancer-vaccines-2026)
-10. GOP women call out "boys' club" after midterm losses · [https://www.axios.com/2026/12/27/women-congress-republicans-democrats-record-number](https://www.axios.com/2026/12/27/women-congress-republicans-democrats-record-number)
+ 1. Why Cuban Americans are celebrating Trump's Cuba strike · [https://www.axios.com/local/miami/2026/12/28/why-cuban-americans-in-miami-are-celebrating-trump-strike-cuba](https://www.axios.com/local/miami/2026/12/28/why-cuban-americans-in-miami-are-celebrating-trump-strike-cuba)
+ 2. Schumer calls for Rubio, Hegseth to testify under oath over Cuba strikes · [https://thehill.com/homenews/senate/6304951-schumer-demands-rubio-hegseth-testimony/](https://thehill.com/homenews/senate/6304951-schumer-demands-rubio-hegseth-testimony/)
+ 3. Dozens of new Polymarket accounts win bets on Cuba strikes: Analysis · [https://thehill.com/policy/technology/6304939-cuba-attack-polymarket-bets-us-strikes-havana/](https://thehill.com/policy/technology/6304939-cuba-attack-polymarket-bets-us-strikes-havana/)
+ 4. Cruz, Cotton come out in support of Trump's Cuba strikes · [https://thehill.com/homenews/senate/6304937-cruz-cotton-support-trump-cuba-strikes/](https://thehill.com/homenews/senate/6304937-cruz-cotton-support-trump-cuba-strikes/)
+ 5. McEntee: Cuba attack 'makes more sense than Iran' · [https://thehill.com/policy/international/6304946-mcentee-cuba-attack-sense-iran/](https://thehill.com/policy/international/6304946-mcentee-cuba-attack-sense-iran/)
+ 6. Jeffries says House Democrats will advance Cuba war powers resolution next week · [https://thehill.com/homenews/6304953-jeffries-advances-war-powers-resolution/](https://thehill.com/homenews/6304953-jeffries-advances-war-powers-resolution/)
+ 7. Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history · [https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine](https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine)
+ 8. Will strikes on Cuba pressure the new Congress to reassert its power over war? · [https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war](https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war)
+ 9. Photos: See the aftermath and reaction to U.S. strikes on Cuba · [https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba](https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba)
+10. Trump's Cuba strikes draw Republican cheers and rebukes · [https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions](https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -98,13 +97,12 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🟠 🎬 | **imigração** | atualizações sobre o sistema de imigração dos EUA | Os EUA estão discutindo a modernização do sistema de imigração, tornando o assunto relevante para milhões de imigrantes. |
-| 2 🟠 🎬 | **finanças** | como viver de renda nos EUA | A busca por renda extra e investimentos está em alta, especialmente em tempos de incerteza econômica. |
-| 3 🟡 🎬 | **custo de vida** | quanto custa viver nos EUA em comparação ao Brasil | Com a inflação e o aumento dos custos, as comparações entre os dois países estão em evidência. |
-| 4 🟡 🎬 | **saúde** | custos do sistema de saúde nos EUA | Debates sobre a preparação dos sistemas de saúde para crises e os altos custos estão crescendo. |
-| 5 🟡 🎬 | **renda extra** | ideias de negócios para brasileiros nos EUA | A busca por novas fontes de renda e empreendedorismo está em alta, especialmente entre imigrantes. |
-| 6 🟡 🎬 | **viagem** | quanto custa viajar para os EUA | Com a aproximação das férias, muitas pessoas estão interessadas em saber os custos de uma viagem aos EUA. |
-| 7 🟡 ⚡ | **cultura** | costumes de Ano-Novo pelo mundo | As tradições de Ano-Novo estão em alta devido às festividades e ao interesse cultural. |
-| 8 🟡 🎬 | **trabalho** | home office nos EUA | A pandemia alterou para sempre a dinâmica de trabalho, e o home office é uma realidade para muitos. |
-| 9 🟢 ⚡ | **entretenimento** | trends do TikTok nos EUA | As trends do TikTok estão sempre em movimento, e entender o que está bombando pode ajudar a se conectar melhor com o púb |
-| 10 🟢 🎬 | **economia** | impacto da inflação no custo de vida | Com a inflação afetando as economias globalmente, o assunto está em alta. |
+| 1 🟠 🎬 | **Dólar** | Como a alta do dólar afeta brasileiros nos EUA | O dólar subiu para R$ 5,68, impulsionado por tensões geopolíticas após ataques dos EUA a Cuba. |
+| 2 🟠 🎬 | **Dinheiro** | Como ganhar dinheiro online nos EUA | A busca por maneiras de ganhar dinheiro online está crescendo, com várias pessoas explorando alternativas de renda extra |
+| 3 🟡 🎬 | **Imposto** | Impostos nos EUA: o que brasileiros precisam saber | Novas discussões sobre impostos, incluindo 'imposto do pecado', estão em alta, refletindo mudanças na legislação. |
+| 4 🟡 🎬 | **Economia** | Impactos econômicos de tensões geopolíticas | A tensão entre EUA e Cuba está afetando o mercado financeiro, com Wall Street fechando em baixa. |
+| 5 🟡 🎬 | **Viagem** | Brasileiros tentando voltar para casa após ataque a Cuba | Após os ataques dos EUA, muitos brasileiros em Cuba estão se preocupando com a possibilidade de retornar ao Brasil. |
+| 6 🟡 🎬 | **Comunidade** | Opiniões sobre as tensões EUA-Cuba | O ataque a Cuba está gerando debates acalorados sobre as políticas dos EUA e suas repercussões. |
+| 7 🟡 🎬 | **Tecnologia** | O futuro da tecnologia em meio a crises geopolíticas | As tensões geopolíticas estão impactando a indústria de tecnologia, especialmente com incertezas sobre chips. |
+| 8 🟡 🎬 | **Direito** | Direitos dos imigrantes em tempos de crise | As tensões internacionais levantam questões sobre os direitos dos imigrantes, especialmente no contexto de conflitos. |
+| 9 🟢 ⚡ | **Entretenimento** | Como o humor pode ajudar em tempos de crise | Humor e memes estão em alta como uma forma de lidar com tensões e crises. |
