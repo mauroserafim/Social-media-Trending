@@ -1,0 +1,973 @@
+{
+  "generated_at": "2026-12-29T19:42:29.336721",
+  "run_id": "52598931310",
+  "summary": {
+    "total_br": 30,
+    "total_us": 25,
+    "br_us_connections": 10,
+    "cross_platform_topics": 15,
+    "niche_ideas": 9
+  },
+  "sections_br": [
+    {
+      "platform": "youtube",
+      "region": "BR",
+      "label": "YouTube (BR)",
+      "trends": [
+        {
+          "title": "🎶🚀 Tiles Hop – EDM Rhythm Challenge | Perfect Combo - Coffin Dance Song (COVER)🎶 Tiles Hop EDM Rush",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=wBnpIchKgfo",
+          "score": 6.26,
+          "region": "BR",
+          "views": 500721
+        },
+        {
+          "title": "A CONTINUAÇÃO QUE O BRASIL PEDIU | RESENHA 085 VOLUME 2 AO VIVO",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=4YuKuQdcGNg",
+          "score": 4.44,
+          "region": "BR",
+          "views": 199138
+        },
+        {
+          "title": "Bruno Mars - Just The Way You Are (Lyrics)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=xUszlZ4y-r0",
+          "score": 2.42,
+          "region": "BR",
+          "views": 824115
+        },
+        {
+          "title": "CONSEGUIMOS DERROTAR O CATNAP?! | Poppy Playtime 3 - Parte 2",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=n2FmV5olvbg",
+          "score": 2.41,
+          "region": "BR",
+          "views": 493115
+        },
+        {
+          "title": "Zé Neto e Cristiano - PLANO C (15 Anos - Ao Vivo em Brasília)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=cBHeKO1aglk",
+          "score": 2.09,
+          "region": "BR",
+          "views": 467360
+        },
+        {
+          "title": "A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 - DG e Batidão Stronda, MC Jvila e Convidados",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=_61h8Cm7zfg",
+          "score": 1.63,
+          "region": "BR",
+          "views": 556769
+        },
+        {
+          "title": "O CAVALEIRO DOS SETE REINOS – ANÁLISE DO TRAILER DA 2ª TEMPORADA",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=blvvjYvAx6A",
+          "score": 1.39,
+          "region": "BR",
+          "views": 61312
+        },
+        {
+          "title": "Altos Prints na Mente",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=yu2S07W_QZk",
+          "score": 0.79,
+          "region": "BR",
+          "views": 224519
+        },
+        {
+          "title": "SUPER XANDÃO REAGINDO AO TRAILER DE DRAGONBALL KAKUMEI",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=kU4aD8BJ8jo",
+          "score": 0.44,
+          "region": "BR",
+          "views": 94750
+        },
+        {
+          "title": "TIAGO E LILLIAN POTTER + SNAPE VS HARRY! - ANÁLISE DO TRAILER DO EP3 DA SÉRIE HARRY POTTER HBO!",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=ffvzTZcmLxw",
+          "score": 0.39,
+          "region": "BR",
+          "views": 88354
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "BR",
+      "label": "Notícias (BR)",
+      "trends": [
+        {
+          "title": "Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/29/banco-do-brasil-confirma-que-recebeu-indicacao-de-rossano-maranhao-para-presidencia-do-banco.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Banco do Brasil (BBAS3): ações sobem mais de 3% com anúncio de novo CEO",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-desempenho-ceo/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Banco do Brasil (BBAS3) anuncia indicação de Rossano Maranhão como CEO",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-anuncia-indicacao-de-rossano-maranhao-como-ceo/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Governo deve fechar 2026 com déficit primário de até 0,5% do PIB, diz Tesouro",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/economia/governo-deve-fechar-2026-com-deficit-primario-de-ate-05-do-pib-diz-tesouro/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Mudança de regra pode reduzir prêmio da Mega da Virada em R$ 40 mi; entenda a disputa",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/minhas-financas/mudanca-de-regra-pode-reduzir-premio-em-r-40-milhoes-entenda-a-disputa/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Quatro caixas sem identificação surgem em praia de Natal e intrigam moradores",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/brasil/quatro-caixas-sem-identificacao-surgem-em-praia-de-natal-e-intrigam-moradores/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Alcolumbre aprova alta de quase 90% no auxílio-moradia dos senadores a partir de 2027",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/alcolumbre-aprova-alta-de-quase-90-no-auxilio-moradia-dos-senadores-a-partir-de-2027/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Morre Carlos Alberto Serpa de Oliveira, fundador da Fundação Cesgranrio",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/29/morre-carlos-alberto-serpa-de-oliveira-fundador-da-fundacao-cesgranrio.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Contas do governo têm déficit de R$ 9 bilhões em novembro, melhor saldo para o mês em dois anos",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/29/contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembro-melhor-saldo-para-o-mes-em-dois-anos.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Ações do Banco do Brasil sobem com expectativa de mudança no comando",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "BR",
+      "label": "Google Trends (BR)",
+      "trends": [
+        {
+          "title": "dólar hoje",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=dólar hoje&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "visto americano",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visto americano&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imigração EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imigração EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "brasileiro nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=brasileiro nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "green card",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=green card&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "abrir empresa nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=abrir empresa nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "quanto custa viajar para os EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=quanto custa viajar para os EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "inteligência artificial 2025",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=inteligência artificial 2025&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imposto nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imposto nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "saúde nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=saúde nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "sections_us": [
+    {
+      "platform": "youtube",
+      "region": "US",
+      "label": "YouTube (US)",
+      "trends": [
+        {
+          "title": "MAGNUS CARLSEN LOSES THE WORLD CHESS CHAMPIONSHIP",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=vi3Kq_F83WQ",
+          "score": 10.7,
+          "region": "US",
+          "views": 2222378
+        },
+        {
+          "title": "WILL I REACH 700 ELO IN CHESS?",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=zfU8zVKO7Ko",
+          "score": 9.16,
+          "region": "US",
+          "views": 1417182
+        },
+        {
+          "title": "JOY TO THE WORLD (Isaac Watts) Female Cover Classic Country Cha-Cha Dance | AWINmusic",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=uSMa6fEdwfE",
+          "score": 1.42,
+          "region": "US",
+          "views": 1227832
+        },
+        {
+          "title": "30 Things You Missed From The New Harry Potter Trailer",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=nPMTwdE39j4",
+          "score": 0.75,
+          "region": "US",
+          "views": 117160
+        },
+        {
+          "title": "Avengers Doomsday Drops 68% And Falls Behind Spider-Man Brand New Day - The John Campea Show",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=SviqcWo_uL4",
+          "score": 0.38,
+          "region": "US",
+          "views": 67495
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "US",
+      "label": "Notícias (US)",
+      "trends": [
+        {
+          "title": "U.S. allies and foes unite at UN against Trump's Cuba strikes",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/29/trump-cuba-strikes-un-security-council-mike-waltz",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Cuban president speaks with Putin following US strikes, discusses strengthening ties",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/policy/international/6306346-cuba-russia-miguel-diaz-canel-vladimir-putin/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Mississippi Sen-elect. Colom gets prized Appropriations post",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/senate/6306338-colom-joins-senate-appropriations-committee/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Live updates: Waltz defends Cuba strikes amid criticism at UN; Schumer sets 120th committee assignments",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/administration/6305223-live-updates-trump-cuba-strike/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Waltz defends 'damn right' Cuba strikes to skeptical UN",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/administration/6306290-waltz-defends-trump-cuba-strikes/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Salazar: Trump has duty to protect US from ‘ayatollahs of the Caribbean’",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/house/6306183-salazar-praises-trump-cuba-strikes/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "US",
+      "label": "Google Trends (US)",
+      "trends": [
+        {
+          "title": "minimum wage",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=minimum wage&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "cost of living",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=cost of living&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "visa application",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visa application&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "AI automation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=AI automation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "viral trends",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=viral trends&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "moving to USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=moving to USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "start a business USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=start a business USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "passive income ideas",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=passive income ideas&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "immigration USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=immigration USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "deportation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=deportation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "br_us_connections": [
+    {
+      "topic": "trump",
+      "count": 20,
+      "score": 46.67,
+      "sample_titles": [
+        "Quem é Marco Rubio, o arquiteto do cerco de Trump a Cuba",
+        "Especialistas contestam Trump sobre Cuba: “Esses drones são coisa de criança”",
+        "Na ONU, EUA dizem que 'Trump cumpriu seu dever'; Cuba chama ataque de 'agressão covarde'",
+        "'Insane standard': Expert appalled after Trump insider reveals Cuba strike motive",
+        "The Supreme Court Handed Trump The Biggest Power Shift In Nearly A Century... But Drew Hard Lines On Lisa Cook And Birthright"
+      ]
+    },
+    {
+      "topic": "trump cuba",
+      "count": 6,
+      "score": 65.0,
+      "sample_titles": [
+        "Quem é Marco Rubio, o arquiteto do cerco de Trump a Cuba",
+        "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+        "U.S. allies and foes unite at UN against Trump's Cuba strikes",
+        "\"He got a taste for blood\": Inside Trump's Cuba attack plans"
+      ]
+    },
+    {
+      "topic": "china",
+      "count": 4,
+      "score": 60.0,
+      "sample_titles": [
+        "Na ONU, Rússia refuta argumento dos EUA para atacar Cuba; China pede respeito à soberania da ilha",
+        "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+        "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+        "U.S. and China agree to extend their trade truce for 6 months"
+      ]
+    },
+    {
+      "topic": "trailer",
+      "count": 4,
+      "score": 0.74,
+      "sample_titles": [
+        "O CAVALEIRO DOS SETE REINOS – ANÁLISE DO TRAILER DA 2ª TEMPORADA",
+        "TIAGO E LILLIAN POTTER + SNAPE VS HARRY! - ANÁLISE DO TRAILER DO EP3 DA SÉRIE HARRY POTTER HBO!",
+        "SUPER XANDÃO REAGINDO AO TRAILER DE DRAGONBALL KAKUMEI",
+        "30 Things You Missed From The New Harry Potter Trailer"
+      ]
+    },
+    {
+      "topic": "zuckerberg",
+      "count": 3,
+      "score": 80.0,
+      "sample_titles": [
+        "Zuckerberg, Altman, Musk e outros executivos da IA prestarão depoimento ao Congresso dos EUA",
+        "Congresso dos EUA ouvirá Musk, Zuckerberg e Altman em debate sobre regulação da IA",
+        "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI"
+      ]
+    },
+    {
+      "topic": "altman",
+      "count": 3,
+      "score": 80.0,
+      "sample_titles": [
+        "Zuckerberg, Altman, Musk e outros executivos da IA prestarão depoimento ao Congresso dos EUA",
+        "Congresso dos EUA ouvirá Musk, Zuckerberg e Altman em debate sobre regulação da IA",
+        "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI"
+      ]
+    },
+    {
+      "topic": "altman musk",
+      "count": 2,
+      "score": 80.0,
+      "sample_titles": [
+        "Zuckerberg, Altman, Musk e outros executivos da IA prestarão depoimento ao Congresso dos EUA",
+        "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI"
+      ]
+    },
+    {
+      "topic": "musk zuckerberg",
+      "count": 2,
+      "score": 80.0,
+      "sample_titles": [
+        "Congresso dos EUA ouvirá Musk, Zuckerberg e Altman em debate sobre regulação da IA",
+        "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI"
+      ]
+    },
+    {
+      "topic": "harris",
+      "count": 2,
+      "score": 60.0,
+      "sample_titles": [
+        "Saúde universal e salário mínimo de 25 dólares por hora: a nova estratégia de Kamala Harris para conquistar a Casa Branca",
+        "Harris urges Democrats to hold Trump accountable for Cuba strikes"
+      ]
+    },
+    {
+      "topic": "rubio",
+      "count": 2,
+      "score": 60.0,
+      "sample_titles": [
+        "Quem é Marco Rubio, o arquiteto do cerco de Trump a Cuba",
+        "Mace: Rubio pushed Vance aside in 2028 presidential race with Cuba strikes"
+      ]
+    }
+  ],
+  "cross_platform": [
+    {
+      "topic": "brasil",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 69.44,
+      "sample_titles": [
+        "A CONTINUAÇÃO QUE O BRASIL PEDIU | RESENHA 085 VOLUME 2 AO VIVO",
+        "Os 2 modos como o ataque dos Estados Unidos a Cuba pode afetar a economia do Brasil",
+        "Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco",
+        "Ações do Banco do Brasil sobem com expectativa de mudança no comando",
+        "Quem é Rossano Maranhão, indicado por Lula para comandar o Banco do Brasil"
+      ]
+    },
+    {
+      "topic": "empresa",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 62.5,
+      "sample_titles": [
+        "Ações do Magazine Luiza despencam mais de 11% após empresa negar negociações com gigante chinesa",
+        "Proibido fazer sem IA: a empresa do Japão que deixou só 3 tarefas nas mãos das equipes",
+        "Quanto uma marca fraca pode custar a uma empresa?",
+        "abrir empresa nos EUA"
+      ]
+    },
+    {
+      "topic": "quanto",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Quanto uma marca fraca pode custar a uma empresa?",
+        "quanto custa viajar para os EUA"
+      ]
+    },
+    {
+      "topic": "minimum",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Hochul proposes raising New York minimum wage in March after delay",
+        "minimum wage"
+      ]
+    },
+    {
+      "topic": "minimum wage",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Hochul proposes raising New York minimum wage in March after delay",
+        "minimum wage"
+      ]
+    },
+    {
+      "topic": "salazar",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.04,
+      "sample_titles": [
+        "Me Atraiu - Ao Vivo | Israel Salazar & Abdiel Arsenio Feat. Glória Arsenio e Jack Pontes #reunidos",
+        "Salazar: Trump has duty to protect US from ‘ayatollahs of the Caribbean’"
+      ]
+    },
+    {
+      "topic": "dólar",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 35.0,
+      "sample_titles": [
+        "Dólar opera estável e Ibovespa avança com cenário externo e dados de desemprego no radar",
+        "dólar hoje"
+      ]
+    },
+    {
+      "topic": "office",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 35.0,
+      "sample_titles": [
+        "Meet the first Hmong American elected to statewide office in the U.S.",
+        "trabalho home office"
+      ]
+    },
+    {
+      "topic": "inteligência artificial",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 33.33,
+      "sample_titles": [
+        "Vale a pena fazer Administração? O que mudou no curso com a inteligência artificial",
+        "inteligência artificial 2025",
+        "como usar inteligência artificial"
+      ]
+    },
+    {
+      "topic": "artificial",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 33.33,
+      "sample_titles": [
+        "Vale a pena fazer Administração? O que mudou no curso com a inteligência artificial",
+        "inteligência artificial 2025",
+        "como usar inteligência artificial"
+      ]
+    },
+    {
+      "topic": "inteligência",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 33.33,
+      "sample_titles": [
+        "Vale a pena fazer Administração? O que mudou no curso com a inteligência artificial",
+        "inteligência artificial 2025",
+        "como usar inteligência artificial"
+      ]
+    },
+    {
+      "topic": "série",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 30.2,
+      "sample_titles": [
+        "TIAGO E LILLIAN POTTER + SNAPE VS HARRY! - ANÁLISE DO TRAILER DO EP3 DA SÉRIE HARRY POTTER HBO!",
+        "Desemprego fica em 5% no trimestre até novembro, menor taxa da série, e ocupação bate recorde"
+      ]
+    },
+    {
+      "topic": "inflation",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 30.0,
+      "sample_titles": [
+        "US strikes on Cuba put India on oil-price watch amid inflation concerns",
+        "India FY27 GDP Growth Projected At 7.5% With Inflation At 5.3%: Ficci Survey",
+        "inflation"
+      ]
+    },
+    {
+      "topic": "trabalho",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Participação feminina no mercado de trabalho sobe, mas desigualdade persiste, diz estudo",
+        "trabalho home office"
+      ]
+    },
+    {
+      "topic": "estados",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Os 2 modos como o ataque dos Estados Unidos a Cuba pode afetar a economia do Brasil",
+        "vida nos Estados Unidos"
+      ]
+    }
+  ],
+  "niche_ideas": [
+    {
+      "main_topic": "salário mínimo",
+      "subtopic": "como o aumento do salário mínimo em Nova York impacta brasileiros",
+      "why_trending": "A proposta de aumento do salário mínimo em Nova York está sendo amplamente discutida, com implicações diretas para trabalhadores e empregadores.",
+      "niche_angle": "Explorar como esse aumento pode afetar brasileiros que trabalham em empregos de baixa remuneração e o que isso significa para a economia local.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 6,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://www.axios.com/2026/12/29/hochul-proposes-raising-new-york-minimum-wage"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-29T19:42:29.316385"
+    },
+    {
+      "main_topic": "inteligência artificial",
+      "subtopic": "como usar IA para alavancar sua carreira nos EUA",
+      "why_trending": "O uso de inteligência artificial está em alta nas discussões sobre o futuro do trabalho, especialmente em setores como tecnologia e marketing.",
+      "niche_angle": "Oferecer dicas práticas para brasileiros nos EUA sobre como utilizar IA em suas carreiras, desde a automação de tarefas até a otimização de processos.",
+      "video_format": "both",
+      "urgency": "high",
+      "ease": 7,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://exame.com/inteligencia-artificial/vale-a-pena-fazer-administracao-o-que-mudou-no-curso-com-a-inteligencia-artificial/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-29T19:42:29.316395"
+    },
+    {
+      "main_topic": "negócios",
+      "subtopic": "impacto da nova regra de empréstimos no PIX para brasileiros nos EUA",
+      "why_trending": "Uma nova regra do Banco Central exigirá autorização prévia para empréstimos via PIX, o que pode afetar a economia e a confiança do consumidor.",
+      "niche_angle": "Discutir como essa mudança pode impactar brasileiros que ainda mantêm laços financeiros com o Brasil e o que eles devem considerar ao usar serviços financeiros.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news",
+      "region": "BR",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-29T19:42:29.316402"
+    },
+    {
+      "main_topic": "economia",
+      "subtopic": "como a inflação nos EUA afeta os brasileiros",
+      "why_trending": "A inflação nos EUA está em alta, impactando o custo de vida e a economia local.",
+      "niche_angle": "Analisar como a inflação influencia o dia a dia dos brasileiros que vivem nos EUA, desde aluguel até compras de supermercado.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/29/contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembro-melhor-saldo-para-o-mes-em-dois-anos.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-29T19:42:29.316407"
+    },
+    {
+      "main_topic": "negócios",
+      "subtopic": "quanto custa abrir uma empresa nos EUA",
+      "why_trending": "Com o aumento de empreendedores buscando novas oportunidades, entender os custos de abrir uma empresa se torna fundamental.",
+      "niche_angle": "Fornecer um guia prático sobre os custos e passos necessários para brasileiros que desejam empreender nos EUA.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://exame.com/economia/reforma-tributaria-como-as-empresas-devem-se-preparar-para-a-cobranca-da-cbs/"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-29T19:42:29.316415"
+    },
+    {
+      "main_topic": "custo de vida",
+      "subtopic": "comparação de custos entre Brasil e EUA",
+      "why_trending": "As diferenças de custo de vida estão cada vez mais em foco, especialmente em tempos de inflação.",
+      "niche_angle": "Comparar preços de itens básicos entre os dois países, ajudando brasileiros a entender onde vale mais a pena viver.",
+      "video_format": "both",
+      "urgency": "medium",
+      "ease": 7,
+      "source": "news",
+      "region": "GLOBAL",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2026/12/29/dolar-opera-estavel-e-ibovespa-avanca-com-cenario-externo.ghtml"
+      ],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-29T19:42:29.316423"
+    },
+    {
+      "main_topic": "entretenimento",
+      "subtopic": "como memes e trends refletem a cultura americana",
+      "why_trending": "Memes e trends estão em alta nas redes sociais, com forte impacto na maneira como as culturas se comunicam.",
+      "niche_angle": "Explorar como brasileiros podem se sentir conectados à cultura americana através de memes e tendências, e o que isso diz sobre a sociedade.",
+      "video_format": "short",
+      "urgency": "low",
+      "ease": 4,
+      "source": "news",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "tiktok",
+        "reddit"
+      ],
+      "collected_at": "2026-12-29T19:42:29.316430"
+    },
+    {
+      "main_topic": "direito e legal",
+      "subtopic": "como as novas leis de imigração afetam brasileiros",
+      "why_trending": "Mudanças nas políticas de imigração estão gerando discussões acaloradas e preocupações entre imigrantes.",
+      "niche_angle": "Discutir as implicações das novas leis para brasileiros que vivem nos EUA, incluindo direitos e obrigações.",
+      "video_format": "long",
+      "urgency": "low",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-29T19:42:29.316443"
+    },
+    {
+      "main_topic": "educação",
+      "subtopic": "aprendendo inglês com novas tecnologias",
+      "why_trending": "O uso de tecnologia para aprender idiomas está se tornando cada vez mais popular, especialmente entre imigrantes.",
+      "niche_angle": "Apresentar ferramentas e técnicas que brasileiros podem usar para aprender inglês de maneira eficaz enquanto vivem nos EUA.",
+      "video_format": "both",
+      "urgency": "low",
+      "ease": 6,
+      "source": "news",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-29T19:42:29.316449"
+    }
+  ]
+}
