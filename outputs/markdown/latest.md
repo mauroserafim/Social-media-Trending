@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 29/12/2026 19:42 UTC
+# 📊 Tendências em Alta — 30/12/2026 19:09 UTC
 
-**Run:** `52598931310` | **BR:** 30 trends | **US:** 25 trends | **Nicho:** 9 ideias
+**Run:** `52820131614` | **BR:** 30 trends | **US:** 27 trends | **Nicho:** 9 ideias
 
 
 ---
@@ -11,29 +11,29 @@
 
 #### 📺 YouTube (BR) — Top 10
 
- 1. 🎶🚀 Tiles Hop – EDM Rhythm Challenge | Perfect Combo - Coffin Dance Song (COVER)🎶 Tiles Hop EDM Rush · [https://youtube.com/watch?v=wBnpIchKgfo](https://youtube.com/watch?v=wBnpIchKgfo)
+ 1. SZA - Low (Official Video) ft. Travis Scott  · [https://youtube.com/watch?v=4kdaKZnRtLQ](https://youtube.com/watch?v=4kdaKZnRtLQ)
  2. A CONTINUAÇÃO QUE O BRASIL PEDIU | RESENHA 085 VOLUME 2 AO VIVO · [https://youtube.com/watch?v=4YuKuQdcGNg](https://youtube.com/watch?v=4YuKuQdcGNg)
- 3. Bruno Mars - Just The Way You Are (Lyrics) · [https://youtube.com/watch?v=xUszlZ4y-r0](https://youtube.com/watch?v=xUszlZ4y-r0)
- 4. CONSEGUIMOS DERROTAR O CATNAP?! | Poppy Playtime 3 - Parte 2 · [https://youtube.com/watch?v=n2FmV5olvbg](https://youtube.com/watch?v=n2FmV5olvbg)
- 5. Zé Neto e Cristiano - PLANO C (15 Anos - Ao Vivo em Brasília) · [https://youtube.com/watch?v=cBHeKO1aglk](https://youtube.com/watch?v=cBHeKO1aglk)
- 6. A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 - DG e Batidão Stronda, MC Jvila e Convidados · [https://youtube.com/watch?v=_61h8Cm7zfg](https://youtube.com/watch?v=_61h8Cm7zfg)
- 7. O CAVALEIRO DOS SETE REINOS – ANÁLISE DO TRAILER DA 2ª TEMPORADA · [https://youtube.com/watch?v=blvvjYvAx6A](https://youtube.com/watch?v=blvvjYvAx6A)
- 8. Altos Prints na Mente · [https://youtube.com/watch?v=yu2S07W_QZk](https://youtube.com/watch?v=yu2S07W_QZk)
- 9. SUPER XANDÃO REAGINDO AO TRAILER DE DRAGONBALL KAKUMEI · [https://youtube.com/watch?v=kU4aD8BJ8jo](https://youtube.com/watch?v=kU4aD8BJ8jo)
-10. TIAGO E LILLIAN POTTER + SNAPE VS HARRY! - ANÁLISE DO TRAILER DO EP3 DA SÉRIE HARRY POTTER HBO! · [https://youtube.com/watch?v=ffvzTZcmLxw](https://youtube.com/watch?v=ffvzTZcmLxw)
+ 3. A RIOT BUFFOU A NEEKO AD E CRIOU A CATAPA MAIS PERIGOSA DO MUNDO! · [https://youtube.com/watch?v=Nh0pmkqBpf0](https://youtube.com/watch?v=Nh0pmkqBpf0)
+ 4. ELENCO SAFADO - DUDU ROSA E FELUPE - PROD. AFONSO NO BEAT - VIDEO CLIP OFICIAL 2027 · [https://youtube.com/watch?v=0YD-kpZM8qM](https://youtube.com/watch?v=0YD-kpZM8qM)
+ 5. Trailer de "O Senhor dos Anéis: A Caçada por Gollum" | Análise e Expectativas para o Filme · [https://youtube.com/watch?v=IthxLYu9SnA](https://youtube.com/watch?v=IthxLYu9SnA)
+ 6. O CAVALEIRO DOS SETE REINOS – ANÁLISE DO TRAILER DA 2ª TEMPORADA · [https://youtube.com/watch?v=blvvjYvAx6A](https://youtube.com/watch?v=blvvjYvAx6A)
+ 7. Homem de Ferro, Injustice 3, Destino, KOTOR, Veronica, Bioshock Remake, KH, Witcher 4, Ananta... · [https://youtube.com/watch?v=6AJb7VcZEUI](https://youtube.com/watch?v=6AJb7VcZEUI)
+ 8. Melhores Musicas 2026 🎼 Sertanejo 2026 Mais Tocadas 🎼 As Melhores Do Sertanejo Universitário · [https://youtube.com/watch?v=EjNSmVuzr5E](https://youtube.com/watch?v=EjNSmVuzr5E)
+ 9. 100 Louvores Que Trazem Paz Ao Seu Coração 🙏 Top Gospel 2026 | As Mais Tocadas para Acalmar a Alma · [https://youtube.com/watch?v=feh3kDx1rPI](https://youtube.com/watch?v=feh3kDx1rPI)
+10. PEDRO SAMPAIO, MC Marsha, MC Iguinho CT, Gordinho Bolado - BATE COXA (Letra/Lyrics) · [https://youtube.com/watch?v=2RHwgJNngBI](https://youtube.com/watch?v=2RHwgJNngBI)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco · [https://g1.globo.com/politica/noticia/2026/12/29/banco-do-brasil-confirma-que-recebeu-indicacao-de-rossano-maranhao-para-presidencia-do-banco.ghtml](https://g1.globo.com/politica/noticia/2026/12/29/banco-do-brasil-confirma-que-recebeu-indicacao-de-rossano-maranhao-para-presidencia-do-banco.ghtml)
- 2. Banco do Brasil (BBAS3): ações sobem mais de 3% com anúncio de novo CEO · [https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-desempenho-ceo/](https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-desempenho-ceo/)
- 3. Banco do Brasil (BBAS3) anuncia indicação de Rossano Maranhão como CEO · [https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-anuncia-indicacao-de-rossano-maranhao-como-ceo/](https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-anuncia-indicacao-de-rossano-maranhao-como-ceo/)
- 4. Governo deve fechar 2026 com déficit primário de até 0,5% do PIB, diz Tesouro · [https://www.infomoney.com.br/economia/governo-deve-fechar-2026-com-deficit-primario-de-ate-05-do-pib-diz-tesouro/](https://www.infomoney.com.br/economia/governo-deve-fechar-2026-com-deficit-primario-de-ate-05-do-pib-diz-tesouro/)
- 5. Mudança de regra pode reduzir prêmio da Mega da Virada em R$ 40 mi; entenda a disputa · [https://www.infomoney.com.br/minhas-financas/mudanca-de-regra-pode-reduzir-premio-em-r-40-milhoes-entenda-a-disputa/](https://www.infomoney.com.br/minhas-financas/mudanca-de-regra-pode-reduzir-premio-em-r-40-milhoes-entenda-a-disputa/)
- 6. Quatro caixas sem identificação surgem em praia de Natal e intrigam moradores · [https://www.infomoney.com.br/brasil/quatro-caixas-sem-identificacao-surgem-em-praia-de-natal-e-intrigam-moradores/](https://www.infomoney.com.br/brasil/quatro-caixas-sem-identificacao-surgem-em-praia-de-natal-e-intrigam-moradores/)
- 7. Alcolumbre aprova alta de quase 90% no auxílio-moradia dos senadores a partir de 2027 · [https://www.infomoney.com.br/politica/alcolumbre-aprova-alta-de-quase-90-no-auxilio-moradia-dos-senadores-a-partir-de-2027/](https://www.infomoney.com.br/politica/alcolumbre-aprova-alta-de-quase-90-no-auxilio-moradia-dos-senadores-a-partir-de-2027/)
- 8. Morre Carlos Alberto Serpa de Oliveira, fundador da Fundação Cesgranrio · [https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/29/morre-carlos-alberto-serpa-de-oliveira-fundador-da-fundacao-cesgranrio.ghtml](https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/29/morre-carlos-alberto-serpa-de-oliveira-fundador-da-fundacao-cesgranrio.ghtml)
- 9. Contas do governo têm déficit de R$ 9 bilhões em novembro, melhor saldo para o mês em dois anos · [https://g1.globo.com/economia/noticia/2026/12/29/contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembro-melhor-saldo-para-o-mes-em-dois-anos.ghtml](https://g1.globo.com/economia/noticia/2026/12/29/contas-do-governo-tem-deficit-de-r-9-bilhoes-em-novembro-melhor-saldo-para-o-mes-em-dois-anos.ghtml)
-10. Ações do Banco do Brasil sobem com expectativa de mudança no comando · [https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml](https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml)
+ 1. Família na Inglaterra é condenada por manter 84 cães em condições tão ruins que fizeram policial vomitar · [https://g1.globo.com/mundo/noticia/2026/12/30/familia-na-inglaterra-e-condenada-por-manter-84-caes-em-condicoes-tao-ruins-que-fizeram-policial-vomitar.ghtml](https://g1.globo.com/mundo/noticia/2026/12/30/familia-na-inglaterra-e-condenada-por-manter-84-caes-em-condicoes-tao-ruins-que-fizeram-policial-vomitar.ghtml)
+ 2. Como Marco Rubio, filho de imigrantes cubanos, influi na dura política de Trump na América Latina · [https://g1.globo.com/mundo/noticia/2026/12/30/como-marco-rubio-filho-de-imigrantes-cubanos-influi-na-dura-politica-de-trump-na-america-latina.ghtml](https://g1.globo.com/mundo/noticia/2026/12/30/como-marco-rubio-filho-de-imigrantes-cubanos-influi-na-dura-politica-de-trump-na-america-latina.ghtml)
+ 3. Inteligência dos EUA avalia que regime cubano segue firme e sem risco de colapsar, diz TV · [https://g1.globo.com/mundo/noticia/2026/12/30/inteligencia-dos-eua-avalia-que-regime-cubano-segue-fortalecido-apesar-de-um-ano-de-pressao-de-trump-diz-tv.ghtml](https://g1.globo.com/mundo/noticia/2026/12/30/inteligencia-dos-eua-avalia-que-regime-cubano-segue-fortalecido-apesar-de-um-ano-de-pressao-de-trump-diz-tv.ghtml)
+ 4. Moraes nega redução da pena de Bolsonaro com base na Lei da Dosimetria · [https://www.infomoney.com.br/politica/moraes-nega-pedido-de-dosimetria-e-mantem-pena-de-bolsonaro-em-27-anos/](https://www.infomoney.com.br/politica/moraes-nega-pedido-de-dosimetria-e-mantem-pena-de-bolsonaro-em-27-anos/)
+ 5. Dívida bruta sobe a 83,6% do PIB em novembro, maior nível desde 2021 · [https://www.infomoney.com.br/economia/divida-bruta-sobe-a-836-do-pib-em-novembro-maior-nivel-desde-2021/](https://www.infomoney.com.br/economia/divida-bruta-sobe-a-836-do-pib-em-novembro-maior-nivel-desde-2021/)
+ 6. Houthis dizem ter atacado usina, dois portos e um aeroporto na Arábia Saudita · [https://www.infomoney.com.br/mundo/houthis-dizem-ter-atacado-usina-dois-portos-e-um-aeroporto-na-arabia-saudita/](https://www.infomoney.com.br/mundo/houthis-dizem-ter-atacado-usina-dois-portos-e-um-aeroporto-na-arabia-saudita/)
+ 7. Advogada chinesa seduzia diplomatas dos EUA a mando de Pequim, diz investigação · [https://www.infomoney.com.br/business/global/advogada-chinesa-seduzia-diplomatas-dos-eua-a-mando-de-pequim-diz-investigacao/](https://www.infomoney.com.br/business/global/advogada-chinesa-seduzia-diplomatas-dos-eua-a-mando-de-pequim-diz-investigacao/)
+ 8. Onda de calor: como usar o ar-condicionado sem pesar na conta de luz? · [https://www.infomoney.com.br/consumo/onda-de-calor-como-usar-o-ar-condicionado-sem-pesar-na-conta-de-luz/](https://www.infomoney.com.br/consumo/onda-de-calor-como-usar-o-ar-condicionado-sem-pesar-na-conta-de-luz/)
+ 9. Dívida pública federal sobe 1,82% em novembro e atinge R$ 9,67 trilhões · [https://www.infomoney.com.br/economia/divida-publica-federal-sobe-182-em-novembro-e-atinge-r-967-trilhoes/](https://www.infomoney.com.br/economia/divida-publica-federal-sobe-182-em-novembro-e-atinge-r-967-trilhoes/)
+10. SpaceX usou IA da Anthropic em segredo para treinar Grok, diz NYT · [https://www.infomoney.com.br/business/spacex-usou-ia-da-anthropic-em-segredo-para-treinar-grok-diz-nyt/](https://www.infomoney.com.br/business/spacex-usou-ia-da-anthropic-em-segredo-para-treinar-grok-diz-nyt/)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -54,26 +54,28 @@
 ### 🇺🇸 EUA — Tendências Gerais
 
 
-#### 📺 YouTube (US) — Top 5
+#### 📺 YouTube (US) — Top 7
 
- 1. MAGNUS CARLSEN LOSES THE WORLD CHESS CHAMPIONSHIP · [https://youtube.com/watch?v=vi3Kq_F83WQ](https://youtube.com/watch?v=vi3Kq_F83WQ)
- 2. WILL I REACH 700 ELO IN CHESS? · [https://youtube.com/watch?v=zfU8zVKO7Ko](https://youtube.com/watch?v=zfU8zVKO7Ko)
- 3. JOY TO THE WORLD (Isaac Watts) Female Cover Classic Country Cha-Cha Dance | AWINmusic · [https://youtube.com/watch?v=uSMa6fEdwfE](https://youtube.com/watch?v=uSMa6fEdwfE)
- 4. 30 Things You Missed From The New Harry Potter Trailer · [https://youtube.com/watch?v=nPMTwdE39j4](https://youtube.com/watch?v=nPMTwdE39j4)
- 5. Avengers Doomsday Drops 68% And Falls Behind Spider-Man Brand New Day - The John Campea Show · [https://youtube.com/watch?v=SviqcWo_uL4](https://youtube.com/watch?v=SviqcWo_uL4)
+ 1. Game So Horrible I Had to Yap About It · [https://youtube.com/watch?v=4Lkpgza2qpM](https://youtube.com/watch?v=4Lkpgza2qpM)
+ 2. I GOT MY 700 ELO BACK · [https://youtube.com/watch?v=vru1jO4CM70](https://youtube.com/watch?v=vru1jO4CM70)
+ 3. RIDICULOUS Blitz Chess World Championship · [https://youtube.com/watch?v=n4jMZCtSCz4](https://youtube.com/watch?v=n4jMZCtSCz4)
+ 4. Exposing 7 HIDDEN SECRETS Inside Mobs Heads.. · [https://youtube.com/watch?v=7T-SGFkMT7g](https://youtube.com/watch?v=7T-SGFkMT7g)
+ 5. New Ahsoka S2 TV Promo Leaked · [https://youtube.com/watch?v=JcnfeiQsoRo](https://youtube.com/watch?v=JcnfeiQsoRo)
+ 6. JOY TO THE WORLD (Isaac Watts) Female Cover Classic Country Cha-Cha Dance | AWINmusic · [https://youtube.com/watch?v=uSMa6fEdwfE](https://youtube.com/watch?v=uSMa6fEdwfE)
+ 7. HUGE NEW AHSOKA TEASER JUST LEAKED... IT LOOKS GREAT. · [https://youtube.com/watch?v=xNm7FoSr670](https://youtube.com/watch?v=xNm7FoSr670)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. U.S. allies and foes unite at UN against Trump's Cuba strikes · [https://www.axios.com/2026/12/29/trump-cuba-strikes-un-security-council-mike-waltz](https://www.axios.com/2026/12/29/trump-cuba-strikes-un-security-council-mike-waltz)
- 2. Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran · [https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel](https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel)
- 3. Cuban president speaks with Putin following US strikes, discusses strengthening ties · [https://thehill.com/policy/international/6306346-cuba-russia-miguel-diaz-canel-vladimir-putin/](https://thehill.com/policy/international/6306346-cuba-russia-miguel-diaz-canel-vladimir-putin/)
- 4. Mississippi Sen-elect. Colom gets prized Appropriations post · [https://thehill.com/homenews/senate/6306338-colom-joins-senate-appropriations-committee/](https://thehill.com/homenews/senate/6306338-colom-joins-senate-appropriations-committee/)
- 5. Live updates: Waltz defends Cuba strikes amid criticism at UN; Schumer sets 120th committee assignments · [https://thehill.com/homenews/administration/6305223-live-updates-trump-cuba-strike/](https://thehill.com/homenews/administration/6305223-live-updates-trump-cuba-strike/)
- 6. Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism · [https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism](https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism)
- 7. 'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race · [https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race](https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race)
- 8. Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI · [https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing](https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing)
- 9. Waltz defends 'damn right' Cuba strikes to skeptical UN · [https://thehill.com/homenews/administration/6306290-waltz-defends-trump-cuba-strikes/](https://thehill.com/homenews/administration/6306290-waltz-defends-trump-cuba-strikes/)
-10. Salazar: Trump has duty to protect US from ‘ayatollahs of the Caribbean’ · [https://thehill.com/homenews/house/6306183-salazar-praises-trump-cuba-strikes/](https://thehill.com/homenews/house/6306183-salazar-praises-trump-cuba-strikes/)
+ 1. Scott Jennings: Cuba operation 'is clearly Marco Rubio's portfolio' · [https://thehill.com/homenews/administration/6308398-rubio-cuba-strikes-gop-race/](https://thehill.com/homenews/administration/6308398-rubio-cuba-strikes-gop-race/)
+ 2. Waltz homes in on Cuba's drone supply · [https://thehill.com/newsletters/1230-report/6308381-trump-waltz-defend-cuba-strikes/](https://thehill.com/newsletters/1230-report/6308381-trump-waltz-defend-cuba-strikes/)
+ 3. Measles cases approaching 10,000 for 2026 · [https://thehill.com/policy/healthcare/6308378-us-measles-cases-near-10000/](https://thehill.com/policy/healthcare/6308378-us-measles-cases-near-10000/)
+ 4. Greetings from Iraq's central marshes, where water is returning after drought · [https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought](https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought)
+ 5. Hacker steals Google's powerful AI code, feds search for attacker · [https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker](https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker)
+ 6. 27 ways to change your life in 2027 · [https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027](https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027)
+ 7. Trump and Putin discuss final steps of fragile holiday truce · [https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire](https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire)
+ 8. Snap joins Meta in striking historic social media settlement over child safety · [https://www.axios.com/2026/12/30/snap-meta-social-media-settlement](https://www.axios.com/2026/12/30/snap-meta-social-media-settlement)
+ 9. How a new federal program could give you $1K in 2027 · [https://thehill.com/business/6308362-savers-match-program-internal-revenue-service/](https://thehill.com/business/6308362-savers-match-program-internal-revenue-service/)
+10. Commercial flights to and from Cuba resume · [https://thehill.com/policy/transportation/6308355-cuba-commercial-flights-faa/](https://thehill.com/policy/transportation/6308355-cuba-commercial-flights-faa/)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -95,12 +97,12 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🟠 🎬 | **salário mínimo** | como o aumento do salário mínimo em Nova York impacta brasileiros | A proposta de aumento do salário mínimo em Nova York está sendo amplamente discutida, com implicações diretas para traba |
-| 2 🟠 🎯 | **inteligência artificial** | como usar IA para alavancar sua carreira nos EUA | O uso de inteligência artificial está em alta nas discussões sobre o futuro do trabalho, especialmente em setores como t |
-| 3 🟡 🎬 | **negócios** | impacto da nova regra de empréstimos no PIX para brasileiros nos EUA | Uma nova regra do Banco Central exigirá autorização prévia para empréstimos via PIX, o que pode afetar a economia e a co |
-| 4 🟡 🎬 | **economia** | como a inflação nos EUA afeta os brasileiros | A inflação nos EUA está em alta, impactando o custo de vida e a economia local. |
-| 5 🟡 🎬 | **negócios** | quanto custa abrir uma empresa nos EUA | Com o aumento de empreendedores buscando novas oportunidades, entender os custos de abrir uma empresa se torna fundament |
-| 6 🟡 🎯 | **custo de vida** | comparação de custos entre Brasil e EUA | As diferenças de custo de vida estão cada vez mais em foco, especialmente em tempos de inflação. |
-| 7 🟢 ⚡ | **entretenimento** | como memes e trends refletem a cultura americana | Memes e trends estão em alta nas redes sociais, com forte impacto na maneira como as culturas se comunicam. |
-| 8 🟢 🎬 | **direito e legal** | como as novas leis de imigração afetam brasileiros | Mudanças nas políticas de imigração estão gerando discussões acaloradas e preocupações entre imigrantes. |
-| 9 🟢 🎯 | **educação** | aprendendo inglês com novas tecnologias | O uso de tecnologia para aprender idiomas está se tornando cada vez mais popular, especialmente entre imigrantes. |
+| 1 🟠 🎬 | **Economia** | Dólar e seu impacto na vida dos imigrantes | O valor do dólar está oscilando entre R$ 5,67 e R$ 5,70, afetando diretamente a remessa de dinheiro para o Brasil. |
+| 2 🟡 🎬 | **Inteligência Artificial** | Como a IA está mudando o mercado de trabalho | Empresas estão adotando IA para otimizar processos, e espera-se que, em 2027, máquinas superem a inteligência humana. |
+| 3 🟡 🎬 | **Direito & Legal** | Política de imigração e suas consequências | A política de Trump em relação a Cuba e América Latina está ganhando destaque, especialmente com a influência de Marco R |
+| 4 🟡 🎬 | **Viagem** | Copa do Mundo 2026 e turismo | A Copa do Mundo 2026 está se aproximando e há um aumento no interesse por turismo relacionado ao evento. |
+| 5 🟡 🎬 | **Negócios & Dinheiro** | Empreendedorismo e IA | Startups estão usando IA para inovar em vários setores, criando novas oportunidades de negócio. |
+| 6 🟢 🎯 | **Família** | Desafios da vida familiar nos EUA | Histórias de famílias e seus desafios estão em alta nas mídias sociais, refletindo a realidade de muitos brasileiros imi |
+| 7 🟢 🎬 | **Economia** | Dívida pública e seu impacto | A dívida pública do Brasil está atingindo níveis alarmantes, o que pode afetar a economia e a remessa de dinheiro. |
+| 8 🟢 🎬 | **Tecnologia** | Cibersegurança e IA | Com o aumento dos ataques cibernéticos, a segurança digital está se tornando uma preocupação crescente. |
+| 9 🟢 ⚡ | **Entretenimento** | Humor sobre a vida nos EUA | O humor relacionado à vida nos EUA está se tornando cada vez mais popular entre brasileiros nas redes sociais. |
