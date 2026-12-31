@@ -1,6 +1,6 @@
-# 📊 Tendências em Alta — 30/12/2026 19:09 UTC
+# 📊 Tendências em Alta — 31/12/2026 19:37 UTC
 
-**Run:** `52820131614` | **BR:** 30 trends | **US:** 27 trends | **Nicho:** 9 ideias
+**Run:** `53026500434` | **BR:** 30 trends | **US:** 24 trends | **Nicho:** 10 ideias
 
 
 ---
@@ -11,29 +11,29 @@
 
 #### 📺 YouTube (BR) — Top 10
 
- 1. SZA - Low (Official Video) ft. Travis Scott  · [https://youtube.com/watch?v=4kdaKZnRtLQ](https://youtube.com/watch?v=4kdaKZnRtLQ)
- 2. A CONTINUAÇÃO QUE O BRASIL PEDIU | RESENHA 085 VOLUME 2 AO VIVO · [https://youtube.com/watch?v=4YuKuQdcGNg](https://youtube.com/watch?v=4YuKuQdcGNg)
- 3. A RIOT BUFFOU A NEEKO AD E CRIOU A CATAPA MAIS PERIGOSA DO MUNDO! · [https://youtube.com/watch?v=Nh0pmkqBpf0](https://youtube.com/watch?v=Nh0pmkqBpf0)
- 4. ELENCO SAFADO - DUDU ROSA E FELUPE - PROD. AFONSO NO BEAT - VIDEO CLIP OFICIAL 2027 · [https://youtube.com/watch?v=0YD-kpZM8qM](https://youtube.com/watch?v=0YD-kpZM8qM)
- 5. Trailer de "O Senhor dos Anéis: A Caçada por Gollum" | Análise e Expectativas para o Filme · [https://youtube.com/watch?v=IthxLYu9SnA](https://youtube.com/watch?v=IthxLYu9SnA)
- 6. O CAVALEIRO DOS SETE REINOS – ANÁLISE DO TRAILER DA 2ª TEMPORADA · [https://youtube.com/watch?v=blvvjYvAx6A](https://youtube.com/watch?v=blvvjYvAx6A)
- 7. Homem de Ferro, Injustice 3, Destino, KOTOR, Veronica, Bioshock Remake, KH, Witcher 4, Ananta... · [https://youtube.com/watch?v=6AJb7VcZEUI](https://youtube.com/watch?v=6AJb7VcZEUI)
- 8. Melhores Musicas 2026 🎼 Sertanejo 2026 Mais Tocadas 🎼 As Melhores Do Sertanejo Universitário · [https://youtube.com/watch?v=EjNSmVuzr5E](https://youtube.com/watch?v=EjNSmVuzr5E)
- 9. 100 Louvores Que Trazem Paz Ao Seu Coração 🙏 Top Gospel 2026 | As Mais Tocadas para Acalmar a Alma · [https://youtube.com/watch?v=feh3kDx1rPI](https://youtube.com/watch?v=feh3kDx1rPI)
-10. PEDRO SAMPAIO, MC Marsha, MC Iguinho CT, Gordinho Bolado - BATE COXA (Letra/Lyrics) · [https://youtube.com/watch?v=2RHwgJNngBI](https://youtube.com/watch?v=2RHwgJNngBI)
+ 1. A CONTINUAÇÃO QUE O BRASIL PEDIU | RESENHA 085 VOLUME 2 AO VIVO · [https://youtube.com/watch?v=4YuKuQdcGNg](https://youtube.com/watch?v=4YuKuQdcGNg)
+ 2. COLAMOS NA PROVA PRA PASSAR DE ANO! | Finals Week · [https://youtube.com/watch?v=vAc0Wr9E8Hw](https://youtube.com/watch?v=vAc0Wr9E8Hw)
+ 3. Sobrevivemos 5 NOITES PRESOS na PIZZARIA 😱🍕 | Filme Animado · [https://youtube.com/watch?v=A_WGEDHnPxo](https://youtube.com/watch?v=A_WGEDHnPxo)
+ 4. Zé Neto e Cristiano - TE AMO (15 Anos - Ao Vivo em Brasília) · [https://youtube.com/watch?v=JJNluojrr8g](https://youtube.com/watch?v=JJNluojrr8g)
+ 5. Alphaville - Forever Young (Lyrics) · [https://youtube.com/watch?v=q-bc-OZne-4](https://youtube.com/watch?v=q-bc-OZne-4)
+ 6. Trailer de "O Senhor dos Anéis: A Caçada por Gollum" | Análise e Expectativas para o Filme · [https://youtube.com/watch?v=IthxLYu9SnA](https://youtube.com/watch?v=IthxLYu9SnA)
+ 7. RESENHA DOS AMIGOS 081 - A MAIOR RESENHA DO NORDESTE AO VIVO · [https://youtube.com/watch?v=SA0vhSgSq2E](https://youtube.com/watch?v=SA0vhSgSq2E)
+ 8. Quinta feira 31 de Dezembro - Izael Lopes | Bom dia Deus 🙏🏻 · [https://youtube.com/watch?v=fovBprd5b5M](https://youtube.com/watch?v=fovBprd5b5M)
+ 9. Resenha 021 (feat. Dlima7, Camila Miranda, Sofia Reis, Iguzin, Du Love, Manim Vaqueiro,... · [https://youtube.com/watch?v=46VCGeymvy8](https://youtube.com/watch?v=46VCGeymvy8)
+10. Homem de Ferro, Injustice 3, Destino, KOTOR, Veronica, Bioshock Remake, KH, Witcher 4, Ananta... · [https://youtube.com/watch?v=6AJb7VcZEUI](https://youtube.com/watch?v=6AJb7VcZEUI)
 
 #### 📰 Notícias (BR) — Top 10
 
- 1. Família na Inglaterra é condenada por manter 84 cães em condições tão ruins que fizeram policial vomitar · [https://g1.globo.com/mundo/noticia/2026/12/30/familia-na-inglaterra-e-condenada-por-manter-84-caes-em-condicoes-tao-ruins-que-fizeram-policial-vomitar.ghtml](https://g1.globo.com/mundo/noticia/2026/12/30/familia-na-inglaterra-e-condenada-por-manter-84-caes-em-condicoes-tao-ruins-que-fizeram-policial-vomitar.ghtml)
- 2. Como Marco Rubio, filho de imigrantes cubanos, influi na dura política de Trump na América Latina · [https://g1.globo.com/mundo/noticia/2026/12/30/como-marco-rubio-filho-de-imigrantes-cubanos-influi-na-dura-politica-de-trump-na-america-latina.ghtml](https://g1.globo.com/mundo/noticia/2026/12/30/como-marco-rubio-filho-de-imigrantes-cubanos-influi-na-dura-politica-de-trump-na-america-latina.ghtml)
- 3. Inteligência dos EUA avalia que regime cubano segue firme e sem risco de colapsar, diz TV · [https://g1.globo.com/mundo/noticia/2026/12/30/inteligencia-dos-eua-avalia-que-regime-cubano-segue-fortalecido-apesar-de-um-ano-de-pressao-de-trump-diz-tv.ghtml](https://g1.globo.com/mundo/noticia/2026/12/30/inteligencia-dos-eua-avalia-que-regime-cubano-segue-fortalecido-apesar-de-um-ano-de-pressao-de-trump-diz-tv.ghtml)
- 4. Moraes nega redução da pena de Bolsonaro com base na Lei da Dosimetria · [https://www.infomoney.com.br/politica/moraes-nega-pedido-de-dosimetria-e-mantem-pena-de-bolsonaro-em-27-anos/](https://www.infomoney.com.br/politica/moraes-nega-pedido-de-dosimetria-e-mantem-pena-de-bolsonaro-em-27-anos/)
- 5. Dívida bruta sobe a 83,6% do PIB em novembro, maior nível desde 2021 · [https://www.infomoney.com.br/economia/divida-bruta-sobe-a-836-do-pib-em-novembro-maior-nivel-desde-2021/](https://www.infomoney.com.br/economia/divida-bruta-sobe-a-836-do-pib-em-novembro-maior-nivel-desde-2021/)
- 6. Houthis dizem ter atacado usina, dois portos e um aeroporto na Arábia Saudita · [https://www.infomoney.com.br/mundo/houthis-dizem-ter-atacado-usina-dois-portos-e-um-aeroporto-na-arabia-saudita/](https://www.infomoney.com.br/mundo/houthis-dizem-ter-atacado-usina-dois-portos-e-um-aeroporto-na-arabia-saudita/)
- 7. Advogada chinesa seduzia diplomatas dos EUA a mando de Pequim, diz investigação · [https://www.infomoney.com.br/business/global/advogada-chinesa-seduzia-diplomatas-dos-eua-a-mando-de-pequim-diz-investigacao/](https://www.infomoney.com.br/business/global/advogada-chinesa-seduzia-diplomatas-dos-eua-a-mando-de-pequim-diz-investigacao/)
- 8. Onda de calor: como usar o ar-condicionado sem pesar na conta de luz? · [https://www.infomoney.com.br/consumo/onda-de-calor-como-usar-o-ar-condicionado-sem-pesar-na-conta-de-luz/](https://www.infomoney.com.br/consumo/onda-de-calor-como-usar-o-ar-condicionado-sem-pesar-na-conta-de-luz/)
- 9. Dívida pública federal sobe 1,82% em novembro e atinge R$ 9,67 trilhões · [https://www.infomoney.com.br/economia/divida-publica-federal-sobe-182-em-novembro-e-atinge-r-967-trilhoes/](https://www.infomoney.com.br/economia/divida-publica-federal-sobe-182-em-novembro-e-atinge-r-967-trilhoes/)
-10. SpaceX usou IA da Anthropic em segredo para treinar Grok, diz NYT · [https://www.infomoney.com.br/business/spacex-usou-ia-da-anthropic-em-segredo-para-treinar-grok-diz-nyt/](https://www.infomoney.com.br/business/spacex-usou-ia-da-anthropic-em-segredo-para-treinar-grok-diz-nyt/)
+ 1. De volta ao passado: 37 voos vão decolar em 2027 e pousar em 2026; entenda · [https://www.infomoney.com.br/mundo/de-volta-ao-passado-37-voos-vao-decolar-em-2027-e-pousar-em-2026-entenda/](https://www.infomoney.com.br/mundo/de-volta-ao-passado-37-voos-vao-decolar-em-2027-e-pousar-em-2026-entenda/)
+ 2. Busca pela imortalidade e um acidente que mudou a história: a curiosa origem dos fogos de artifício · [https://g1.globo.com/mundo/noticia/2026/12/31/busca-pela-imortalidade-deu-origem-aos-fogos-de-artificio.ghtml](https://g1.globo.com/mundo/noticia/2026/12/31/busca-pela-imortalidade-deu-origem-aos-fogos-de-artificio.ghtml)
+ 3. Israel investiga oficiais do Exército por suposto uso de palestinos como escudos humanos em Gaza · [https://g1.globo.com/mundo/noticia/2026/12/31/israel-investiga-oficiais-exercito-palestinos-escudos-humanos-gaza.ghtml](https://g1.globo.com/mundo/noticia/2026/12/31/israel-investiga-oficiais-exercito-palestinos-escudos-humanos-gaza.ghtml)
+ 4. 'Viagem no tempo': 37 voos vão decolar em 2027 e pousar em 2026; entenda · [https://g1.globo.com/mundo/noticia/2026/12/31/viagem-no-tempo-37-voos-vao-decolar-em-2027-e-pousar-em-2026-entenda.ghtml](https://g1.globo.com/mundo/noticia/2026/12/31/viagem-no-tempo-37-voos-vao-decolar-em-2027-e-pousar-em-2026-entenda.ghtml)
+ 5. EUA x Cuba: VÍDEO mostra veículos militares e soldados posicionados na Praça da Revolução em Havana · [https://g1.globo.com/mundo/noticia/2026/12/31/veiculos-militares-armados-e-soldados-sao-posicionados-na-capital-de-cuba.ghtml](https://g1.globo.com/mundo/noticia/2026/12/31/veiculos-militares-armados-e-soldados-sao-posicionados-na-capital-de-cuba.ghtml)
+ 6. EUA não têm indícios de que Cuba esteja desenvolvendo mísseis citados por Trump, diz agência · [https://g1.globo.com/mundo/noticia/2026/12/31/inteligencia-eua-nao-tem-indicios-cuba-desenvolvendo-misseis-diz-agencia.ghtml](https://g1.globo.com/mundo/noticia/2026/12/31/inteligencia-eua-nao-tem-indicios-cuba-desenvolvendo-misseis-diz-agencia.ghtml)
+ 7. Tesla mostra robôs Optimus jogando futebol com movimentos que lembram os humanos · [https://exame.com/inteligencia-artificial/tesla-mostra-robos-optimus-jogando-futebol-com-movimentos-que-lembram-os-humanos/](https://exame.com/inteligencia-artificial/tesla-mostra-robos-optimus-jogando-futebol-com-movimentos-que-lembram-os-humanos/)
+ 8. Ações de bancos encerram sequência recorde de quedas — a história aponta próximo passo inesperado · [https://exame.com/carreira/acoes-de-bancos-encerram-sequencia-recorde-de-quedas-a-historia-aponta-proximo-passo-inesperado/](https://exame.com/carreira/acoes-de-bancos-encerram-sequencia-recorde-de-quedas-a-historia-aponta-proximo-passo-inesperado/)
+ 9. Treinamento corporativo: 7 perguntas para fazer antes de contratar uma escola · [https://exame.com/blog-saint-paul/treinamento-corporativo-7-perguntas-para-fazer-antes-de-contratar-uma-escola/](https://exame.com/blog-saint-paul/treinamento-corporativo-7-perguntas-para-fazer-antes-de-contratar-uma-escola/)
+10. App da Caixa apresenta instabilidade no último dia de 2026 · [https://exame.com/invest/minhas-financas/app-da-caixa-apresenta-instabilidade-no-ultimo-dia-de-2026/](https://exame.com/invest/minhas-financas/app-da-caixa-apresenta-instabilidade-no-ultimo-dia-de-2026/)
 
 #### 📊 Google Trends (BR) — Top 10
 
@@ -54,28 +54,25 @@
 ### 🇺🇸 EUA — Tendências Gerais
 
 
-#### 📺 YouTube (US) — Top 7
+#### 📺 YouTube (US) — Top 4
 
- 1. Game So Horrible I Had to Yap About It · [https://youtube.com/watch?v=4Lkpgza2qpM](https://youtube.com/watch?v=4Lkpgza2qpM)
- 2. I GOT MY 700 ELO BACK · [https://youtube.com/watch?v=vru1jO4CM70](https://youtube.com/watch?v=vru1jO4CM70)
- 3. RIDICULOUS Blitz Chess World Championship · [https://youtube.com/watch?v=n4jMZCtSCz4](https://youtube.com/watch?v=n4jMZCtSCz4)
+ 1. I WILL BE GRAND MASTER ONE DAY · [https://youtube.com/watch?v=QWswztx6G6I](https://youtube.com/watch?v=QWswztx6G6I)
+ 2. CORTIS (코르티스) ‘상남자 (Boy In Luv)’ Dance Practice | 원곡 : BTS (방탄소년단) · [https://youtube.com/watch?v=cBWrXLhsWYs](https://youtube.com/watch?v=cBWrXLhsWYs)
+ 3. Jynxzi Chess Situation is Actually Crazy · [https://youtube.com/watch?v=ngLcM2Jh_fM](https://youtube.com/watch?v=ngLcM2Jh_fM)
  4. Exposing 7 HIDDEN SECRETS Inside Mobs Heads.. · [https://youtube.com/watch?v=7T-SGFkMT7g](https://youtube.com/watch?v=7T-SGFkMT7g)
- 5. New Ahsoka S2 TV Promo Leaked · [https://youtube.com/watch?v=JcnfeiQsoRo](https://youtube.com/watch?v=JcnfeiQsoRo)
- 6. JOY TO THE WORLD (Isaac Watts) Female Cover Classic Country Cha-Cha Dance | AWINmusic · [https://youtube.com/watch?v=uSMa6fEdwfE](https://youtube.com/watch?v=uSMa6fEdwfE)
- 7. HUGE NEW AHSOKA TEASER JUST LEAKED... IT LOOKS GREAT. · [https://youtube.com/watch?v=xNm7FoSr670](https://youtube.com/watch?v=xNm7FoSr670)
 
 #### 📰 Notícias (US) — Top 10
 
- 1. Scott Jennings: Cuba operation 'is clearly Marco Rubio's portfolio' · [https://thehill.com/homenews/administration/6308398-rubio-cuba-strikes-gop-race/](https://thehill.com/homenews/administration/6308398-rubio-cuba-strikes-gop-race/)
- 2. Waltz homes in on Cuba's drone supply · [https://thehill.com/newsletters/1230-report/6308381-trump-waltz-defend-cuba-strikes/](https://thehill.com/newsletters/1230-report/6308381-trump-waltz-defend-cuba-strikes/)
- 3. Measles cases approaching 10,000 for 2026 · [https://thehill.com/policy/healthcare/6308378-us-measles-cases-near-10000/](https://thehill.com/policy/healthcare/6308378-us-measles-cases-near-10000/)
- 4. Greetings from Iraq's central marshes, where water is returning after drought · [https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought](https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought)
- 5. Hacker steals Google's powerful AI code, feds search for attacker · [https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker](https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker)
- 6. 27 ways to change your life in 2027 · [https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027](https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027)
- 7. Trump and Putin discuss final steps of fragile holiday truce · [https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire](https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire)
- 8. Snap joins Meta in striking historic social media settlement over child safety · [https://www.axios.com/2026/12/30/snap-meta-social-media-settlement](https://www.axios.com/2026/12/30/snap-meta-social-media-settlement)
- 9. How a new federal program could give you $1K in 2027 · [https://thehill.com/business/6308362-savers-match-program-internal-revenue-service/](https://thehill.com/business/6308362-savers-match-program-internal-revenue-service/)
-10. Commercial flights to and from Cuba resume · [https://thehill.com/policy/transportation/6308355-cuba-commercial-flights-faa/](https://thehill.com/policy/transportation/6308355-cuba-commercial-flights-faa/)
+ 1. Centcom announces nearly $475M in Iranian cryptocurrency seizures in 2026 · [https://thehill.com/policy/defense/6310450-centcom-seized-iranian-crypto-assets/](https://thehill.com/policy/defense/6310450-centcom-seized-iranian-crypto-assets/)
+ 2. Trump signed 175 bills into law this week. Here are 7 that matter · [https://thehill.com/homenews/administration/6310291-trump-signs-laws-end-congress/](https://thehill.com/homenews/administration/6310291-trump-signs-laws-end-congress/)
+ 3. 2026 was the year that AI became impossible to ignore · [https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai](https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai)
+ 4. In Greece, efforts grow to revive the craft of traditional wooden boat-building · [https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing](https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing)
+ 5. Trump signs law extending search for answers in hundreds of civil rights cold cases · [https://www.axios.com/2026/12/31/civil-rights-cold-cases-shutdown-trump](https://www.axios.com/2026/12/31/civil-rights-cold-cases-shutdown-trump)
+ 6. Trump's money ban on Somalia, a U.S. partner, goes further than limits on North Korea · [https://www.axios.com/2026/12/31/trump-somalia-money-bans-executive-order](https://www.axios.com/2026/12/31/trump-somalia-money-bans-executive-order)
+ 7. Trump to Axios: "We haven't made a decision" on new Iran strikes · [https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision](https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision)
+ 8. Hassett calls Trump’s economic opinions 'interesting' after president labels Fed a US enemy · [https://thehill.com/homenews/administration/6310210-hassett-calls-trumps-economic-opinions-interesting-fed-us-enemy/](https://thehill.com/homenews/administration/6310210-hassett-calls-trumps-economic-opinions-interesting-fed-us-enemy/)
+ 9. Oklahoma attorney general seeks unredacted Epstein files, cites at least 4 potential victims · [https://thehill.com/homenews/state-watch/6310285-oklahoma-attorney-general-epstein-victims/](https://thehill.com/homenews/state-watch/6310285-oklahoma-attorney-general-epstein-victims/)
+10. Tucker Carlson blasts Hegseth over alleged push for renewed Iran strikes · [https://thehill.com/policy/defense/6310205-carlson-attacks-hegseth-iran-strikes/](https://thehill.com/policy/defense/6310205-carlson-attacks-hegseth-iran-strikes/)
 
 #### 📊 Google Trends (US) — Top 10
 
@@ -97,12 +94,13 @@
 
 | # | Título | Subtema | Por que está em alta |
 |---|--------|---------|----------------------|
-| 1 🟠 🎬 | **Economia** | Dólar e seu impacto na vida dos imigrantes | O valor do dólar está oscilando entre R$ 5,67 e R$ 5,70, afetando diretamente a remessa de dinheiro para o Brasil. |
-| 2 🟡 🎬 | **Inteligência Artificial** | Como a IA está mudando o mercado de trabalho | Empresas estão adotando IA para otimizar processos, e espera-se que, em 2027, máquinas superem a inteligência humana. |
-| 3 🟡 🎬 | **Direito & Legal** | Política de imigração e suas consequências | A política de Trump em relação a Cuba e América Latina está ganhando destaque, especialmente com a influência de Marco R |
-| 4 🟡 🎬 | **Viagem** | Copa do Mundo 2026 e turismo | A Copa do Mundo 2026 está se aproximando e há um aumento no interesse por turismo relacionado ao evento. |
-| 5 🟡 🎬 | **Negócios & Dinheiro** | Empreendedorismo e IA | Startups estão usando IA para inovar em vários setores, criando novas oportunidades de negócio. |
-| 6 🟢 🎯 | **Família** | Desafios da vida familiar nos EUA | Histórias de famílias e seus desafios estão em alta nas mídias sociais, refletindo a realidade de muitos brasileiros imi |
-| 7 🟢 🎬 | **Economia** | Dívida pública e seu impacto | A dívida pública do Brasil está atingindo níveis alarmantes, o que pode afetar a economia e a remessa de dinheiro. |
-| 8 🟢 🎬 | **Tecnologia** | Cibersegurança e IA | Com o aumento dos ataques cibernéticos, a segurança digital está se tornando uma preocupação crescente. |
-| 9 🟢 ⚡ | **Entretenimento** | Humor sobre a vida nos EUA | O humor relacionado à vida nos EUA está se tornando cada vez mais popular entre brasileiros nas redes sociais. |
+| 1 🟠 🎬 | **trabalho** | home office e desafios na vida americana | Com a crescente adoção do trabalho remoto nos EUA, muitos brasileiros enfrentam desafios únicos de adaptação nessa nova  |
+| 2 🟠 🎬 | **inteligência artificial** | como usar IA para impulsionar carreiras | O uso da inteligência artificial está crescendo rapidamente, e muitas indústrias estão buscando profissionais que saibam |
+| 3 🟡 🎬 | **negócios** | abrindo um negócio nos EUA | Muitos brasileiros têm se interessado em empreendedorismo nos EUA, especialmente após a pandemia. |
+| 4 🟡 🎬 | **finanças** | como gerenciar finanças pessoais nos EUA | Com a inflação e mudanças econômicas, a gestão financeira se tornou uma preocupação crescente. |
+| 5 🟡 ⚡ | **entretenimento** | memes sobre vida nos EUA | Os memes continuam a ser uma forma popular de expressão e entretenimento nas redes sociais. |
+| 6 🟡 🎬 | **economia** | impacto da inflação nos salários nos EUA | Com o aumento constante da inflação, muitos trabalhadores estão sentindo o impacto em seus salários e poder de compra. |
+| 7 🟡 🎬 | **tecnologia** | novas ferramentas de IA para o dia a dia | As novas ferramentas de IA estão sendo lançadas rapidamente e tornam-se essenciais para o trabalho e a vida cotidiana. |
+| 8 🟡 🎬 | **viagem** | dicas de viagem para brasileiros nos EUA | A temporada de viagens está se aproximando e muitos brasileiros querem explorar os EUA. |
+| 9 🟠 🎬 | **direito & legal** | mudanças nas leis de imigração | Recentes alterações nas políticas de imigração têm gerado grande preocupação entre os imigrantes. |
+| 10 🟡 🎬 | **lifestyle** | rotina de brasileiros nos EUA | A vida de imigrantes brasileiros é repleta de desafios e curiosidades. |

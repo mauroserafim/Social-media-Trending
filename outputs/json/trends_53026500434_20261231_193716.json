@@ -1,0 +1,961 @@
+{
+  "generated_at": "2026-12-31T19:37:16.256459",
+  "run_id": "53026500434",
+  "summary": {
+    "total_br": 30,
+    "total_us": 24,
+    "br_us_connections": 9,
+    "cross_platform_topics": 15,
+    "niche_ideas": 10
+  },
+  "sections_br": [
+    {
+      "platform": "youtube",
+      "region": "BR",
+      "label": "YouTube (BR)",
+      "trends": [
+        {
+          "title": "A CONTINUAÇÃO QUE O BRASIL PEDIU | RESENHA 085 VOLUME 2 AO VIVO",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=4YuKuQdcGNg",
+          "score": 4.21,
+          "region": "BR",
+          "views": 1452074
+        },
+        {
+          "title": "COLAMOS NA PROVA PRA PASSAR DE ANO! | Finals Week",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=vAc0Wr9E8Hw",
+          "score": 2.56,
+          "region": "BR",
+          "views": 501824
+        },
+        {
+          "title": "Sobrevivemos 5 NOITES PRESOS na PIZZARIA 😱🍕 | Filme Animado",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=A_WGEDHnPxo",
+          "score": 1.94,
+          "region": "BR",
+          "views": 372936
+        },
+        {
+          "title": "Zé Neto e Cristiano - TE AMO (15 Anos - Ao Vivo em Brasília)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=JJNluojrr8g",
+          "score": 1.83,
+          "region": "BR",
+          "views": 331768
+        },
+        {
+          "title": "Alphaville - Forever Young (Lyrics)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=q-bc-OZne-4",
+          "score": 0.85,
+          "region": "BR",
+          "views": 194338
+        },
+        {
+          "title": "Trailer de \"O Senhor dos Anéis: A Caçada por Gollum\" | Análise e Expectativas para o Filme",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=IthxLYu9SnA",
+          "score": 0.7,
+          "region": "BR",
+          "views": 223805
+        },
+        {
+          "title": "RESENHA DOS AMIGOS 081 - A MAIOR RESENHA DO NORDESTE AO VIVO",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=SA0vhSgSq2E",
+          "score": 0.37,
+          "region": "BR",
+          "views": 69622
+        },
+        {
+          "title": "Quinta feira 31 de Dezembro - Izael Lopes | Bom dia Deus 🙏🏻",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=fovBprd5b5M",
+          "score": 0.36,
+          "region": "BR",
+          "views": 52754
+        },
+        {
+          "title": "Resenha 021 (feat. Dlima7, Camila Miranda, Sofia Reis, Iguzin, Du Love, Manim Vaqueiro,...",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=46VCGeymvy8",
+          "score": 0.32,
+          "region": "BR",
+          "views": 44785
+        },
+        {
+          "title": "Homem de Ferro, Injustice 3, Destino, KOTOR, Veronica, Bioshock Remake, KH, Witcher 4, Ananta...",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=6AJb7VcZEUI",
+          "score": 0.32,
+          "region": "BR",
+          "views": 70287
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "BR",
+      "label": "Notícias (BR)",
+      "trends": [
+        {
+          "title": "De volta ao passado: 37 voos vão decolar em 2027 e pousar em 2026; entenda",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/de-volta-ao-passado-37-voos-vao-decolar-em-2027-e-pousar-em-2026-entenda/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Busca pela imortalidade e um acidente que mudou a história: a curiosa origem dos fogos de artifício",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/31/busca-pela-imortalidade-deu-origem-aos-fogos-de-artificio.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Israel investiga oficiais do Exército por suposto uso de palestinos como escudos humanos em Gaza",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/31/israel-investiga-oficiais-exercito-palestinos-escudos-humanos-gaza.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "'Viagem no tempo': 37 voos vão decolar em 2027 e pousar em 2026; entenda",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/31/viagem-no-tempo-37-voos-vao-decolar-em-2027-e-pousar-em-2026-entenda.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "EUA x Cuba: VÍDEO mostra veículos militares e soldados posicionados na Praça da Revolução em Havana",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/31/veiculos-militares-armados-e-soldados-sao-posicionados-na-capital-de-cuba.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "EUA não têm indícios de que Cuba esteja desenvolvendo mísseis citados por Trump, diz agência",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/31/inteligencia-eua-nao-tem-indicios-cuba-desenvolvendo-misseis-diz-agencia.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Tesla mostra robôs Optimus jogando futebol com movimentos que lembram os humanos",
+          "source": "news:Exame",
+          "url": "https://exame.com/inteligencia-artificial/tesla-mostra-robos-optimus-jogando-futebol-com-movimentos-que-lembram-os-humanos/",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Ações de bancos encerram sequência recorde de quedas — a história aponta próximo passo inesperado",
+          "source": "news:Exame",
+          "url": "https://exame.com/carreira/acoes-de-bancos-encerram-sequencia-recorde-de-quedas-a-historia-aponta-proximo-passo-inesperado/",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Treinamento corporativo: 7 perguntas para fazer antes de contratar uma escola",
+          "source": "news:Exame",
+          "url": "https://exame.com/blog-saint-paul/treinamento-corporativo-7-perguntas-para-fazer-antes-de-contratar-uma-escola/",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "App da Caixa apresenta instabilidade no último dia de 2026",
+          "source": "news:Exame",
+          "url": "https://exame.com/invest/minhas-financas/app-da-caixa-apresenta-instabilidade-no-ultimo-dia-de-2026/",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "BR",
+      "label": "Google Trends (BR)",
+      "trends": [
+        {
+          "title": "dólar hoje",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=dólar hoje&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "visto americano",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visto americano&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imigração EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imigração EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "brasileiro nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=brasileiro nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "green card",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=green card&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "abrir empresa nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=abrir empresa nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "quanto custa viajar para os EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=quanto custa viajar para os EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "inteligência artificial 2025",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=inteligência artificial 2025&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imposto nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imposto nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "saúde nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=saúde nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "sections_us": [
+    {
+      "platform": "youtube",
+      "region": "US",
+      "label": "YouTube (US)",
+      "trends": [
+        {
+          "title": "I WILL BE GRAND MASTER ONE DAY",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=QWswztx6G6I",
+          "score": 8.42,
+          "region": "US",
+          "views": 1351567
+        },
+        {
+          "title": "CORTIS (코르티스) ‘상남자 (Boy In Luv)’ Dance Practice | 원곡 : BTS (방탄소년단)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=cBWrXLhsWYs",
+          "score": 7.97,
+          "region": "US",
+          "views": 1306380
+        },
+        {
+          "title": "Jynxzi Chess Situation is Actually Crazy",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=ngLcM2Jh_fM",
+          "score": 4.58,
+          "region": "US",
+          "views": 153788
+        },
+        {
+          "title": "Exposing 7 HIDDEN SECRETS Inside Mobs Heads..",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=7T-SGFkMT7g",
+          "score": 2.75,
+          "region": "US",
+          "views": 612412
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "US",
+      "label": "Notícias (US)",
+      "trends": [
+        {
+          "title": "Centcom announces nearly $475M in Iranian cryptocurrency seizures in 2026",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/policy/defense/6310450-centcom-seized-iranian-crypto-assets/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Trump signed 175 bills into law this week. Here are 7 that matter",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/administration/6310291-trump-signs-laws-end-congress/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "2026 was the year that AI became impossible to ignore",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Trump signs law extending search for answers in hundreds of civil rights cold cases",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/31/civil-rights-cold-cases-shutdown-trump",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Trump's money ban on Somalia, a U.S. partner, goes further than limits on North Korea",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/31/trump-somalia-money-bans-executive-order",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Hassett calls Trump’s economic opinions 'interesting' after president labels Fed a US enemy",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/administration/6310210-hassett-calls-trumps-economic-opinions-interesting-fed-us-enemy/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Oklahoma attorney general seeks unredacted Epstein files, cites at least 4 potential victims",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/state-watch/6310285-oklahoma-attorney-general-epstein-victims/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Tucker Carlson blasts Hegseth over alleged push for renewed Iran strikes",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/policy/defense/6310205-carlson-attacks-hegseth-iran-strikes/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "US",
+      "label": "Google Trends (US)",
+      "trends": [
+        {
+          "title": "minimum wage",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=minimum wage&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "cost of living",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=cost of living&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "visa application",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visa application&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "AI automation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=AI automation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "viral trends",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=viral trends&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "moving to USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=moving to USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "start a business USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=start a business USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "passive income ideas",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=passive income ideas&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "immigration USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=immigration USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "deportation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=deportation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "br_us_connections": [
+    {
+      "topic": "trump",
+      "count": 26,
+      "score": 36.67,
+      "sample_titles": [
+        "Quem é Marco Rubio, o arquiteto do cerco de Trump a Cuba",
+        "\"Hoje é Cuba, amanhã Trump pode olhar para a Base das Lages\"",
+        "Trump define representante oficial para a posse de Lula em Brasília",
+        "Judge calls out Trump admin's baffling 'mistake' about jailed cancer patient",
+        "Illegal migrants wait out Trump’s presidency by flooding obscure court with just 19 judges and 325,000 cases"
+      ]
+    },
+    {
+      "topic": "shows",
+      "count": 3,
+      "score": 66.67,
+      "sample_titles": [
+        "Réveillon na praia: veja como proteger seu celular durante os shows da virada",
+        "Bon Jovi, U2, Sandy e Junior e mais: Os shows confirmados para 2027 no Brasil",
+        "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows"
+      ]
+    },
+    {
+      "topic": "china",
+      "count": 3,
+      "score": 53.33,
+      "sample_titles": [
+        "EUA investigam advogada suspeita de seduzir diplomatas em operação de espionagem a serviço da China, diz New York Times",
+        "U.S. and China agree to extend their trade truce for 6 months",
+        "Jeffries won’t commit to China select panel in new Congress"
+      ]
+    },
+    {
+      "topic": "start",
+      "count": 3,
+      "score": 30.07,
+      "sample_titles": [
+        "🔥🌴 REGGAE REMIX INTERNACIONAL 2027 | MELÔ DE LUCY | LINDO REGGAE | Fresh Start 🎶💚",
+        "DC planning meeting on Trump projects gets off to contentious start",
+        "start a business USA"
+      ]
+    },
+    {
+      "topic": "online",
+      "count": 3,
+      "score": 20.0,
+      "sample_titles": [
+        "Código dos modelos Gemini da Google roubado durante o Natal. Suposta fuga dos “pesos” online terá sido um embuste",
+        "como ganhar dinheiro online",
+        "how to learn online"
+      ]
+    },
+    {
+      "topic": "ranking",
+      "count": 2,
+      "score": 60.0,
+      "sample_titles": [
+        "Duas praias brasileiras estão entre as 50 melhores do mundo; veja ranking",
+        "Ranking nine players who would have been free agents this offseason: Jesús Luzardo, Garrett Crochet and more"
+      ]
+    },
+    {
+      "topic": "avalanche",
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Avalanche na Caxemira indiana deixa ao menos 65 mortos e 60 desaparecidos",
+        "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir"
+      ]
+    },
+    {
+      "topic": "animal",
+      "count": 2,
+      "score": 40.0,
+      "sample_titles": [
+        "Jacaré de 2 metros é resgatado dentro do campus do Ifap em Macapá; é o 2º animal em 17 dias",
+        "A tiny shrew, a spotted cat and 2026's other animal discoveries"
+      ]
+    },
+    {
+      "topic": "fresh",
+      "count": 2,
+      "score": 30.1,
+      "sample_titles": [
+        "🔥🌴 REGGAE REMIX INTERNACIONAL 2027 | MELÔ DE LUCY | LINDO REGGAE | Fresh Start 🎶💚",
+        "Trump meets with national security team to weigh fresh strikes on Iran"
+      ]
+    }
+  ],
+  "cross_platform": [
+    {
+      "topic": "start",
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "count": 3,
+      "score": 30.07,
+      "sample_titles": [
+        "🔥🌴 REGGAE REMIX INTERNACIONAL 2027 | MELÔ DE LUCY | LINDO REGGAE | Fresh Start 🎶💚",
+        "DC planning meeting on Trump projects gets off to contentious start",
+        "start a business USA"
+      ]
+    },
+    {
+      "topic": "brasil",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 58.25,
+      "sample_titles": [
+        "A CONTINUAÇÃO QUE O BRASIL PEDIU | RESENHA 085 VOLUME 2 AO VIVO",
+        "Marinho: cenário externo e tarifaço dos EUA afetaram emprego no Brasil",
+        "Manhã no mercado: Ata do Fed concentra atenções no último pregão do ano no Brasil",
+        "Split payment: alvo de críticas no Brasil, sistema semelhante já funciona em outros países; veja exemplos",
+        "De novas picapes a SUVs híbridos: veja mais de 30 carros confirmados para o Brasil em 2027"
+      ]
+    },
+    {
+      "topic": "trabalho",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Por que o Brasil está dando trabalho para a inteligência artificial",
+        "trabalho home office"
+      ]
+    },
+    {
+      "topic": "maior",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 44.07,
+      "sample_titles": [
+        "RESENHA DOS AMIGOS 081 - A MAIOR RESENHA DO NORDESTE AO VIVO",
+        "Aeroporto do Galeão registra em dezembro o maior volume mensal de cargas desde 2014",
+        "Ajuda do petróleo não muda trajetória da dívida, e economistas cobram ajuste maior",
+        "MEI terá contribuição mensal maior em 2027; veja os novos valores",
+        "Britânico Tyson Fury é o boxeador com maior faturamento em 2026: R$ 697 milhões"
+      ]
+    },
+    {
+      "topic": "homem",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.16,
+      "sample_titles": [
+        "Homem de Ferro, Injustice 3, Destino, KOTOR, Veronica, Bioshock Remake, KH, Witcher 4, Ananta...",
+        "“Homem Marlboro”, Peter Walker morre aos 99 anos"
+      ]
+    },
+    {
+      "topic": "costa",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.07,
+      "sample_titles": [
+        "TE AMO DE VERDADE - SERESTÃO DE VERÃO LUAN COSTA",
+        "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil"
+      ]
+    },
+    {
+      "topic": "inteligência",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 33.33,
+      "sample_titles": [
+        "Por que o Brasil está dando trabalho para a inteligência artificial",
+        "inteligência artificial 2025",
+        "como usar inteligência artificial"
+      ]
+    },
+    {
+      "topic": "artificial",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 33.33,
+      "sample_titles": [
+        "Por que o Brasil está dando trabalho para a inteligência artificial",
+        "inteligência artificial 2025",
+        "como usar inteligência artificial"
+      ]
+    },
+    {
+      "topic": "inteligência artificial",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 33.33,
+      "sample_titles": [
+        "Por que o Brasil está dando trabalho para a inteligência artificial",
+        "inteligência artificial 2025",
+        "como usar inteligência artificial"
+      ]
+    },
+    {
+      "topic": "novas",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 30.11,
+      "sample_titles": [
+        "HEITOR SANTOS 2027 - MÚSICAS NOVAS PRA PAREDÃO E PARA TOMAR UMA (SÓ PEDRADA)",
+        "De novas picapes a SUVs híbridos: veja mais de 30 carros confirmados para o Brasil em 2027"
+      ]
+    },
+    {
+      "topic": "fresh",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 30.1,
+      "sample_titles": [
+        "🔥🌴 REGGAE REMIX INTERNACIONAL 2027 | MELÔ DE LUCY | LINDO REGGAE | Fresh Start 🎶💚",
+        "Trump meets with national security team to weigh fresh strikes on Iran"
+      ]
+    },
+    {
+      "topic": "novo 2027",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 30.07,
+      "sample_titles": [
+        "FELIZ ANO NOVO 2027 🧨 Música De Feliz Ano Novo 2027 🎆 Adeus Ano Velho Feliz Ano Novo 2027 🥂🎉🎆",
+        "Ano Novo 2027: veja FOTOS e VÍDEOS das festas de réveillon pelo mundo"
+      ]
+    },
+    {
+      "topic": "dólar",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Dólar à vista cai e real se destaca de olho em ata do Fed e Ptax de fim de mês",
+        "dólar hoje"
+      ]
+    },
+    {
+      "topic": "estados unidos",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Sem luz e sem combustível, Cuba é mesmo uma ameaça aos Estados Unidos?",
+        "vida nos Estados Unidos"
+      ]
+    },
+    {
+      "topic": "estados",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Sem luz e sem combustível, Cuba é mesmo uma ameaça aos Estados Unidos?",
+        "vida nos Estados Unidos"
+      ]
+    }
+  ],
+  "niche_ideas": [
+    {
+      "main_topic": "trabalho",
+      "subtopic": "home office e desafios na vida americana",
+      "why_trending": "Com a crescente adoção do trabalho remoto nos EUA, muitos brasileiros enfrentam desafios únicos de adaptação nessa nova realidade.",
+      "niche_angle": "Explorar como brasileiros nos EUA estão lidando com o home office e as melhores práticas para manter a produtividade e o equilíbrio entre vida pessoal e profissional.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 7,
+      "source": "google_trends",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-31T19:37:16.246309"
+    },
+    {
+      "main_topic": "inteligência artificial",
+      "subtopic": "como usar IA para impulsionar carreiras",
+      "why_trending": "O uso da inteligência artificial está crescendo rapidamente, e muitas indústrias estão buscando profissionais que saibam utilizá-la em suas funções.",
+      "niche_angle": "Criar um guia prático para brasileiros nos EUA sobre como aprender e aplicar a IA em suas carreiras, destacando recursos e cursos disponíveis.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 6,
+      "source": "google_trends",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-31T19:37:16.246317"
+    },
+    {
+      "main_topic": "negócios",
+      "subtopic": "abrindo um negócio nos EUA",
+      "why_trending": "Muitos brasileiros têm se interessado em empreendedorismo nos EUA, especialmente após a pandemia.",
+      "niche_angle": "Oferecer um passo a passo realista sobre como abrir um negócio nos EUA, abordando burocracias, custos e oportunidades específicas para imigrantes.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "youtube",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "collected_at": "2026-12-31T19:37:16.246321"
+    },
+    {
+      "main_topic": "finanças",
+      "subtopic": "como gerenciar finanças pessoais nos EUA",
+      "why_trending": "Com a inflação e mudanças econômicas, a gestão financeira se tornou uma preocupação crescente.",
+      "niche_angle": "Discutir estratégias de gerenciamento financeiro para brasileiros que vivem nos EUA, incluindo dicas sobre economia e investimento.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 8,
+      "source": "news",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "collected_at": "2026-12-31T19:37:16.246324"
+    },
+    {
+      "main_topic": "entretenimento",
+      "subtopic": "memes sobre vida nos EUA",
+      "why_trending": "Os memes continuam a ser uma forma popular de expressão e entretenimento nas redes sociais.",
+      "niche_angle": "Criar uma série de vídeos curtos com memes que representam a vida cotidiana dos brasileiros nos EUA, promovendo identificação e humor.",
+      "video_format": "short",
+      "urgency": "medium",
+      "ease": 4,
+      "source": "reddit",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "tiktok",
+        "youtube"
+      ],
+      "collected_at": "2026-12-31T19:37:16.246327"
+    },
+    {
+      "main_topic": "economia",
+      "subtopic": "impacto da inflação nos salários nos EUA",
+      "why_trending": "Com o aumento constante da inflação, muitos trabalhadores estão sentindo o impacto em seus salários e poder de compra.",
+      "niche_angle": "Analisar como a inflação está afetando os salários dos imigrantes brasileiros nos EUA e dicas sobre como negociar salários.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 7,
+      "source": "news",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "collected_at": "2026-12-31T19:37:16.246330"
+    },
+    {
+      "main_topic": "tecnologia",
+      "subtopic": "novas ferramentas de IA para o dia a dia",
+      "why_trending": "As novas ferramentas de IA estão sendo lançadas rapidamente e tornam-se essenciais para o trabalho e a vida cotidiana.",
+      "niche_angle": "Explorar as melhores ferramentas de IA que podem facilitar a vida dos brasileiros nos EUA, incluindo demonstrações práticas.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "collected_at": "2026-12-31T19:37:16.246335"
+    },
+    {
+      "main_topic": "viagem",
+      "subtopic": "dicas de viagem para brasileiros nos EUA",
+      "why_trending": "A temporada de viagens está se aproximando e muitos brasileiros querem explorar os EUA.",
+      "niche_angle": "Criar um guia de viagem para brasileiros que desejam explorar os EUA, incluindo dicas sobre custos e experiências locais.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "collected_at": "2026-12-31T19:37:16.246341"
+    },
+    {
+      "main_topic": "direito & legal",
+      "subtopic": "mudanças nas leis de imigração",
+      "why_trending": "Recentes alterações nas políticas de imigração têm gerado grande preocupação entre os imigrantes.",
+      "niche_angle": "Informar os brasileiros sobre as mudanças nas leis de imigração e como isso pode afetá-los diretamente.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "collected_at": "2026-12-31T19:37:16.246347"
+    },
+    {
+      "main_topic": "lifestyle",
+      "subtopic": "rotina de brasileiros nos EUA",
+      "why_trending": "A vida de imigrantes brasileiros é repleta de desafios e curiosidades.",
+      "niche_angle": "Documentar um dia na vida de brasileiros nos EUA, mostrando suas rotinas e desafios diários.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "youtube",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "collected_at": "2026-12-31T19:37:16.246350"
+    }
+  ]
+}

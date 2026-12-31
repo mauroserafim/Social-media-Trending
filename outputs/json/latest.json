@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T19:09:38.624945",
-  "run_id": "52820131614",
+  "generated_at": "2026-12-31T19:37:16.256459",
+  "run_id": "53026500434",
   "summary": {
     "total_br": 30,
-    "total_us": 27,
-    "br_us_connections": 10,
+    "total_us": 24,
+    "br_us_connections": 9,
     "cross_platform_topics": 15,
-    "niche_ideas": 9
+    "niche_ideas": 10
   },
   "sections_br": [
     {
@@ -15,84 +15,84 @@
       "label": "YouTube (BR)",
       "trends": [
         {
-          "title": "SZA - Low (Official Video) ft. Travis Scott ",
-          "source": "youtube",
-          "url": "https://youtube.com/watch?v=4kdaKZnRtLQ",
-          "score": 7.89,
-          "region": "BR",
-          "views": 1634816
-        },
-        {
           "title": "A CONTINUAÇÃO QUE O BRASIL PEDIU | RESENHA 085 VOLUME 2 AO VIVO",
           "source": "youtube",
           "url": "https://youtube.com/watch?v=4YuKuQdcGNg",
-          "score": 4.41,
+          "score": 4.21,
           "region": "BR",
-          "views": 968054
+          "views": 1452074
         },
         {
-          "title": "A RIOT BUFFOU A NEEKO AD E CRIOU A CATAPA MAIS PERIGOSA DO MUNDO!",
+          "title": "COLAMOS NA PROVA PRA PASSAR DE ANO! | Finals Week",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=Nh0pmkqBpf0",
-          "score": 1.81,
+          "url": "https://youtube.com/watch?v=vAc0Wr9E8Hw",
+          "score": 2.56,
           "region": "BR",
-          "views": 67062
+          "views": 501824
         },
         {
-          "title": "ELENCO SAFADO - DUDU ROSA E FELUPE - PROD. AFONSO NO BEAT - VIDEO CLIP OFICIAL 2027",
+          "title": "Sobrevivemos 5 NOITES PRESOS na PIZZARIA 😱🍕 | Filme Animado",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=0YD-kpZM8qM",
-          "score": 1.04,
+          "url": "https://youtube.com/watch?v=A_WGEDHnPxo",
+          "score": 1.94,
           "region": "BR",
-          "views": 189401
+          "views": 372936
+        },
+        {
+          "title": "Zé Neto e Cristiano - TE AMO (15 Anos - Ao Vivo em Brasília)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=JJNluojrr8g",
+          "score": 1.83,
+          "region": "BR",
+          "views": 331768
+        },
+        {
+          "title": "Alphaville - Forever Young (Lyrics)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=q-bc-OZne-4",
+          "score": 0.85,
+          "region": "BR",
+          "views": 194338
         },
         {
           "title": "Trailer de \"O Senhor dos Anéis: A Caçada por Gollum\" | Análise e Expectativas para o Filme",
           "source": "youtube",
           "url": "https://youtube.com/watch?v=IthxLYu9SnA",
-          "score": 0.99,
+          "score": 0.7,
           "region": "BR",
-          "views": 178608
+          "views": 223805
         },
         {
-          "title": "O CAVALEIRO DOS SETE REINOS – ANÁLISE DO TRAILER DA 2ª TEMPORADA",
+          "title": "RESENHA DOS AMIGOS 081 - A MAIOR RESENHA DO NORDESTE AO VIVO",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=blvvjYvAx6A",
-          "score": 0.73,
+          "url": "https://youtube.com/watch?v=SA0vhSgSq2E",
+          "score": 0.37,
           "region": "BR",
-          "views": 159663
+          "views": 69622
+        },
+        {
+          "title": "Quinta feira 31 de Dezembro - Izael Lopes | Bom dia Deus 🙏🏻",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=fovBprd5b5M",
+          "score": 0.36,
+          "region": "BR",
+          "views": 52754
+        },
+        {
+          "title": "Resenha 021 (feat. Dlima7, Camila Miranda, Sofia Reis, Iguzin, Du Love, Manim Vaqueiro,...",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=46VCGeymvy8",
+          "score": 0.32,
+          "region": "BR",
+          "views": 44785
         },
         {
           "title": "Homem de Ferro, Injustice 3, Destino, KOTOR, Veronica, Bioshock Remake, KH, Witcher 4, Ananta...",
           "source": "youtube",
           "url": "https://youtube.com/watch?v=6AJb7VcZEUI",
-          "score": 0.66,
+          "score": 0.32,
           "region": "BR",
-          "views": 26981
-        },
-        {
-          "title": "Melhores Musicas 2026 🎼 Sertanejo 2026 Mais Tocadas 🎼 As Melhores Do Sertanejo Universitário",
-          "source": "youtube",
-          "url": "https://youtube.com/watch?v=EjNSmVuzr5E",
-          "score": 0.41,
-          "region": "BR",
-          "views": 101952
-        },
-        {
-          "title": "100 Louvores Que Trazem Paz Ao Seu Coração 🙏 Top Gospel 2026 | As Mais Tocadas para Acalmar a Alma",
-          "source": "youtube",
-          "url": "https://youtube.com/watch?v=feh3kDx1rPI",
-          "score": 0.38,
-          "region": "BR",
-          "views": 33789
-        },
-        {
-          "title": "PEDRO SAMPAIO, MC Marsha, MC Iguinho CT, Gordinho Bolado - BATE COXA (Letra/Lyrics)",
-          "source": "youtube",
-          "url": "https://youtube.com/watch?v=2RHwgJNngBI",
-          "score": 0.31,
-          "region": "BR",
-          "views": 160346
+          "views": 70287
         }
       ]
     },
@@ -102,82 +102,82 @@
       "label": "Notícias (BR)",
       "trends": [
         {
-          "title": "Família na Inglaterra é condenada por manter 84 cães em condições tão ruins que fizeram policial vomitar",
+          "title": "De volta ao passado: 37 voos vão decolar em 2027 e pousar em 2026; entenda",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/mundo/de-volta-ao-passado-37-voos-vao-decolar-em-2027-e-pousar-em-2026-entenda/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Busca pela imortalidade e um acidente que mudou a história: a curiosa origem dos fogos de artifício",
           "source": "news:G1 Mundo",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/30/familia-na-inglaterra-e-condenada-por-manter-84-caes-em-condicoes-tao-ruins-que-fizeram-policial-vomitar.ghtml",
-          "score": 100.0,
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/31/busca-pela-imortalidade-deu-origem-aos-fogos-de-artificio.ghtml",
+          "score": 80.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Como Marco Rubio, filho de imigrantes cubanos, influi na dura política de Trump na América Latina",
+          "title": "Israel investiga oficiais do Exército por suposto uso de palestinos como escudos humanos em Gaza",
           "source": "news:G1 Mundo",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/30/como-marco-rubio-filho-de-imigrantes-cubanos-influi-na-dura-politica-de-trump-na-america-latina.ghtml",
-          "score": 100.0,
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/31/israel-investiga-oficiais-exercito-palestinos-escudos-humanos-gaza.ghtml",
+          "score": 80.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Inteligência dos EUA avalia que regime cubano segue firme e sem risco de colapsar, diz TV",
+          "title": "'Viagem no tempo': 37 voos vão decolar em 2027 e pousar em 2026; entenda",
           "source": "news:G1 Mundo",
-          "url": "https://g1.globo.com/mundo/noticia/2026/12/30/inteligencia-dos-eua-avalia-que-regime-cubano-segue-fortalecido-apesar-de-um-ano-de-pressao-de-trump-diz-tv.ghtml",
-          "score": 100.0,
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/31/viagem-no-tempo-37-voos-vao-decolar-em-2027-e-pousar-em-2026-entenda.ghtml",
+          "score": 80.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Moraes nega redução da pena de Bolsonaro com base na Lei da Dosimetria",
-          "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/politica/moraes-nega-pedido-de-dosimetria-e-mantem-pena-de-bolsonaro-em-27-anos/",
-          "score": 100.0,
+          "title": "EUA x Cuba: VÍDEO mostra veículos militares e soldados posicionados na Praça da Revolução em Havana",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/31/veiculos-militares-armados-e-soldados-sao-posicionados-na-capital-de-cuba.ghtml",
+          "score": 80.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Dívida bruta sobe a 83,6% do PIB em novembro, maior nível desde 2021",
-          "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/economia/divida-bruta-sobe-a-836-do-pib-em-novembro-maior-nivel-desde-2021/",
-          "score": 100.0,
+          "title": "EUA não têm indícios de que Cuba esteja desenvolvendo mísseis citados por Trump, diz agência",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/31/inteligencia-eua-nao-tem-indicios-cuba-desenvolvendo-misseis-diz-agencia.ghtml",
+          "score": 80.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Houthis dizem ter atacado usina, dois portos e um aeroporto na Arábia Saudita",
-          "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/mundo/houthis-dizem-ter-atacado-usina-dois-portos-e-um-aeroporto-na-arabia-saudita/",
-          "score": 100.0,
+          "title": "Tesla mostra robôs Optimus jogando futebol com movimentos que lembram os humanos",
+          "source": "news:Exame",
+          "url": "https://exame.com/inteligencia-artificial/tesla-mostra-robos-optimus-jogando-futebol-com-movimentos-que-lembram-os-humanos/",
+          "score": 80.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Advogada chinesa seduzia diplomatas dos EUA a mando de Pequim, diz investigação",
-          "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/business/global/advogada-chinesa-seduzia-diplomatas-dos-eua-a-mando-de-pequim-diz-investigacao/",
-          "score": 100.0,
+          "title": "Ações de bancos encerram sequência recorde de quedas — a história aponta próximo passo inesperado",
+          "source": "news:Exame",
+          "url": "https://exame.com/carreira/acoes-de-bancos-encerram-sequencia-recorde-de-quedas-a-historia-aponta-proximo-passo-inesperado/",
+          "score": 80.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Onda de calor: como usar o ar-condicionado sem pesar na conta de luz?",
-          "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/consumo/onda-de-calor-como-usar-o-ar-condicionado-sem-pesar-na-conta-de-luz/",
-          "score": 100.0,
+          "title": "Treinamento corporativo: 7 perguntas para fazer antes de contratar uma escola",
+          "source": "news:Exame",
+          "url": "https://exame.com/blog-saint-paul/treinamento-corporativo-7-perguntas-para-fazer-antes-de-contratar-uma-escola/",
+          "score": 80.0,
           "region": "BR",
           "views": null
         },
         {
-          "title": "Dívida pública federal sobe 1,82% em novembro e atinge R$ 9,67 trilhões",
-          "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/economia/divida-publica-federal-sobe-182-em-novembro-e-atinge-r-967-trilhoes/",
-          "score": 100.0,
-          "region": "BR",
-          "views": null
-        },
-        {
-          "title": "SpaceX usou IA da Anthropic em segredo para treinar Grok, diz NYT",
-          "source": "news:InfoMoney",
-          "url": "https://www.infomoney.com.br/business/spacex-usou-ia-da-anthropic-em-segredo-para-treinar-grok-diz-nyt/",
-          "score": 100.0,
+          "title": "App da Caixa apresenta instabilidade no último dia de 2026",
+          "source": "news:Exame",
+          "url": "https://exame.com/invest/minhas-financas/app-da-caixa-apresenta-instabilidade-no-ultimo-dia-de-2026/",
+          "score": 80.0,
           "region": "BR",
           "views": null
         }
@@ -278,60 +278,36 @@
       "label": "YouTube (US)",
       "trends": [
         {
-          "title": "Game So Horrible I Had to Yap About It",
+          "title": "I WILL BE GRAND MASTER ONE DAY",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=4Lkpgza2qpM",
-          "score": 8.84,
+          "url": "https://youtube.com/watch?v=QWswztx6G6I",
+          "score": 8.42,
           "region": "US",
-          "views": 1832255
+          "views": 1351567
         },
         {
-          "title": "I GOT MY 700 ELO BACK",
+          "title": "CORTIS (코르티스) ‘상남자 (Boy In Luv)’ Dance Practice | 원곡 : BTS (방탄소년단)",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=vru1jO4CM70",
-          "score": 8.11,
+          "url": "https://youtube.com/watch?v=cBWrXLhsWYs",
+          "score": 7.97,
           "region": "US",
-          "views": 1217070
+          "views": 1306380
         },
         {
-          "title": "RIDICULOUS Blitz Chess World Championship",
+          "title": "Jynxzi Chess Situation is Actually Crazy",
           "source": "youtube",
-          "url": "https://youtube.com/watch?v=n4jMZCtSCz4",
-          "score": 5.09,
+          "url": "https://youtube.com/watch?v=ngLcM2Jh_fM",
+          "score": 4.58,
           "region": "US",
-          "views": 1005621
+          "views": 153788
         },
         {
           "title": "Exposing 7 HIDDEN SECRETS Inside Mobs Heads..",
           "source": "youtube",
           "url": "https://youtube.com/watch?v=7T-SGFkMT7g",
-          "score": 3.9,
+          "score": 2.75,
           "region": "US",
-          "views": 154880
-        },
-        {
-          "title": "New Ahsoka S2 TV Promo Leaked",
-          "source": "youtube",
-          "url": "https://youtube.com/watch?v=JcnfeiQsoRo",
-          "score": 2.15,
-          "region": "US",
-          "views": 309172
-        },
-        {
-          "title": "JOY TO THE WORLD (Isaac Watts) Female Cover Classic Country Cha-Cha Dance | AWINmusic",
-          "source": "youtube",
-          "url": "https://youtube.com/watch?v=uSMa6fEdwfE",
-          "score": 1.44,
-          "region": "US",
-          "views": 1255328
-        },
-        {
-          "title": "HUGE NEW AHSOKA TEASER JUST LEAKED... IT LOOKS GREAT.",
-          "source": "youtube",
-          "url": "https://youtube.com/watch?v=xNm7FoSr670",
-          "score": 0.7,
-          "region": "US",
-          "views": 98568
+          "views": 612412
         }
       ]
     },
@@ -341,81 +317,81 @@
       "label": "Notícias (US)",
       "trends": [
         {
-          "title": "Scott Jennings: Cuba operation 'is clearly Marco Rubio's portfolio'",
+          "title": "Centcom announces nearly $475M in Iranian cryptocurrency seizures in 2026",
           "source": "news:The Hill",
-          "url": "https://thehill.com/homenews/administration/6308398-rubio-cuba-strikes-gop-race/",
+          "url": "https://thehill.com/policy/defense/6310450-centcom-seized-iranian-crypto-assets/",
           "score": 100.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Waltz homes in on Cuba's drone supply",
+          "title": "Trump signed 175 bills into law this week. Here are 7 that matter",
           "source": "news:The Hill",
-          "url": "https://thehill.com/newsletters/1230-report/6308381-trump-waltz-defend-cuba-strikes/",
+          "url": "https://thehill.com/homenews/administration/6310291-trump-signs-laws-end-congress/",
           "score": 100.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Measles cases approaching 10,000 for 2026",
-          "source": "news:The Hill",
-          "url": "https://thehill.com/policy/healthcare/6308378-us-measles-cases-near-10000/",
-          "score": 100.0,
-          "region": "US",
-          "views": null
-        },
-        {
-          "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+          "title": "2026 was the year that AI became impossible to ignore",
           "source": "news:NPR News",
-          "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+          "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
           "source": "news:NPR News",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+          "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "27 ways to change your life in 2027",
-          "source": "news:NPR News",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027",
-          "score": 80.0,
-          "region": "US",
-          "views": null
-        },
-        {
-          "title": "Trump and Putin discuss final steps of fragile holiday truce",
+          "title": "Trump signs law extending search for answers in hundreds of civil rights cold cases",
           "source": "news:Axios",
-          "url": "https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire",
+          "url": "https://www.axios.com/2026/12/31/civil-rights-cold-cases-shutdown-trump",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Snap joins Meta in striking historic social media settlement over child safety",
+          "title": "Trump's money ban on Somalia, a U.S. partner, goes further than limits on North Korea",
           "source": "news:Axios",
-          "url": "https://www.axios.com/2026/12/30/snap-meta-social-media-settlement",
+          "url": "https://www.axios.com/2026/12/31/trump-somalia-money-bans-executive-order",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "How a new federal program could give you $1K in 2027",
-          "source": "news:The Hill",
-          "url": "https://thehill.com/business/6308362-savers-match-program-internal-revenue-service/",
+          "title": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
           "score": 80.0,
           "region": "US",
           "views": null
         },
         {
-          "title": "Commercial flights to and from Cuba resume",
+          "title": "Hassett calls Trump’s economic opinions 'interesting' after president labels Fed a US enemy",
           "source": "news:The Hill",
-          "url": "https://thehill.com/policy/transportation/6308355-cuba-commercial-flights-faa/",
+          "url": "https://thehill.com/homenews/administration/6310210-hassett-calls-trumps-economic-opinions-interesting-fed-us-enemy/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Oklahoma attorney general seeks unredacted Epstein files, cites at least 4 potential victims",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/state-watch/6310285-oklahoma-attorney-general-epstein-victims/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Tucker Carlson blasts Hegseth over alleged push for renewed Iran strikes",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/policy/defense/6310205-carlson-attacks-hegseth-iran-strikes/",
           "score": 80.0,
           "region": "US",
           "views": null
@@ -513,74 +489,44 @@
   "br_us_connections": [
     {
       "topic": "trump",
-      "count": 21,
-      "score": 46.67,
+      "count": 26,
+      "score": 36.67,
       "sample_titles": [
         "Quem é Marco Rubio, o arquiteto do cerco de Trump a Cuba",
-        "\"Trump tem o guião, mas falta-lhe o ator principal\"",
-        "Por que especialistas questionam a \"ameaça de Cuba\" alegada por Trump",
-        "Trump, Officials Give Variety Of Reasons To Justify Cuban Airstrikes, From Drones To Monroe Doctrine",
-        "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects"
+        "\"Hoje é Cuba, amanhã Trump pode olhar para a Base das Lages\"",
+        "Trump define representante oficial para a posse de Lula em Brasília",
+        "Judge calls out Trump admin's baffling 'mistake' about jailed cancer patient",
+        "Illegal migrants wait out Trump’s presidency by flooding obscure court with just 19 judges and 325,000 cases"
       ]
     },
     {
-      "topic": "marco rubio",
+      "topic": "shows",
       "count": 3,
-      "score": 80.0,
+      "score": 66.67,
       "sample_titles": [
-        "Quem é Marco Rubio, o arquiteto do cerco de Trump a Cuba",
-        "Como Marco Rubio, filho de imigrantes cubanos, influi na dura política de Trump na América Latina",
-        "Scott Jennings: Cuba operation 'is clearly Marco Rubio's portfolio'"
+        "Réveillon na praia: veja como proteger seu celular durante os shows da virada",
+        "Bon Jovi, U2, Sandy e Junior e mais: Os shows confirmados para 2027 no Brasil",
+        "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows"
       ]
     },
     {
-      "topic": "rubio",
+      "topic": "china",
       "count": 3,
-      "score": 80.0,
+      "score": 53.33,
       "sample_titles": [
-        "Quem é Marco Rubio, o arquiteto do cerco de Trump a Cuba",
-        "Como Marco Rubio, filho de imigrantes cubanos, influi na dura política de Trump na América Latina",
-        "Scott Jennings: Cuba operation 'is clearly Marco Rubio's portfolio'"
+        "EUA investigam advogada suspeita de seduzir diplomatas em operação de espionagem a serviço da China, diz New York Times",
+        "U.S. and China agree to extend their trade truce for 6 months",
+        "Jeffries won’t commit to China select panel in new Congress"
       ]
     },
     {
-      "topic": "marco",
+      "topic": "start",
       "count": 3,
-      "score": 80.0,
+      "score": 30.07,
       "sample_titles": [
-        "Quem é Marco Rubio, o arquiteto do cerco de Trump a Cuba",
-        "Como Marco Rubio, filho de imigrantes cubanos, influi na dura política de Trump na América Latina",
-        "Scott Jennings: Cuba operation 'is clearly Marco Rubio's portfolio'"
-      ]
-    },
-    {
-      "topic": "federal",
-      "count": 3,
-      "score": 73.33,
-      "sample_titles": [
-        "Dívida pública federal sobe 1,82% em novembro e atinge R$ 9,67 trilhões",
-        "Federal Judge Certifies Class Action Lawsuit Against ICE Over Its Warrantless Arrests",
-        "How a new federal program could give you $1K in 2027"
-      ]
-    },
-    {
-      "topic": "regime",
-      "count": 3,
-      "score": 60.0,
-      "sample_titles": [
-        "Saiba quem são os nomes mais influentes do regime de Cuba",
-        "Inteligência dos EUA avalia que regime cubano segue firme e sem risco de colapsar, diz TV",
-        "GOP Rep. Salazar: The Cuban Regime Is the 'Ayatollahs of the Caribbean'"
-      ]
-    },
-    {
-      "topic": "drones",
-      "count": 3,
-      "score": 50.0,
-      "sample_titles": [
-        "Presidente de Cuba diz que drones mostrados em fotos pelos EUA não representavam 'nenhuma ameaça'",
-        "Ataque com drones ucranianos mata 15 pessoas na região fronteiriça russa de Kursk",
-        "Trump, Officials Give Variety Of Reasons To Justify Cuban Airstrikes, From Drones To Monroe Doctrine"
+        "🔥🌴 REGGAE REMIX INTERNACIONAL 2027 | MELÔ DE LUCY | LINDO REGGAE | Fresh Start 🎶💚",
+        "DC planning meeting on Trump projects gets off to contentious start",
+        "start a business USA"
       ]
     },
     {
@@ -588,71 +534,62 @@
       "count": 3,
       "score": 20.0,
       "sample_titles": [
+        "Código dos modelos Gemini da Google roubado durante o Natal. Suposta fuga dos “pesos” online terá sido um embuste",
         "como ganhar dinheiro online",
-        "Meeting the Moment: How EFF Defended The Right To Speak Out Online",
         "how to learn online"
       ]
     },
     {
-      "topic": "anthropic",
+      "topic": "ranking",
       "count": 2,
-      "score": 80.0,
+      "score": 60.0,
       "sample_titles": [
-        "SpaceX usou IA da Anthropic em segredo para treinar Grok, diz NYT",
-        "Claude users are canceling in fury over Anthropic's hidden tracking tool"
+        "Duas praias brasileiras estão entre as 50 melhores do mundo; veja ranking",
+        "Ranking nine players who would have been free agents this offseason: Jesús Luzardo, Garrett Crochet and more"
       ]
     },
     {
-      "topic": "scott",
+      "topic": "avalanche",
       "count": 2,
-      "score": 53.95,
+      "score": 45.0,
       "sample_titles": [
-        "SZA - Low (Official Video) ft. Travis Scott ",
-        "Scott Jennings: Cuba operation 'is clearly Marco Rubio's portfolio'"
+        "Avalanche na Caxemira indiana deixa ao menos 65 mortos e 60 desaparecidos",
+        "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir"
+      ]
+    },
+    {
+      "topic": "animal",
+      "count": 2,
+      "score": 40.0,
+      "sample_titles": [
+        "Jacaré de 2 metros é resgatado dentro do campus do Ifap em Macapá; é o 2º animal em 17 dias",
+        "A tiny shrew, a spotted cat and 2026's other animal discoveries"
+      ]
+    },
+    {
+      "topic": "fresh",
+      "count": 2,
+      "score": 30.1,
+      "sample_titles": [
+        "🔥🌴 REGGAE REMIX INTERNACIONAL 2027 | MELÔ DE LUCY | LINDO REGGAE | Fresh Start 🎶💚",
+        "Trump meets with national security team to weigh fresh strikes on Iran"
       ]
     }
   ],
   "cross_platform": [
     {
-      "topic": "mundo",
+      "topic": "start",
       "platforms": [
         "youtube",
-        "news"
+        "news",
+        "google_trends"
       ],
-      "count": 2,
-      "score": 60.45,
+      "count": 3,
+      "score": 30.07,
       "sample_titles": [
-        "A RIOT BUFFOU A NEEKO AD E CRIOU A CATAPA MAIS PERIGOSA DO MUNDO!",
-        "Ano Novo 2027: veja a virada pelo mundo",
-        "Copa do Mundo 2026: confira os momentos que marcaram o torneio",
-        "Singapura, um dos países mais digitalizados do mundo, sofre onda de ciberataques"
-      ]
-    },
-    {
-      "topic": "scott",
-      "platforms": [
-        "youtube",
-        "news"
-      ],
-      "count": 2,
-      "score": 53.95,
-      "sample_titles": [
-        "SZA - Low (Official Video) ft. Travis Scott ",
-        "Scott Jennings: Cuba operation 'is clearly Marco Rubio's portfolio'"
-      ]
-    },
-    {
-      "topic": "dezembro",
-      "platforms": [
-        "youtube",
-        "news"
-      ],
-      "count": 2,
-      "score": 53.4,
-      "sample_titles": [
-        "Quarta feira 30 de Dezembro - Izael Lopes | Bom dia Deus 🙏🏻",
-        "Dia 31 de dezembro é feriado? Entenda o que diz a lei",
-        "Brasil registra saída de US$ 4,8 bi em dezembro até o dia 24, diz BC"
+        "🔥🌴 REGGAE REMIX INTERNACIONAL 2027 | MELÔ DE LUCY | LINDO REGGAE | Fresh Start 🎶💚",
+        "DC planning meeting on Trump projects gets off to contentious start",
+        "start a business USA"
       ]
     },
     {
@@ -662,55 +599,13 @@
         "news"
       ],
       "count": 2,
-      "score": 50.88,
+      "score": 58.25,
       "sample_titles": [
         "A CONTINUAÇÃO QUE O BRASIL PEDIU | RESENHA 085 VOLUME 2 AO VIVO",
-        "Renda do trabalho atinge R$ 3.843 no Brasil; veja comparação com outros países",
-        "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020, diz Ministério do Trabalho",
-        "Brasil registra saída de US$ 4,8 bi em dezembro até o dia 24, diz BC",
-        "Brasil diz a Trump que tarifa sobre aviões da Embraer prejudicará indústria americana"
-      ]
-    },
-    {
-      "topic": "família",
-      "platforms": [
-        "youtube",
-        "news"
-      ],
-      "count": 2,
-      "score": 50.04,
-      "sample_titles": [
-        "PROFETIZA SOBRE A TUA CASA 🙏 Deus Vai Restaurar a Tua Família",
-        "Família na Inglaterra é condenada por manter 84 cães em condições tão ruins que fizeram policial vomitar"
-      ]
-    },
-    {
-      "topic": "inteligência",
-      "platforms": [
-        "news",
-        "google_trends"
-      ],
-      "count": 2,
-      "score": 50.0,
-      "sample_titles": [
-        "Inteligência dos EUA avalia que regime cubano segue firme e sem risco de colapsar, diz TV",
-        "A Enter contra o sistema: como uma startup testou o limite da advocacia com inteligência artificial",
-        "inteligência artificial 2025",
-        "como usar inteligência artificial"
-      ]
-    },
-    {
-      "topic": "sobre",
-      "platforms": [
-        "youtube",
-        "news"
-      ],
-      "count": 2,
-      "score": 43.36,
-      "sample_titles": [
-        "PROFETIZA SOBRE A TUA CASA 🙏 Deus Vai Restaurar a Tua Família",
-        "Marinha abre inquérito sobre acidente de lancha que matou Diógenes em Búzios",
-        "Brasil diz a Trump que tarifa sobre aviões da Embraer prejudicará indústria americana"
+        "Marinho: cenário externo e tarifaço dos EUA afetaram emprego no Brasil",
+        "Manhã no mercado: Ata do Fed concentra atenções no último pregão do ano no Brasil",
+        "Split payment: alvo de críticas no Brasil, sistema semelhante já funciona em outros países; veja exemplos",
+        "De novas picapes a SUVs híbridos: veja mais de 30 carros confirmados para o Brasil em 2027"
       ]
     },
     {
@@ -720,30 +615,56 @@
         "google_trends"
       ],
       "count": 2,
-      "score": 43.33,
+      "score": 45.0,
       "sample_titles": [
-        "Renda do trabalho atinge R$ 3.843 no Brasil; veja comparação com outros países",
-        "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020, diz Ministério do Trabalho",
+        "Por que o Brasil está dando trabalho para a inteligência artificial",
         "trabalho home office"
       ]
     },
     {
-      "topic": "dólar",
+      "topic": "maior",
       "platforms": [
-        "news",
-        "google_trends"
+        "youtube",
+        "news"
       ],
       "count": 2,
-      "score": 37.5,
+      "score": 44.07,
       "sample_titles": [
-        "Dólar abre em queda cotado a R$ 5,67 um dia após ataque dos EUA a Cuba",
-        "Dólar ronda estabilidade ante o real e se alinha ao exterior",
-        "Dólar opera em alta de olho em ata do Fed; Ibovespa avança",
-        "dólar hoje"
+        "RESENHA DOS AMIGOS 081 - A MAIOR RESENHA DO NORDESTE AO VIVO",
+        "Aeroporto do Galeão registra em dezembro o maior volume mensal de cargas desde 2014",
+        "Ajuda do petróleo não muda trajetória da dívida, e economistas cobram ajuste maior",
+        "MEI terá contribuição mensal maior em 2027; veja os novos valores",
+        "Britânico Tyson Fury é o boxeador com maior faturamento em 2026: R$ 697 milhões"
       ]
     },
     {
-      "topic": "inteligência artificial",
+      "topic": "homem",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.16,
+      "sample_titles": [
+        "Homem de Ferro, Injustice 3, Destino, KOTOR, Veronica, Bioshock Remake, KH, Witcher 4, Ananta...",
+        "“Homem Marlboro”, Peter Walker morre aos 99 anos"
+      ]
+    },
+    {
+      "topic": "costa",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 40.07,
+      "sample_titles": [
+        "TE AMO DE VERDADE - SERESTÃO DE VERÃO LUAN COSTA",
+        "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil"
+      ]
+    },
+    {
+      "topic": "inteligência",
       "platforms": [
         "news",
         "google_trends"
@@ -751,7 +672,7 @@
       "count": 2,
       "score": 33.33,
       "sample_titles": [
-        "A Enter contra o sistema: como uma startup testou o limite da advocacia com inteligência artificial",
+        "Por que o Brasil está dando trabalho para a inteligência artificial",
         "inteligência artificial 2025",
         "como usar inteligência artificial"
       ]
@@ -765,26 +686,66 @@
       "count": 2,
       "score": 33.33,
       "sample_titles": [
-        "A Enter contra o sistema: como uma startup testou o limite da advocacia com inteligência artificial",
+        "Por que o Brasil está dando trabalho para a inteligência artificial",
         "inteligência artificial 2025",
         "como usar inteligência artificial"
       ]
     },
     {
-      "topic": "hidden",
+      "topic": "inteligência artificial",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 33.33,
+      "sample_titles": [
+        "Por que o Brasil está dando trabalho para a inteligência artificial",
+        "inteligência artificial 2025",
+        "como usar inteligência artificial"
+      ]
+    },
+    {
+      "topic": "novas",
       "platforms": [
         "youtube",
         "news"
       ],
       "count": 2,
-      "score": 31.95,
+      "score": 30.11,
       "sample_titles": [
-        "Exposing 7 HIDDEN SECRETS Inside Mobs Heads..",
-        "Claude users are canceling in fury over Anthropic's hidden tracking tool"
+        "HEITOR SANTOS 2027 - MÚSICAS NOVAS PRA PAREDÃO E PARA TOMAR UMA (SÓ PEDRADA)",
+        "De novas picapes a SUVs híbridos: veja mais de 30 carros confirmados para o Brasil em 2027"
       ]
     },
     {
-      "topic": "renda",
+      "topic": "fresh",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 30.1,
+      "sample_titles": [
+        "🔥🌴 REGGAE REMIX INTERNACIONAL 2027 | MELÔ DE LUCY | LINDO REGGAE | Fresh Start 🎶💚",
+        "Trump meets with national security team to weigh fresh strikes on Iran"
+      ]
+    },
+    {
+      "topic": "novo 2027",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 30.07,
+      "sample_titles": [
+        "FELIZ ANO NOVO 2027 🧨 Música De Feliz Ano Novo 2027 🎆 Adeus Ano Velho Feliz Ano Novo 2027 🥂🎉🎆",
+        "Ano Novo 2027: veja FOTOS e VÍDEOS das festas de réveillon pelo mundo"
+      ]
+    },
+    {
+      "topic": "dólar",
       "platforms": [
         "news",
         "google_trends"
@@ -792,12 +753,12 @@
       "count": 2,
       "score": 25.0,
       "sample_titles": [
-        "Renda do trabalho atinge R$ 3.843 no Brasil; veja comparação com outros países",
-        "renda extra"
+        "Dólar à vista cai e real se destaca de olho em ata do Fed e Ptax de fim de mês",
+        "dólar hoje"
       ]
     },
     {
-      "topic": "digital",
+      "topic": "estados unidos",
       "platforms": [
         "news",
         "google_trends"
@@ -805,12 +766,12 @@
       "count": 2,
       "score": 25.0,
       "sample_titles": [
-        "O rei do digital já ia nu",
-        "digital marketing tips"
+        "Sem luz e sem combustível, Cuba é mesmo uma ameaça aos Estados Unidos?",
+        "vida nos Estados Unidos"
       ]
     },
     {
-      "topic": "deportation",
+      "topic": "estados",
       "platforms": [
         "news",
         "google_trends"
@@ -818,114 +779,123 @@
       "count": 2,
       "score": 25.0,
       "sample_titles": [
-        "Cuba Retaliates for U.S. Strikes: Refuses Deportation Flights, Arrests Opposition Leader",
-        "deportation"
+        "Sem luz e sem combustível, Cuba é mesmo uma ameaça aos Estados Unidos?",
+        "vida nos Estados Unidos"
       ]
     }
   ],
   "niche_ideas": [
     {
-      "main_topic": "Economia",
-      "subtopic": "Dólar e seu impacto na vida dos imigrantes",
-      "why_trending": "O valor do dólar está oscilando entre R$ 5,67 e R$ 5,70, afetando diretamente a remessa de dinheiro para o Brasil.",
-      "niche_angle": "Explorar como a flutuação do dólar impacta as finanças dos brasileiros nos EUA, incluindo dicas de como enviar dinheiro de forma mais vantajosa.",
+      "main_topic": "trabalho",
+      "subtopic": "home office e desafios na vida americana",
+      "why_trending": "Com a crescente adoção do trabalho remoto nos EUA, muitos brasileiros enfrentam desafios únicos de adaptação nessa nova realidade.",
+      "niche_angle": "Explorar como brasileiros nos EUA estão lidando com o home office e as melhores práticas para manter a produtividade e o equilíbrio entre vida pessoal e profissional.",
       "video_format": "long",
       "urgency": "high",
-      "ease": 8,
-      "source": "G1",
-      "region": "BR",
-      "links": [
-        "https://g1.globo.com/economia/noticia/2026/12/30/dolar-abre-em-queda-cotado-a-r-567-um-dia-apos-ataque-dos-eua-a-cuba.ghtml"
+      "ease": 7,
+      "source": "google_trends",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
       ],
+      "collected_at": "2026-12-31T19:37:16.246309"
+    },
+    {
+      "main_topic": "inteligência artificial",
+      "subtopic": "como usar IA para impulsionar carreiras",
+      "why_trending": "O uso da inteligência artificial está crescendo rapidamente, e muitas indústrias estão buscando profissionais que saibam utilizá-la em suas funções.",
+      "niche_angle": "Criar um guia prático para brasileiros nos EUA sobre como aprender e aplicar a IA em suas carreiras, destacando recursos e cursos disponíveis.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 6,
+      "source": "google_trends",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news",
+        "google_trends"
+      ],
+      "collected_at": "2026-12-31T19:37:16.246317"
+    },
+    {
+      "main_topic": "negócios",
+      "subtopic": "abrindo um negócio nos EUA",
+      "why_trending": "Muitos brasileiros têm se interessado em empreendedorismo nos EUA, especialmente após a pandemia.",
+      "niche_angle": "Oferecer um passo a passo realista sobre como abrir um negócio nos EUA, abordando burocracias, custos e oportunidades específicas para imigrantes.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "youtube",
+      "region": "US",
+      "links": [],
       "platforms": [
         "youtube",
         "news"
       ],
-      "collected_at": "2026-12-30T19:09:38.620626"
+      "collected_at": "2026-12-31T19:37:16.246321"
     },
     {
-      "main_topic": "Inteligência Artificial",
-      "subtopic": "Como a IA está mudando o mercado de trabalho",
-      "why_trending": "Empresas estão adotando IA para otimizar processos, e espera-se que, em 2027, máquinas superem a inteligência humana.",
-      "niche_angle": "Discutir como brasileiros nos EUA podem se preparar para as mudanças no mercado de trabalho causadas pela IA e quais habilidades serão mais valorizadas.",
+      "main_topic": "finanças",
+      "subtopic": "como gerenciar finanças pessoais nos EUA",
+      "why_trending": "Com a inflação e mudanças econômicas, a gestão financeira se tornou uma preocupação crescente.",
+      "niche_angle": "Discutir estratégias de gerenciamento financeiro para brasileiros que vivem nos EUA, incluindo dicas sobre economia e investimento.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 8,
+      "source": "news",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "collected_at": "2026-12-31T19:37:16.246324"
+    },
+    {
+      "main_topic": "entretenimento",
+      "subtopic": "memes sobre vida nos EUA",
+      "why_trending": "Os memes continuam a ser uma forma popular de expressão e entretenimento nas redes sociais.",
+      "niche_angle": "Criar uma série de vídeos curtos com memes que representam a vida cotidiana dos brasileiros nos EUA, promovendo identificação e humor.",
+      "video_format": "short",
+      "urgency": "medium",
+      "ease": 4,
+      "source": "reddit",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "tiktok",
+        "youtube"
+      ],
+      "collected_at": "2026-12-31T19:37:16.246327"
+    },
+    {
+      "main_topic": "economia",
+      "subtopic": "impacto da inflação nos salários nos EUA",
+      "why_trending": "Com o aumento constante da inflação, muitos trabalhadores estão sentindo o impacto em seus salários e poder de compra.",
+      "niche_angle": "Analisar como a inflação está afetando os salários dos imigrantes brasileiros nos EUA e dicas sobre como negociar salários.",
       "video_format": "long",
       "urgency": "medium",
       "ease": 7,
-      "source": "Exame",
+      "source": "news",
       "region": "US",
-      "links": [
-        "https://exame.com/inteligencia-artificial/chefe-de-ia-da-microsoft-preve-maquinas-mais-inteligentes-que-qualquer-humano-ate-o-fim-de-2027/"
-      ],
+      "links": [],
       "platforms": [
-        "news",
-        "youtube"
+        "youtube",
+        "news"
       ],
-      "collected_at": "2026-12-30T19:09:38.620635"
+      "collected_at": "2026-12-31T19:37:16.246330"
     },
     {
-      "main_topic": "Direito & Legal",
-      "subtopic": "Política de imigração e suas consequências",
-      "why_trending": "A política de Trump em relação a Cuba e América Latina está ganhando destaque, especialmente com a influência de Marco Rubio.",
-      "niche_angle": "Analisar como essas políticas afetam diretamente os imigrantes, especialmente os que vêm de países latino-americanos e suas perspectivas nos EUA.",
+      "main_topic": "tecnologia",
+      "subtopic": "novas ferramentas de IA para o dia a dia",
+      "why_trending": "As novas ferramentas de IA estão sendo lançadas rapidamente e tornam-se essenciais para o trabalho e a vida cotidiana.",
+      "niche_angle": "Explorar as melhores ferramentas de IA que podem facilitar a vida dos brasileiros nos EUA, incluindo demonstrações práticas.",
       "video_format": "long",
       "urgency": "medium",
-      "ease": 6,
-      "source": "G1",
-      "region": "US",
-      "links": [
-        "https://g1.globo.com/mundo/noticia/2026/12/30/como-marco-rubio-filho-de-imigrantes-cubanos-influi-na-dura-politica-de-trump-na-america-latina.ghtml"
-      ],
-      "platforms": [
-        "news",
-        "youtube"
-      ],
-      "collected_at": "2026-12-30T19:09:38.620639"
-    },
-    {
-      "main_topic": "Viagem",
-      "subtopic": "Copa do Mundo 2026 e turismo",
-      "why_trending": "A Copa do Mundo 2026 está se aproximando e há um aumento no interesse por turismo relacionado ao evento.",
-      "niche_angle": "Explorar o custo de viajar para assistir aos jogos, incluindo dicas de hospedagem e transporte para brasileiros que estão nos EUA.",
-      "video_format": "long",
-      "urgency": "medium",
-      "ease": 5,
-      "source": "Exame",
-      "region": "US",
-      "links": [
-        "https://exame.com/esporte/copa-do-mundo-2026-confira-os-momentos-que-marcaram-o-torneio/"
-      ],
-      "platforms": [
-        "news",
-        "youtube"
-      ],
-      "collected_at": "2026-12-30T19:09:38.620644"
-    },
-    {
-      "main_topic": "Negócios & Dinheiro",
-      "subtopic": "Empreendedorismo e IA",
-      "why_trending": "Startups estão usando IA para inovar em vários setores, criando novas oportunidades de negócio.",
-      "niche_angle": "Discutir como brasileiros nos EUA podem aproveitar a IA para empreender e gerar renda extra, com exemplos de startups de sucesso.",
-      "video_format": "long",
-      "urgency": "medium",
-      "ease": 6,
-      "source": "Exame",
-      "region": "US",
-      "links": [
-        "https://exame.com/inteligencia-artificial/enter-oab-ia-advocacia/"
-      ],
-      "platforms": [
-        "news",
-        "youtube"
-      ],
-      "collected_at": "2026-12-30T19:09:38.620648"
-    },
-    {
-      "main_topic": "Família",
-      "subtopic": "Desafios da vida familiar nos EUA",
-      "why_trending": "Histórias de famílias e seus desafios estão em alta nas mídias sociais, refletindo a realidade de muitos brasileiros imigrantes.",
-      "niche_angle": "Compartilhar experiências e dicas sobre como lidar com a adaptação familiar nos EUA, incluindo aspectos legais e culturais.",
-      "video_format": "both",
-      "urgency": "low",
       "ease": 5,
       "source": "news",
       "region": "US",
@@ -934,62 +904,58 @@
         "youtube",
         "news"
       ],
-      "collected_at": "2026-12-30T19:09:38.620651"
+      "collected_at": "2026-12-31T19:37:16.246335"
     },
     {
-      "main_topic": "Economia",
-      "subtopic": "Dívida pública e seu impacto",
-      "why_trending": "A dívida pública do Brasil está atingindo níveis alarmantes, o que pode afetar a economia e a remessa de dinheiro.",
-      "niche_angle": "Explorar como a situação econômica no Brasil pode afetar brasileiros que vivem nos EUA e suas decisões financeiras.",
+      "main_topic": "viagem",
+      "subtopic": "dicas de viagem para brasileiros nos EUA",
+      "why_trending": "A temporada de viagens está se aproximando e muitos brasileiros querem explorar os EUA.",
+      "niche_angle": "Criar um guia de viagem para brasileiros que desejam explorar os EUA, incluindo dicas sobre custos e experiências locais.",
       "video_format": "long",
-      "urgency": "low",
-      "ease": 7,
-      "source": "InfoMoney",
-      "region": "BR",
-      "links": [
-        "https://www.infomoney.com.br/economia/divida-publica-federal-sobe-182-em-novembro-e-atinge-r-967-trilhoes/"
-      ],
-      "platforms": [
-        "news",
-        "youtube"
-      ],
-      "collected_at": "2026-12-30T19:09:38.620655"
-    },
-    {
-      "main_topic": "Tecnologia",
-      "subtopic": "Cibersegurança e IA",
-      "why_trending": "Com o aumento dos ataques cibernéticos, a segurança digital está se tornando uma preocupação crescente.",
-      "niche_angle": "Discutir como brasileiros podem proteger seus dados e negócios nos EUA, especialmente aqueles que operam online.",
-      "video_format": "long",
-      "urgency": "low",
+      "urgency": "medium",
       "ease": 6,
-      "source": "Exame",
-      "region": "US",
-      "links": [
-        "https://exame.com/tecnologia/singapura-um-dos-paises-mais-digitalizados-do-mundo-sofre-onda-de-ciberataques/"
-      ],
-      "platforms": [
-        "news",
-        "youtube"
-      ],
-      "collected_at": "2026-12-30T19:09:38.620662"
-    },
-    {
-      "main_topic": "Entretenimento",
-      "subtopic": "Humor sobre a vida nos EUA",
-      "why_trending": "O humor relacionado à vida nos EUA está se tornando cada vez mais popular entre brasileiros nas redes sociais.",
-      "niche_angle": "Criar conteúdo humorístico que retrate situações cotidianas dos brasileiros nos EUA, abordando os desafios e as alegrias de viver fora.",
-      "video_format": "short",
-      "urgency": "low",
-      "ease": 5,
-      "source": "tiktok",
+      "source": "news",
       "region": "US",
       "links": [],
       "platforms": [
-        "tiktok",
-        "youtube"
+        "youtube",
+        "news"
       ],
-      "collected_at": "2026-12-30T19:09:38.620666"
+      "collected_at": "2026-12-31T19:37:16.246341"
+    },
+    {
+      "main_topic": "direito & legal",
+      "subtopic": "mudanças nas leis de imigração",
+      "why_trending": "Recentes alterações nas políticas de imigração têm gerado grande preocupação entre os imigrantes.",
+      "niche_angle": "Informar os brasileiros sobre as mudanças nas leis de imigração e como isso pode afetá-los diretamente.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "collected_at": "2026-12-31T19:37:16.246347"
+    },
+    {
+      "main_topic": "lifestyle",
+      "subtopic": "rotina de brasileiros nos EUA",
+      "why_trending": "A vida de imigrantes brasileiros é repleta de desafios e curiosidades.",
+      "niche_angle": "Documentar um dia na vida de brasileiros nos EUA, mostrando suas rotinas e desafios diários.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "youtube",
+      "region": "US",
+      "links": [],
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "collected_at": "2026-12-31T19:37:16.246350"
     }
   ]
 }
