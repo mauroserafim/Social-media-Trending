@@ -1,0 +1,886 @@
+{
+  "generated_at": "2027-01-01T19:32:58.799376",
+  "run_id": "53188362605",
+  "summary": {
+    "total_br": 30,
+    "total_us": 23,
+    "br_us_connections": 3,
+    "cross_platform_topics": 13,
+    "niche_ideas": 10
+  },
+  "sections_br": [
+    {
+      "platform": "youtube",
+      "region": "BR",
+      "label": "YouTube (BR)",
+      "trends": [
+        {
+          "title": "Flatbed Truck Mcqueen | Transportation with Truck - Pothole vs Car # - BeamNG.Drive",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=zvomq-2HnjI",
+          "score": 6.98,
+          "region": "BR",
+          "views": 549342
+        },
+        {
+          "title": "Enrique Iglesias - Bailando (Letra/Lyrics) ft. Descemer Bueno, Gente De Zona",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=heqXYlkWA6U",
+          "score": 4.29,
+          "region": "BR",
+          "views": 951508
+        },
+        {
+          "title": "ABRIMOS UM PARQUE AQUÁTICO E DEU TUDO ERRADO!! | Waterpark Simulator",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=UCp24zOPT-4",
+          "score": 2.17,
+          "region": "BR",
+          "views": 442351
+        },
+        {
+          "title": "A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 - DG e Batidão Stronda, MC Jvila e Convidados",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=dVudMda7TK0",
+          "score": 1.67,
+          "region": "BR",
+          "views": 381538
+        },
+        {
+          "title": "Cher - Believe (The National Lottery, 10/17/1998)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=UQCKKKqy4TM",
+          "score": 1.28,
+          "region": "BR",
+          "views": 276617
+        },
+        {
+          "title": "O Maior Rei | Bojji (Ousama Ranking) | Enygma",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=G4mICMctxxg",
+          "score": 1.14,
+          "region": "BR",
+          "views": 189881
+        },
+        {
+          "title": "EU PISQUEI JA É FINAL DE ANO - MC Kako, Tuto, Lipi, Boladin 211, Cebezinho, Marks, Ryan SP",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=Bb0s3LJ0q3o",
+          "score": 0.93,
+          "region": "BR",
+          "views": 211415
+        },
+        {
+          "title": "FELIZ ANO NOVO 2027 🧨 Música De Feliz Ano Novo 2027 🎆 Adeus Ano Velho Feliz Ano Novo 2027 🥂🎉🎆",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=mtOWUnDSZe4",
+          "score": 0.8,
+          "region": "BR",
+          "views": 291630
+        },
+        {
+          "title": "Resenha 021 (feat. Dlima7, Camila Miranda, Sofia Reis, Iguzin, Du Love, Manim Vaqueiro,...",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=46VCGeymvy8",
+          "score": 0.71,
+          "region": "BR",
+          "views": 204064
+        },
+        {
+          "title": "2027 CHEGOU! – FELIZ ANO NOVO - PAGODE - FERNANDO PARÓDIA ",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=w3lo5Icm0xY",
+          "score": 0.51,
+          "region": "BR",
+          "views": 170445
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "BR",
+      "label": "Notícias (BR)",
+      "trends": [
+        {
+          "title": "Bombardeio militar contra grupo narcotraficante deixa 29 mortos na Colômbia",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2027/01/01/bombardeio-militar-colombia.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "VÍDEO: Holandeses ignoram proibição e soltam fogos de artifício para celebrar Ano Novo",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2027/01/01/video-holandeses-ignoram-proibicao-e-soltam-fogos-de-artificio-para-celebrar-ano-novo.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Rubio x Vance: o que o ataque a Cuba projeta para a sucessão de Trump",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2027/01/01/rubio-x-vance-o-que-o-ataque-a-cuba-projeta-para-a-sucessao-de-trump.ghtml",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Quina da Mega da Virada: veja quantas apostas foram premiadas em cada estado",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/consumo/quina-da-mega-da-virada-veja-quantas-apostas-foram-premiadas-em-cada-estado/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Mega da Virada tem dezena sorteada pela 1ª vez na história; veja quais nunca saíram",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/consumo/mega-da-virada-tem-dezena-sorteada-pela-1a-vez-na-historia-veja-quais-nunca-sairam/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Trabalhador cai durante montagem de estrutura para posse de Lula",
+          "source": "news:InfoMoney",
+          "url": "https://www.infomoney.com.br/politica/trabalhador-cai-durante-montagem-de-estrutura-para-posse-de-lula/",
+          "score": 100.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Mega da Virada 2026: confira os números sorteados; sete apostas ganharam",
+          "source": "news:G1 Economia",
+          "url": "https://g1.globo.com/loterias/mega-sena/noticia/2027/01/01/mega-da-virada-2026-resultado.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Jogador brasileiro Arthur Sales, do Mamelodi Sundowns, morre após choque de cabeça em treino",
+          "source": "news:G1 Mundo",
+          "url": "https://g1.globo.com/mundo/noticia/2027/01/01/jogador-brasileiro-arthur-sales-do-mamelodi-sundonws-morre.ghtml",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Rio inicia 2027 com mais de 46 mil clientes sem luz; Copacabana lidera",
+          "source": "news:Exame",
+          "url": "https://exame.com/brasil/rio-inicia-2027-com-mais-de-46-mil-clientes-sem-luz-copacabana-lidera/",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "Lula veta regra da LDO que livrava Congresso e Judiciário de cortes para meta fiscal",
+          "source": "news:Exame",
+          "url": "https://exame.com/brasil/lula-veta-regra-da-ldo-que-livrava-congresso-e-judiciario-de-cortes-para-meta-fiscal/",
+          "score": 80.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "BR",
+      "label": "Google Trends (BR)",
+      "trends": [
+        {
+          "title": "dólar hoje",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=dólar hoje&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "visto americano",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visto americano&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imigração EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imigração EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "brasileiro nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=brasileiro nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "green card",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=green card&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "abrir empresa nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=abrir empresa nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "quanto custa viajar para os EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=quanto custa viajar para os EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "inteligência artificial 2025",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=inteligência artificial 2025&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "imposto nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=imposto nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        },
+        {
+          "title": "saúde nos EUA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=saúde nos EUA&geo=BR",
+          "score": 10.0,
+          "region": "BR",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "sections_us": [
+    {
+      "platform": "youtube",
+      "region": "US",
+      "label": "YouTube (US)",
+      "trends": [
+        {
+          "title": "Jynxzi Chess Situation is Actually Crazy",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=ngLcM2Jh_fM",
+          "score": 10.76,
+          "region": "US",
+          "views": 2314931
+        },
+        {
+          "title": "Jynxzi Vs Hikaru (With 10 Queens)",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=DroRCMet7nA",
+          "score": 5.62,
+          "region": "US",
+          "views": 991006
+        },
+        {
+          "title": "Miranda Lambert performs \"Snakeskin Boots\" for New Year's Eve Live: Nashville's Big Bash",
+          "source": "youtube",
+          "url": "https://youtube.com/watch?v=SToBVtvQ63M",
+          "score": 1.14,
+          "region": "US",
+          "views": 164954
+        }
+      ]
+    },
+    {
+      "platform": "news",
+      "region": "US",
+      "label": "Notícias (US)",
+      "trends": [
+        {
+          "title": "Exclusive: DOJ plans anti-communist Cuba 'hunt' centered in South Florida",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2027/01/01/trump-justice-dsa-communist-probe",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Rose Bowl game postponed due to Southern California storm",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/policy/sports-gaming/6311921-rose-bowl-game-postponed-due-to-southern-california-storm/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "UK pulls embassy staff from Iran amid tensions",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/policy/international/6311920-uk-pulls-embassy-staff-iran/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Multiple people hurt after vehicle explodes in New York City: FDNY",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/state-watch/6311905-multiple-people-hurt-after-vehicle-explodes-in-new-york-city-fdny/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "El-Sayed hails new Michigan governor in appearance at inauguration",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/homenews/state-watch/6311855-el-sayed-benson-michigan-governor-inauguration/",
+          "score": 100.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+          "source": "news:NPR News",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+          "source": "news:Axios",
+          "url": "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "Mamdani introduces new cats, Lovey and Dovey",
+          "source": "news:The Hill",
+          "url": "https://thehill.com/blogs/in-the-know/6311762-mamdani-adopts-acc-cats/",
+          "score": 80.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    },
+    {
+      "platform": "google_trends",
+      "region": "US",
+      "label": "Google Trends (US)",
+      "trends": [
+        {
+          "title": "minimum wage",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=minimum wage&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "cost of living",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=cost of living&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "visa application",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=visa application&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "AI automation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=AI automation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "viral trends",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=viral trends&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "moving to USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=moving to USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "start a business USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=start a business USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "passive income ideas",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=passive income ideas&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "immigration USA",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=immigration USA&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        },
+        {
+          "title": "deportation",
+          "source": "google_trends",
+          "url": "https://trends.google.com/trends/explore?q=deportation&geo=US",
+          "score": 10.0,
+          "region": "US",
+          "views": null
+        }
+      ]
+    }
+  ],
+  "br_us_connections": [
+    {
+      "topic": "trump",
+      "count": 19,
+      "score": 50.0,
+      "sample_titles": [
+        "Quem é Marco Rubio, o arquiteto do cerco de Trump a Cuba",
+        "Rubio x Vance: o que o ataque a Cuba projeta para a sucessão de Trump",
+        "Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042",
+        "In rare move, Trump administration continues TPS legal status for Ukraine",
+        "Trump Official Says New Year’s Economy Will Be Just Like Last Year’s"
+      ]
+    },
+    {
+      "topic": "online",
+      "count": 2,
+      "score": 10.0,
+      "sample_titles": [
+        "como ganhar dinheiro online",
+        "how to learn online"
+      ]
+    },
+    {
+      "topic": "miranda",
+      "count": 2,
+      "score": 0.92,
+      "sample_titles": [
+        "Resenha 021 (feat. Dlima7, Camila Miranda, Sofia Reis, Iguzin, Du Love, Manim Vaqueiro,...",
+        "Miranda Lambert performs \"Snakeskin Boots\" for New Year's Eve Live: Nashville's Big Bash"
+      ]
+    }
+  ],
+  "cross_platform": [
+    {
+      "topic": "virada",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 66.02,
+      "sample_titles": [
+        "Reveillon 2027 - Hits para a virada do ano",
+        "Mega da Virada 2026: confira os números sorteados; sete apostas ganharam",
+        "Mega da Virada 2026: onde assistir ao sorteio ao vivo?",
+        "Os erros que podem fazer o ganhador de R$ 1 bilhão da Mega da Virada ficar pobre",
+        "'Rei do Bolão' que organizou R$ 60 milhões em apostas ganha Mega da Virada e divide R$ 130 milhões"
+      ]
+    },
+    {
+      "topic": "janeiro",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 46.09,
+      "sample_titles": [
+        "RESENHA DOS AMIGOS 021 - A MAIOR RESENHA DO RIO DE JANEIRO",
+        "Bolsa Família 2027: veja as datas de pagamento de janeiro e o calendário completo",
+        "Calendário BPC/Loas janeiro 2027: veja datas de pagamento",
+        "Cartões de crédito terão novas regras a partir de janeiro",
+        "Cacau Show quer antecipar vendas de Páscoa para primeira semana de janeiro"
+      ]
+    },
+    {
+      "topic": "brasileiro",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 45.0,
+      "sample_titles": [
+        "Jogador brasileiro Arthur Sales, do Mamelodi Sundowns, morre após choque de cabeça em treino",
+        "brasileiro nos EUA"
+      ]
+    },
+    {
+      "topic": "renda",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 36.67,
+      "sample_titles": [
+        "Com juro alto, renda fixa tem melhor desempenho em 2026; bitcoin e ouro têm maiores baixas",
+        "Renda fixa, ações ou imóveis? Como investir o prêmio de R$ 1 bilhão da Mega da Virada",
+        "renda extra"
+      ]
+    },
+    {
+      "topic": "estados",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 35.0,
+      "sample_titles": [
+        "IPVA 2027: calendário já está disponível em 21 estados; veja datas e quais têm desconto",
+        "vida nos Estados Unidos"
+      ]
+    },
+    {
+      "topic": "maior",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 30.54,
+      "sample_titles": [
+        "A MAIOR RESENHA DO MUNDO AO VIVO - RESENHA 011 - DG e Batidão Stronda, MC Jvila e Convidados",
+        "RESENHA DOS AMIGOS 021 - A MAIOR RESENHA DO RIO DE JANEIRO",
+        "O Maior Rei | Bojji (Ousama Ranking) | Enygma",
+        "Ajuda do petróleo não muda trajetória da dívida, e economistas cobram ajuste maior",
+        "MEI 2027: entenda perdão de dívidas, aumento do teto, concessão de R$ 5 mil, tributos e contribuição maior"
+      ]
+    },
+    {
+      "topic": "walker",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 30.09,
+      "sample_titles": [
+        "Adeus Ano Velho, Feliz Ano Novo! 🙏🎆 | Brian Walker | Country Gospel",
+        "Com 500 drones, Johnnie Walker leva espetáculo à virada de ano em Recife"
+      ]
+    },
+    {
+      "topic": "crazy",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 25.38,
+      "sample_titles": [
+        "Jynxzi Chess Situation is Actually Crazy",
+        "YEAR IT ALL WENT CRAZY!"
+      ]
+    },
+    {
+      "topic": "quanto",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Quanto tempo duram os pneus do seu carro?",
+        "quanto custa viajar para os EUA"
+      ]
+    },
+    {
+      "topic": "dólar",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "Dólar à vista cai e real se destaca de olho em ata do Fed e Ptax de fim de mês",
+        "dólar hoje"
+      ]
+    },
+    {
+      "topic": "immigration",
+      "platforms": [
+        "news",
+        "google_trends"
+      ],
+      "count": 2,
+      "score": 25.0,
+      "sample_titles": [
+        "The New Year's Day laws Labour is foisting on Britain: The first generation to be banned from buying cigarettes, Rayner's 'destructive' workers' rights... and a watered-down crackdown on immigration",
+        "immigration USA"
+      ]
+    },
+    {
+      "topic": "temporada",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 15.23,
+      "sample_titles": [
+        "Ahsoka | Temporada 2 | Trailer 2 | Oficial Dublado | Disney+",
+        "'Não tenho dúvidas' de que Foden dará grande contribuição ao City nesta temporada, diz Maresca"
+      ]
+    },
+    {
+      "topic": "acidente",
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "count": 2,
+      "score": 15.01,
+      "sample_titles": [
+        "Acidente de Amor / Cuitelinho",
+        "Acidente entre dois carros deixa três mortos e quatro feridos em MG"
+      ]
+    }
+  ],
+  "niche_ideas": [
+    {
+      "main_topic": "Mega da Virada",
+      "subtopic": "Como investir o prêmio da Mega da Virada nos EUA",
+      "why_trending": "A Mega da Virada é um dos maiores sorteios do Brasil e gera grande interesse, especialmente entre brasileiros no exterior que sonham em ganhar.",
+      "niche_angle": "Explore opções de investimento e aplicações financeiras para brasileiros que ganham prêmios significativos, enfatizando diferenças entre Brasil e EUA.",
+      "video_format": "long",
+      "urgency": "high",
+      "ease": 6,
+      "source": "InfoMoney",
+      "region": "BR",
+      "links": [
+        "https://www.infomoney.com.br/consumo/mega-da-virada-tem-dezena-sorteada-pela-1a-vez-na-historia-veja-quais-nunca-sairam/"
+      ],
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "collected_at": "2027-01-01T19:32:58.793407"
+    },
+    {
+      "main_topic": "Cartões de crédito",
+      "subtopic": "Novas regras de cartões de crédito: o que muda para brasileiros nos EUA?",
+      "why_trending": "Mudanças nas regras de cartões de crédito impactam diretamente consumidores e empreendedores.",
+      "niche_angle": "Aborde como essas novas regras podem afetar brasileiros que utilizam cartões de crédito nos EUA e suas finanças pessoais.",
+      "video_format": "both",
+      "urgency": "high",
+      "ease": 5,
+      "source": "InfoMoney",
+      "region": "BR",
+      "links": [
+        "https://www.infomoney.com.br/minhas-financas/cartoes-de-credito-terao-novas-regras-a-partir-de-janeiro/"
+      ],
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "collected_at": "2027-01-01T19:32:58.793417"
+    },
+    {
+      "main_topic": "Renda Extra",
+      "subtopic": "Como gerar renda extra nos EUA como brasileiro",
+      "why_trending": "Com a economia em constante mudança, muitos estão em busca de formas adicionais de renda.",
+      "niche_angle": "Dê dicas práticas sobre como brasileiros nos EUA podem encontrar oportunidades de renda extra, como freelancing ou pequenos negócios.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 7,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://www.infomoney.com.br/economia/"
+      ],
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "collected_at": "2027-01-01T19:32:58.793422"
+    },
+    {
+      "main_topic": "Imigração",
+      "subtopic": "Impactos das novas leis de imigração nos EUA",
+      "why_trending": "Com as mudanças políticas e leis de imigração, muitos brasileiros estão preocupados com seu status e futuro.",
+      "niche_angle": "Explique como as novas leis de imigração afetam os brasileiros já residentes e aqueles que desejam se mudar para os EUA.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 4,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://www.axios.com/2027/01/01/trump-justice-dsa-communist-probe"
+      ],
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "collected_at": "2027-01-01T19:32:58.793427"
+    },
+    {
+      "main_topic": "Custo de Vida",
+      "subtopic": "Comparação de custo de vida entre Brasil e EUA em 2027",
+      "why_trending": "Mudanças econômicas e inflação afetam diretamente o custo de vida e o poder de compra.",
+      "niche_angle": "Apresente uma análise comparativa do custo de vida em diferentes cidades dos EUA e como isso impacta brasileiros que estão considerando se mudar.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2027/01/01/"
+      ],
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "collected_at": "2027-01-01T19:32:58.793431"
+    },
+    {
+      "main_topic": "Dólar",
+      "subtopic": "Como as flutuações do dólar afetam brasileiros nos EUA",
+      "why_trending": "O câmbio do dólar é um tema constante de preocupação para brasileiros no exterior, afetando finanças e remessas.",
+      "niche_angle": "Discuta como as variações do dólar impactam as finanças pessoais de brasileiros que enviam dinheiro ao Brasil ou que têm investimentos no país.",
+      "video_format": "short",
+      "urgency": "medium",
+      "ease": 6,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2027/01/01/dolar-hoje"
+      ],
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "collected_at": "2027-01-01T19:32:58.793436"
+    },
+    {
+      "main_topic": "Estudos",
+      "subtopic": "Como estudar nos EUA: desafios e oportunidades para brasileiros",
+      "why_trending": "A busca por educação de qualidade nos EUA continua alta entre brasileiros, especialmente com novas opções de financiamento.",
+      "niche_angle": "Forneça uma visão realista dos custos, desafios e oportunidades para brasileiros que desejam estudar nos EUA.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 7,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2027/01/01/"
+      ],
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "collected_at": "2027-01-01T19:32:58.793441"
+    },
+    {
+      "main_topic": "Viagem",
+      "subtopic": "Quanto custa viajar para os EUA em 2027?",
+      "why_trending": "A demanda por viagens internacionais está crescendo, e muitos brasileiros estão planejando suas férias.",
+      "niche_angle": "Apresente um guia detalhado sobre os custos de viagem, incluindo passagens, hospedagem e alimentação nos EUA.",
+      "video_format": "long",
+      "urgency": "medium",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://g1.globo.com/economia/noticia/2027/01/01/"
+      ],
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "collected_at": "2027-01-01T19:32:58.793449"
+    },
+    {
+      "main_topic": "Direito & Legal",
+      "subtopic": "Direitos dos imigrantes nos EUA: o que você precisa saber",
+      "why_trending": "As questões legais para imigrantes estão em constante mudança e é crucial que brasileiros se mantenham informados.",
+      "niche_angle": "Forneça informações sobre direitos legais relevantes para brasileiros vivendo nos EUA, incluindo recursos e suporte disponíveis.",
+      "video_format": "long",
+      "urgency": "low",
+      "ease": 4,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://www.axios.com/2027/01/01/trump-justice-dsa-communist-probe"
+      ],
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "collected_at": "2027-01-01T19:32:58.793457"
+    },
+    {
+      "main_topic": "Entretenimento",
+      "subtopic": "Como o humor brasileiro é percebido nos EUA",
+      "why_trending": "O humor é uma forma poderosa de unir culturas, e muitos brasileiros no exterior buscam formas de se conectar com suas raízes.",
+      "niche_angle": "Discuta os desafios e oportunidades que o humor brasileiro enfrenta nos EUA, incluindo referências culturais e aceitação.",
+      "video_format": "both",
+      "urgency": "low",
+      "ease": 5,
+      "source": "news",
+      "region": "US",
+      "links": [
+        "https://www.axios.com/2027/01/01/trump-justice-dsa-communist-probe"
+      ],
+      "platforms": [
+        "youtube",
+        "news"
+      ],
+      "collected_at": "2027-01-01T19:32:58.793466"
+    }
+  ]
+}
